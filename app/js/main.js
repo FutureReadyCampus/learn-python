@@ -68,6 +68,7 @@ function setMode(){
 function setTa(val,pos){const ta=$('#ta');ta.value=val;ta.setSelectionRange(pos,pos);edUpdate()}
 const conditionLabels={
   is_blocked:"앞이 막혔으면",
+  is_on_gem:"보석 위에 서 있으면",
   is_on_closed_switch:"아직 켜지지 않은 스위치 위라면",
 };
 const snippetText=(k,condition)=>condition?`if ${condition}():`:tplDefault(k);

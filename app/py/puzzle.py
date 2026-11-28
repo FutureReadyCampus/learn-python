@@ -265,7 +265,9 @@ class World:
         g = self.spec.get('goal') or {}
         if not (self.collected or self.on or self.placed):
             return False
-        ok = self.collected >= g.get('collect', self.init_gems) and len(self.on) >= g.get('switches', len(self.spec['sws']))
+        want_gems = g.get('collect', self.init_gems)
+        got_gems = self.collected == want_gems if g.get('collect_exact') else self.collected >= want_gems
+        ok = got_gems and len(self.on) >= g.get('switches', len(self.spec['sws']))
         if g.get('all', True):
             ok = ok and not self.gems
         if 'build' in g:                                # 직접 놓은 물건의 개수

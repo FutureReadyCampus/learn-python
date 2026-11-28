@@ -56,6 +56,14 @@ assert r['static']['line'] == 2 and not r['runs'], r
 r = run({**LINE, 'gems': [], 'sws': []}, 'pass\n')
 assert not r['ok'], r
 
+# Some lessons require exactly the target number, while the default remains "at least".
+EXACT = {**LINE, 'gems': [[1, 0], [2, 0], [3, 0]],
+         'goal': {'collect': 2, 'collect_exact': True, 'all': False}}
+r = run(EXACT, 'move_forward()\ncollect_gem()\nmove_forward()\ncollect_gem()\n')
+assert r['ok'], r
+r = run(EXACT, 'move_forward()\ncollect_gem()\nmove_forward()\ncollect_gem()\nmove_forward()\ncollect_gem()\n')
+assert not first(r)['done'] and not r['ok'], r
+
 # 포털: 켜고 끄기
 P = {'H': [[1, 1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[4, 0]], 'sws': [], 'portals': {'a': [1, 0], 'b': [3, 0]},
      'tools': ['move', 'gem', 'var'], 'max': 0, 'need': []}

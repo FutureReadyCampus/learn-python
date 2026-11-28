@@ -99,4 +99,18 @@ assert r['ok'], r
 r = run({**LINE, 'need': ['kwargs']}, 'move_forward()\n')
 assert '이름을 붙인' in r['conditions'][0], r
 
+# 이전 레슨은 부분 문자열, 정확한 보고를 요청한 레슨은 마지막 줄을 확인한다.
+walk = 'move_forward()\n' * 3 + 'collect_gem()\n'
+def reports(check, output):
+    return run({**LINE, 'check': check}, walk + 'print("중간 기록")\nprint(' + repr(output) + ')')['ok']
+
+assert reports({'out': '1'}, '13')
+for value in ('1', '보석 1개', '주운 수는 1입니다.'):
+    assert reports({'report_collected': True}, value), value
+for value in ('13', '11', '-1', '1.5', '1개, 2개', '1\n9'):
+    assert not reports({'report_collected': True}, value), value
+assert reports({'last_line': '보석 1개'}, '보석 1개')
+for value in ('다른 보석 1개', '보석 1개요', '보석 1개\n보석 3개', '보석 1개 '):
+    assert not reports({'last_line': '보석 1개'}, value), value
+
 print('ok')

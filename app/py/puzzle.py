@@ -12,6 +12,7 @@
 import ast
 import io
 import json
+import re
 import sys
 
 DIRS = [(0, -1), (1, 0), (0, 1), (-1, 0)]          # 북 동 남 서
@@ -622,6 +623,17 @@ def run_one(spec, program):
         if 'out' in chk and not any(chk['out'] in a.get('s', '') for a in w.actions if a['t'] == 'print'):
             out['goal_msg'] = f'print()로 "{chk["out"]}"가 들어간 글을 화면에 보여 줘야 해요'
             out['done'] = False
+        if 'last_line' in chk or chk.get('report_collected'):
+            last_print = next((a['s'] for a in reversed(w.actions) if a['t'] == 'print'), '')
+            last_line = last_print.split('\n')[-1]
+            if 'last_line' in chk and last_line != chk['last_line']:
+                out['goal_msg'] = f'출력의 마지막 줄을 "{chk["last_line"]}"와 똑같이 써 보세요.'
+                out['done'] = False
+            if chk.get('report_collected'):
+                numbers = re.findall(r'[+-]?\d+(?:[.,]\d+)*', last_line)
+                if numbers != [str(w.collected)]:
+                    out['goal_msg'] = '출력의 마지막 줄에는 주운 보석 수를 숫자 하나로 알려 주세요.'
+                    out['done'] = False
     return out
 
 

@@ -26,7 +26,7 @@
   <g id="t8s-g1"><path class="t8s-gem" d="M606 136 l14 -16 -14 -16 -14 16z"/></g>
   <g id="t8s-g2"><path class="t8s-gem" d="M606 388 l14 -16 -14 -16 -14 16z"/></g>
   <g id="t8s-g3"><path class="t8s-gem" d="M354 388 l14 -16 -14 -16 -14 16z"/></g>
-  <text id="t8s-cnt" x="480" y="254">한 변 0번</text>
+  <text id="t8s-cnt" x="480" y="254">step 호출 0회</text>
   <g id="t8s-bot" style="transform:translate(354px,142px)">
     <g transform="scale(.7)">
       <line class="t8s-line" x1="0" y1="-70" x2="0" y2="-84"/><circle class="t8s-tip" cx="0" cy="-88" r="6"/>

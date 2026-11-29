@@ -139,7 +139,7 @@ function renderQuiz(q){
 $('#xv-prev').onclick=()=>{if(exPage>0)showSlide(exPage-1)};
 $('#xv-next').onclick=()=>{if(exPage<exIntro.slides.length-1)showSlide(exPage+1)};
 $('#xv-n').onclick=()=>{if(exPage!=exIntro.slides.length-1)return;
-  if(exIntro.outro){const i=LEVELS.findIndex(l=>l.id==exIntro.after)+1,n=i>=LEVELS.length?0:i;load(n);maybeIntro(LEVELS[n]);return}   // 정리가 끝나면 다음 유닛으로 (처음 가는 유닛이면 소개부터)
+  if(exIntro.outro){const n=nextLessonIndex(LEVELS.findIndex(l=>l.id==exIntro.after));load(n);maybeIntro(LEVELS[n]);return}   // 정리가 끝나면 다음 유닛으로 (처음 가는 유닛이면 소개부터)
   const i=LEVELS.findIndex(l=>l.id==exIntro.before);load(i<0?li:i)};
 addEventListener('keydown',e=>{if(!window.exOn||e.target.closest('input,textarea'))return;
   if(e.key==' '&&!$('#xv-stage').hidden){e.preventDefault();setPaused(!exPaused);return}

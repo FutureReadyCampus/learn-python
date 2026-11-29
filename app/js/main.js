@@ -125,8 +125,10 @@ function unitLimit(first,end){
 }
 // 오래된 저장 기록이 있어도 현재 목록에 있는 퍼즐만 완주 판정에 포함해요.
 const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
-const boardPath='/python-board/chapter/1/lesson/1/step/1';
-const boardHref=location.pathname.startsWith('/neo-python-assets/')?boardPath:'https://learn.futurereadycampus.com'+boardPath;
+const firstBoardStep='/chapter/1/lesson/1/step/1';
+const boardBase=location.pathname.startsWith('/neo-python-assets/')
+  ? '/python-board' : 'https://learn.futurereadycampus.com/python';
+const boardHref=boardBase+firstBoardStep;
 for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
 
 function nextLessonIndex(index){

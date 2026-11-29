@@ -30,7 +30,7 @@ with sync_playwright() as playwright:
     page.evaluate("async () => { leaveExplain(); await win() }")
     finish = page.locator("#win .board-link")
     assert finish.is_visible() and finish.get_attribute("target") == "_top"
-    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com" + board
+    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com/python/chapter/1/lesson/1/step/1"
     page.reload()
     page.locator(".sh .board-link").wait_for()
     assert page.locator("#progress").inner_text() == "전체 169/169문제 완료"

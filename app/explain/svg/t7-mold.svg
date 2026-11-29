@@ -29,7 +29,7 @@
     <rect x="480" y="150" width="160" height="46" rx="10"/>
     <text x="560" y="182">붕어빵1</text>
   </g>
-  <g id="t7m-f2" style="transform:translate(175px,270px)">
+  <g id="t7m-f2" style="opacity:0;transform:translate(175px,270px)">
     <ellipse class="t7m-fish" cx="0" cy="0" rx="70" ry="40"/>
     <path class="t7m-fish" d="M65 0 L105 -30 L105 30 Z"/>
     <circle class="t7m-eye" cx="-38" cy="-8" r="6"/>

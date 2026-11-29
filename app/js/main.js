@@ -2,10 +2,15 @@
 /* ───────── 상태 ───────── */
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let li=0,lv=LEVELS[0],view,running=false,ctl={abort:false},nid=1,unlocked=0;
-let solved=new Set(),codeStore={};
-try{solved=new Set(JSON.parse(store.get('bp-solved','[]')));codeStore=JSON.parse(store.get('bp-code','{}'))}catch(e){}
+function readSolved(){
+  try{return new Set(JSON.parse(store.get('bp-solved','[]')))}catch{return new Set()}
+}
+let solved=readSolved(),codeStore={};
+try{codeStore=JSON.parse(store.get('bp-code','{}'))}catch(e){}
 unlocked=Math.min(LEVELS.length-1,+store.get('bp-unlocked3',0)||0);
-li=unlocked;
+const firstUnsolved=()=>LEVELS.findIndex(level=>!solved.has(level.id));
+const resumeIndex=firstUnsolved();
+li=resumeIndex<0?unlocked:resumeIndex;
 let ADMIN=store.get('bp-admin','0')=='1';
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
@@ -118,14 +123,29 @@ function unitLimit(first,end){
   }
   return limit;
 }
+// 오래된 저장 기록이 있어도 현재 목록에 있는 퍼즐만 완주 판정에 포함해요.
+const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
+const boardPath='/m1-python/chapter/1/lesson/1/step/1';
+const boardHref=location.pathname.startsWith('/neo-python-assets/')?boardPath:'https://learn.futurereadycampus.com'+boardPath;
+for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
+
+function nextLessonIndex(index){
+  if(index+1<LEVELS.length)return index+1;
+  const missing=firstUnsolved();
+  return missing<0?index:missing;
+}
+
 /* follow=true 는 다른 페이지로 갈 때만: 그때만 현재 항목이 보이게 사이드바를 움직여요 (유닛을 펴고 접을 때는 스크롤을 그대로 둬요) */
 function renderChips(follow=false){
+  const count=solvedCount(LEVELS);
+  $('#progress').textContent=`전체 ${count}/${LEVELS.length}문제 완료`;
+  $('.sh .board-link').hidden=count!==LEVELS.length;
   const box=$('#sl'),keep=box.scrollTop;
   const curUnit=window.exOn&&exIntro?exIntro.unit:lv.unit;
   if(curUnit!==lastUnit){openUnits.add(curUnit);lastUnit=curUnit}           // 지금 유닛은 저절로 펼쳐요
   const cur=LEVELS[li].course,lockSvg='<svg width="12" height="12" viewBox="0 0 16 16"><path d="M4.5 7V5.5a3.5 3.5 0 0 1 7 0V7M3.5 7h9v6.5h-9z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
   box.innerHTML=COURSES.map((s,k)=>{
-    const total=s.to-s.from+1;let n=0;for(let i=s.from;i<=s.to;i++)if(solved.has(LEVELS[i].id))n++;
+    const total=s.to-s.from+1,n=solvedCount(LEVELS.slice(s.from,s.to+1));
     let un=0;
     let h=`<div class="sg${s==cur?' on':''}"><span><em>COURSE ${k+1} · ${s.en.toUpperCase()}</em>${s.name}</span><span>코드 · ${n}/${total}</span></div>`;
     for(let i=s.from;i<=s.to;){
@@ -285,26 +305,46 @@ async function run(){
   if(err)throw err;
 }
 async function win(){
-  solved.add(lv.id);store.set('bp-solved',JSON.stringify([...solved]));
+  // 여러 탭에서 푼 문제도 같은 완료 목록에 모아요.
+  const id=lv.id;
+  function record(){
+    for(const saved of readSolved())solved.add(saved);
+    solved.add(id);
+    store.set('bp-solved',JSON.stringify([...solved]));
+  }
+  if(navigator.locks)await navigator.locks.request('bp-solved',record);
+  else record();
   // 도전·보너스 레슨은 건너뛸 수 있어요: 다음 '핵심' 레슨까지 열어요
   let j=li+1;while(j<LEVELS.length&&LEVELS[j].kind!='core')j++;j=Math.min(j,LEVELS.length-1);
   if(li<=unlocked&&j>unlocked){unlocked=j;store.set('bp-unlocked3',unlocked)}
   renderChips();
   if(fx.win)await fx.win();
-  const end=li==lv.course.to;
-  $('#w-t').textContent=end?`${lv.course.name} 완료!`:'성공!';
-  $('#w-c').textContent=tx(lv.concept)+(end?'\n\n'+lv.course.done:'');
+  const complete=solvedCount(LEVELS)===LEVELS.length;
+  const last=li===LEVELS.length-1;
+  const end=li===lv.course.to;
+  const courseDone=end&&LEVELS.slice(lv.course.from,lv.course.to+1).every(level=>solved.has(level.id));
+  $('#w-t').textContent=complete?'파이썬 퍼즐 완주!':courseDone?`${lv.course.name} 완료!`:'성공!';
+  const message=[tx(lv.concept)];
+  if(complete)message.push('모든 퍼즐을 풀었어요. 이제 M1에서 출력값을 예상하고 직접 코드를 실행해 봐요.');
+  else if(last)message.push('아직 풀지 않은 퍼즐을 이어서 풀어 봐요.');
+  else if(courseDone)message.push(lv.course.done);
+  $('#w-c').textContent=message.join('\n\n');
   $('#w-term').innerHTML=lv.term?`<b>새 용어</b>${esc(lv.term)}`:'';$('#w-term').hidden=!lv.term;
   $('#w-code').innerHTML=col(pyText());
   const hasOutro=window.introsAfter&&introsAfter(lv.id).some(x=>store.get('bp-seen-'+x.key,'')!='1');
-  $('#next').textContent=hasOutro?'정리 보기':li+1>=LEVELS.length?'처음부터':end?`${LEVELS[li+1].course.name}으로`:'다음 레슨';$('#win').hidden=false;
+  $('#win .board-link').hidden=!complete;
+  $('#next').hidden=complete;
+  $('#next').textContent=last?'남은 퍼즐 풀기':hasOutro?'정리 보기':end?`${LEVELS[li+1].course.name}으로`:'다음 레슨';$('#win').hidden=false;
 }
+addEventListener('storage',event=>{
+  if(event.key==='bp-solved'){solved=readSolved();renderChips()}
+});
 $('#run').onclick=run;
 $('#again').onclick=()=>{$('#win').hidden=true;resetWorld()};
 $('#next').onclick=()=>{$('#win').hidden=true;
   const o=window.introsAfter?introsAfter(lv.id).find(x=>store.get('bp-seen-'+x.key,'')!='1'):null;
-  if(o){openExplain(o.key);return}                                              // 유닛의 마지막 퍼즐을 풀었으면 정리 페이지 먼저
-  const n=li+1<LEVELS.length?li+1:0;load(n);window.maybeIntro&&maybeIntro(LEVELS[n])};   // 새 유닛에 들어가면 소개부터
+  if(o&&li<LEVELS.length-1){openExplain(o.key);return}                                              // 유닛의 마지막 퍼즐을 풀었으면 정리 페이지 먼저
+  const n=nextLessonIndex(li);load(n);window.maybeIntro&&maybeIntro(LEVELS[n])};   // 새 유닛에 들어가면 소개부터
 $('#sol').onclick=()=>{
   if(running)return;
   $('#ta').value=lv.solution;edUpdate();

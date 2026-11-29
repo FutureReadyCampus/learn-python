@@ -125,8 +125,10 @@ function unitLimit(first,end){
 }
 // 오래된 저장 기록이 있어도 현재 목록에 있는 퍼즐만 완주 판정에 포함해요.
 const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
-const boardPath='/m1-python/chapter/1/lesson/1/step/1';
-const boardHref=location.pathname.startsWith('/neo-python-assets/')?boardPath:'https://learn.futurereadycampus.com'+boardPath;
+const firstBoardStep='/chapter/1/lesson/1/step/1';
+const boardBase=location.pathname.startsWith('/neo-python-assets/')
+  ? '/python-board' : 'https://learn.futurereadycampus.com/python';
+const boardHref=boardBase+firstBoardStep;
 for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
 
 function nextLessonIndex(index){
@@ -325,7 +327,7 @@ async function win(){
   const courseDone=end&&LEVELS.slice(lv.course.from,lv.course.to+1).every(level=>solved.has(level.id));
   $('#w-t').textContent=complete?'파이썬 퍼즐 완주!':courseDone?`${lv.course.name} 완료!`:'성공!';
   const message=[tx(lv.concept)];
-  if(complete)message.push('모든 퍼즐을 풀었어요. 이제 M1에서 출력값을 예상하고 직접 코드를 실행해 봐요.');
+  if(complete)message.push('모든 퍼즐을 풀었어요. 이제 Python 개발자 보드에서 출력값을 예상하고 직접 코드를 실행해 봐요.');
   else if(last)message.push('아직 풀지 않은 퍼즐을 이어서 풀어 봐요.');
   else if(courseDone)message.push(lv.course.done);
   $('#w-c').textContent=message.join('\n\n');

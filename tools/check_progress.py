@@ -4,7 +4,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 url = f"http://127.0.0.1:{sys.argv[1] if len(sys.argv) > 1 else '8770'}/"
-board = "/m1-python/chapter/1/lesson/1/step/1"
+board = "/python-board/chapter/1/lesson/1/step/1"
 
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(channel="chrome")
@@ -30,7 +30,7 @@ with sync_playwright() as playwright:
     page.evaluate("async () => { leaveExplain(); await win() }")
     finish = page.locator("#win .board-link")
     assert finish.is_visible() and finish.get_attribute("target") == "_top"
-    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com" + board
+    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com/python/chapter/1/lesson/1/step/1"
     page.reload()
     page.locator(".sh .board-link").wait_for()
     assert page.locator("#progress").inner_text() == "전체 169/169문제 완료"
@@ -45,7 +45,7 @@ with sync_playwright() as playwright:
     page.route("**/host", lambda route: route.fulfill(
         content_type="text/html", body='<iframe src="/neo-python-assets/index.html"></iframe>'
     ))
-    page.route("**" + board, lambda route: route.fulfill(content_type="text/html", body="M1"))
+    page.route("**" + board, lambda route: route.fulfill(content_type="text/html", body="Python 개발자 보드"))
     page.goto(url + "host")
     link = page.frame_locator("iframe").locator(".sh .board-link")
     link.wait_for()
@@ -65,4 +65,4 @@ with sync_playwright() as playwright:
         tab.evaluate("() => window.saved")
         tab.wait_for_function("document.querySelector('#progress').textContent === '전체 2/169문제 완료'")
     browser.close()
-print("퍼즐 완주·재접속·M1 이동 확인")
+print("퍼즐 완주·재접속·개발자 보드 이동 확인")

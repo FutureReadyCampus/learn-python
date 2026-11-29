@@ -42,6 +42,26 @@ assert first(r)['error']['line'] == 2 and 'IndexError' in first(r)['error']['msg
 
 r = run({**LINE, 'need': ['def_args']}, 'def go():\n    move_forward()\n')
 assert '꼭 써야' in r['conditions'][0], r
+r = run({**LINE, 'need': ['call_def']},
+        'def go():\n    move_forward()\nfor _ in range(3):\n    move_forward()\ncollect_gem()\n')
+assert not r['ok'] and '직접 만든 함수 안에서' in first(r)['goal_msg'], r
+r = run({**LINE, 'need': ['call_def']},
+        'def go():\n    move_forward()\nfor _ in range(3):\n    go()\ncollect_gem()\n')
+assert r['ok'] and first(r)['done'], r
+r = run({**LINE, 'need': ['def_args', 'call_def', 'call_def_args']},
+        'def unused(distance):\n    pass\ndef step():\n    move_forward()\n'
+        'for _ in range(3):\n    step()\ncollect_gem()\n')
+assert not r['ok'] and '매개변수를 사용하는 함수' in first(r)['goal_msg'], r
+r = run({**LINE, 'need': ['def_args', 'call_def', 'call_def_args']},
+        'def go(distance):\n    move_forward()\nfor _ in range(3):\n    go(0)\ncollect_gem()\n')
+assert not r['ok'] and '매개변수를 사용하는 함수' in first(r)['goal_msg'], r
+r = run({**LINE, 'need': ['def_args', 'call_def', 'call_def_args']},
+        'def go(distance):\n    for _ in range(distance):\n        move_forward()\n'
+        'def go():\n    move_forward()\nfor _ in range(3):\n    go()\ncollect_gem()\n')
+assert not r['ok'] and '매개변수를 사용하는 함수' in first(r)['goal_msg'], r
+r = run({**LINE, 'need': ['def_args', 'call_def', 'call_def_args']},
+        'def go(distance):\n    for _ in range(distance):\n        move_forward()\ngo(3)\ncollect_gem()\n')
+assert r['ok'] and first(r)['done'], r
 
 # 같은 금지 명령이 반복돼도 한 번 안내하고, 모든 맵의 보석을 모아도 조건 위반이면 미완료
 r = run({**LINE, 'tools': ['gem'], 'need': ['for'], 'max': 3, 'variants': [{}]},
@@ -96,6 +116,21 @@ assert r['ok'], r
 assert [a['t'] for a in first(r)['actions']][:3] == ['place'] * 3
 r = run(W, 'world.place(Block(), at_column=9, row=0)\n')
 assert '세상 안' in first(r)['error']['msg'], r
+
+# Opt-in distinct pickup target: repeatedly reusing one placement cannot satisfy a four-cell goal.
+PLACEMENT_GOAL = {'H': [[1, 1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [], 'sws': [], 'portals': {},
+                  'goal': {'collect': 4, 'collect_distinct': 4}, 'tools': ['place', 'gem', 'for', 'move'], 'max': 0, 'need': []}
+r = run(PLACEMENT_GOAL,
+        'for _ in range(4):\n    world.place(Gem(), at_column=0, row=0)\n    collect_gem()\n')
+assert not r['ok'] and not first(r)['done'] and '1/4곳' in first(r)['goal_msg'], r
+r = run({**PLACEMENT_GOAL, 'goal': {'collect': 4, 'collect_exact': True, 'collect_distinct': 4}},
+        'for _ in range(5):\n    world.place(Gem(), at_column=0, row=0)\n    collect_gem()\n')
+assert not r['ok'] and not first(r)['done'] and first(r)['goal_msg'] is None, r
+r = run(PLACEMENT_GOAL,
+        'world.place(Gem(), at_column=1, row=0)\nworld.place(Gem(), at_column=2, row=0)\n'
+        'world.place(Gem(), at_column=3, row=0)\nworld.place(Gem(), at_column=4, row=0)\n'
+        'for _ in range(4):\n    move_forward()\n    collect_gem()\n')
+assert r['ok'] and first(r)['done'], r
 
 # 변형 맵: 모두 통과해야 ok
 V = {**LINE, 'variants': [{'H': [[1, 1, 1, 1, 1]], 'gems': [[4, 0]]}]}   # 기본 맵 + 변형 1개 = 2번 실행

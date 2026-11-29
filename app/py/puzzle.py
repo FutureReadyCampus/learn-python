@@ -20,7 +20,8 @@ CMDS = {'move_forward': 'move', 'turn_left': 'left', 'turn_right': 'right',
         'collect_gem': 'gem', 'toggle_switch': 'sw'}
 LABEL = {'move': 'move_forward()', 'left': 'turn_left()', 'right': 'turn_right()',
          'gem': 'collect_gem()', 'sw': 'toggle_switch()', 'for': 'for 반복문',
-         'while': 'while 반복문', 'if': 'if 조건문', 'def': 'def 함수', 'call_def': '직접 만든 함수 안의 보드 동작', 'var': '변수',
+         'while': 'while 반복문', 'if': 'if 조건문', 'def': 'def 함수', 'call_def': '직접 만든 함수 안의 보드 동작',
+         'call_def_args': '매개변수를 사용하는 함수 안의 보드 동작', 'var': '변수',
          'augassign': '+= 같은 값 바꾸기', 'def_args': '매개변수가 있는 함수',
          'for_list': '리스트를 도는 for', 'else': 'else / elif', 'not': 'not', 'and': 'and',
          'or': 'or', 'compare': '비교 연산 (==, <, >=)', 'attr': '속성에 값 넣기 (a.b = 값)',
@@ -132,6 +133,7 @@ class World:
         self.sws = {tuple(int(n) for n in k.split(',')) for k in spec['sws']}
         self.on = set()
         self.collected = 0
+        self.collected_at = set()
         self.placed = 0
         self.moves = 0
         self.turns = 0
@@ -194,6 +196,7 @@ class World:
             raise PuzzleError('여기엔 보석이 없어요')
         self.gems.remove((a.x, a.z))
         self.collected += 1
+        self.collected_at.add((a.x, a.z))
         self.record('gem', a=a.id, at=[a.x, a.z], ok=True)
 
     def toggle(self, a):
@@ -269,7 +272,8 @@ class World:
             return False
         want_gems = g.get('collect', self.init_gems)
         got_gems = self.collected == want_gems if g.get('collect_exact') else self.collected >= want_gems
-        ok = got_gems and len(self.on) >= g.get('switches', len(self.spec['sws']))
+        got_distinct = len(self.collected_at) >= g.get('collect_distinct', 0)
+        ok = got_gems and got_distinct and len(self.on) >= g.get('switches', len(self.spec['sws']))
         if g.get('all', True):
             ok = ok and not self.gems
         if 'build' in g:                                # 직접 놓은 물건의 개수
@@ -507,6 +511,8 @@ def unmet_conditions(tree, spec, count):
                 messages.append(f'{n.lineno}번째 줄: 이 레슨에서는 {LABEL[kind]} 사용이 제한돼요.')
             used.add(kind)
     for k in spec.get('need') or []:
+        if k == 'call_def_args':                   # 실제 호출과 동작은 실행 뒤 확인해요
+            continue
         if k not in used:
             messages.append(f'이 레슨에서 꼭 써야 하는 항목: {LABEL[k]}')
     if spec.get('max') and count > spec['max']:
@@ -568,7 +574,7 @@ def snap(v, depth=0):
     return repr(v)[:30]
 
 
-def run_one(spec, program, function_names=()):
+def run_one(spec, program, function_names=(), parameterized_function_lines=()):
     """맵 하나에서 코드를 실행한다."""
     w = World(spec)
     out = {'actions': w.actions, 'error': None, 'goal_msg': None, 'spec': spec}
@@ -577,6 +583,7 @@ def run_one(spec, program, function_names=()):
     steps = [0]
     active_functions = []
     function_action = [False]
+    parameterized_function_action = [False]
     # 상태 장면: spec['watch'] 에 적힌 이름의 값이 바뀔 때마다 {'t':'state', vars} 를 기록한다 (바로 앞에 실행한 줄 번호)
     watch, last, prev = spec.get('watch') or [], {}, [0]
 
@@ -592,12 +599,15 @@ def run_one(spec, program, function_names=()):
         if frame.f_code.co_filename != USER:
             return None
         if event == 'call' and frame.f_code.co_name in function_names:
-            active_functions.append((frame, len(w.actions)))
+            active_functions.append((frame, len(w.actions),
+                                     (frame.f_code.co_name, frame.f_code.co_firstlineno) in parameterized_function_lines))
         elif event == 'return' and frame.f_code.co_name in function_names:
             for index in range(len(active_functions) - 1, -1, -1):
-                active, start = active_functions[index]
+                active, start, has_parameters = active_functions[index]
                 if active is frame:
-                    function_action[0] |= any(a.get('t') in ('move', 'turn', 'gem', 'sw', 'place', 'spawn', 'lock', 'portal') for a in w.actions[start:])
+                    acted = any(a.get('t') in ('move', 'turn', 'gem', 'sw', 'place', 'spawn', 'lock', 'portal') for a in w.actions[start:])
+                    function_action[0] |= acted
+                    parameterized_function_action[0] |= has_parameters and acted
                     active_functions.pop(index)
                     break
         elif event == 'line':
@@ -624,8 +634,20 @@ def run_one(spec, program, function_names=()):
 
     out['done'] = bool(w.done()) and not out['error']
     out['function_action'] = function_action[0]
+    out['parameterized_function_action'] = parameterized_function_action[0]
     if 'call_def' in spec.get('need', []) and not out['error'] and not function_action[0]:
         out['goal_msg'] = '직접 만든 함수 안에서 보드 동작을 한 번 이상 실행해 보세요.'
+        out['done'] = False
+    if 'call_def_args' in spec.get('need', []) and not out['error'] and not parameterized_function_action[0]:
+        out['goal_msg'] = '매개변수를 사용하는 함수에서 보드 동작을 실행해 보세요.'
+        out['done'] = False
+    distinct_target = (spec.get('goal') or {}).get('collect_distinct', 0)
+    goal = spec.get('goal') or {}
+    collect_target = goal.get('collect', w.init_gems)
+    collect_reached = w.collected == collect_target if goal.get('collect_exact') else w.collected >= collect_target
+    if (not out['goal_msg'] and not out['error'] and distinct_target and collect_reached
+            and len(w.collected_at) < distinct_target):
+        out['goal_msg'] = f'서로 다른 칸에서 보석을 주워 보세요. 지금은 {len(w.collected_at)}/{distinct_target}곳이에요.'
         out['done'] = False
     chk = spec.get('check')
     if chk and not out['error']:
@@ -680,11 +702,20 @@ def run(spec, code):
         out['static'] = {'msg': f'{ko} ({type(e).__name__}: {e.msg})', 'line': e.lineno or 0}
         return out
     defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
+    parameterized_functions = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.FunctionDef):
+            params = {arg.arg for arg in (*node.args.posonlyargs, *node.args.args, *node.args.kwonlyargs)}
+            if params and any(isinstance(name, ast.Name) and isinstance(name.ctx, ast.Load) and name.id in params
+                              for statement in node.body for name in ast.walk(statement)):
+                parameterized_functions.add((node.name, node.lineno))
     out['n'] = count_stmts(tree)
     out['conditions'] = unmet_conditions(tree, spec, out['n'])
     base = {k: v for k, v in spec.items() if k != 'variants'}
     for v in [{}] + list(spec.get('variants') or []):        # 기본 맵부터, 그다음 변형 맵들 (화면도 이 순서로 보여 줘요)
-        r = run_one({**base, **v}, program, defined if 'call_def' in base.get('need', []) else ())
+        r = run_one({**base, **v}, program,
+                    defined if {'call_def', 'call_def_args'} & set(base.get('need', [])) else (),
+                    parameterized_functions if 'call_def_args' in base.get('need', []) else ())
         out['runs'].append(r)
         if not r['done']:
             return out

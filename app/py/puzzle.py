@@ -208,7 +208,9 @@ class World:
         for p in self.plats:
             x, z = p['at']
             self.H[z][x] = p['hi'] if up else p['lo']
-        self.record('lock', up=up, plats=[{'at': list(p['at']), 'h': self.H[p['at'][1]][p['at'][0]]} for p in self.plats])
+        byte = self.actors[0]
+        self.record('lock', up=up, byte_at=[byte.x, byte.z],
+                    plats=[{'at': list(p['at']), 'h': self.H[p['at'][1]][p['at'][0]]} for p in self.plats])
 
     def spawn(self, kind):
         i = next((i for i, s in enumerate(self.slots) if len(s) > 3 and s[3] == kind), None)
@@ -639,13 +641,14 @@ def run_one(spec, program):
         if 'lock_states' in chk:
             expected = chk['lock_states']
             matched = 0
-            states = [a['up'] for a in w.actions if a['t'] == 'lock']
-            for state in states:
-                if matched < len(expected) and state == expected[matched]:
+            for action in w.actions:
+                if action['t'] == 'lock' and matched < len(expected) and all(
+                        action.get(k) == v for k, v in expected[matched].items()):
                     matched += 1
             if matched < len(expected):
-                out['goal_msg'] = ('도우미에게 발판을 올리게 해요.' if expected[matched]
-                                   else '발판을 올린 뒤 끝 발판에서 내리게 해요.')
+                missing = expected[matched]
+                out['goal_msg'] = ('도우미에게 발판을 올리게 해요.' if missing.get('up')
+                                   else 'Byte가 끝 발판에 닿은 뒤 도우미에게 발판을 내리게 해요.')
                 out['done'] = False
     return out
 

@@ -126,7 +126,7 @@ for value in ('다른 보석 1개', '보석 1개요', '보석 1개\n보석 3개'
 
 # 특정 순서로 발판 상태를 바꾸는 목표도 실제 실행을 확인한다.
 LOCK_LINE = {**LINE, 'slots': [[0, 0, 1, 'expert']],
-             'check': {'lock_states': [True, False]}}
+             'check': {'lock_states': [{'up': True}, {'up': False, 'byte_at': [3, 0]}]}}
 locks = 'helper = Expert()\nhelper.turn_lock_up()\nmove_forward()\nmove_forward()\nmove_forward()\ncollect_gem()\nhelper.turn_lock_down()\n'
 r = run(LOCK_LINE, locks)
 assert r['ok'] and [a['up'] for a in first(r)['actions'] if a['t'] == 'lock'] == [True, False], r
@@ -135,5 +135,9 @@ assert not r['ok'] and '내리게 해요' in first(r)['goal_msg'], r
 r = run(LOCK_LINE, locks.replace('helper.turn_lock_down()\n', '').replace(
     'helper.turn_lock_up()\n', 'helper.turn_lock_down()\nhelper.turn_lock_up()\n'))
 assert not r['ok'] and '내리게 해요' in first(r)['goal_msg'], r
+r = run(LOCK_LINE, locks.replace('helper.turn_lock_down()\n', '').replace(
+    'move_forward()\nmove_forward()\nmove_forward()',
+    'move_forward()\nhelper.turn_lock_down()\nmove_forward()\nmove_forward()'))
+assert not r['ok'] and '끝 발판' in first(r)['goal_msg'], r
 
 print('ok')

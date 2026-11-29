@@ -636,6 +636,17 @@ def run_one(spec, program):
                 if numbers != [str(w.collected)]:
                     out['goal_msg'] = '출력의 마지막 줄에는 주운 보석 수를 숫자 하나로 알려 주세요.'
                     out['done'] = False
+        if 'lock_states' in chk:
+            expected = chk['lock_states']
+            matched = 0
+            states = [a['up'] for a in w.actions if a['t'] == 'lock']
+            for state in states:
+                if matched < len(expected) and state == expected[matched]:
+                    matched += 1
+            if matched < len(expected):
+                out['goal_msg'] = ('도우미에게 발판을 올리게 해요.' if expected[matched]
+                                   else '발판을 올린 뒤 끝 발판에서 내리게 해요.')
+                out['done'] = False
     return out
 
 

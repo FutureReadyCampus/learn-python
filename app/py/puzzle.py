@@ -20,7 +20,7 @@ CMDS = {'move_forward': 'move', 'turn_left': 'left', 'turn_right': 'right',
         'collect_gem': 'gem', 'toggle_switch': 'sw'}
 LABEL = {'move': 'move_forward()', 'left': 'turn_left()', 'right': 'turn_right()',
          'gem': 'collect_gem()', 'sw': 'toggle_switch()', 'for': 'for 반복문',
-         'while': 'while 반복문', 'if': 'if 조건문', 'def': 'def 함수', 'var': '변수',
+         'while': 'while 반복문', 'if': 'if 조건문', 'def': 'def 함수', 'call_def': '직접 만든 함수 안의 보드 동작', 'var': '변수',
          'augassign': '+= 같은 값 바꾸기', 'def_args': '매개변수가 있는 함수',
          'for_list': '리스트를 도는 for', 'else': 'else / elif', 'not': 'not', 'and': 'and',
          'or': 'or', 'compare': '비교 연산 (==, <, >=)', 'attr': '속성에 값 넣기 (a.b = 값)',
@@ -468,6 +468,7 @@ def kinds_of(n, defined):
         if isinstance(f, ast.Name):
             if f.id in defined:                        # 학생이 같은 이름으로 만든 함수(def turn_right)가 먼저
                 gated.append('def')
+                extra.append('call_def')
             elif f.id in CMDS:
                 gated.append(CMDS[f.id])
             elif f.id in OBJ_NAMES:
@@ -567,13 +568,15 @@ def snap(v, depth=0):
     return repr(v)[:30]
 
 
-def run_one(spec, program):
+def run_one(spec, program, function_names=()):
     """맵 하나에서 코드를 실행한다."""
     w = World(spec)
     out = {'actions': w.actions, 'error': None, 'goal_msg': None, 'spec': spec}
     g = {'__name__': '__main__', '__builtins__': __builtins__}
     g.update(build_api(w))
     steps = [0]
+    active_functions = []
+    function_action = [False]
     # 상태 장면: spec['watch'] 에 적힌 이름의 값이 바뀔 때마다 {'t':'state', vars} 를 기록한다 (바로 앞에 실행한 줄 번호)
     watch, last, prev = spec.get('watch') or [], {}, [0]
 
@@ -588,7 +591,16 @@ def run_one(spec, program):
     def tracer(frame, event, arg):
         if frame.f_code.co_filename != USER:
             return None
-        if event == 'line':
+        if event == 'call' and frame.f_code.co_name in function_names:
+            active_functions.append((frame, len(w.actions)))
+        elif event == 'return' and frame.f_code.co_name in function_names:
+            for index in range(len(active_functions) - 1, -1, -1):
+                active, start = active_functions[index]
+                if active is frame:
+                    function_action[0] |= any(a.get('t') in ('move', 'turn', 'gem', 'sw', 'place', 'spawn', 'lock', 'portal') for a in w.actions[start:])
+                    active_functions.pop(index)
+                    break
+        elif event == 'line':
             steps[0] += 1
             if steps[0] > MAX_LINES:
                 raise PuzzleError('실행이 너무 길어요. 무한 반복인지 확인해 보세요')
@@ -611,6 +623,10 @@ def run_one(spec, program):
         emit(g, prev[0])
 
     out['done'] = bool(w.done()) and not out['error']
+    out['function_action'] = function_action[0]
+    if 'call_def' in spec.get('need', []) and not out['error'] and not function_action[0]:
+        out['goal_msg'] = '직접 만든 함수 안에서 보드 동작을 한 번 이상 실행해 보세요.'
+        out['done'] = False
     chk = spec.get('check')
     if chk and not out['error']:
         if 'var' in chk:
@@ -663,11 +679,12 @@ def run(spec, code):
         ko = '들여쓰기가 맞지 않아요' if isinstance(e, IndentationError) else '문법이 맞지 않아요'
         out['static'] = {'msg': f'{ko} ({type(e).__name__}: {e.msg})', 'line': e.lineno or 0}
         return out
+    defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
     out['n'] = count_stmts(tree)
     out['conditions'] = unmet_conditions(tree, spec, out['n'])
     base = {k: v for k, v in spec.items() if k != 'variants'}
     for v in [{}] + list(spec.get('variants') or []):        # 기본 맵부터, 그다음 변형 맵들 (화면도 이 순서로 보여 줘요)
-        r = run_one({**base, **v}, program)
+        r = run_one({**base, **v}, program, defined if 'call_def' in base.get('need', []) else ())
         out['runs'].append(r)
         if not r['done']:
             return out

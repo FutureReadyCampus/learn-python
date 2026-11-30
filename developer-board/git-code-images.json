@@ -1,0 +1,398 @@
+{
+  "17327e6eebbc63778a46": {
+    "text": "$ pwd",
+    "sha256": "65db010ec281bc4f132632530ee0c646873f407e5c6b1fca7decc6b25f6437fb",
+    "width": 143,
+    "height": 88
+  },
+  "58acac02598cc04abe42": {
+    "text": "$ git config --global user.name \"Hong Gildong\"\n$ git config --global user.email \"깃허브에 가입한 이메일\"",
+    "sha256": "e65dcf44898c36bf46ec9bd8bae90432a5e691dfbed6d27c00ccbb96707571b0",
+    "width": 1131,
+    "height": 136
+  },
+  "8b556924a2bb9f95716c": {
+    "text": "$ git config --global user.name\n$ git config --global user.email",
+    "sha256": "f20548eb62a1549104ce7aa5908b2c28f048b9b8aab2954299dac998a8834c25",
+    "width": 656,
+    "height": 136
+  },
+  "33dbda903c41affdb4a7": {
+    "text": "# 2026-10-22 (목)\n\n## 오늘 새로 쓴 명령\ngit config, git add, git commit, git push\n\n## 찾아보고 알게 된 것\nadd 와 commit 과 push 는\n\nuntracked · tracked · staged 는\n\n## 막힌 것\n\n## 다음에 확인할 것",
+    "sha256": "c32c9341565ee1615fe9f8cc7393ff46f02cb7fe99d1a072ac81e3210d2dd64b",
+    "width": 827,
+    "height": 664
+  },
+  "68da876d08886a6ee9dc": {
+    "text": "$ git status",
+    "sha256": "132ee7dc9a1df87055607870242957eea4d369fbfd03ea0013961ee28af1806b",
+    "width": 276,
+    "height": 88
+  },
+  "469a96174d84620e7db8": {
+    "text": "On branch main\nChanges to be committed:\n  (use \"git restore --staged <file>...\" to unstage)\n    new file:   docs/2026-10-22.md\n\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n    modified:   agent_core/check.py\n\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n    agent_core/261022_am_conditions.ipynb",
+    "sha256": "6887ebebaaaddb5afe843d680f2d55cfdd4118a043b09da751e814a83c7c08eb",
+    "width": 1397,
+    "height": 664
+  },
+  "e22179899eaea65b15d0": {
+    "text": "$ git restore --staged 파일이름\n$ git status",
+    "sha256": "2c6358e48406d0715d8e702d8110a251919849e8625cb9f9c272687f4fe0e06c",
+    "width": 637,
+    "height": 136
+  },
+  "cd9f3966cc5520cf2c14": {
+    "text": "$ git add agent_core docs\n$ git status",
+    "sha256": "d61fcac5994cd545602b9cd19eba12761f5ecea01bc7df9c632574a868b902ad",
+    "width": 523,
+    "height": 136
+  },
+  "07bd045f3e2816999d54": {
+    "text": "$ git commit -m \"Add README and October 22 study note\"",
+    "sha256": "b34346a71217d7f6982c10443879660be834e5f7b510550889acbb9e948e2caf",
+    "width": 1074,
+    "height": 88
+  },
+  "961bf583efcbb9b2aee4": {
+    "text": "$ git push",
+    "sha256": "fa352120363ce98228bdec3427806d9def76c8c269bb7baaccbabb3c048c867e",
+    "width": 238,
+    "height": 88
+  },
+  "eb46b5224efb665b9e1f": {
+    "text": "$ git log --oneline",
+    "sha256": "e49e2cdccfce80bd94baa22108d06ea1edb8a261665b4377714435803a91d897",
+    "width": 409,
+    "height": 88
+  },
+  "a1159e9df3670d549d04": {
+    "text": "pwd",
+    "sha256": "2429b99cd004f2f1bcae88a83899d2075bf382ff639ba0ffadc8b25c144de0ca",
+    "width": 105,
+    "height": 88
+  },
+  "0439f20c88817f108c4b": {
+    "text": "git init -b main",
+    "sha256": "deeb8d5f4569d7c0725d8e4fe90d4e24bfaa466b083deaf6555352d915f65ac7",
+    "width": 352,
+    "height": 88
+  },
+  "8ec03f7c1609768a95c5": {
+    "text": "git remote add origin https://github.com/내아이디/security-agent-toolkit.git",
+    "sha256": "539a5682c8f383a1354d2a76cc67157d735f95ba350a54b1cd4ba1f64f7d1c92",
+    "width": 1492,
+    "height": 88
+  },
+  "57b21b0eafbdb44c437d": {
+    "text": "git fetch origin",
+    "sha256": "b6f1775b2bc4689317da2802b04e1ceee960bcdec7b530272e6588b1d254526d",
+    "width": 352,
+    "height": 88
+  },
+  "213e89968ea2e5328f1a": {
+    "text": "git reset origin/main",
+    "sha256": "67a97a3a86a8a6316f0ab6a25f54a92e5dbc032a49e4729573f412fd87cfcad7",
+    "width": 447,
+    "height": 88
+  },
+  "84645ca39e19a54ccedf": {
+    "text": "git branch -u origin/main",
+    "sha256": "0756fea9b2c47ac6da20b99ece5e615d035a5bff8d2105e5edb06b6a0065fdd4",
+    "width": 523,
+    "height": 88
+  },
+  "e62b04aadf39df1a47b7": {
+    "text": "git status",
+    "sha256": "e3cef5eff3287e4225f5c4240f45bdd358d17f4d660fbb020f3b1efed761d058",
+    "width": 238,
+    "height": 88
+  },
+  "e3f975a7440fe7587b63": {
+    "text": ".env\n.venv",
+    "sha256": "fbee8e5cef04b82abb75e7486265b7e133df20272288e2052b9240fb8440eed3",
+    "width": 143,
+    "height": 136
+  },
+  "28bb8aa38932f53df964": {
+    "text": "# 2026-10-22 (수)\n\n## 오늘 새로 쓴 명령\ngit init, git remote add, git fetch, git reset, git branch -u, git status\n\n## 찾아보고 알게 된 것\n저장소와 내 폴더는\n\n## 막힌 것\n\n## 다음에 확인할 것",
+    "sha256": "f669458f32a60aafc2e5c996f31c600c7328469641f3cf06f8e000f25c8a77cc",
+    "width": 1435,
+    "height": 568
+  },
+  "6b5d7d2473a0ac7e8d33": {
+    "text": "ls -a\ngit log --oneline",
+    "sha256": "7c617aab9d174a103710afda744ba5a35f4f5322c0ffa08f3a9e87bb9307d6ef",
+    "width": 371,
+    "height": 136
+  },
+  "856f58690611f958f74b": {
+    "text": "mkdir docs        명령 + 대상\nls -a             명령 + 옵션\ncd ..             명령 + 대상(한 칸 위)",
+    "sha256": "79cafe1f6fd1bafb63032edd35dc42c96186958aca52cf4ca46ba0ff4ec2a6b1",
+    "width": 789,
+    "height": 184
+  },
+  "5a94867e3f903251e245": {
+    "text": "$ cd ~\n$ pwd\n/c/Users/hong",
+    "sha256": "d39f5b534c45c2803e2b5edfa4df907e80db45a90efed9ce4d000f26d40f1933",
+    "width": 295,
+    "height": 184
+  },
+  "d37919c851dd5be15166": {
+    "text": "$ mkdir security-agent-toolkit\n$ ls\nDesktop  Documents  Downloads  security-agent-toolkit",
+    "sha256": "c2d26eef28971ff52b4ecd15814c1b3886b4270d60dbc2cba387f2559787acd2",
+    "width": 1055,
+    "height": 184
+  },
+  "e14cd6aeb0de0c9625cb": {
+    "text": "$ cd security-agent-toolkit\n$ pwd\n/c/Users/hong/security-agent-toolkit",
+    "sha256": "68208f900a5f4ad1d9981cf6877cc55ffe8c1f5097169a46ee4167b65b7bd898",
+    "width": 732,
+    "height": 184
+  },
+  "2f48fa2d4ff6d73e15e7": {
+    "text": "$ mkdir agent_core\n$ mkdir docs\n$ ls\nagent_core  docs",
+    "sha256": "60dfa19dfda47b644ec2e3eab88952eff1ff04a3cd496390d85aeba0086524a6",
+    "width": 390,
+    "height": 232
+  },
+  "43faabf0118ad53ce184": {
+    "text": "$ cd ..\n$ pwd\n/c/Users/hong",
+    "sha256": "f96f8ade3fc0a590cb42165dd198798adf933b0c18342c546706f5e8a3b2434c",
+    "width": 295,
+    "height": 184
+  },
+  "9b83f1c85dcdb5c723ae": {
+    "text": "# 2026-10-22 (화)\n\n## 오늘 새로 쓴 명령\ncd, cd .., cd ~, mkdir\n\n## 찾아보고 알게 된 것\n`..` 는 한 칸 위 폴더를 뜻한다.\n\n## 막힌 것\n저장할 때 파일 이름이 2026-10-22.md.txt 로 저장됐다.\n\n## 다음에 확인할 것\n폴더 이름에 빈칸이 있으면 어떻게 쓰나.",
+    "sha256": "41a30ff479be2ce7299a53de866e801157dc0adac80f86f869285dc343097529",
+    "width": 1036,
+    "height": 664
+  },
+  "ee5d8a0f5971bb6da886": {
+    "text": "$ ls security-agent-toolkit/docs\n2026-10-22.md",
+    "sha256": "e0c54726633e2a175f59725afb44d264f2aaf6e5561328eb5d663f297a9c73ec",
+    "width": 656,
+    "height": 136
+  },
+  "823f6b05aa302d1a068a": {
+    "text": "$ pwd\n/c/Users/hong",
+    "sha256": "5d03b8374a5ff930c94b7314fcf8eb5a8594c26d3c95212da4d473f5653a2b8c",
+    "width": 295,
+    "height": 136
+  },
+  "60ae11925dfd059206c4": {
+    "text": "$ ls\nDesktop  Documents  Downloads  Music  Pictures  Videos",
+    "sha256": "b0188c1b5399ab2a7b72db1a1f22f46641f663fc826b88550679b770980ecead",
+    "width": 1074,
+    "height": 136
+  },
+  "7516af485123029dd58c": {
+    "text": "$ ls -a\n.  ..  .bash_history  .gitconfig  Desktop  Documents  Downloads",
+    "sha256": "b84294b7a99d2cefeb27b42c3c88e10a0ef413f75dd1208c9c95b0b5bde0d577",
+    "width": 1245,
+    "height": 136
+  },
+  "9a72304903c40c89bc81": {
+    "text": "# 2026-10-22 (월)\n\n## 오늘 새로 쓴 명령\npwd, ls, ls -a\n\n## 찾아보고 알게 된 것\n서버는 대부분 리눅스라서 화면 없이 명령어로 다룬다.\n\n## 막힌 것\n설치 화면에서 어느 것을 골라야 하는지 몰랐다.\n\n## 다음에 확인할 것\n절대경로와 상대경로의 차이.",
+    "sha256": "86b6f90448185bf5c0c6cc0635dd654f071dc9978e4cd91db3012d5f040c035c",
+    "width": 1017,
+    "height": 664
+  },
+  "c5f81a702b3f5be3e4bb": {
+    "text": "print(1 + 2)",
+    "sha256": "734e16561449f244eabab0a3dc52f7bcbe514c3703627abc4cfc1665f459303b",
+    "width": 276,
+    "height": 88
+  },
+  "b8478134ca41533393db": {
+    "text": "x = 3",
+    "sha256": "d331d739e7fbb45aee14d27b56d0e786169f111c55bfca07c3543b1d29060a22",
+    "width": 143,
+    "height": 88
+  },
+  "9139ed74264606ccfb73": {
+    "text": "print(8 - 3)\nprint(3 * 4)\nprint(8 / 2)",
+    "sha256": "8b04f3d27047666640f8d857c136dd04fde821e6573ef9ef0305ca20d184348d",
+    "width": 276,
+    "height": 184
+  },
+  "0596a00d707a167daef0": {
+    "text": "print(2 + 3 * 4)\nprint((2 + 3) * 4)",
+    "sha256": "7383afc8a66b70ace485fac8ed65a6c859cf450bd43aee6af1c19ee4a4a3aa17",
+    "width": 390,
+    "height": 136
+  },
+  "bbdae7f1f52c2b106aa5": {
+    "text": "price = 3000",
+    "sha256": "108e7350c87a858a513d3b72bc210f9014327b1cd526b68987569c9b88dc6075",
+    "width": 276,
+    "height": 88
+  },
+  "83644998948f773df640": {
+    "text": "x = 3\nprint(x)",
+    "sha256": "bb5e8ce267bfc989ca4ed5f7d1baab2384d76a632c61e2b653ea4e4faf984735",
+    "width": 200,
+    "height": 136
+  },
+  "f7f624f717d1324610f8": {
+    "text": "x = 3\nprint(x + 2)",
+    "sha256": "0f9dafb12a66c6edd7092ecdc9a859271fe78502fb338fcd2ab64a62352a38b3",
+    "width": 276,
+    "height": 136
+  },
+  "ec2e399a38ffb00cabf7": {
+    "text": "print(8 - 3)\nprint(3 * 4)",
+    "sha256": "2223f347e516ccefa5f5356c03c40ca6ece7852163e8d3ba61cee83f8abc6122",
+    "width": 276,
+    "height": 136
+  },
+  "e7c6805f4207d371fa70": {
+    "text": "py -3 --version",
+    "sha256": "57d619aec48182dd97995abeea589306b58ad85ab892145c1d055e98209dd347",
+    "width": 333,
+    "height": 88
+  },
+  "3e70c5d2cf23509338b4": {
+    "text": "python3 --version",
+    "sha256": "f962eea77120c08ace01d50a4b689b669cd4586f8aadb9991ea31e572aa5ad4b",
+    "width": 371,
+    "height": 88
+  },
+  "e85ae04a9104019ab3e9": {
+    "text": "git --version",
+    "sha256": "cb8f5603569ad003987f4d4bbb106a0d18fc3a7c8786f8940037ad2bd53307aa",
+    "width": 295,
+    "height": 88
+  },
+  "2347966387cb25a8052e": {
+    "text": "pwd\nls",
+    "sha256": "f807f5cbd41c685494871c2766b82ea03d2efacc7c2c01f35e9828883b65c1b4",
+    "width": 105,
+    "height": 136
+  },
+  "5c866d0857a128aa1c39": {
+    "text": "mkdir security-agent-toolkit\ncd security-agent-toolkit",
+    "sha256": "a2bfd9c8cfa63b4c171751a2024891ac135cd825810fcb5ce432a49b5ced7ad0",
+    "width": 580,
+    "height": 136
+  },
+  "5276a6ad5782efe48c1d": {
+    "text": "mkdir agent_core\nmkdir docs",
+    "sha256": "448e97f62f5d15ccaf3d27cb2216c22cd759f3a9289ff6d5332c6e95dabbdeb7",
+    "width": 352,
+    "height": 136
+  },
+  "2c1b63f25805fc05ce89": {
+    "text": "cd agent_core\npwd\ncd ..\npwd",
+    "sha256": "7cd2820ca45a35d6f2f4917b96b4a06ee40331fb4a7203b9d2bda4d580434bbb",
+    "width": 295,
+    "height": 232
+  },
+  "1170c7c31d47da20248d": {
+    "text": "py -3 agent_core/main.py",
+    "sha256": "ea19832e108964836da1e21b994f3a41b298561c571ef8f769389e35ab803200",
+    "width": 504,
+    "height": 88
+  },
+  "2696ac7a7c2603e782d3": {
+    "text": "python3 agent_core/main.py",
+    "sha256": "cbcb9dbb210c5d575002971b1861cb1f6306b0dd2d3cb8369ea2801208f0b726",
+    "width": 542,
+    "height": 88
+  },
+  "bef0a027ba75724c3cce": {
+    "text": "git init -b main\ngit status",
+    "sha256": "3474ac68990da8fe6defcd8f14f725b9df03a4d1b365c77b8cb7acb815758ee5",
+    "width": 352,
+    "height": 136
+  },
+  "4ad4a372b708ba9e0c2d": {
+    "text": ".env\n.venv/",
+    "sha256": "f76b7f6eadc4ac88a191b63f4996a1f17abdbf4869be2a174ee391eb8e30ef8c",
+    "width": 162,
+    "height": 136
+  },
+  "79b1dda73a8ba2fd5ae3": {
+    "text": "git add .\ngit status",
+    "sha256": "4ecb21b0c648dd058eef7b4ae0d462eeb165a0f3804da8e4817ba4302a47ff38",
+    "width": 238,
+    "height": 136
+  },
+  "5dd8c7e8e03bbe1ddd90": {
+    "text": "git commit -m \"첫 Python 실행 기록\"\ngit status\ngit log --oneline -5",
+    "sha256": "353b84f0b5a2ac2cf415569ff17645957de1333402bc98d9c8c4489fa9cdaab5",
+    "width": 713,
+    "height": 184
+  },
+  "02fbcdf8b5bce6634728": {
+    "text": "pwd\ngit status\ngit remote -v",
+    "sha256": "7355d80029bd195d246a6d5f3759179fbc4e5402d250003745d74c3feb9f32cf",
+    "width": 295,
+    "height": 184
+  },
+  "a909f6fc8e827a119545": {
+    "text": "git remote add origin https://github.com/내아이디/security-agent-toolkit.git\ngit remote -v",
+    "sha256": "128bc54cfc951a51f7e58e194c1f5a8762105ed68946fdde3edc1b2533e8c361",
+    "width": 1492,
+    "height": 136
+  },
+  "1d5a030cec312c911954": {
+    "text": "git push -u origin main",
+    "sha256": "56a7bd92bfbef173811a82a5898b69dd22cbd947afd54915f5166acb4e627b78",
+    "width": 485,
+    "height": 88
+  },
+  "299ebb3ff743029319f4": {
+    "text": "x = 8\nprint(x + 2)",
+    "sha256": "23ab5758d7ff09dc75fa2dab8dc45e469eef7a8ac773f85979335c4a0d124bb5",
+    "width": 276,
+    "height": 136
+  },
+  "eb081a9e86b1dd115fde": {
+    "text": "git status\ngit diff",
+    "sha256": "4342fcb83d2667de61d4c3021d5582469e362057db53e350a4f9da3b7dc5a65e",
+    "width": 238,
+    "height": 136
+  },
+  "078447786cff85b85d82": {
+    "text": "git add .\ngit status\ngit diff --cached",
+    "sha256": "20a0189463661cfc82ae584c54c4facf285e69cccb6335b284815a55a6228f3c",
+    "width": 371,
+    "height": 184
+  },
+  "8677b037695558bbc976": {
+    "text": "git commit -m \"입력값을 8로 바꾸고 결과 확인\"\ngit push\ngit status\ngit log --oneline -5",
+    "sha256": "35d5836bdf232438c955c5757a1fcc7a74f231ad24e18c79c3e056c5ce9c8448",
+    "width": 903,
+    "height": 232
+  },
+  "7fe13851178bf88ec24a": {
+    "text": "# Python 학습 기록\n\n- Python 파일: agent_core/main.py\n- 실행 방법: Windows 터미널에서 `py -3 agent_core/main.py`\n- 현재 결과: 10",
+    "sha256": "e02d949af67c14f08cad251fbadaad34f252b7fdb71be5f56832566e60766d8c",
+    "width": 1150,
+    "height": 280
+  },
+  "e2f7a1364242de97ed26": {
+    "text": "# 실행과 변경 기록\n\n- 처음 적은 x의 값과 출력:\n- 고친 x의 값과 출력:\n- 저장·커밋·푸시의 차이:\n- 막혔던 곳과 확인한 방법:",
+    "sha256": "ab23288d2bbbdbb8d88b65bb06315791535ea570a51a7a26a6ee7147bc9eee39",
+    "width": 542,
+    "height": 328
+  },
+  "41707ebf409cdfca2256": {
+    "text": "git add .\ngit status\ngit diff --cached\ngit commit -m \"실행 방법과 학습 내용 기록\"\ngit push",
+    "sha256": "9c060e9e36b51c4a916de94b6cbbd2b0cbdc4bfaa93fe08a2f5176e429723f0a",
+    "width": 846,
+    "height": 280
+  },
+  "9cedbb520c5b631f30f6": {
+    "text": "pwd\nls -a\ngit status",
+    "sha256": "b391322ec86c3e25e9621839e280698f00970366e156c17ced8e49b587ef6868",
+    "width": 238,
+    "height": 184
+  },
+  "d092a252f53d03837252": {
+    "text": "git config user.name \"내 이름\"\ngit config user.email \"내 기록용 이메일\"\ngit config user.name\ngit config user.email",
+    "sha256": "e67c7845af8f56dac28d1650b03b92ed271606fc53a4e5386aa382671a5c32e5",
+    "width": 808,
+    "height": 232
+  }
+}

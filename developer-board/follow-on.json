@@ -1,0 +1,179 @@
+[
+  {
+    "id": "hong-0922-setup-variables-lists",
+    "title": "개발환경 · 변수 · 리스트",
+    "date": "9/22 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0922-setup-variables-lists.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-0922-setup-variables-lists-s07-uqiHrVAp2ow",
+      "ros-0922-setup-variables-lists-s19-BiaDwCKRyxg"
+    ]
+  },
+  {
+    "id": "hong-0923-am-conditions-loops-counting",
+    "title": "조건 · 반복 · 집계",
+    "date": "9/23 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0923-am-conditions-loops-counting.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-0923-am-conditions-loops-counting-sv11-J9srd8Mfoyc",
+      "ros-0923-am-conditions-loops-counting-sv02-N92M3WaLbH0",
+      "ros-0923-am-conditions-loops-counting-sv12-XlrRQXP9GD0",
+      "ros-0923-am-conditions-loops-counting-sv03-HpiyWggNgyU",
+      "ros-0923-am-conditions-loops-counting-sv05-uecZdRyiFNA",
+      "ros-0923-am-conditions-loops-counting-sv13-ZLp_Wg6VxfA",
+      "ros-0923-am-conditions-loops-counting-sv06-sJrv25QnRFk",
+      "ros-0923-am-conditions-loops-counting-sv07-HgylrKz95tQ",
+      "ros-0923-am-conditions-loops-counting-sv08-poqZPwrBAec",
+      "ros-0923-am-conditions-loops-counting-sv09-dJHiMzWFMwI",
+      "ros-0923-am-conditions-loops-counting-sv14-LV4IQnllYBA"
+    ]
+  },
+  {
+    "id": "hong-0923-pm-functions-files",
+    "title": "함수 · 모듈 · 파일 · CSV",
+    "date": "9/23 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0923-pm-functions-files.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-0923-pm-functions-files-sv01-YTEr1VTbe4Q",
+      "ros-0923-pm-functions-files-sv02-DhBNQ4RqQQY",
+      "ros-0923-pm-functions-files-sv03-oM-MBmAvYkM",
+      "ros-0923-pm-functions-files-s15-e0hEA69d4Dw",
+      "ros-0923-pm-functions-files-sv04-2JQ24B3OVZU",
+      "ros-0923-pm-functions-files-sv05-o1sTax907Dc",
+      "ros-0923-pm-functions-files-sv06-pVSS02HUnRA"
+    ]
+  },
+  {
+    "id": "hong-0928-am-exceptions-logging",
+    "title": "예외 · 로깅",
+    "date": "9/28 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0928-am-exceptions-logging.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-0928-am-exceptions-logging-s12-FFuubo7JXOU"
+    ]
+  },
+  {
+    "id": "hong-0928-pm-nested-json",
+    "title": "중첩 자료구조 · JSON",
+    "date": "9/28 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0928-pm-nested-json.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": []
+  },
+  {
+    "id": "hong-0929-am-regex-detection-rules",
+    "title": "정규표현식 · 탐지 룰",
+    "date": "9/29 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0929-am-regex-detection-rules.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-0929-am-regex-detection-rules-s11-2P0oSNguGXI"
+    ]
+  },
+  {
+    "id": "hong-0929-pm-rules-api",
+    "title": "API · HTTP",
+    "date": "9/29 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0929-pm-rules-api.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-0929-pm-rules-api-s10c-ckSdPNKM2pY",
+      "ros-0929-pm-rules-api-s17b2-QcKEJFvPryI"
+    ]
+  },
+  {
+    "id": "hong-0930-am-requests-api-client",
+    "title": "requests · API 클라이언트",
+    "date": "9/30 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/0930-am-requests-api-client.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": []
+  },
+  {
+    "id": "hong-1002-am-webhook-cli",
+    "title": "웹훅 · 터미널 · CLI",
+    "date": "10/2 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1002-am-webhook-cli.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1002-am-webhook-cli-s18v-uqiHrVAp2ow"
+    ]
+  },
+  {
+    "id": "hong-1002-pm-trigger-scheduler",
+    "title": "트리거 · 멱등성 · 스케줄러",
+    "date": "10/2 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1002-pm-trigger-scheduler.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1002-pm-trigger-scheduler-s40v-5AUeGcZqZgU"
+    ]
+  },
+  {
+    "id": "hong-1006-am-llm-prompt",
+    "title": "LLM · 프롬프트",
+    "date": "10/6 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1006-am-llm-prompt.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1006-am-llm-prompt-s04v-HnvitMTkXro",
+      "ros-1006-am-llm-prompt-s05a-ckSdPNKM2pY",
+      "ros-1006-am-llm-prompt-s21v-r7kU1OoUEQg",
+      "ros-1006-am-llm-prompt-s23v-esDYb0gYOxQ",
+      "ros-1006-am-llm-prompt-s33v-QfN7EKsCR0g"
+    ]
+  },
+  {
+    "id": "hong-1006-pm-agent-tools",
+    "title": "에이전트 · 도구 호출",
+    "date": "10/6 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1006-pm-agent-tools.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1006-pm-agent-tools-s05-eu5H0iRJsJ4",
+      "ros-1006-pm-agent-tools-s14v-e0hEA69d4Dw"
+    ]
+  },
+  {
+    "id": "hong-1007-am-report-summary",
+    "title": "이벤트 요약 · 위험도 정렬",
+    "date": "10/7 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1007-am-report-summary.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1007-am-report-summary-s06v-kMEb_BzyUqk"
+    ]
+  },
+  {
+    "id": "hong-1007-pm-report-generator",
+    "title": "총평 · 보고서 · 조건부 경고",
+    "date": "10/7 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1007-pm-report-generator.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1007-pm-report-generator-s43v-SZcjvjrdomE"
+    ]
+  },
+  {
+    "id": "hong-1008-am-config-pipeline",
+    "title": "설정 분리 · 알림 · 통합",
+    "date": "10/8 오전",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1008-am-config-pipeline.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": [
+      "ros-1008-am-config-pipeline-s21v-FFuubo7JXOU"
+    ]
+  },
+  {
+    "id": "hong-1008-pm-review-debug-retro",
+    "title": "리뷰 · 테스트 · 디버깅 · 회고",
+    "date": "10/8 오후",
+    "source_url": "https://studio.futurereadycampus.com/course-network/run_of_show/1008-pm-review-debug-retro.html",
+    "role": "Futurecoder 이후 활용 학습 · 기존 Run of Show",
+    "resources": []
+  }
+]

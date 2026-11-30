@@ -12,6 +12,9 @@ const firstUnsolved=()=>LEVELS.findIndex(level=>!solved.has(level.id));
 const resumeIndex=firstUnsolved();
 li=resumeIndex<0?unlocked:resumeIndex;
 let ADMIN=store.get('bp-admin','0')=='1';
+const linkedLesson=new URLSearchParams(location.search).get('lesson');
+const embeddedInLearn=window.parent!==window&&location.pathname==='/neo-python-assets/index.html';
+let showLinkedLesson=false;
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
 const F=(n,...a)=>fx[n]?fx[n](...a):wait(90/spd);   // WebGL이 없으면 연출 없이 잠깐 쉬어요
@@ -378,6 +381,7 @@ function load(i){
   view=new View(lv);$('#win').hidden=true;outClear();
   if(R)fx.build(lv);
   setMode();renderChips(true);renderGoal();renderPal();refresh();
+  if(embeddedInLearn)parent.postMessage({type:'learn-puzzle-lesson',id:lv.id,initial:!started},location.origin);
 }
 function skinUI(){
   $('#o-wx').innerHTML=WXOPT.map(([k,n])=>`<button class="opt${k==WX?' on':''}" data-wx="${k}">${n}</button>`).join('');$('#rnd').checked=RND;
@@ -427,4 +431,14 @@ $('#pwok').onclick=tryPw;$('#pw').addEventListener('keydown',e=>{if(e.key=='Ente
 window.__bp={LEVELS,py:()=>pyRun,rawOf,parseBlocks,lines,
   async checkAll(){const bad=[];for(const L of LEVELS){const blocks=L.course.mode=='blocks',code=blocks?lines(parseBlocks(L.solution),0,[]).map(l=>l.s).join('\n')+'\n':L.solution;
     const r=JSON.parse(pyRun(rawOf(L),code));if(!r.ok)bad.push(L.id)}return bad}};
+const linkedIndex=linkedLesson?LEVELS.findIndex(level=>level.id===linkedLesson):-1;
+if(linkedIndex>=0){
+  const unit=LEVELS[linkedIndex].unit;
+  const first=LEVELS.findIndex(level=>level.unit===unit);
+  let end=first+1;
+  while(end<LEVELS.length&&LEVELS[end].unit===unit)end++;
+  showLinkedLesson=linkedIndex<=U()||linkedIndex<=unitLimit(first,end);
+  li=showLinkedLesson?linkedIndex:first;
+}
 runUI();admUI();applyTheme(false);load(li);started=true;initPy();
+if(linkedLesson&&!showLinkedLesson)toast(linkedIndex<0?'이 주소의 레슨을 찾지 못했어요.':'이 레슨은 아직 잠겨 있어요. 이 유닛의 첫 레슨부터 열었어요.');

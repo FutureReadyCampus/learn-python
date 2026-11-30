@@ -76,7 +76,7 @@ button:disabled{cursor:default}
 #snippets{flex:none;max-height:32%;min-height:0;overflow:auto;border-top:1px solid var(--line);padding-top:8px}
 #snippets[hidden]{display:none}
 #snippets p{margin:0 0 5px;font-weight:700;font-size:12px}
-#snippets small{font-weight:400;color:var(--dim)}
+#snippets p small{font-weight:400;color:var(--dim)}
 .go{display:inline-flex;align-items:center;gap:8px;padding:8px 18px 8px 14px;border-radius:99px;font:800 15px var(--font-b);
   background:linear-gradient(180deg,#44e8b0,#1fc98c);color:#06291e;box-shadow:0 3px 0 #0e7a58}
 .go:active{transform:translateY(2px);box-shadow:0 1px 0 #0e7a58}
@@ -102,7 +102,7 @@ body.running #prog,body.running #pal{pointer-events:none}
 .move{--c:var(--b-move)}.turn{--c:var(--b-turn)}.gem{--c:var(--b-gem);color:#2b2000}.sw{--c:var(--b-sw);color:#032a1e}
 .loop{--c:var(--b-loop)}.cond{--c:var(--b-cond);color:#2e1400}
 .pb{flex:none;flex-direction:column;align-items:flex-start;gap:0;touch-action:pan-x;cursor:grab;padding:7px 12px 8px}
-.pb small{font:600 11px var(--font-b);opacity:.82}
+.pb small{font:600 11px var(--font-b)}
 .pb:active{cursor:grabbing}
 .ghost{position:fixed;transform:translate(-50%,-50%) rotate(-3deg) scale(1.06);pointer-events:none;z-index:99;opacity:.94;box-shadow:0 12px 24px #0008}
 #prog>.blk,.body>.blk{align-self:flex-start}

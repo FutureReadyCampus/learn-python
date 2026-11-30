@@ -1,0 +1,24 @@
+{
+  "lesson_id": "Bridge14_02Continue",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/21"
+    }
+  ],
+  "lesson": {
+    "title": "continue와 break를 구별해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "sidebar_title": "continue·break",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "explanation",
+  "id": "Bridge14_02Continue.bridge_continue_explanation",
+  "path": "/python/ch14-02-01",
+  "title": "이번 차례만 건너뛰어 봐요",
+  "text": "<p>1번부터 4번까지 부르되, 자리에 없는 2번만 건너뛰려 해요. <code>continue</code>를 만나면 현재 차례의 남은 줄을 건너뛰고 다음 차례로 가요.</p><p><code>break</code>는 반복 전체를 끝내고, <code>continue</code>는 이번 차례만 건너뛰어요. 이 예제에서는 range가 다음 번호를 내주므로 다음 차례로 이어져요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>for number in range(1, 5):\n    if number == 2:\n        continue\n    print(number)</code></pre><p><strong>실행 결과</strong></p><pre><code>1\n3\n4</code></pre>",
+  "sidebar_title": "이번 차례 건너뛰기"
+}

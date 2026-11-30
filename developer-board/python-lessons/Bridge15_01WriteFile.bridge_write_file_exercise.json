@@ -1,0 +1,36 @@
+{
+  "lesson_id": "Bridge15_01WriteFile",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/26"
+    }
+  ],
+  "lesson": {
+    "title": "with와 write로 메모를 적어 봐요",
+    "chapterTitle": "파일에서 글을 읽고 써요",
+    "display_chapter": 6,
+    "display_order": 603,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  },
+  "template": "exercise",
+  "id": "Bridge15_01WriteFile.bridge_write_file_exercise",
+  "path": "/python/ch15-01-02",
+  "title": "메모 파일에 bring water를 적어 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>saved</code></pre>",
+  "goal": "메모 파일에 bring water를 적어 봐요.",
+  "instructions": [
+    "파일 이름 note.txt와 쓰기 모드 'w'는 그대로 두세요.",
+    "write() 안의 글을 'bring water'로 바꿔 보세요.",
+    "saved는 저장 줄을 지난 뒤 보여 주는 안내예요. 메모 내용 자체를 출력한 것은 아니에요."
+  ],
+  "starter": "with open('note.txt', 'w', encoding='utf-8') as note:\n    note.write('bring a hat')\nprint('saved')\n",
+  "grading": {
+    "kind": "program",
+    "output": "saved\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "with open('note.txt', 'w', encoding='utf-8') as note:\n    note.write('bring water')\nprint('saved')"
+  },
+  "sidebar_title": "메모 저장"
+}

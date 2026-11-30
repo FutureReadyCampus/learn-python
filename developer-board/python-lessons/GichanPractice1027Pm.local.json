@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1027Pm.local",
+  "lesson_id": "GichanPractice1027Pm",
+  "lesson": {
+    "title": "Assignment 08 · 구조 있는 자료 읽고 저장하기",
+    "chapterTitle": "Assignment 08 · 구조 있는 자료 읽고 저장하기",
+    "display_chapter": 7,
+    "display_order": 710,
+    "display_chapter_title": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "sidebar_title": "A08 · 딕셔너리·JSON"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-09-01",
+  "title": "Assignment 08 · 구조 있는 자료 읽고 저장하기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A08 · 딕셔너리·JSON"
+}

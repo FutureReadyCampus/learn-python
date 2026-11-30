@@ -1,0 +1,203 @@
+{
+  "index": 4,
+  "text": "<aside class=\"file-edition-context\"><h3>이번 파일의 준비 코드</h3><pre data-file-role=\"context\" data-file-source=\"UsingVariables.word_assign_goodbye\"><code>word = &#x27;Hello&#x27;\n</code></pre><p>이번 실행은 새로 시작해요. 앞 단계에서 만든 변수나 함수는 자동으로 남지 않아요.</p></aside><p>숫자 변수 연습에서는 파일의 첫 줄을 고친 뒤 다시 실행했어요. 이번에는 <strong>한 번 실행하는 동안</strong> 같은 이름에 다른 값을 대입해요. 이를 <strong>재대입</strong>이라고 해요. 이번 파일은 먼저 <code>word = 'Hello'</code>로 시작해요.</p><p>그 아래에서 같은 이름에 <code>'Goodbye'</code>를 새로 대입해 봐요. 처음 값을 정할 때와 같은 <code>=</code> 기호를 써요. 두 줄이 순서대로 실행된 뒤 <code>word</code>가 가리키는 값은 <code>'Goodbye'</code>예요. 대입만 하는 파일이므로 출력이 없어도 정상이에요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"UsingVariables.word_assign_goodbye\"><code>word = &#x27;Hello&#x27;\nword = &#x27;Goodbye&#x27;</code></pre>",
+  "name": "word_assign_goodbye",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "w",
+      "o",
+      "r",
+      "d",
+      " ",
+      "=",
+      " ",
+      "'",
+      "H",
+      "e",
+      "l",
+      "l",
+      "o",
+      "'",
+      "\n",
+      "w",
+      "o",
+      "r",
+      "d",
+      " ",
+      "=",
+      " ",
+      "'",
+      "G",
+      "o",
+      "o",
+      "d",
+      "b",
+      "y",
+      "e",
+      "'"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "UsingVariables.word_assign_goodbye",
+  "mode": "editor",
+  "starter": "word = 'Hello'\n# 이름에 값을 대입해 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c03_variables.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "바뀌는 부분을 찾아요",
+    "why": "문장에서 늘 같은 부분과 달라지는 값을 찾아봐요. 같은 코드를 다른 값에도 쓰는 연습이에요.",
+    "question": "값이 달라져도 그대로 둘 부분은 어디인가요? 바꿀 부분은 무엇인가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "UsingVariables.word_plus_name_with_space",
+  "title": "작별 인사를 기억해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 6,
+  "original_stage": 5,
+  "original_en": "<p>Perfect!</p>\n<p>Variables can also change their values over time. Right now <code>word</code> has the value <code>'Hello'</code>. You can change its value in the same way that you set it for the first time. Run this:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">word</span> <span class=\"o\">=</span> <span class=\"s1\">'Goodbye'</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "word = 'Goodbye'",
+    "form": "assignment",
+    "prepared": "word = 'Hello'\n",
+    "example": "word = 'Hello'\nword = 'Goodbye'",
+    "starter": "word = 'Hello'\n# 이름에 값을 대입해 주세요.\n",
+    "expected_error": null,
+    "expected_output": "",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "word에 새 문자열 Goodbye를 대입해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch03-02-05",
+  "lesson_id": "UsingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "UsingVariables.word_assign_goodbye"
+  },
+  "sidebar_title": "값 변경",
+  "lesson": {
+    "title": "변수 활용과 재대입",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "변수 활용과 재대입",
+    "display_chapter": 1,
+    "display_order": 110,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

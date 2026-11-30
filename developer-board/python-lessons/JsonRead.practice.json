@@ -1,0 +1,76 @@
+{
+  "lesson_id": "JsonRead",
+  "lesson": {
+    "title": "모듈을 불러와 JSON 읽기",
+    "sidebar_title": "모듈을 불러와 JSON 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 806
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "JsonRead.practice",
+  "path": "/python/ch08-26-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 모듈을 불러와 JSON 읽기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>올바른 JSON 문자열 text를 읽어서 quantity 값을 출력해요. quantity는 반드시 있는 정수 필드예요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "text = '{\"quantity\": 3}'\nimport json\n# text를 읽어 quantity를 출력해요.\nprint()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "올바른 JSON 문자열 text를 읽어서 quantity 값을 출력해요. quantity는 반드시 있는 정수 필드예요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "text": "{\"quantity\": 3}"
+    },
+    "cases": [
+      {
+        "values": {
+          "text": "{\"quantity\": 3}"
+        },
+        "output": "3\n"
+      },
+      {
+        "values": {
+          "text": "{\"quantity\": 0}"
+        },
+        "output": "0\n"
+      },
+      {
+        "values": {
+          "text": "{\"quantity\": 5, \"item\": \"tea\"}"
+        },
+        "output": "5\n"
+      }
+    ],
+    "result_format": "text",
+    "output": "3\n",
+    "program": "text = '{\"quantity\": 3}'\nimport json\norder = json.loads(text)\nprint(order['quantity'])\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요."
+  }
+}

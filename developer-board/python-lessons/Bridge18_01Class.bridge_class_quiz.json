@@ -1,0 +1,44 @@
+{
+  "lesson_id": "Bridge18_01Class",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/28"
+    }
+  ],
+  "lesson": {
+    "title": "class로 이름표를 만들어 봐요",
+    "chapterTitle": "클래스로 값을 나누어 보관해요",
+    "active": false
+  },
+  "template": "quiz",
+  "id": "Bridge18_01Class.bridge_class_quiz",
+  "path": "/python/ch18-01-03",
+  "title": "이름표를 같은 방법으로 만들어 볼까요?",
+  "text": "<p>Tag는 이름표를 만드는 클래스예요. Tag(&#x27;Mina&#x27;)를 실행할 때 __init__ 안에서 self.label에 받은 이름을 담아요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "이 예제에서 Tag는 무엇일까요?",
+      "choices": [
+        "이름표를 만드는 클래스",
+        "Mina라는 글자",
+        "이름표 파일"
+      ],
+      "answer": 0,
+      "explanation": "만드는 방법을 모아 두고 Tag(...)로 이름표를 만들어요.",
+      "id": "class-1"
+    },
+    {
+      "question": "self.label에 이름을 담을 때 self는 무엇을 가리킬까요?",
+      "choices": [
+        "지금 만드는 이름표",
+        "화면 전체",
+        "모든 이름표를 한꺼번에"
+      ],
+      "answer": 0,
+      "explanation": "여기서는 현재 객체에 label이라는 값을 보관해요.",
+      "id": "class-2"
+    }
+  ],
+  "sidebar_title": "클래스 확인"
+}

@@ -1,0 +1,32 @@
+{
+  "lesson_id": "Bridge19_01Receipt",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/35"
+    }
+  ],
+  "lesson": {
+    "title": "자료와 계산과 출력을 나누어 봐요",
+    "chapterTitle": "작은 프로그램을 완성해요",
+    "active": false
+  },
+  "template": "exercise",
+  "id": "Bridge19_01Receipt.bridge_receipt_exercise",
+  "path": "/python/ch19-01-02",
+  "title": "세 물건의 합계를 직접 구해 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>3500</code></pre>",
+  "goal": "세 물건의 합계를 직접 구해 봐요.",
+  "instructions": [
+    "prices = [1200, 800, 1500]과 total = 0은 그대로 두세요.",
+    "for price in prices: 아래에서 total에 이번 price를 더해 다시 보관해 보세요.",
+    "반복을 마친 뒤 total을 한 번 출력해 보세요."
+  ],
+  "starter": "prices = [1200, 800, 1500]\ntotal = 0\n# 가격을 하나씩 더하고 마지막에 합계를 출력해 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "3500\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "prices = [1200, 800, 1500]\ntotal = 0\nfor price in prices:\n    total = total + price\nprint(total)"
+  }
+}

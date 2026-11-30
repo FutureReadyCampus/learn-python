@@ -1,0 +1,31 @@
+{
+  "lesson_id": "RecordLists",
+  "lesson": {
+    "title": "여러 기록을 목록으로 다루기",
+    "sidebar_title": "여러 기록을 목록으로 다루기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 805
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "RecordLists.concept",
+  "path": "/python/ch08-25-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "여러 기록을 목록으로 다루기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>여러 사람의 기록을 리스트에 담고, 기준에 맞는 사람의 이름만 새 명단에 모아 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>바깥 리스트</td><td>사람 여러 명의 순서</td></tr><tr><td>리스트의 항목 하나</td><td>한 사람의 딕셔너리</td></tr><tr><td>record[&#x27;failures&#x27;]</td><td>현재 사람의 실패 횟수</td></tr></tbody></table><p>한 번의 for로 기록 하나씩 꺼낼 수 있어요. 각 기록의 필드(field)는 그 안에서 키로 조회해요. 구조가 중첩되어 있다고 항상 중첩 반복이 필요한 것은 아니에요. 결과 명단의 순서는 입력 기록의 순서를 유지해요.</p><pre><code>records = [{&#x27;name&#x27;: &#x27;민수&#x27;, &#x27;failures&#x27;: 2}, {&#x27;name&#x27;: &#x27;지수&#x27;, &#x27;failures&#x27;: 3}]\nlimit = 3\nselected = []\nfor record in records:\n    if record[&#x27;failures&#x27;] &gt;= limit:\n        selected.append(record[&#x27;name&#x27;])\nprint(selected)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

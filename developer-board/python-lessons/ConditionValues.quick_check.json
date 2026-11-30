@@ -1,0 +1,71 @@
+{
+  "id": "ConditionValues.quick_check",
+  "lesson_id": "ConditionValues",
+  "lesson": {
+    "title": "참·거짓과 값 비교",
+    "sidebar_title": "참·거짓과 값 비교",
+    "display_chapter": 3,
+    "display_order": 301,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-11-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ConditionValues.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-1-same",
+      "question": "3 == 3의 값은 무엇일까요?",
+      "choices": [
+        "True",
+        "False",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "같은 두 수를 비교하므로 True예요."
+    },
+    {
+      "id": "condition-1-assign",
+      "question": "x = 4의 =는 어떤 일을 할까요?",
+      "choices": [
+        "같은지 비교해요.",
+        "4를 x에 저장해요.",
+        "4를 출력해요."
+      ],
+      "answer": 1,
+      "explanation": "=는 오른쪽 값을 왼쪽 이름에 저장해요."
+    },
+    {
+      "id": "condition-1-different",
+      "question": "3 != 4의 값은 무엇일까요?",
+      "choices": [
+        "3",
+        "False",
+        "True"
+      ],
+      "answer": 2,
+      "explanation": "!=는 서로 다른지 비교해요. 3과 4는 달라요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

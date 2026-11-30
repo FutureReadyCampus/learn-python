@@ -1,0 +1,36 @@
+{
+  "id": "GichanGitPaths.paths",
+  "lesson_id": "SetupGit",
+  "lesson": {
+    "title": "터미널·폴더",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "터미널·폴더",
+    "display_chapter": 2,
+    "display_order": 202,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "template": "explanation",
+  "path": "/python/ch21-14-01",
+  "origin": "authored",
+  "file_edition_active": true,
+  "title": "실습 폴더·경로",
+  "sidebar_title": "실습 폴더·경로",
+  "text": "<p>Python 파일과 학습 기록을 한곳에 모아 봐요. **폴더(디렉터리)**는 파일을 담는 곳이고, **경로(path)**는 그 위치를 적은 주소예요. 터미널에도 현재 위치한 폴더가 있어요. 명령을 실행하기 전에 그 위치부터 확인해 봐요.</p>\n<h3>VS Code · 시작할 위치 선택</h3>\n<p><strong>File → Open Folder</strong>에서 Documents처럼 내가 찾기 쉬운 상위 폴더를 열어 봐요. 실제 위치는 PC마다 달라요. Windows 탐색기에서 Documents가 OneDrive 아래에 있어도 그 위치를 사용하면 돼요. 홈 폴더 바로 아래에 있다고 가정하지 않아요.</p>\n<p>기존 터미널을 닫고 <strong>Terminal → New Terminal</strong>로 새로 열어요. Windows에서는 Git Bash를 선택해요. 아래 명령에는 <code>$</code>를 덧붙이지 않고, 한 줄씩 입력해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/2347966387cb25a8052e.png\" alt=\"직접 입력할 코드·명령: pwd\nls\" width=\"52\" height=\"68\" loading=\"lazy\"></figure><table>\n<thead>\n<tr>\n<th>명령</th>\n<th>확인할 결과</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>pwd</code></td>\n<td>현재 위치한 폴더의 경로예요. 방금 선택한 상위 폴더인지 살펴봐요.</td>\n</tr>\n<tr>\n<td><code>ls</code></td>\n<td>그 폴더 안에 있는 파일·폴더의 이름이에요.</td>\n</tr>\n</tbody>\n</table>\n<h3>터미널 · 프로젝트 폴더 준비</h3>\n<p><code>ls</code>에 <strong>security-agent-toolkit이 없다면</strong> 다음 두 명령을 한 줄씩 실행해 봐요. <code>mkdir</code>는 폴더 만들기, <code>cd</code>는 폴더 이동이에요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/5c866d0857a128aa1c39.png\" alt=\"직접 입력할 코드·명령: mkdir security-agent-toolkit\ncd security-agent-toolkit\" width=\"290\" height=\"68\" loading=\"lazy\"></figure><p>이미 있다면 새로 만들지 않고 <code>cd security-agent-toolkit</code>만 실행해요. 기존 파일은 그대로 둬요. 같은 이름이 파일로 보이거나 위치를 모르겠다면 지우거나 덮어쓰지 말고 확인해 봐요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/2347966387cb25a8052e.png\" alt=\"직접 입력할 코드·명령: pwd\nls\" width=\"52\" height=\"68\" loading=\"lazy\"></figure><p>이제 <code>pwd</code>의 마지막이 <code>security-agent-toolkit</code>인지 확인해요. 그 안에 <strong>없는 폴더만</strong> 만들어 봐요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/5276a6ad5782efe48c1d.png\" alt=\"직접 입력할 코드·명령: mkdir agent_core\nmkdir docs\" width=\"176\" height=\"68\" loading=\"lazy\"></figure><p><code>agent_core</code>에는 Python 파일을, <code>docs</code>에는 학습 기록을 둘 거예요. 이미 두 폴더가 있다면 위 명령을 반복하지 않아요.</p>\n<h3>터미널 · 한 칸 이동하고 돌아오기</h3>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/2c1b63f25805fc05ce89.png\" alt=\"직접 입력할 코드·명령: cd agent_core\npwd\ncd ..\npwd\" width=\"147\" height=\"116\" loading=\"lazy\"></figure><p>첫 <code>pwd</code>는 <code>.../security-agent-toolkit/agent_core</code>, 둘째는 <code>.../security-agent-toolkit</code>으로 끝나요. <code>..</code>는 한 칸 위 폴더를 뜻해요. 방금 쓴 <code>agent_core</code>와 <code>..</code>는 <strong>현재 폴더를 기준으로 적는 상대경로</strong>예요. <code>pwd</code>가 보여 주는 전체 주소는 <strong>절대경로</strong>예요.</p>\n<p>폴더 이름에 빈칸이 있다면 <code>cd &quot;폴더 이름&quot;</code>처럼 따옴표로 감싸요. Git Bash에서 경로는 <code>/</code>로 구분해요. Windows 탐색기의 경로와 표기가 달라도 같은 폴더일 수 있어요.</p>\n<h3>VS Code · 프로젝트 열기</h3>\n<p><strong>File → Open Folder</strong>에서 방금 준비한 <strong>security-agent-toolkit 자체</strong>를 열어 봐요. 왼쪽 탐색기 맨 위에 그 이름이 있고 그 안에 <code>agent_core</code>, <code>docs</code>가 보이면 돼요. 상위 Documents 폴더를 계속 열어 둔 상태와 구별해요.</p>\n<p><strong>여기까지 확인:</strong> 내 프로젝트의 실제 위치를 알고, <code>agent_core</code>에 들어갔다가 <code>..</code>로 돌아올 수 있어요. 다음에는 이 폴더에 Python 파일을 만들어요.</p>\n",
+  "sources": [
+    {
+      "label": "정민판 원문 · 1_agent_core/0929_tue/0929_morning30.md",
+      "url": "https://github.com/physical-spark/SKT-Newdeal-26/blob/97c1edda9db25dd2384074c95db7d28af105b2d6/1_agent_core/0929_tue/0929_morning30.md",
+      "revision": "97c1edda9db25dd2384074c95db7d28af105b2d6"
+    }
+  ],
+  "markdown_source": {
+    "repository": "physical-spark/SKT-Newdeal-26",
+    "revision": "97c1edda9db25dd2384074c95db7d28af105b2d6",
+    "path": "1_agent_core/0929_tue/0929_morning30.md",
+    "sha256": "8ae1b2956830f1f79f905e6f3e06b53aea23c488c397c6d8791150560de31ffd"
+  },
+  "code_images": true,
+  "source_lesson_id": "GichanGitPaths",
+  "display_order": 20
+}

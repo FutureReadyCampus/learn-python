@@ -1,0 +1,39 @@
+{
+  "id": "ReturningValuesFromFunctions.video_DhBNQ4RqQQY",
+  "lesson_id": "ReturningValuesFromFunctions",
+  "path": "/python/ch09-03-05",
+  "template": "explanation",
+  "title": "영상 · 반환값",
+  "text": "<p>화면에 출력하는 일과 값을 돌려주는 일을 구별해요. 돌려받은 값을 다음 계산에서 어떻게 쓰는지 살펴봐요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-sv02-DhBNQ4RqQQY",
+    "video_id": "DhBNQ4RqQQY",
+    "title": "1분 파이썬 - (39) 반환값",
+    "creator": "나도코딩",
+    "duration_seconds": 116,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=DhBNQ4RqQQY"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-DhBNQ4RqQQY"
+    }
+  ],
+  "sidebar_title": "반환값 영상",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "결과를 돌려받아 사용하기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "결과를 돌려받아 사용하기",
+    "display_chapter": 9,
+    "display_order": 903,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

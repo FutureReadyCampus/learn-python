@@ -1,0 +1,39 @@
+{
+  "id": "ProgramEntry.concept",
+  "lesson_id": "ProgramEntry",
+  "lesson": {
+    "title": "직접 실행과 import 구별하기",
+    "sidebar_title": "직접 실행과 import 구별하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1006,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-26-01",
+  "template": "explanation",
+  "title": "직접 실행과 import 구별하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>다른 파일에서 함수를 쓰려고 import했는데, 그 파일에 적힌 실행 코드까지 동작할 수 있어요. 함수를 준비하는 일과 지금 실행하는 일을 구별해 봐요.</p><h3>최상위 코드는 처음 불러올 때도 실행돼요</h3><pre data-example=\"unguarded-import\"><code>import notice\nprint(&#x27;불러오기 끝&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>점검 시작\n불러오기 끝\n</code></pre></details><p>이 예제의 notice.py에는 <code>print('점검 시작')</code> 한 줄이 있어요. 함수 밖에 적힌 최상위 코드는 모듈을 처음 불러올 때 실행돼요. 함수의 def는 함수를 준비하지만, 본문은 호출해야 실행돼요.</p><h3>report.py · 직접 실행했을 때만 시작해요</h3><pre data-example=\"direct-main\"><code>def main():\n    print(&#x27;점검 시작&#x27;)\n\nif __name__ == &#x27;__main__&#x27;:\n    main()\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>점검 시작\n</code></pre></details><table><thead><tr><th>실행 방법</th><th>report.py 안의 __name__</th><th>조건의 결과</th></tr></thead><tbody><tr><td>python report.py</td><td>&#x27;__main__&#x27;</td><td>True → main() 호출</td></tr><tr><td>다른 파일에서 import report</td><td>&#x27;report&#x27;</td><td>False → main()을 여기서 호출하지 않음</td></tr></tbody></table><p><code>__name__</code>은 Python이 정해 주는 이름이에요. 앞뒤에 밑줄이 두 개씩 있어요. <code>main</code>은 우리가 함수에 붙인 이름이므로, 그 이름만으로 자동 실행되는 특별한 함수는 아니에요. if 아래의 main()이 실제로 호출해요.</p><h3>main.py · import한 뒤 필요한 때 호출해요</h3><pre data-example=\"guarded-import\"><code>import report\nprint(&#x27;불러오기 끝&#x27;)\nreport.main()\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>불러오기 끝\n점검 시작\n</code></pre></details><p>마지막 report.main()을 지우면 불러오기 끝만 출력돼요. 각 예제는 새 Python 실행에서 확인해요. 같은 실행에서 이미 불러온 모듈을 다시 import하는 것은 파일을 새로 실행하는 것과 다르며, 보통 기존 모듈을 사용해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

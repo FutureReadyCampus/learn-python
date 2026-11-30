@@ -1,0 +1,66 @@
+{
+  "lesson_id": "LoopRules",
+  "lesson": {
+    "title": "규칙을 적용하고 결과 검증하기",
+    "sidebar_title": "규칙을 적용하고 결과 검증하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 509,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopRules.quick_check",
+  "path": "/python/ch05-29-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "LoopRules.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기준이 3 이상일 때 반드시 검사할 값은?",
+      "choices": [
+        "2, 3, 4",
+        "10만",
+        "0만"
+      ],
+      "answer": 0,
+      "explanation": "바로 아래·같음·바로 위로 경계를 확인해요."
+    },
+    {
+      "id": "q2",
+      "question": "최종 결과는 언제 출력하나요?",
+      "choices": [
+        "각 반복 전",
+        "반복이 끝난 뒤",
+        "초기화 전"
+      ],
+      "answer": 1,
+      "explanation": "모든 항목을 처리한 뒤 출력해요."
+    },
+    {
+      "id": "q3",
+      "question": "빈 입력의 리스트·개수·합계는?",
+      "choices": [
+        "[], 0, 0",
+        "None, 1, 1",
+        "항상 오류"
+      ],
+      "answer": 0,
+      "explanation": "각 초기값이 그대로 남아요."
+    }
+  ]
+}

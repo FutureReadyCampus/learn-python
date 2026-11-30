@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictLookup",
+  "lesson": {
+    "title": "자리 대신 키로 값 찾기",
+    "sidebar_title": "자리 대신 키로 값 찾기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 702
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictLookup.quick_check",
+  "path": "/python/ch07-22-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictLookup.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "prices['사과']는 무엇을 꺼내나요?",
+      "choices": [
+        "사과의 가격",
+        "첫 번째 키",
+        "전체 표"
+      ],
+      "answer": 0,
+      "explanation": "대괄호의 키에 연결된 값이에요."
+    },
+    {
+      "id": "q2",
+      "question": "문자열 키만 있는 표의 prices[0]은 첫 항목인가요?",
+      "choices": [
+        "네",
+        "아니요",
+        "항상 마지막 항목이에요"
+      ],
+      "answer": 1,
+      "explanation": "0이라는 키를 찾는 코드예요."
+    },
+    {
+      "id": "q3",
+      "question": "같은 가격의 상품이 두 개라면?",
+      "choices": [
+        "키 하나가 사라져요",
+        "둘 다 담을 수 있어요",
+        "가격으로 키가 정해져요"
+      ],
+      "answer": 1,
+      "explanation": "서로 다른 키의 값이 같아도 돼요."
+    }
+  ]
+}

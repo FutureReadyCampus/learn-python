@@ -1,0 +1,40 @@
+{
+  "id": "IntroducingTheShell.video_XlrRQXP9GD0",
+  "lesson_id": "IntroducingTheShell",
+  "path": "/python/ch01-01-06",
+  "template": "explanation",
+  "title": "영상 · 연산자",
+  "text": "<p>더하기·빼기·곱하기·나누기 기호를 살펴봐요. 영상 뒤의 비교·논리 기호는 나중에 배우므로 지금은 계산 기호에 집중해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv12-XlrRQXP9GD0",
+    "video_id": "XlrRQXP9GD0",
+    "title": "1분 파이썬 - (7) 연산자",
+    "creator": "나도코딩",
+    "duration_seconds": 151,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=XlrRQXP9GD0"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-XlrRQXP9GD0"
+    }
+  ],
+  "sidebar_title": "연산자 영상",
+  "display_order": 0,
+  "code_images": true,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "첫 계산과 출력",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "첫 계산과 출력",
+    "display_chapter": 1,
+    "display_order": 101,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "lesson_id": "DictDefaults",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/16"
+    }
+  ],
+  "template": "quiz",
+  "id": "DictionaryKeysAndValues.bridge_get_quiz",
+  "path": "/python/ch12-03-11",
+  "title": "없는 이름도 안전하게 찾아볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "{'tea': 3}.get('milk', 0)의 값은 무엇일까요?",
+      "choices": [
+        "milk",
+        "3",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "milk라는 키가 없어서 정해 둔 기본값 0을 돌려줘요.",
+      "id": "get-1"
+    },
+    {
+      "question": "get으로 없는 키를 찾으면 딕셔너리에 그 키가 생길까요?",
+      "choices": [
+        "네, 생겨요",
+        "아니요, 찾기만 해요",
+        "기존 항목이 지워져요"
+      ],
+      "answer": 1,
+      "explanation": "get은 찾은 값이나 기본값을 돌려주는 메서드예요.",
+      "id": "get-2"
+    }
+  ],
+  "sidebar_title": "get 확인",
+  "lesson": {
+    "title": "없는 키와 기본값 다루기",
+    "sidebar_title": "없는 키와 기본값 다루기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 704
+  },
+  "source_lesson_id": "DictionaryKeysAndValues",
+  "display_order": 120,
+  "embedded_in": "DictionaryKeysAndValues.bridge_get_explanation"
+}

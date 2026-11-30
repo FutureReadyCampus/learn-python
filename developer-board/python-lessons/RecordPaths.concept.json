@@ -1,0 +1,31 @@
+{
+  "lesson_id": "RecordPaths",
+  "lesson": {
+    "title": "한 기록과 그 안의 기록 읽기",
+    "sidebar_title": "한 기록과 그 안의 기록 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 804
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "RecordPaths.concept",
+  "path": "/python/ch08-24-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "한 기록과 그 안의 기록 읽기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>한 사람의 기록에는 이름과 상태처럼 서로 다른 뜻의 값이 들어가요. 연락 정보처럼 관련된 값은 안쪽 딕셔너리로 묶을 수 있어요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>record[&#x27;name&#x27;]</td><td>기록의 이름</td></tr><tr><td>record[&#x27;profile&#x27;]</td><td>안쪽 프로필 딕셔너리</td></tr><tr><td>record[&#x27;profile&#x27;][&#x27;city&#x27;]</td><td>프로필의 도시</td></tr></tbody></table><p>대괄호를 하나 적용할 때마다 어떤 자료가 남는지 확인해요. 목록은 자리 번호, 딕셔너리는 키로 선택해요. 중간 결과를 변수에 담아 나누어 조회해도 같아요. 키를 전체 기록의 다른 위치에서 찾지 않도록 주의해요.</p><pre><code>record = {&#x27;name&#x27;: &#x27;민수&#x27;, &#x27;profile&#x27;: {&#x27;city&#x27;: &#x27;대전&#x27;}}\nprint(record[&#x27;profile&#x27;][&#x27;city&#x27;])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

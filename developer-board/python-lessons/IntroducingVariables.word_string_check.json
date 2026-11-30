@@ -1,0 +1,149 @@
+{
+  "index": 2,
+  "text": "<p>이번에는 <code>print('word')</code>를 실행해 봐요. <code>word</code>에 따옴표를 붙여 문자열 자체로 적었어요.</p><p>앞 단계의 <code>print(word)</code>는 이름이 가리키는 <code>Hello</code>를 보여 줬어요. 이번 출력은 문자열에 직접 적은 <code>word</code>예요. 바깥 따옴표는 출력 내용이 아니에요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingVariables.word_string_check\"><code>print(&#x27;word&#x27;)</code></pre>",
+  "name": "word_string_check",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "'",
+      "w",
+      "o",
+      "r",
+      "d",
+      "'",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "IntroducingVariables.word_string_check",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c03_variables.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "이름과 값을 구별해요",
+    "why": "pencils는 기억할 이름이고 7은 연필의 개수예요. 이름과 그 이름으로 찾는 현재 값을 따로 짚어 보는 연습이에요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 변수 이름은 무엇이고, 지금 가리키는 값은 무엇인가요? 따옴표 안의 글자와 어떻게 다른가요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "IntroducingVariables.word_check",
+  "title": "이름 글자를 그대로 읽어 봐요",
+  "origin": "futurecoder",
+  "original_page": 5,
+  "original_stage": 3,
+  "original_en": "<p>Good. For comparison, run <code>'word'</code> in the shell by itself, with the quotes.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "'word'",
+    "form": "expression",
+    "prepared": "",
+    "example": "print('word')",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "word\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "word",
+      "'word'",
+      "Hello",
+      "'Hello'",
+      "오류"
+    ],
+    "answer": "'word'"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "print(word)와 print('word')의 차이를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "word\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch03-01-03",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.word_string_check"
+  },
+  "sidebar_title": "변수명과 문자열",
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1028Pm.local",
+  "lesson_id": "GichanPractice1028Pm",
+  "lesson": {
+    "title": "Assignment 10 · 기존 처리를 함수로 나누기",
+    "chapterTitle": "Assignment 10 · 기존 처리를 함수로 나누기",
+    "display_chapter": 9,
+    "display_order": 906,
+    "display_chapter_title": "함수·입력·반환",
+    "chapter_sidebar_title": "함수·입력·반환",
+    "sidebar_title": "A10 · 함수로 나누기"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-11-01",
+  "title": "Assignment 10 · 기존 처리를 함수로 나누기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A10 · 함수로 나누기"
+}

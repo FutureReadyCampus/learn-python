@@ -1,0 +1,43 @@
+{
+  "lesson_id": "JsonRead",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/33"
+    },
+    {
+      "label": "도구 확인: Python 3.12 json.loads",
+      "url": "https://docs.python.org/3.12/library/json.html#json.loads"
+    }
+  ],
+  "lesson": {
+    "title": "모듈을 불러와 JSON 읽기",
+    "sidebar_title": "모듈을 불러와 JSON 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 806
+  },
+  "template": "exercise",
+  "id": "Bridge17_02Json.bridge_json_exercise",
+  "path": "/python/ch17-02-02",
+  "title": "전달된 주문에서 과일 이름을 찾아봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>pear</code></pre>",
+  "goal": "전달된 주문에서 과일 이름을 찾아봐요.",
+  "instructions": [
+    "import 줄과 text는 그대로 두세요.",
+    "json.loads()로 text의 JSON 문자열을 읽어 order에 담아 보세요.",
+    "order에서 'item' 키의 값을 꺼내 출력해 보세요."
+  ],
+  "starter": "import json\ntext = '{\"item\": \"pear\"}'\n# text를 읽어서 order에 담고 item을 찾아보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "pear\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "import json\ntext = '{\"item\": \"pear\"}'\norder = json.loads(text)\nprint(order['item'])"
+  },
+  "sidebar_title": "주문 자료 조회",
+  "source_lesson_id": "Bridge17_02Json",
+  "display_order": 110
+}

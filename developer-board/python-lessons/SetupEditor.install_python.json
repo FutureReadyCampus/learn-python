@@ -1,0 +1,34 @@
+{
+  "id": "SetupEditor.install_python",
+  "lesson_id": "SetupEditor",
+  "lesson": {
+    "title": "Python·VS Code 설치",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "Python·VS Code 설치",
+    "display_chapter": 2,
+    "display_order": 201,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "path": "/python/ch00-01-01",
+  "template": "explanation",
+  "title": "Python·편집기 설치",
+  "text": "<p>Chapter 1에서는 브라우저 안에서 Python을 실행했어요. 이번에는 <strong>내 PC에 파일을 저장해 같은 계산을 실행하고, 고친 이력을 GitHub에 남겨 봐요.</strong> 이 페이지의 설치·실행은 내 PC에서 직접 확인해요. 설명을 읽는 것만으로 설치가 확인되거나 Python 문제를 통과하지는 않아요.</p>\n<h3>세 가지 도구의 역할</h3>\n<table>\n<thead>\n<tr>\n<th>도구</th>\n<th>맡는 일</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Python</td>\n<td>Python 코드를 읽고 실행하는 프로그램이에요.</td>\n</tr>\n<tr>\n<td>VS Code</td>\n<td>파일을 만들고 내용을 고쳐 저장하는 편집기예요.</td>\n</tr>\n<tr>\n<td>Python 확장</td>\n<td>VS Code에서 Python 선택·실행을 도와줘요. Python 자체는 따로 설치해요.</td>\n</tr>\n</tbody>\n</table>\n<h3>웹브라우저 · 설치 파일 받기</h3>\n<ol>\n<li><a href=\"https://www.python.org/downloads/\">Python 공식 다운로드</a>에서 내 운영체제에 맞는 Python 3을 설치해 봐요. 이미 설치했다면 다시 설치할 필요는 없어요.</li>\n<li><a href=\"https://code.visualstudio.com/Download\">VS Code 공식 다운로드</a>에서 편집기를 설치해 봐요.</li>\n<li>VS Code 왼쪽 <strong>Extensions</strong>에서 이름이 <strong>Python</strong>, 게시자가 <strong>Microsoft</strong>인 확장을 찾아 설치해 봐요.</li>\n<li>설치 전에 열어 둔 VS Code와 터미널은 닫았다가 다시 열어 봐요.</li>\n</ol>\n<h3>VS Code · 설치 확인</h3>\n<p>메뉴 <strong>Terminal → New Terminal</strong>을 눌러 봐요. 터미널은 명령을 입력하고 실행 결과를 읽는 창이에요. 지금은 설치 확인 명령 한 줄만 사용해요.</p>\n<p><strong>Windows</strong>에서 다음 명령을 입력해 봐요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/e7c6805f4207d371fa70.png\" alt=\"직접 입력할 코드·명령: py -3 --version\" width=\"166\" height=\"44\" loading=\"lazy\"></figure><p><strong>macOS</strong>에서는 다음 명령을 사용해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/3e70c5d2cf23509338b4.png\" alt=\"직접 입력할 코드·명령: python3 --version\" width=\"185\" height=\"44\" loading=\"lazy\"></figure><p><code>Python 3...</code>과 버전 번호가 나오면 Python을 찾은 거예요. 숫자는 PC마다 달라도 괜찮아요. 명령을 찾지 못하면 설치한 Python과 새로 연 터미널을 강사와 확인해 봐요. 임의의 설정 변경 명령을 연달아 실행하지 않아도 돼요.</p>\n<p><strong>여기까지 확인:</strong> VS Code가 열리고, Microsoft Python 확장이 보이며, 설치한 Python의 버전을 확인했어요. 다음에는 Windows에서 사용할 Git과 Git Bash를 준비해요.</p>\n",
+  "sources": [
+    {
+      "label": "VS Code 공식 Python 시작 안내",
+      "url": "https://code.visualstudio.com/docs/python/python-tutorial"
+    },
+    {
+      "label": "Python 공식 Windows 안내",
+      "url": "https://docs.python.org/3/using/windows.html"
+    },
+    {
+      "label": "Python 공식 다운로드",
+      "url": "https://www.python.org/downloads/"
+    }
+  ],
+  "sidebar_title": "Python·편집기 설치",
+  "code_images": true,
+  "display_order": 10
+}

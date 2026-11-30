@@ -1,0 +1,59 @@
+{
+  "lesson_id": "IntroducingStrings",
+  "id": "IntroducingStrings.predict_quotes",
+  "path": "/python/ch02-01-04",
+  "title": "따옴표를 보고 출력을 예상해 봐요",
+  "template": "quiz",
+  "text": "<p>코드를 실행하기 전에 결과를 예상해 보세요. 답을 확인한 뒤 틀린 질문은 따옴표 안의 내용과 바깥의 표시를 나누어 다시 살펴봐요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 문자열 표현·조합·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    }
+  ],
+  "questions": [
+    {
+      "id": "quoted-calculation",
+      "question": "print('3+4')의 출력은 무엇일까요?",
+      "choices": [
+        "7",
+        "3+4",
+        "'3+4'"
+      ],
+      "answer": 1,
+      "explanation": "따옴표 안의 글자 3+4를 그대로 보여 줘요. 바깥 따옴표는 출력하지 않아요.",
+      "choice_feedback": [
+        "따옴표 안의 +도 글자예요. 이 코드는 3과 4를 더하지 않아요.",
+        "따옴표 안의 글자 3+4를 그대로 보여 줘요. 바깥 따옴표는 출력하지 않아요.",
+        "바깥 따옴표는 문자열의 시작과 끝을 표시해요. 그 표시까지 출력하지는 않아요."
+      ]
+    },
+    {
+      "id": "unquoted-calculation",
+      "question": "print(3+4)의 출력은 무엇일까요?",
+      "choices": [
+        "3+4",
+        "'7'",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "따옴표가 없으므로 3+4를 계산한 결과 7을 보여 줘요.",
+      "choice_feedback": [
+        "이번에는 따옴표가 없어요. +는 두 수를 더하는 연산이에요.",
+        "3+4를 계산한 수 7을 보여 줘요. 코드에도 없는 따옴표가 출력에 붙지 않아요.",
+        "따옴표가 없으므로 3+4를 계산한 결과 7을 보여 줘요."
+      ]
+    }
+  ],
+  "sidebar_title": "따옴표와 출력",
+  "lesson": {
+    "title": "문자열",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열",
+    "display_chapter": 1,
+    "display_order": 105,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "embedded_in": "IntroducingStrings.hello_string"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ConditionComparisons.quick_check",
+  "lesson_id": "ConditionComparisons",
+  "lesson": {
+    "title": "크기 비교와 경계값",
+    "sidebar_title": "크기 비교와 경계값",
+    "display_chapter": 3,
+    "display_order": 302,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-12-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ConditionComparisons.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-2-edge",
+      "question": "10살부터 참여할 때 알맞은 조건은 무엇일까요?",
+      "choices": [
+        "age > 10",
+        "age >= 10",
+        "age < 10"
+      ],
+      "answer": 1,
+      "explanation": ">=는 기준과 같은 10도 포함해요."
+    },
+    {
+      "id": "condition-2-less",
+      "question": "3 < 3의 값은 무엇일까요?",
+      "choices": [
+        "False",
+        "True",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "작다는 조건은 같은 값일 때 거짓이에요."
+    },
+    {
+      "id": "condition-2-order",
+      "question": "작거나 같다는 기호는 무엇일까요?",
+      "choices": [
+        "=<",
+        "=>",
+        "<="
+      ],
+      "answer": 2,
+      "explanation": "< 뒤에 =를 붙인 <=가 작거나 같다는 뜻이에요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

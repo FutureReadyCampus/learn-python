@@ -1,0 +1,46 @@
+{
+  "index": 7,
+  "text": "<p>수업을 시작할 때마다 같은 안내 두 줄을 보여 주려 해요. 안내를 한곳에 적고 <code>show_notice</code>라는 이름으로 불러 봐요.</p><pre data-example=\"define-call\"><code>def show_notice():\n    print(&#x27;준비물을 확인해요&#x27;)\n    print(&#x27;시작해요&#x27;)\n\nshow_notice()\nshow_notice()\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>준비물을 확인해요\n시작해요\n준비물을 확인해요\n시작해요\n</code></pre></details><table><thead><tr><th>코드</th><th>하는 일</th></tr></thead><tbody><tr><td>def show_notice():</td><td>함수 이름과 할 일을 정해요. 아직 안내를 출력하지 않아요.</td></tr><tr><td>들여 쓴 두 줄</td><td>함수를 부를 때 실행할 본문이에요.</td></tr><tr><td>show_notice()</td><td>함수를 호출해 본문을 실행해요.</td></tr></tbody></table><p><code>def</code>는 함수를 정의하는 키워드예요. 이름 뒤 괄호와 콜론을 쓰고, 함수에 속하는 줄은 들여 써요. 호출은 정의한 뒤에 적어요. 괄호는 지금 이 일을 실행하라는 표시예요.</p><h3>호출을 빼면 어떻게 될까요?</h3><pre data-example=\"define-only\"><code>def show_notice():\n    print(&#x27;준비물을 확인해요&#x27;)\n    print(&#x27;시작해요&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><p>화면에는 아무것도 출력되지 않아요.</p></details><p>정의만 남기면 출력은 없어요. 첫 예제에서 호출 한 줄만 남기면 안내 두 줄이 한 번 나와요. 함수 안의 문장을 바꾸면 이후 모든 호출에 같은 변경이 적용돼요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "name": "final_text",
+  "id": "DefiningFunctions.final_text",
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "origin": "futurecoder",
+  "original_page": 41,
+  "original_stage": 8,
+  "original_en": "<p>Perfect! Now you have a solid foundation of the basics of defining functions.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch09-01-08",
+  "lesson_id": "DefiningFunctions",
+  "sidebar_title": "개념 공부",
+  "lesson": {
+    "title": "여러 줄의 일에 이름 붙이기",
+    "sidebar_title": "여러 줄의 일에 이름 붙이기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 901,
+    "active": true,
+    "withdrawn": false
+  },
+  "title": "여러 줄의 일에 이름 붙이기",
+  "file_edition_active": true,
+  "display_order": 10
+}

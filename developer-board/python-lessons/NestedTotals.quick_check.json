@@ -1,0 +1,66 @@
+{
+  "lesson_id": "NestedTotals",
+  "lesson": {
+    "title": "묶음별 결과와 전체 결과 구별하기",
+    "sidebar_title": "묶음별 결과와 전체 결과 구별하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 803
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedTotals.quick_check",
+  "path": "/python/ch08-23-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "NestedTotals.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "행별 합계는 언제 0으로 시작하나요?",
+      "choices": [
+        "새 행마다",
+        "모든 작업 뒤",
+        "처음 한 번만"
+      ],
+      "answer": 0,
+      "explanation": "각 행의 합계가 섞이지 않게 해요."
+    },
+    {
+      "id": "q2",
+      "question": "전체 합계는 어디서 초기화하나요?",
+      "choices": [
+        "바깥 반복 앞",
+        "안쪽 반복 안",
+        "각 행 출력 뒤"
+      ],
+      "answer": 0,
+      "explanation": "모든 행의 결과를 유지해요."
+    },
+    {
+      "id": "q3",
+      "question": "빈 행의 합계는?",
+      "choices": [
+        "0",
+        "이전 행 합계",
+        "항상 오류"
+      ],
+      "answer": 0,
+      "explanation": "갱신하지 않은 초기값 0이에요."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "index": 3,
+  "text": "<p><strong><code>count</code></strong>: 인수(함수에 건네는 값)가 리스트에 몇 번 나오는지 돌려줘요(반환해요). 쓰는 법은 이래요:</p>\n<pre data-file-role=\"reference\" data-file-source=\"MoreListFunctionsAndMethods.count_predict_exercise\"><code>some_list.count(value)</code></pre>\n<p>파일 코드 창에 다음 줄을 적고 실행해 봐요:</p>\n<pre data-file-role=\"task\" data-file-source=\"MoreListFunctionsAndMethods.count_predict_exercise\"><code>print([1, 2, 3, 2, 7, 2, 5].count(2))</code></pre>",
+  "name": "count_predict_exercise",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "[",
+      "1",
+      ",",
+      " ",
+      "2",
+      ",",
+      " ",
+      "3",
+      ",",
+      " ",
+      "2",
+      ",",
+      " ",
+      "7",
+      ",",
+      " ",
+      "2",
+      ",",
+      " ",
+      "5",
+      "]",
+      ".",
+      "c",
+      "o",
+      "u",
+      "n",
+      "t",
+      "(",
+      "2",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "MoreListFunctionsAndMethods.count_predict_exercise",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "필요한 일을 골라요",
+    "why": "정렬, 합계, 개수 중 필요한 일을 골라요. 빈 목록이나 같은 값이 여러 번 나오는 경우도 확인해요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 어떤 답이 필요해서 이 명령을 골랐나요? 빈 리스트에 써도 괜찮을까요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "MoreListFunctionsAndMethods.sum_predict_exercise",
+  "title": "같은 수가 몇 개인지 세어 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 29,
+  "original_stage": 4,
+  "original_en": "<p><strong><code>count</code></strong>: Returns the number of times the argument appears in the list using the syntax</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">some_list</span><span class=\"o\">.</span><span class=\"n\">count</span><span class=\"p\">(</span><span class=\"n\">value</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>For example run this line in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">,</span> <span class=\"mi\">2</span><span class=\"p\">,</span> <span class=\"mi\">3</span><span class=\"p\">,</span> <span class=\"mi\">2</span><span class=\"p\">,</span> <span class=\"mi\">7</span><span class=\"p\">,</span> <span class=\"mi\">2</span><span class=\"p\">,</span> <span class=\"mi\">5</span><span class=\"p\">]</span><span class=\"o\">.</span><span class=\"n\">count</span><span class=\"p\">(</span><span class=\"mi\">2</span><span class=\"p\">)</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "[1, 2, 3, 2, 7, 2, 5].count(2)",
+    "form": "expression",
+    "prepared": "",
+    "example": "print([1, 2, 3, 2, 7, 2, 5].count(2))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "3\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "오류"
+    ],
+    "answer": "3"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "리스트에서 값 2가 나오는 횟수를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "3\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-08-04",
+  "lesson_id": "MoreListFunctionsAndMethods",
+  "grading": {
+    "kind": "native",
+    "step_id": "MoreListFunctionsAndMethods.count_predict_exercise"
+  },
+  "sidebar_title": "같은 값 개수",
+  "lesson": {
+    "title": "리스트 함수와 메서드를 더 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

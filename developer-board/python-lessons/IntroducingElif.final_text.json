@@ -1,0 +1,55 @@
+{
+  "index": 3,
+  "text": "<p><code>elif</code> 절(코드의 한 부분)은 여러 경우 중 딱 하나만 실행해야 할 때 자주 써요. 이번 예처럼요. 보통 이런 코드는:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">X</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">Y</span><span class=\"p\">:</span>\n        <span class=\"o\">...</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"k\">if</span> <span class=\"n\">Z</span><span class=\"p\">:</span>\n            <span class=\"o\">...</span>\n        <span class=\"k\">else</span><span class=\"p\">:</span>\n            <span class=\"o\">...</span>\n</span></code></pre>\n<p>이렇게 다시 쓸 수 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">X</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">elif</span> <span class=\"n\">Y</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">elif</span> <span class=\"n\">Z</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n</span></code></pre>\n<p>이렇게 쓰면 더 짧고, 여러 겹으로 들여 쓴 불편한 모양에서 벗어날 수 있어요. 차이는 겉모습뿐이에요. 컴퓨터가 이 코드를 실행할 때는 두 방식을 구별하지 못해요.</p>\n<p>참고로, <code>elif</code> 뒤에는 원하면 <code>else</code>를 하나 붙일 수 있어요. 우리 예에서는 붙이지 않았지만, 입력에 생각지 못한 글자가 있을 때 경고하려고 붙일 수도 있어요. 또, 입력이 올바르다고 확신한다면 <code>elif char == 'C':</code>를 <code>else:</code>로 바꿀 수도 있어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingElif.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "DNA의 글자 짝 바꾸기에서 한 글자가 두 번 바뀌는 원인을 찾고, if·elif로 한 길만 골랐어요.",
+    "question": "쿠폰 코드가 A이면 할인, B이면 사은품처럼 한 가지 혜택만 고르려면, 서로 떨어진 if와 if·elif 중 어느 구조가 맞을까요? 원래 A였던 글자를 T로 바꾼 뒤 elif의 T 검사까지 실행하지 않는 이유를 말로 설명해 볼까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">DNA의 글자 짝 바꾸기에서 한 글자가 두 번 바뀌는 원인을 찾고, if·elif로 한 길만 골랐어요.</p><h3>핵심 개념 다시 보기</h3><p>elif는 위에서부터 검사해 처음 맞은 갈래 하나를 선택해요.</p><h3>이 방법을 쓰기 전에는</h3><p>A를 T로 바꾼 뒤 별도의 if에서 T인지 또 확인하면 다시 A로 바뀌어요. 원래 글자에 규칙 한 번만 적용하려면 이중 변경을 막아야 해요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>알고리즘 설계</h3><p>A를 T로 바꾼 뒤에는 다른 바꾸기 규칙을 더 적용하지 않도록 한 길만 골랐어요. 판단 순서를 정하는 알고리즘 설계예요.</p></li><li><h3>테스트와 디버깅</h3><p>떨어진 if 여러 개가 같은 글자를 두 번 바꾸는 과정을 따라갔어요. 예상과 달라진 줄을 찾는 테스트와 디버깅이에요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">쿠폰 코드가 A이면 할인, B이면 사은품처럼 한 가지 혜택만 고르려면, 서로 떨어진 if와 if·elif 중 어느 구조가 맞을까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>원래 A였던 글자를 T로 바꾼 뒤 elif의 T 검사까지 실행하지 않는 이유를 말로 설명해 볼까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 20,
+  "original_stage": 4,
+  "original_en": "<p>It's common to have a chain of <code>elif</code> clauses when you want exactly one of many\nbodies to run, like in this case. In general, code like this:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">X</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">Y</span><span class=\"p\">:</span>\n        <span class=\"o\">...</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"k\">if</span> <span class=\"n\">Z</span><span class=\"p\">:</span>\n            <span class=\"o\">...</span>\n        <span class=\"k\">else</span><span class=\"p\">:</span>\n            <span class=\"o\">...</span>\n</span></code></pre>\n<p>can be rewritten as:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">X</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">elif</span> <span class=\"n\">Y</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">elif</span> <span class=\"n\">Z</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"o\">...</span>\n</span></code></pre>\n<p>which is both shorter and saves you from unpleasant nested indentation.\nThe difference is only cosmetic: once the computer runs this code, it can't\ntell the difference between the two versions.</p>\n<p>Note that <code>elif</code>(s) can optionally be followed by one final <code>else</code>. We didn't include one\nin our DNA example, but we could add one to alert us to any unexpected characters\nin the input, or change <code>elif char == 'C':</code> to <code>else:</code> if we were confident\nabout the input being valid.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch05-06-04",
+  "lesson_id": "IntroducingElif",
+  "sidebar_title": "elif 정리",
+  "lesson": {
+    "title": "elif로 DNA 변환하기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "sidebar_title": "elif로 DNA 변환하기"
+  }
+}

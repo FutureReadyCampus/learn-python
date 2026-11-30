@@ -1,0 +1,39 @@
+{
+  "lesson_id": "StringComposition",
+  "id": "StringComposition.create_message",
+  "path": "/python/ch02-03-04",
+  "title": "내가 쓸 문구를 만들어 봐요",
+  "template": "exercise",
+  "text": "<p>내 책상 이름표, 도서관 안내문, 동아리 환영 문구 중 하나를 골라 보세요. 무엇을 알리고 싶은지 정한 다음, 서로 다른 내용의 문자열 조각 두 개 이상으로 나누어 만들어요.</p><p>자동 확인은 <code>+</code>로 조각을 이었는지와 오류 없이 출력했는지를 살펴봐요. 내가 의도한 문구인지는 직접 읽고 확인해요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 문자열 표현·조합·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    }
+  ],
+  "lesson": {
+    "title": "문구 만들기",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문구 만들기",
+    "display_chapter": 1,
+    "display_order": 108,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "goal": "내가 정한 문구를 문자열 조각으로 만들고, 한 조각을 바꿔 비교해요.",
+  "instructions": [
+    "만들고 싶은 문구를 첫 주석에 적어요.",
+    "print() 안에서 서로 다른 내용의 문자열 조각 두 개 이상을 +로 연결해요. 빈 문자열이나 공백만 있는 조각은 내용 조각으로 세지 않아요.",
+    "실행 전 예상한 출력을 주석에 적고 실행해요. 의도한 문구와 같은지 글자와 공백을 확인해요.",
+    "한 조각만 바꾸고 어디가 달라질지 예상한 뒤 다시 실행해요. 바뀐 부분과 그대로인 부분을 설명해 보세요."
+  ],
+  "starter": "# 만들 문구: \n# 실행 전 예상: \nprint()\n",
+  "grading": {
+    "kind": "string-concat",
+    "feedback": "print() 안에서 서로 다른 내용의 문자열 조각 두 개 이상을 +로 연결해 보세요. 공백만 덧붙이거나 문구 전체를 한 문자열로 적는 대신, 의미 있는 조각으로 나누어요."
+  },
+  "hints": [
+    "<p>이름표라면 어떤 이름인지와 무엇을 알릴지, 안내문이라면 장소와 안내할 내용을 나누어 생각해 보세요.</p>"
+  ],
+  "sidebar_title": "나만의 문구"
+}

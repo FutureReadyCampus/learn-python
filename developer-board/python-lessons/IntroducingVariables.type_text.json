@@ -1,0 +1,64 @@
+{
+  "id": "IntroducingVariables.type_text",
+  "name": "type_text",
+  "text": "<h2>똑같이 보이는 '7'도 확인해요</h2><p>이번에는 연필통에 붙은 번호표를 옮겨 적어요. tag에는 따옴표로 감싼 &#x27;7&#x27;이 들어 있어요. print로 보면 앞의 수 7과 비슷해 보이지만, 이번에는 글자예요. print(type(tag))로 확인해 보세요. str은 string의 줄임말이며 문자열, 곧 글자들을 순서대로 담은 값이에요.</p>",
+  "hints": [
+    "앞 Exercise에서 종류를 물었던 이름을 이번에는 tag로 바꿔요. type('tag')는 이름 안의 값을 묻는 것이 아니에요."
+  ],
+  "mode": "editor",
+  "starter": "tag = '7'\n# tag에 든 값의 종류를 보여 주세요\n",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "tag = '7'\nprint(type(tag))"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "같아 보이는 표시도 용도와 종류가 다름을 확인해요",
+    "why": "개수를 세는 7과 번호로 쓰는 7은 역할이 달라요. 같은 모양의 표시도 용도에 따라 구별하는 연습이에요.",
+    "question": "7자루와 7번 연필통에서 7은 각각 무엇을 알려 주나요?",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "previous_exercise": "IntroducingVariables.type_number",
+  "title": "번호표는 어떤 종류일까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.type_text",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.type_text"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

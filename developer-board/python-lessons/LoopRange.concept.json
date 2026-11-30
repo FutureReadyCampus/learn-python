@@ -1,0 +1,31 @@
+{
+  "lesson_id": "LoopRange",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopRange.concept",
+  "path": "/python/ch05-23-01",
+  "display_order": 1,
+  "template": "explanation",
+  "title": "정해진 횟수와 번호로 반복하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>연습을 세 번 하거나 목록의 자리 번호를 차례로 확인하려면 range를 사용해요.</p><table><thead><tr><th>코드</th><th>차례로 나오는 수</th></tr></thead><tbody><tr><td>range(3)</td><td>0, 1, 2</td></tr><tr><td>range(1, 4)</td><td>1, 2, 3</td></tr><tr><td>range(0)</td><td>없음</td></tr></tbody></table><p><code>range</code>의 끝 수는 포함하지 않아요. <code>range(len(items))</code>는 0부터 마지막 자리 번호까지 만들어서 <code>items[i]</code>로 항목을 꺼낼 수 있어요. 값만 필요하면 바로 <code>for item in items</code>를 써요.</p><pre><code>items = [&#x27;물&#x27;, &#x27;모자&#x27;]\nfor i in range(len(items)):\n    print(i)\n    print(items[i])</code></pre><p>항목 수를 바꾸어 range가 만드는 마지막 수를 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

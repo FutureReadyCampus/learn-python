@@ -1,0 +1,146 @@
+{
+  "index": 0,
+  "text": "<p>숫자 변수 Lesson에서 <code>x = 3</code>으로 값을 기억했어요. 이번에는 같은 대입 방법을 문자열에도 적용해 봐요. <code>=</code> 오른쪽에 문자열을 쓰면 돼요.</p><p>아래 코드를 실행해 봐요. <code>word</code>라는 이름이 문자열 <code>'Hello'</code>를 가리키게 해요.</p><p>이 줄은 값을 기억하는 대입이에요. <code>print</code>가 없으므로 실행 결과에 글이 나오지 않아도 정상이에요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingVariables.word_assign\"><code>word = &#x27;Hello&#x27;</code></pre>",
+  "name": "word_assign",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "w",
+      "o",
+      "r",
+      "d",
+      " ",
+      "=",
+      " ",
+      "'",
+      "H",
+      "e",
+      "l",
+      "l",
+      "o",
+      "'"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "IntroducingVariables.word_assign",
+  "mode": "editor",
+  "starter": "# 이름에 값을 대입해 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c03_variables.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "이름과 값을 구별해요",
+    "why": "pencils는 기억할 이름이고 7은 연필의 개수예요. 이름과 그 이름으로 찾는 현재 값을 따로 짚어 보는 연습이에요.",
+    "question": "변수 이름은 무엇이고, 지금 가리키는 값은 무엇인가요? 따옴표 안의 글자와 어떻게 다른가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "IntroducingVariables.number_change",
+  "title": "인사말을 기억해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 5,
+  "original_stage": 1,
+  "original_en": "<p>To make interesting programs, we can't always manipulate the same values. We need a way to refer to values that are unknown ahead of time and can change - values that can vary. These are called <em>variables</em>.</p>\n<p>Run this code:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">word</span> <span class=\"o\">=</span> <span class=\"s1\">'Hello'</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "word = 'Hello'",
+    "form": "assignment",
+    "prepared": "",
+    "example": "word = 'Hello'",
+    "starter": "# 이름에 값을 대입해 주세요.\n",
+    "expected_error": null,
+    "expected_output": "",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "word에 문자열 Hello를 대입해요. 이 단계는 출력이 없어요.",
+    "instructions": [
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch03-01-01",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.word_assign"
+  },
+  "sidebar_title": "값 저장",
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge15_01WriteFile",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/26"
+    }
+  ],
+  "lesson": {
+    "title": "with와 write로 메모를 적어 봐요",
+    "chapterTitle": "파일에서 글을 읽고 써요",
+    "display_chapter": 6,
+    "display_order": 603,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  },
+  "template": "quiz",
+  "id": "Bridge15_01WriteFile.bridge_write_file_quiz",
+  "path": "/python/ch15-01-03",
+  "title": "글을 파일에 적어 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "기존 파일을 'w'로 열면 원래 글은 어떻게 될까요?",
+      "choices": [
+        "지워지고 새로 쓰기 시작해요",
+        "언제나 그대로 남아요",
+        "새 글 뒤로 옮겨져요"
+      ],
+      "answer": 0,
+      "explanation": "w 모드는 기존 내용을 비우고 쓰기 시작해요.",
+      "id": "write_file-1"
+    },
+    {
+      "question": "파일에 글을 적는 명령은 무엇일까요?",
+      "choices": [
+        "type('memo')",
+        "print('memo')",
+        "note.write('memo')"
+      ],
+      "answer": 2,
+      "explanation": "write()는 열린 파일에 적고, print()는 기본적으로 화면에 보여 줘요.",
+      "id": "write_file-2"
+    }
+  ],
+  "sidebar_title": "파일 저장 확인"
+}

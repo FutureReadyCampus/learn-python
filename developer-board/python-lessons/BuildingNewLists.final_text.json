@@ -1,0 +1,56 @@
+{
+  "index": 2,
+  "text": "<p>변환은 각 항목을 바꿔 담고, 선별은 조건에 맞는 항목만 담아요. 새 리스트를 만들면 원래 목록을 유지하며 결과를 비교할 수 있어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "BuildingNewLists.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "목록의 항목을 바꾸거나 골라 새 목록을 만들었어요.",
+    "question": "장보기 목록에서 과일만 남기는 규칙과 가격을 두 배로 바꾸는 규칙은 어떻게 다를까요? 5보다 큰 수만 고를 때 목록이 [5, 6, 5]라면 어느 수가 남을까요? 목록이 [6, 6]이라면 같은 6도 두 번 살펴봐야 할까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 23,
+  "original_stage": 3,
+  "original_en": "<p>Fantastic! We're making great progress.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-02-03",
+  "lesson_id": "ListFiltering",
+  "sidebar_title": "리스트 생성 정리",
+  "lesson": {
+    "title": "필요한 값만 새 리스트에 담기",
+    "sidebar_title": "필요한 값만 새 리스트에 담기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 508,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "source_lesson_id": "BuildingNewLists",
+  "display_order": 850
+}

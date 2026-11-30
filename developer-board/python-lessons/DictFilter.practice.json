@@ -1,0 +1,104 @@
+{
+  "lesson_id": "DictFilter",
+  "lesson": {
+    "title": "조건에 맞는 항목만 모으기",
+    "sidebar_title": "조건에 맞는 항목만 모으기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 707
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictFilter.practice",
+  "path": "/python/ch07-27-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 조건에 맞는 항목만 모으기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>scores에서 limit 이상인 점수의 이름과 점수만 새 딕셔너리에 담아 출력해요. 원본은 바꾸지 않아요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "scores = {'A': 2, 'B': 3, 'C': 4}\nlimit = 3\nselected = {}\nfor name in scores:\n    # 현재 점수가 기준 이상이면 담아요.\n    selected = selected\nprint(selected)\n",
+  "brief": {
+    "kind": "write",
+    "goal": "scores에서 limit 이상인 점수의 이름과 점수만 새 딕셔너리에 담아 출력해요. 원본은 바꾸지 않아요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "scores": {
+        "A": 2,
+        "B": 3,
+        "C": 4
+      },
+      "limit": 3
+    },
+    "cases": [
+      {
+        "values": {
+          "scores": {
+            "A": 2,
+            "B": 3,
+            "C": 4
+          },
+          "limit": 3
+        },
+        "output": "{'B': 3, 'C': 4}\n"
+      },
+      {
+        "values": {
+          "scores": {},
+          "limit": 3
+        },
+        "output": "{}\n"
+      },
+      {
+        "values": {
+          "scores": {
+            "A": 1,
+            "B": 2
+          },
+          "limit": 3
+        },
+        "output": "{}\n"
+      },
+      {
+        "values": {
+          "scores": {
+            "A": 3,
+            "B": 4
+          },
+          "limit": 3
+        },
+        "output": "{'A': 3, 'B': 4}\n"
+      }
+    ],
+    "result_format": "python",
+    "output": "{'B': 3, 'C': 4}\n",
+    "program": "scores = {'A': 2, 'B': 3, 'C': 4}\nlimit = 3\nselected = {}\nfor name in scores:\n    if scores[name] >= limit:\n        selected[name] = scores[name]\nprint(selected)\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요.",
+    "preserve_inputs": [
+      "scores"
+    ]
+  }
+}

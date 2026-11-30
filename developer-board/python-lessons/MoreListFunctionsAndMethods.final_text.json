@@ -1,0 +1,54 @@
+{
+  "index": 8,
+  "text": "<p>축하해요! 이제 리스트 메서드와 함수를 잘 다룰 수 있어요!</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "MoreListFunctionsAndMethods.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "목록의 합계와 작은 순서의 새 목록을 만들고, 포함 여부·개수처럼 질문에 맞는 답을 골랐어요.",
+    "question": "목록 [2, 4, 6]의 합계와 평균은 각각 무엇일까요? 같은 목록에서 두 답을 어떻게 구별해 구할까요? 같은 값이 여러 번 있는 목록에서 위치를 묻는 일과 개수를 묻는 일은 어떻게 다를까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">목록의 합계와 작은 순서의 새 목록을 만들고, 포함 여부·개수처럼 질문에 맞는 답을 골랐어요.</p><h3>핵심 개념 다시 보기</h3><p>sum은 합계를, sorted는 작은 순서의 새 목록을 구해요. 필요한 답을 말로 먼저 정하고 그 답을 주는 도구를 골라요.</p><h3>이 방법을 쓰기 전에는</h3><p>합계, 평균, 개수, 자리 번호는 서로 다른 질문의 답이에요. 도구 이름만 비슷하다고 고르면 원하는 답을 얻지 못해요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>값을 전부 출력하는 대신 합계 하나나 포함 여부 하나처럼 필요한 답만 구했어요. 질문에 필요한 정보에 집중하는 추상화예요.</p></li><li><h3>일반화</h3><p>sum과 sorted 같은 도구를 값과 길이가 다른 목록에도 썼어요. 한 방법을 다른 자료에도 적용하는 일반화예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">목록 [2, 4, 6]의 합계와 평균은 각각 무엇일까요? 같은 목록에서 두 답을 어떻게 구별해 구할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>같은 값이 여러 번 있는 목록에서 위치를 묻는 일과 개수를 묻는 일은 어떻게 다를까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 29,
+  "original_stage": 9,
+  "original_en": "<p>Congratulations! You are now a master of list methods and functions!</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-08-09",
+  "lesson_id": "MoreListFunctionsAndMethods",
+  "sidebar_title": "리스트 함수 정리",
+  "lesson": {
+    "title": "리스트 함수와 메서드를 더 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

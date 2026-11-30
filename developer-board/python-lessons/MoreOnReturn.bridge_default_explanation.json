@@ -1,0 +1,40 @@
+{
+  "lesson_id": "FunctionDefaults",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "template": "explanation",
+  "id": "MoreOnReturn.bridge_default_explanation",
+  "path": "/python/ch09-05-06",
+  "title": "이름으로 전달하고 기본값 사용하기",
+  "text": "<p>인사할 이름을 생략했을 때는 guest를 쓰고, 이름을 주면 그 이름으로 인사하려 해요.</p><pre data-example=\"default-argument\"><code>def greet(name=&#x27;guest&#x27;):\n    return &#x27;안녕, &#x27; + name\n\nprint(greet())\nprint(greet(&#x27;Jin&#x27;))\nprint(greet(name=&#x27;Ara&#x27;))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>안녕, guest\n안녕, Jin\n안녕, Ara\n</code></pre></details><table><thead><tr><th>호출</th><th>name의 값</th><th>선택한 방법</th></tr></thead><tbody><tr><td>greet()</td><td>&#x27;guest&#x27;</td><td>생략했으므로 기본값</td></tr><tr><td>greet(&#x27;Jin&#x27;)</td><td>&#x27;Jin&#x27;</td><td>순서로 전달</td></tr><tr><td>greet(name=&#x27;Ara&#x27;)</td><td>&#x27;Ara&#x27;</td><td>이름을 지정해 전달</td></tr></tbody></table><p>정의에서 <code>name='guest'</code>는 값을 생략할 때 사용할 <strong>기본값</strong>이에요. 호출에서 <code>name='Ara'</code>는 값을 받을 이름을 지정하는 <strong>키워드 인수</strong>예요. 생략할 수 없는 매개변수는 기본값이 있는 매개변수보다 앞에 써요.</p><pre data-example=\"keyword-order\"><code>def cost(price, count=1):\n    return price * count\n\nprint(cost(3))\nprint(cost(count=2, price=3))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>3\n6\n</code></pre></details><p>키워드로 전달하면 이름으로 짝을 찾으므로 위처럼 순서를 바꿀 수 있어요. <code>cost(3, count=2)</code>처럼 섞을 때는 순서로 전달하는 인수를 먼저 적어요. count의 기본값을 2로 바꾸면 cost(3)은 6이 되고, count=2를 명시한 호출은 그대로 6이에요. 이번에는 숫자·문자열·불리언 기본값을 사용해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "sidebar_title": "개념 공부",
+  "lesson": {
+    "title": "이름으로 전달하고 기본값 사용하기",
+    "sidebar_title": "이름으로 전달하고 기본값 사용하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 907,
+    "active": true,
+    "withdrawn": false
+  },
+  "display_order": 10,
+  "origin": "authored",
+  "file_edition_active": true,
+  "starter": "",
+  "mode": "editor",
+  "source_lesson_id": "MoreOnReturn"
+}

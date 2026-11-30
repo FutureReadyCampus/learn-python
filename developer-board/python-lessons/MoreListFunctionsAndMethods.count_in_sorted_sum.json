@@ -1,0 +1,251 @@
+{
+  "index": 4,
+  "text": "<aside class=\"file-edition-context\"><h3>이번에 살펴보거나 고칠 파일</h3><pre data-file-role=\"context\" data-file-source=\"MoreListFunctionsAndMethods.count_predict_exercise\"><code>print([1, 2, 3, 2, 7, 2, 5].count(2))</code></pre><p>이 코드는 앞에서 본 프로그램이에요. 이번 단계의 설명에 따라 필요한 부분을 바꾸거나 실행해요.</p></aside><p>몇 가지는 연습 문제에서 이미 본 적이 있을 거예요. 그 연습 문제들은 쓸모없는 게 아니었어요. 덕분에 여러분은 쓸모 있는 기본 기술을 배웠어요. 예를 들어 <code>in</code>를 쓰면 리스트에 5가 들어 있는지 확인할 수 있어요. 하지만 5보다 큰 수가 있는지 확인하는 방법은 이렇게 쉽게 준비되어 있지 않아요.</p>\n<p>이제 이 새로운 개념들을 써서 연습 문제 네 개를 더 풀어 봐요. 이번에도 맞는 줄과 틀린 줄이 섞인 코드 목록을 줄 거예요. 여러분은 위 목록에서 같은 일을 하는 줄을 딱 하나 골라야 해요.</p>\n<pre data-file-role=\"reference\" data-file-source=\"MoreListFunctionsAndMethods.count_in_sorted_sum\"><code>sum(len(x))\nsum(range(x))\nsum(range(len(x)))\nsum(len(range(x)))\nsum(range(x)) + 1\nsum(range(x + 1))\nsum(x) / len(x)\nsum(x) / range(x)\nsum(x) / range(len(x))\nsum(x) / len(range(x))\nsorted(x)[1]\nsorted(x)[2]\nsorted(x)[-1]\nsorted(x)[-2]\nx.count(1) &gt;= 0\nx.count(1) &gt; 0\nx.count(1) &gt; 1</code></pre>\n<p>프로그램은 이거예요:</p>\n<pre data-file-role=\"reference\" data-file-source=\"MoreListFunctionsAndMethods.count_in_sorted_sum\"><code>x = [1, 2, 0, 3]\ny = 1 in x\nprint(y)</code></pre>\n<p><code>1 in x</code> 부분을(<code>y =</code>는 그대로 두고) 위 목록에서 같은 일을 하는 한 줄로 바꾸세요.</p>",
+  "name": "count_in_sorted_sum",
+  "hints": [
+    "<p><code>x = ['a', 'b', 'c']</code><br />\n<code>y =</code><br />\n아래 문장 중에서 고를 수 있어요.<br />\n<code>print(y)</code></p>",
+    "<p><code>1 in x</code>가 True가 되는 건 언제인가요?</p>",
+    "<p><code>1</code>가 <code>x</code>일 때예요!</p>",
+    "<p><code>1</code>는 <code>x</code> 안에 한 번, 두 번, 세 번 등등 들어 있을 수 있어요...</p>",
+    "<p>...하지만 0번은 아니에요!</p>"
+  ],
+  "solution": {
+    "tokens": [
+      "x",
+      " ",
+      "=",
+      " ",
+      "[",
+      "1",
+      ",",
+      " ",
+      "2",
+      ",",
+      " ",
+      "0",
+      ",",
+      " ",
+      "3",
+      "]",
+      "\n",
+      "y",
+      " ",
+      "=",
+      " ",
+      "x",
+      ".",
+      "c",
+      "o",
+      "u",
+      "n",
+      "t",
+      "(",
+      "1",
+      ")",
+      " ",
+      ">",
+      " ",
+      "0",
+      "\n",
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "y",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "custom",
+      "message": "<p>위의 세 줄을 복사해요. <code>1 in x</code>를 위의 긴 목록에서 고른 코드 한 줄로 바꿔요. 가운데 줄의 <code>y =</code>는 그대로 남겨 둬요. 고른 줄은 <code>1 in x</code>와 같은 일을 해서 <code>True</code>를 출력해야 해요.</p>"
+    }
+  ],
+  "id": "MoreListFunctionsAndMethods.count_in_sorted_sum",
+  "mode": "editor",
+  "starter": "print([1, 2, 3, 2, 7, 2, 5].count(2))\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "필요한 일을 골라요",
+    "why": "정렬, 합계, 개수 중 필요한 일을 골라요. 빈 목록이나 같은 값이 여러 번 나오는 경우도 확인해요.",
+    "question": "어떤 답이 필요해서 이 명령을 골랐나요? 빈 리스트에 써도 괜찮을까요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "MoreListFunctionsAndMethods.count_predict_exercise",
+  "title": "같은 답을 주는 줄을 골라볼까요?",
+  "origin": "futurecoder",
+  "original_page": 29,
+  "original_stage": 5,
+  "original_en": "<p>You may recognise some of these from your exercises. I assure you that those exercises were not pointless,\nas you've now learned valuable fundamental skills. For example, you can use <code>in</code> to check if a list contains 5,\nbut there's no similarly easy way to check for a number bigger than 5.</p>\n<p>Now you will solve another set of four exercises involving these new concepts.\nAgain, correct and incorrect lines of code are mixed together,\nand you must choose the correct line from the list.</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">))</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">))</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)))</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)))</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">))</span> <span class=\"o\">+</span> <span class=\"mi\">1</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"n\">x</span> <span class=\"o\">+</span> <span class=\"mi\">1</span><span class=\"p\">))</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span> <span class=\"o\">/</span> <span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span> <span class=\"o\">/</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span> <span class=\"o\">/</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">))</span>\n<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span> <span class=\"o\">/</span> <span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">))</span>\n<span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)[</span><span class=\"mi\">1</span><span class=\"p\">]</span>\n<span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)[</span><span class=\"mi\">2</span><span class=\"p\">]</span>\n<span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)[</span><span class=\"o\">-</span><span class=\"mi\">1</span><span class=\"p\">]</span>\n<span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)[</span><span class=\"o\">-</span><span class=\"mi\">2</span><span class=\"p\">]</span>\n<span class=\"n\">x</span><span class=\"o\">.</span><span class=\"n\">count</span><span class=\"p\">(</span><span class=\"mi\">1</span><span class=\"p\">)</span> <span class=\"o\">&gt;=</span> <span class=\"mi\">0</span>\n<span class=\"n\">x</span><span class=\"o\">.</span><span class=\"n\">count</span><span class=\"p\">(</span><span class=\"mi\">1</span><span class=\"p\">)</span> <span class=\"o\">&gt;</span> <span class=\"mi\">0</span>\n<span class=\"n\">x</span><span class=\"o\">.</span><span class=\"n\">count</span><span class=\"p\">(</span><span class=\"mi\">1</span><span class=\"p\">)</span> <span class=\"o\">&gt;</span> <span class=\"mi\">1</span>\n</span></code></pre>\n<p>Here is a program:</p>\n<pre><code class=\"codehilite copyable\"><span><span class=\"n\">x</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">,</span> <span class=\"mi\">2</span><span class=\"p\">,</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"mi\">3</span><span class=\"p\">]</span>\n<span class=\"n\">y</span> <span class=\"o\">=</span> <span class=\"mi\">1</span> <span class=\"ow\">in</span> <span class=\"n\">x</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">y</span><span class=\"p\">)</span>\n</span><button class=\"btn btn-primary copy-button\">Copy</button></code></pre>\n<p>Replace the part <code>1 in x</code> (leave in the <code>y =</code>) with one line from the list above that does the same thing.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "editor",
+    "original_program": "x = [1, 2, 0, 3]\ny = x.count(1) > 0\nprint(y)",
+    "form": "program",
+    "prepared": "",
+    "example": "x = [1, 2, 0, 3]\ny = x.count(1) > 0\nprint(y)",
+    "starter": "",
+    "expected_error": null,
+    "expected_output": "True\n",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "같은 답을 주는 줄을 골라볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "True\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-08-05",
+  "lesson_id": "MoreListFunctionsAndMethods",
+  "grading": {
+    "kind": "native",
+    "step_id": "MoreListFunctionsAndMethods.count_in_sorted_sum"
+  },
+  "sidebar_title": "동일 결과 비교",
+  "lesson": {
+    "title": "리스트 함수와 메서드를 더 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

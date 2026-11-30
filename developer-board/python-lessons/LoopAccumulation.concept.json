@@ -1,0 +1,31 @@
+{
+  "lesson_id": "LoopAccumulation",
+  "lesson": {
+    "title": "반복하며 결과 쌓기",
+    "sidebar_title": "반복하며 결과 쌓기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 504,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopAccumulation.concept",
+  "path": "/python/ch05-24-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "반복하며 결과 쌓기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>매일 모은 스티커 수를 모두 더해 봐요. 합계는 처음 0에서 시작하고, 한 항목씩 더한 값을 다시 저장해요.</p><table><thead><tr><th>처리한 값</th><th>total</th></tr></thead><tbody><tr><td>처음</td><td>0</td></tr><tr><td>2</td><td>2</td></tr><tr><td>3</td><td>5</td></tr><tr><td>1</td><td>6</td></tr></tbody></table><p><code>total = total + number</code>는 지금까지의 합계에 새 수를 더해 다시 저장해요. <code>total += number</code>로 줄여 쓸 수도 있어요. 초기화는 반복 앞, 갱신은 반복 안, 최종 출력은 반복 뒤에 둬요. 빈 목록의 합계는 0이에요.</p><pre><code>numbers = [2, 3, 1]\ntotal = 0\nfor number in numbers:\n    total = total + number\nprint(total)</code></pre><p>total = 0을 반복 안으로 옮기면 이전 합계가 왜 사라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

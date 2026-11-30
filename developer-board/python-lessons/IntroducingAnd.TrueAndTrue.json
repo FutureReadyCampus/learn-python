@@ -1,0 +1,172 @@
+{
+  "index": 0,
+  "text": "<p>파이썬의 또 다른 불린 연산자(참과 거짓을 다루는 연산자)는 <code>and</code>예요.<br />\n<code>A and B</code>라는 표현식은 <code>True</code>가 되는데, <code>A</code>와 <code>B</code>가 모두 <code>True</code>일 때만 그래요. 그렇지 않으면 <code>False</code>예요.<br />\n파일 코드 창에 다음 코드를 적고 실행해 봐요:</p>\n<pre data-file-role=\"task\" data-file-source=\"IntroducingAnd.TrueAndTrue\"><code>print(True and True)</code></pre>",
+  "name": "TrueAndTrue",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "T",
+      "r",
+      "u",
+      "e",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "T",
+      "r",
+      "u",
+      "e",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "IntroducingAnd.TrueAndTrue",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c10_boolean operators.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "모두 맞는지 봐요",
+    "why": "and는 모든 조건이 맞아야 True예요. 꼭 함께 맞아야 하는 조건을 찾아봐요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 꼭 필요한 조건은 각각 무엇인가요? 한 가지만 맞는 경우에는 어떻게 되나요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "title": "참 두 개를 함께 확인해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 47,
+  "original_stage": 1,
+  "original_en": "<p>Another boolean operator in Python is <code>and</code>.\nThe expression <code>A and B</code> is <code>True</code> only if BOTH <code>A</code> and <code>B</code> are <code>True</code>. Otherwise it's <code>False</code>.\nTry it in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"kc\">True</span> <span class=\"ow\">and</span> <span class=\"kc\">True</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "True and True",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(True and True)",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "True\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "True",
+      "False",
+      "오류"
+    ],
+    "answer": "True"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "True and True의 값을 출력해 and의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "True\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch10-02-01",
+  "lesson_id": "IntroducingAnd",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingAnd.TrueAndTrue"
+  },
+  "sidebar_title": "참 and 참",
+  "lesson": {
+    "title": "모두 맞아야: and",
+    "sidebar_title": "모두 맞아야: and",
+    "display_chapter": 3,
+    "display_order": 308,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "display_order": 20
+}

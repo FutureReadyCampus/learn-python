@@ -1,0 +1,84 @@
+{
+  "id": "NumberDivision.leftover",
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumberDivision",
+  "lesson": {
+    "title": "나눗셈·나머지",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "나눗셈·나머지",
+    "display_chapter": 1,
+    "display_order": 102,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "path": "/python/ch01-02-05",
+  "template": "exercise",
+  "title": "봉지에 못 담은 사탕은 몇 개일까요?",
+  "text": "<p>앞 문제와 똑같이 사탕 <strong>23개</strong>를 <strong>5개씩</strong> 담아요. 이번에는 <strong>봉지에 못 담고 남은 사탕 수</strong>를 구해 봐요.</p>",
+  "reading": false,
+  "starter": "print()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "23을 5로 나눈 나머지를 보여 줘요.",
+    "instructions": [
+      "%를 사용해 남은 사탕 수를 print()로 보여 주세요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "print-expression",
+    "expression": "23 % 5",
+    "output": "3\n",
+    "feedback": "이번에는 봉지 수가 아니라 남은 사탕을 구해요. 23과 5 사이에 %를 써 보세요."
+  },
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "2",
+      "3",
+      " ",
+      "%",
+      " ",
+      "5",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lines": null
+  },
+  "sidebar_title": "나머지 계산"
+}

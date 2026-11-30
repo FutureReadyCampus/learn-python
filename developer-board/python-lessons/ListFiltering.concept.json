@@ -1,0 +1,31 @@
+{
+  "lesson_id": "ListFiltering",
+  "lesson": {
+    "title": "필요한 값만 새 리스트에 담기",
+    "sidebar_title": "필요한 값만 새 리스트에 담기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 508,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListFiltering.concept",
+  "path": "/python/ch05-28-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "필요한 값만 새 리스트에 담기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>허용 기준 이상인 나이만 새 명단에 담아 봐요. 조건에 맞지 않는 값은 결과에 넣지 않아요.</p><table><thead><tr><th>입력 나이</th><th>13 이상이면</th></tr></thead><tbody><tr><td>12</td><td>담지 않음</td></tr><tr><td>13</td><td>담음</td></tr><tr><td>15</td><td>담음</td></tr></tbody></table><p>빈 결과 리스트를 만들고, for 안에서 조건을 검사한 다음 맞는 값만 append해요. 원래 목록에서 remove하며 순회하지 않아요. 선별(filter)은 항목 수가 줄거나 빈 리스트가 될 수 있고, 남은 값의 순서는 유지돼요.</p><pre><code>ages = [12, 13, 15]\nallowed = []\nfor age in ages:\n    if age &gt;= 13:\n        allowed.append(age)\nprint(allowed)</code></pre><p>조건에 맞는 값이 없음·일부·전부인 입력을 만들어 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

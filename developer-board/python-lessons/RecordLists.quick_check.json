@@ -1,0 +1,66 @@
+{
+  "lesson_id": "RecordLists",
+  "lesson": {
+    "title": "여러 기록을 목록으로 다루기",
+    "sidebar_title": "여러 기록을 목록으로 다루기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 805
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "RecordLists.quick_check",
+  "path": "/python/ch08-25-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "RecordLists.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "for record in records의 record는?",
+      "choices": [
+        "한 사람의 딕셔너리",
+        "항상 이름 문자열",
+        "전체 목록"
+      ],
+      "answer": 0,
+      "explanation": "목록의 항목 하나예요."
+    },
+    {
+      "id": "q2",
+      "question": "한 사람의 이름을 읽는 것은?",
+      "choices": [
+        "record['name']",
+        "records['name']",
+        "record[0]"
+      ],
+      "answer": 0,
+      "explanation": "현재 기록에 이름 키를 적용해요."
+    },
+    {
+      "id": "q3",
+      "question": "리스트 안에 딕셔너리가 있으면 항상 두 겹의 for가 필요한가요?",
+      "choices": [
+        "아니요",
+        "네",
+        "세 겹이 필요해요"
+      ],
+      "answer": 0,
+      "explanation": "각 기록의 값은 키로 바로 읽을 수 있어요."
+    }
+  ]
+}

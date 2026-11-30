@@ -1,0 +1,33 @@
+{
+  "id": "Bridge13_02Set.video_dJHiMzWFMwI",
+  "lesson_id": "Bridge13_02Set",
+  "lesson": {
+    "title": "중복을 빼고 종류를 세어 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "path": "/python/ch13-02-05",
+  "template": "explanation",
+  "title": "영상 · 집합에 든 값을 어떻게 다룰까요?",
+  "text": "<p>집합의 값을 다루는 모습을 살펴봐요. 다음 단계에서는 중복을 빼기 전후의 개수를 비교해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv09-dJHiMzWFMwI",
+    "video_id": "dJHiMzWFMwI",
+    "title": "1분 파이썬 - (21) 세트 2",
+    "start": 0,
+    "end": null,
+    "creator": "나도코딩",
+    "duration_seconds": 77
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=dJHiMzWFMwI"
+    }
+  ],
+  "sidebar_title": "집합 활용 영상",
+  "display_order": 1
+}

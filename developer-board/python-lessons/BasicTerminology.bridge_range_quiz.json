@@ -1,0 +1,51 @@
+{
+  "lesson_id": "LoopRange",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/22"
+    }
+  ],
+  "template": "quiz",
+  "id": "BasicTerminology.bridge_range_quiz",
+  "path": "/python/ch04-06-04",
+  "title": "번호를 차례로 만들어 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "range(2, 5)는 어떤 수를 내줄까요?",
+      "choices": [
+        "2, 3, 4, 5",
+        "0, 1, 2, 3, 4",
+        "2, 3, 4"
+      ],
+      "answer": 2,
+      "explanation": "2부터 시작하고 끝 번호 5 바로 앞에서 멈춰요.",
+      "id": "range-1"
+    },
+    {
+      "question": "반복할 print 줄은 어디에 쓸까요?",
+      "choices": [
+        "for 앞에 써요",
+        "for와 같은 위치에 써요",
+        "for 아래에 들여 써요"
+      ],
+      "answer": 2,
+      "explanation": "들여쓰기로 반복할 줄을 묶어요.",
+      "id": "range-2"
+    }
+  ],
+  "sidebar_title": "범위 확인 문제",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "source_lesson_id": "BasicTerminology",
+  "display_order": 190,
+  "embedded_in": "BasicTerminology.bridge_range_explanation"
+}

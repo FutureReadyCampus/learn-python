@@ -1,0 +1,55 @@
+{
+  "index": 1,
+  "text": "<p>for는 값 하나마다 본문을 한 번 실행해요. 반복 변수에는 매번 다음 값이 들어가요. 빈 목록에서는 본문이 실행되지 않아요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingForLoops.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "문자열의 글자를 하나씩 꺼내 같은 명령을 실행했어요.",
+    "question": "name의 글자가 세 개에서 열 개로 늘어나면 print 명령을 열 줄로 늘려야 할까요? 문자열이 비어 있으면 반복문 안의 명령은 몇 번 실행될까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 9,
+  "original_stage": 2,
+  "original_en": "<p>You can read the code almost like normal English:</p>\n<blockquote>\n<p>For each character in the string <code>name</code>, print that character.</p>\n</blockquote>\n<p>Each character is just a normal string. <code>character</code> is a normal variable that is given a new value before the code after the <code>:</code> runs. So the code above is equivalent to:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">name</span> <span class=\"o\">=</span> <span class=\"s1\">'World'</span>\n\n<span class=\"n\">character</span> <span class=\"o\">=</span> <span class=\"s1\">'W'</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">character</span><span class=\"p\">)</span>\n\n<span class=\"n\">character</span> <span class=\"o\">=</span> <span class=\"s1\">'o'</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">character</span><span class=\"p\">)</span>\n\n<span class=\"n\">character</span> <span class=\"o\">=</span> <span class=\"s1\">'r'</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">character</span><span class=\"p\">)</span>\n\n<span class=\"n\">character</span> <span class=\"o\">=</span> <span class=\"s1\">'l'</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">character</span><span class=\"p\">)</span>\n\n<span class=\"n\">character</span> <span class=\"o\">=</span> <span class=\"s1\">'d'</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">character</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>Note that we could use a different variable name, <code>character</code> just makes it clearer.</p>\n<p>A for loop generally follows this structure:</p>\n<pre><code>for &lt;variable&gt; in &lt;collection&gt;: &lt;code to repeat&gt;\n</code></pre>\n<p>The <code>for</code>, <code>in</code>, and <code>:</code> are all essential.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch04-01-02",
+  "lesson_id": "IntroducingForLoops",
+  "sidebar_title": "for 정리",
+  "lesson": {
+    "title": "목록의 값을 하나씩 처리하기",
+    "sidebar_title": "목록의 값을 하나씩 처리하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 501,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "display_order": 110
+}

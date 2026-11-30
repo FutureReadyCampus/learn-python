@@ -1,0 +1,56 @@
+{
+  "index": 2,
+  "text": "<p>스프레드시트(엑셀 같은 표 계산 프로그램)의 공식은 자동으로 다시 계산되지만, 변수는 그렇지 않아요. <code>sentence</code> 같은 변수는 자기가 어떻게 계산됐는지 기억하지 않아요. 그래서 바탕이 된 값 <code>word</code>나 <code>name</code>가 바뀌어도 변수의 값은 달라지지 않아요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "StoringCalculationsInVariables.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "글자를 붙인 결과를 sentence로 기억한 뒤, 재료인 word만 바꾸어 다시 읽어 봤어요.",
+    "question": "이번에는 name으로 기억한 이름만 바꿔 보세요. 새 이름이 들어간 문장이 필요하면 어느 붙이기 명령을 다시 실행해야 할까요? 계산 결과가 오래된 값인지 알아차리려면 어느 변수의 변화를 함께 확인해야 할까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">글자를 붙인 결과를 sentence로 기억한 뒤, 재료인 word만 바꾸어 다시 읽어 봤어요.</p><h3>핵심 개념 다시 보기</h3><p>대입(Assignment)은 계산한 순간의 값을 남겨요. 새 가격의 답이 필요하면 다시 계산해요.</p><h3>이 방법을 쓰기 전에는</h3><p>인사말 word를 바꾸면 전에 완성한 sentence도 저절로 다시 붙여질 것처럼 생각할 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>완성한 문장과 그 문장을 만들었던 재료를 구별했어요. 현재 필요한 값의 역할을 나누어 보는 추상화예요.</p></li><li><h3>테스트와 디버깅</h3><p>word만 바꾼 뒤 sentence를 다시 출력해, 완성한 글이 저절로 바뀌지 않음을 확인했어요. 예상과 실제를 비교하는 테스트예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">이번에는 name으로 기억한 이름만 바꿔 보세요. 새 이름이 들어간 문장이 필요하면 어느 붙이기 명령을 다시 실행해야 할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>계산 결과가 오래된 값인지 알아차리려면 어느 변수의 변화를 함께 확인해야 할까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 8,
+  "original_stage": 3,
+  "original_en": "<p>Unlike a spreadsheet where formulas update automatically, a variable like <code>sentence</code> doesn't remember how it was calculated and won't change if the underlying values <code>word</code> or <code>name</code> are changed.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch03-04-03",
+  "lesson_id": "StoringCalculationsInVariables",
+  "sidebar_title": "계산 결과 정리",
+  "lesson": {
+    "title": "계산 결과 저장",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "계산 결과 저장",
+    "display_chapter": 1,
+    "display_order": 112,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

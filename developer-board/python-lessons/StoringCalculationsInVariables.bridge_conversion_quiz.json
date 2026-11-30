@@ -1,0 +1,51 @@
+{
+  "lesson_id": "ValueConversions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/18"
+    }
+  ],
+  "template": "quiz",
+  "id": "StoringCalculationsInVariables.bridge_conversion_quiz",
+  "path": "/python/ch03-04-06",
+  "title": "글자로 받은 수를 계산해 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "int('6') + 2의 값은 무엇일까요?",
+      "choices": [
+        "8",
+        "62",
+        "오류"
+      ],
+      "answer": 0,
+      "explanation": "먼저 글자 6을 정수 6으로 바꾼 뒤 2를 더해요.",
+      "id": "conversion-1"
+    },
+    {
+      "question": "사물함 이름 '007'을 그대로 보관하려면 어떤 자료형이 좋을까요?",
+      "choices": [
+        "문자열 str",
+        "실수 float",
+        "정수 int"
+      ],
+      "answer": 0,
+      "explanation": "문자열은 앞의 0을 그대로 보관할 수 있어요.",
+      "id": "conversion-2"
+    }
+  ],
+  "sidebar_title": "자료형 변환 확인",
+  "lesson": {
+    "title": "자료형 변환",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 변환",
+    "display_chapter": 1,
+    "display_order": 113,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "StoringCalculationsInVariables",
+  "display_order": 30,
+  "embedded_in": "StoringCalculationsInVariables.bridge_conversion_explanation"
+}

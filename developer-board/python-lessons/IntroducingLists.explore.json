@@ -1,0 +1,75 @@
+{
+  "lesson_id": "IntroducingLists",
+  "lesson": {
+    "title": "여러 값을 리스트에 담기",
+    "sidebar_title": "여러 값을 리스트에 담기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 401,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "IntroducingLists.explore",
+  "path": "/python/ch04-21-04",
+  "display_order": 10,
+  "template": "exercise",
+  "title": "자료를 바꾸어 결과 확인하기",
+  "sidebar_title": "바꾸어 실행",
+  "text": "<p>먼저 준비된 코드가 어떤 순서로 실행되는지 예상해요. 실행한 뒤 입력 자료의 값이나 항목 수를 바꾸고 다시 확인해요.</p><p>목록 끝에 우산을 추가해서 항목 수와 출력 순서를 비교해요.</p><p>이 단계는 완성된 코드를 조사하는 활동이에요. 다음 직접 풀기에서는 다른 자료와 목표에 같은 개념을 적용해요.</p>",
+  "starter": "supplies = ['물', '모자']\nprint(supplies)\nprint([])\n",
+  "brief": {
+    "kind": "write",
+    "goal": "목록 끝에 우산을 추가해서 항목 수와 출력 순서를 비교해요.",
+    "instructions": [
+      "실행 전에 출력 결과를 예상해요.",
+      "한 번에 값 하나나 항목 수 하나만 바꾸어 결과를 비교해요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "sequence",
+    "inputs": {
+      "supplies": [
+        "물",
+        "모자"
+      ]
+    },
+    "cases": [
+      {
+        "values": {
+          "supplies": [
+            "물",
+            "모자"
+          ]
+        },
+        "output": "['물', '모자']\n[]\n"
+      },
+      {
+        "values": {
+          "supplies": [
+            "물",
+            "모자",
+            "모자"
+          ]
+        },
+        "output": "['물', '모자', '모자']\n[]\n"
+      }
+    ],
+    "output": "['물', '모자']\n[]\n",
+    "program": "supplies = ['물', '모자']\nprint(supplies)\nprint([])\n",
+    "feedback": "준비된 규칙을 유지한 채 입력 자료를 바꿔 관찰해요. 직접 풀기에서는 다른 목표에 규칙을 적용해요."
+  },
+  "solution": null
+}

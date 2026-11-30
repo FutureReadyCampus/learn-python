@@ -1,0 +1,35 @@
+{
+  "id": "Indentation.video_LC0Fe_9bmhs",
+  "lesson_id": "Indentation",
+  "path": "/python/ch05-22-05",
+  "template": "explanation",
+  "title": "영상 · 들여쓰기",
+  "sidebar_title": "들여쓰기 영상",
+  "text": "<p>공백으로 들여쓴 코드가 어느 묶음에 속하는지 살펴봐요. 반복 안과 밖의 출력 횟수를 비교해 봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-LC0Fe_9bmhs",
+    "video_id": "LC0Fe_9bmhs",
+    "title": "1분 파이썬 - (35) 들여쓰기",
+    "creator": "나도코딩",
+    "duration_seconds": 69,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=LC0Fe_9bmhs"
+    }
+  ],
+  "lesson": {
+    "title": "반복 안과 밖의 실행 구별하기",
+    "chapterTitle": "반복·선별·집계",
+    "sidebar_title": "반복 안과 밖의 실행 구별하기",
+    "display_chapter": 5,
+    "display_order": 502,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  }
+}

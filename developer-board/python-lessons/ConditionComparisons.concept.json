@@ -1,0 +1,35 @@
+{
+  "id": "ConditionComparisons.concept",
+  "lesson_id": "ConditionComparisons",
+  "lesson": {
+    "title": "크기 비교와 경계값",
+    "sidebar_title": "크기 비교와 경계값",
+    "display_chapter": 3,
+    "display_order": 302,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-12-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "기준에 딱 맞는 값도 포함할까요?",
+  "sidebar_title": "개념 공부",
+  "text": "<p>열 살부터 체험에 참여할 수 있어요. 아홉 살은 기다리고, 열 살과 열한 살은 참여해요. <code>&gt;</code>는 초과, <code>&gt;=</code>는 이상을 뜻해요.</p><table><thead><tr><th>age</th><th>age > 10</th><th>age >= 10</th></tr></thead><tbody><tr><td>9</td><td>False</td><td>False</td></tr><tr><td>10</td><td>False</td><td>True</td></tr><tr><td>11</td><td>True</td><td>True</td></tr></tbody></table><p><code>&lt;</code>는 미만, <code>&lt;=</code>는 이하예요. 기호 뒤의 =는 같은 값도 포함한다는 뜻이에요. <code>=&gt;</code>나 <code>=&lt;</code>로 쓰지 않아요.</p><pre><code>age = 10\nprint(age &gt;= 10)</code></pre><p>age를 9, 10, 11로 하나씩 바꾸어 예상과 결과를 비교해 봐요. 기준 바로 아래·기준과 같은 값·바로 위를 확인하는 것을 경계값 검사라고 해요.</p><p><a href=\"/python/ch03-12-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

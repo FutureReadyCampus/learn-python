@@ -1,0 +1,59 @@
+{
+  "index": 1,
+  "text": "<p><code>if</code> 문장의 본문(4행)은 평소처럼 들여쓰기 되어 있어요. 들여쓰기는 줄 앞에 빈칸을 넣어 안쪽으로 밀어 쓰는 거예요. <code>for</code> 반복문의 본문(1행)은 줄마다 빈칸 4개를 더 넣어 들여 썼어요. 그래서 이 줄들이 <code>for</code> 반복문 안에 있다는 걸 알 수 있어요. 들여쓰기만 봐도 프로그램 전체 구조를 알 수 있어요.</p>\n<p>반대로 <code>if</code>를 <code>for</code> 안에 넣을 수도 있어요:</p>\n<pre><code class=\"codehilite copyable\"><span><span class=\"n\">sentence</span> <span class=\"o\">=</span> <span class=\"s1\">'Hello World'</span>\n<span class=\"n\">excited</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n\n<span class=\"n\">new_sentence</span> <span class=\"o\">=</span> <span class=\"s1\">''</span>\n<span class=\"k\">for</span> <span class=\"n\">char</span> <span class=\"ow\">in</span> <span class=\"n\">sentence</span><span class=\"p\">:</span>\n    <span class=\"n\">new_sentence</span> <span class=\"o\">+=</span> <span class=\"n\">char</span>\n    <span class=\"k\">if</span> <span class=\"n\">excited</span><span class=\"p\">:</span>\n        <span class=\"n\">new_sentence</span> <span class=\"o\">+=</span> <span class=\"s1\">'!'</span>\n\n<span class=\"n\">sentence</span> <span class=\"o\">=</span> <span class=\"n\">new_sentence</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">sentence</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>두 프로그램은 똑같은 결과를 내요. 하지만 첫 번째 프로그램이 더 효율적이에요. <code>excited = False</code>가 필요 없을 때는 문자열을 하나씩 도는 일을 하지 않기 때문이에요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "CombiningCompoundStatements.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "excited가 True일 때만 반복문으로 각 글자 뒤에 느낌표를 붙여 새 문장을 만들었어요.",
+    "question": "excited가 False라면 글자마다 느낌표를 붙이는 반복도 시작할까요? 맨 아래 print는 실행할까요? if와 for의 바깥·안쪽을 바꾸면 같은 입력에서 출력 횟수가 어떻게 달라질까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">excited가 True일 때만 반복문으로 각 글자 뒤에 느낌표를 붙여 새 문장을 만들었어요.</p><h3>핵심 개념 다시 보기</h3><p>if 안의 for는 조건이 맞을 때만 반복 전체를 실행해요. for 안의 if는 항목마다 조건을 검사해요.</p><h3>이 방법을 쓰기 전에는</h3><p>조건을 어디에 놓느냐를 구별하지 않으면, 반복 전체를 건너뛰는지 항목마다 따로 검사하는지 헷갈려요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>먼저 신나는 상태인지 확인하기와 글자마다 느낌표를 붙여 모으기를 나누었어요. 큰 작업을 작은 작업으로 나누는 문제 분해예요.</p></li><li><h3>알고리즘 설계</h3><p>if가 맞을 때만 그 안의 for를 시작하고, 끝난 뒤 완성한 글을 기억하게 했어요. 판단과 반복의 순서를 연결하는 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">excited가 False라면 글자마다 느낌표를 붙이는 반복도 시작할까요? 맨 아래 print는 실행할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>if와 for의 바깥·안쪽을 바꾸면 같은 입력에서 출력 횟수가 어떻게 달라질까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 16,
+  "original_stage": 2,
+  "original_en": "<p>Note how the body of the <code>if</code> statement (4 lines) is indented as usual, while the body\nof the <code>for</code> loop (1 line) is indented by an additional 4 spaces in each line to show that\nthose lines are within the <code>for</code> loop. You can see the overall structure of the program\njust by looking at the indentation.</p>\n<p>Alternatively, you can put an <code>if</code> inside a <code>for</code>:</p>\n<pre><code class=\"codehilite copyable\"><span><span class=\"n\">sentence</span> <span class=\"o\">=</span> <span class=\"s1\">'Hello World'</span>\n<span class=\"n\">excited</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n\n<span class=\"n\">new_sentence</span> <span class=\"o\">=</span> <span class=\"s1\">''</span>\n<span class=\"k\">for</span> <span class=\"n\">char</span> <span class=\"ow\">in</span> <span class=\"n\">sentence</span><span class=\"p\">:</span>\n    <span class=\"n\">new_sentence</span> <span class=\"o\">+=</span> <span class=\"n\">char</span>\n    <span class=\"k\">if</span> <span class=\"n\">excited</span><span class=\"p\">:</span>\n        <span class=\"n\">new_sentence</span> <span class=\"o\">+=</span> <span class=\"s1\">'!'</span>\n\n<span class=\"n\">sentence</span> <span class=\"o\">=</span> <span class=\"n\">new_sentence</span>\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">sentence</span><span class=\"p\">)</span>\n</span><button class=\"btn btn-primary copy-button\">Copy</button></code></pre>\n<p>These two programs have the exact same result. However the first one is more efficient as it\nonly iterates over the string if it needs to, since when <code>excited = False</code> nothing changes.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch05-02-02",
+  "lesson_id": "CombiningCompoundStatements",
+  "sidebar_title": "조건·반복 정리",
+  "lesson": {
+    "title": "조건으로 반복 전체 제어하기",
+    "sidebar_title": "조건으로 반복 전체 제어하기",
+    "chapterTitle": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1132,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  },
+  "source_lesson_id": "CombiningCompoundStatements",
+  "display_order": 110
+}

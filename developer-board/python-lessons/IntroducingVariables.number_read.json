@@ -1,0 +1,64 @@
+{
+  "id": "IntroducingVariables.number_read",
+  "name": "number_read",
+  "text": "<h2>이름으로 연필 수를 꺼내요</h2><p>앞의 한 줄은 준비되어 있어요. 이제 수를 다시 적는 대신 pencils라는 이름으로 꺼내 봐요. print(이름)는 그 이름으로 기억한 값을 화면에 보여 주는 도구예요. 마지막 줄에 print(pencils)를 써요. 따옴표로 이름을 감싸면 연필 수가 아니라 글자 pencils를 보여 주니 주의해요.</p>",
+  "hints": [
+    "print 뒤의 괄호 안에 값을 꺼낼 이름을 넣어요. 7을 직접 다시 적지 않아요."
+  ],
+  "mode": "editor",
+  "starter": "pencils = 7\n# 아래에 이름으로 꺼내서 보여 주는 한 줄을 써요\n",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "pencils = 7\nprint(pencils)"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "이름과 그 이름으로 기억한 값을 구별해요",
+    "why": "개수가 바뀌어도 이름으로 찾으면 현재 값을 읽을 수 있어요. 같은 수를 여러 곳에 다시 적을 필요가 줄어요.",
+    "question": "print(7)과 결과는 같아요. 그런데 pencils를 쓰면 수가 바뀔 때 무엇이 편할까요?",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "previous_exercise": "IntroducingVariables.number_assign",
+  "title": "연필 수를 찾아볼까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.number_read",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.number_read"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

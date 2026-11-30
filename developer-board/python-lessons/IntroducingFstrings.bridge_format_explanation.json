@@ -1,0 +1,22 @@
+{
+  "lesson_id": "IntroducingFstrings",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "explanation",
+  "id": "IntroducingFstrings.bridge_format_explanation",
+  "path": "/python/ch07-02-07",
+  "title": "계산한 값을 문장에 넣어 봐요",
+  "text": "<p>물품이 몇 개 남았는지 문장으로 안내하려 해요. 문자열 앞에 <code>f</code>를 붙이면 <code>{ }</code> 안에 변수나 계산식을 넣을 수 있어요.</p><p>따옴표 안에서도 중괄호 안쪽은 계산해요. 중괄호 밖은 안내 글자로 남아요. 변수 이름을 문자열에 +로 여러 번 붙이는 대신 문장 속 자리에 넣을 수 있어요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>stock = 8\nprint(f&#x27;left: {stock - 2}&#x27;)</code></pre><p><strong>실행 결과</strong></p><pre><code>left: 6</code></pre>",
+  "sidebar_title": "계산 결과 삽입",
+  "lesson": {
+    "title": "f 문자열을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

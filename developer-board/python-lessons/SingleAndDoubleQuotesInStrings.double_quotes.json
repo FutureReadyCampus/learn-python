@@ -1,0 +1,168 @@
+{
+  "index": 1,
+  "text": "<p>그래서 작은따옴표를 쓸 때는 아무 데나 마음대로 쓸 수 없어요.\n아포스트로피(영어 단어 속에 쓰는 ' 기호)는 작은따옴표로 취급돼요. 그래서 문자열을 <em>끝내는 따옴표</em> 역할을 해 버려요 <code>'Alice'</code>.\n그 뒤의 글 <code>s Diner'</code>는 문법에 맞지 않아서 파이썬이 이해하지 못해요.</p>\n<p>다행히 파이썬에서는 작은따옴표 대신 <em>큰따옴표</em>로 문자열을 만들 수도 있어요 <code>\"</code>:</p>\n<pre data-file-role=\"task\" data-file-source=\"SingleAndDoubleQuotesInStrings.double_quotes\"><code>print(&quot;Alice&#x27;s Diner&quot;)</code></pre>",
+  "name": "double_quotes",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "\"",
+      "A",
+      "l",
+      "i",
+      "c",
+      "e",
+      "'",
+      "s",
+      " ",
+      "D",
+      "i",
+      "n",
+      "e",
+      "r",
+      "\"",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "SingleAndDoubleQuotesInStrings.double_quotes",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c07_a_bit_more_about_strings.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "테두리와 내용을 구별해요",
+    "why": "문자열을 감싸는 따옴표와 값에 들어갈 따옴표를 나눠 봐요. 글자의 경계를 컴퓨터에게 분명하게 알려 줘요.",
+    "question": "어느 따옴표가 문자열의 시작과 끝인가요? 실제 글자에 들어갈 따옴표는 어느 것인가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "SingleAndDoubleQuotesInStrings.single_quotes_apostrophe",
+  "title": "다른 따옴표로 감싸 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 35,
+  "original_stage": 2,
+  "original_en": "<p>So we can't use an apostrophe as we like in a string with single quotes.\nThe apostrophe counts as a single quote and therefore acts as a <em>closing quote</em> of a string definition <code>'Alice'</code>.\nThen the remaining text <code>s Diner'</code> is invalid syntax and Python does not understand it.</p>\n<p>Thankfully Python allows us to define strings in another way, using double quotes <code>\"</code> instead:</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"s2\">\"Alice's Diner\"</span><span class=\"p\">)</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "print(\"Alice's Diner\")",
+    "form": "printed",
+    "prepared": "",
+    "example": "print(\"Alice's Diner\")",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "Alice's Diner\n",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "큰따옴표로 아포스트로피를 포함한 문자열을 만들어 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "Alice's Diner\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch07-01-02",
+  "lesson_id": "SingleAndDoubleQuotesInStrings",
+  "grading": {
+    "kind": "native",
+    "step_id": "SingleAndDoubleQuotesInStrings.double_quotes"
+  },
+  "sidebar_title": "큰따옴표로 감싸기",
+  "lesson": {
+    "title": "문자열의 작은따옴표와 큰따옴표를 살펴봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

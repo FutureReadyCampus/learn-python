@@ -1,0 +1,33 @@
+{
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumericVariables",
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "code_images": true,
+  "mode": "editor",
+  "starter": "",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingTheShell.unknown_to_name",
+  "path": "/python/ch01-01-07",
+  "display_order": 10,
+  "title": "숫자 대신 x를 써 봅시다",
+  "sidebar_title": "숫자 대신 x를 써 봅시다",
+  "text": "<h2>이름표가 붙은 칸에 값을 기억해요</h2><p>연필통에 <code>pencils</code>라는 이름표를 붙이고, 안에 연필 수를 적는다고 떠올려요. Python에서는 이름표가 변수 이름이고, 오른쪽 값이 그 이름으로 기억할 내용이에요.</p><table><caption>이름표와 기억할 값</caption><thead><tr><th>Python 코드</th><th>그림으로 읽기</th></tr></thead><tbody><tr><td><code>pencils = 7</code></td><td><code>pencils</code>라는 이름표로 연필 수 <code>7</code>을 기억해요.</td></tr></tbody></table><p>수학에서 <code>x = 3</code>은 두 값이 같다는 뜻으로 쓰지만, Python에서 <code>=</code>는 오른쪽 값을 왼쪽 이름으로 기억하라는 명령이에요. 컴퓨터에게 x를 찾으라고 하는 게 아니에요. 그래서 <code>x = 3</code>은 x라는 이름에 숫자 3을 대입해요.</p><p>이름에 값을 기억하는 일과 화면에 보여 주는 일은 달라요. <code>pencils = 7</code>만 실행하면 화면에 7이 저절로 나오지 않아요. 다음 단계에서 이름으로 값을 꺼내 볼게요.</p>",
+  "template": "explanation",
+  "reading": true,
+  "source_lesson_id": "IntroducingTheShell"
+}

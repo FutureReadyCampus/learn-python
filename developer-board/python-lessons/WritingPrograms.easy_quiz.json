@@ -1,0 +1,48 @@
+{
+  "id": "WritingPrograms.easy_quiz",
+  "lesson_id": "WritingPrograms",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch03-03-03",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "여러 줄 실행 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-order",
+      "question": "첫 줄이 print('아침'), 둘째 줄이 print('저녁')이에요. 어떤 순서로 출력될까요?",
+      "choices": [
+        "저녁 다음 아침",
+        "한 가지만 출력돼요.",
+        "아침 다음 저녁"
+      ],
+      "answer": 2,
+      "explanation": "파일은 위에서 아래로 실행해요. 첫 줄의 아침이 먼저 나오고 다음 줄에 저녁이 나와요."
+    },
+    {
+      "id": "easy-lines",
+      "question": "print('안녕')과 print('친구')를 각각 한 줄씩 적어 실행하면 결과는 몇 줄일까요?",
+      "choices": [
+        "두 줄",
+        "한 줄",
+        "세 줄"
+      ],
+      "answer": 0,
+      "explanation": "각 print가 한 줄씩 출력해요. 안녕과 친구가 두 줄로 나와요."
+    },
+    {
+      "id": "easy-before-use",
+      "question": "name을 출력하려고 해요. 어느 순서로 적으면 될까요?",
+      "choices": [
+        "첫 줄 print(name), 둘째 줄 name = '수아'",
+        "첫 줄 name = '수아', 둘째 줄 print(name)",
+        "첫 줄 print(name), 둘째 줄 print(name)"
+      ],
+      "answer": 1,
+      "explanation": "먼저 name에 값을 저장한 뒤에 꺼내요. 이 파일에서는 첫 줄에 이름과 값을 준비해야 해요."
+    }
+  ],
+  "embedded_in": "WritingPrograms.editor_hello_world"
+}

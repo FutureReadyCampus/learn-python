@@ -1,0 +1,31 @@
+{
+  "lesson_id": "DictFilter",
+  "lesson": {
+    "title": "조건에 맞는 항목만 모으기",
+    "sidebar_title": "조건에 맞는 항목만 모으기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 707
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictFilter.concept",
+  "path": "/python/ch07-27-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "조건에 맞는 항목만 모으기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>수량이 기준 이상인 준비물만 새 표에 담아 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>수량 2, 기준 3</td><td>제외</td></tr><tr><td>수량 3, 기준 3</td><td>담기</td></tr><tr><td>수량 4, 기준 3</td><td>담기</td></tr></tbody></table><p>현재 키의 값을 조회해 조건을 검사해요. 조건이 맞으면 같은 키와 값을 새 딕셔너리에 저장해요. 원본을 지우면서 반복하지 않고 결과를 따로 만들어요.</p><pre><code>stock = {&#x27;물&#x27;: 2, &#x27;모자&#x27;: 3, &#x27;우산&#x27;: 4}\nlimit = 3\nselected = {}\nfor item in stock:\n    if stock[item] &gt;= limit:\n        selected[item] = stock[item]\nprint(selected)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

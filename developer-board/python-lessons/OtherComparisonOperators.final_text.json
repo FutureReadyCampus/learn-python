@@ -1,0 +1,55 @@
+{
+  "index": 6,
+  "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 파일 코드 창이 없어요. <a href=\"#OtherComparisonOperators.introducing_less_than\">두 값을 비교하는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>잘했어요!</p>\n<p>이 문제는 여러 방법으로 풀 수 있어요. 한 가지 풀이는 이래요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">x1</span> <span class=\"o\">&lt;</span> <span class=\"n\">x2</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">x1</span> <span class=\"o\">&lt;</span> <span class=\"n\">x3</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x1</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">x2</span> <span class=\"o\">&lt;</span> <span class=\"n\">x3</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x2</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">first</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>다른 방법도 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x1</span>\n\n<span class=\"k\">if</span> <span class=\"n\">x2</span> <span class=\"o\">&lt;</span> <span class=\"n\">first</span><span class=\"p\">:</span>\n    <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x2</span>\n\n<span class=\"k\">if</span> <span class=\"n\">x3</span> <span class=\"o\">&lt;</span> <span class=\"n\">first</span><span class=\"p\">:</span>\n    <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">first</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>이 프로그램들은(여러분이 만든 프로그램도요) 숫자에도, 문자열(글자를 이어 놓은 값)에도 똑같이 잘 돌아가요. 그래서:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">x1</span> <span class=\"o\">=</span> <span class=\"s1\">'Charlie'</span>\n<span class=\"n\">x2</span> <span class=\"o\">=</span> <span class=\"s1\">'Alice'</span>\n<span class=\"n\">x3</span> <span class=\"o\">=</span> <span class=\"s1\">'Bob'</span>\n</span></code></pre>\n<p>이렇게 하면 알파벳 순서로 가장 앞에 오는 문자열인 <code>Alice</code>를 출력해요.</p>\n<p><code>&lt;</code>와 <code>&gt;</code>는 비교하는 두 값이 같으면 False가 돼요. 예를 들어 3은 3보다 작지 않으니까 <code>3 &lt; 3</code>와 <code>3 &gt; 3</code> 둘 다 False예요.\n같은 값까지 포함하고 싶으면 <code>&lt;=</code>와 <code>&gt;=</code>를 쓰세요.\n눈을 가늘게 뜨고 보면 이 연산자들이 ≤, ≥와 조금 닮아 보여요.\n참고로 <code>=</code>는 항상 두 번째 자리에 와요. <code>=&lt;</code>나 <code>=&gt;</code> 같은 연산자는 없어요.\n순서를 기억하려면 영어로 \"less than or equal to\"(작거나 같다), \"greater than or equal to\"(크거나 같다)라고 읽어 보세요.</p>\n<p>정리하면, 중요한 비교 연산자(두 값을 비교하는 기호)는 <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>예요.\n계산 기호가 헷갈리면 파일 코드 창에서 작은 예를 직접 실행해 봐요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "OtherComparisonOperators.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "같은지·다른지·큰지·작은지를 물어보고, 등급을 정하거나 세 수 중 가장 작은 수를 골랐어요.",
+    "question": "12세 이상이라는 규칙에서 11세·12세·13세를 각각 검사해야 하는 이유는 무엇일까요? 무료 입장이 7세 미만이라면 어떤 세 나이를 골라 경계를 시험하면 좋을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">같은지·다른지·큰지·작은지를 물어보고, 등급을 정하거나 세 수 중 가장 작은 수를 골랐어요.</p><h3>핵심 개념 다시 보기</h3><p>비교 연산자(Comparison operators)는 두 값이 같은지, 다른지, 어느 쪽이 큰지 묻는 기호예요. &gt;와 &gt;=를 고르면 기준과 딱 같은 값도 넣을지 정할 수 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>이상과 초과를 구별하지 않으면 기준에 딱 맞는 사람을 잘못 제외할 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>12세부터라는 안내를 age &gt;= 12로 나타냈어요. 말로 된 기준을 비교 기호로 표현하는 추상화예요.</p></li><li><h3>테스트와 디버깅</h3><p>기준보다 하나 작은 수, 기준과 같은 수, 하나 큰 수를 넣어 결과를 비교할 수 있어요. 빠지는 경우를 찾는 경계값 테스트예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">12세 이상이라는 규칙에서 11세·12세·13세를 각각 검사해야 하는 이유는 무엇일까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>무료 입장이 7세 미만이라면 어떤 세 나이를 골라 경계를 시험하면 좋을까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 21,
+  "original_stage": 7,
+  "original_en": "<p>Marvelous!</p>\n<p>There are many ways this could be solved. Here's one solution:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">x1</span> <span class=\"o\">&lt;</span> <span class=\"n\">x2</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">x1</span> <span class=\"o\">&lt;</span> <span class=\"n\">x3</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x1</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">x2</span> <span class=\"o\">&lt;</span> <span class=\"n\">x3</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x2</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">first</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>Here's another:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x1</span>\n\n<span class=\"k\">if</span> <span class=\"n\">x2</span> <span class=\"o\">&lt;</span> <span class=\"n\">first</span><span class=\"p\">:</span>\n    <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x2</span>\n\n<span class=\"k\">if</span> <span class=\"n\">x3</span> <span class=\"o\">&lt;</span> <span class=\"n\">first</span><span class=\"p\">:</span>\n    <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">first</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>These programs (and yours too) all work equally well with numbers and strings. So for:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">x1</span> <span class=\"o\">=</span> <span class=\"s1\">'Charlie'</span>\n<span class=\"n\">x2</span> <span class=\"o\">=</span> <span class=\"s1\">'Alice'</span>\n<span class=\"n\">x3</span> <span class=\"o\">=</span> <span class=\"s1\">'Bob'</span>\n</span></code></pre>\n<p>they will print <code>Alice</code> because that's the first string alphabetically.</p>\n<p><code>&lt;</code> and <code>&gt;</code> evaluate to False if the compared values are equal. For example,\n3 is not less than 3, so <code>3 &lt; 3</code> and <code>3 &gt; 3</code> are both False.\nTo allow equal values, use <code>&lt;=</code> and <code>&gt;=</code>.\nAgain, if you squint, they look a bit like ≤ and ≥.\nNote that the <code>=</code> comes second - there are no such operators as <code>=&lt;</code> or <code>=&gt;</code>.\nTo remember this, read them out loud as \"less than or equal to\"\nand \"greater than or equal to\".</p>\n<p>In summary, the main comparison operators are <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, and <code>&gt;=</code>.\nIf you ever have doubts about what they do, play with them in the shell!</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch05-07-07",
+  "lesson_id": "OtherComparisonOperators",
+  "sidebar_title": "비교 정리",
+  "lesson": {
+    "title": "비교로 글자·최솟값 다루기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "sidebar_title": "비교로 글자·최솟값 다루기"
+  }
+}

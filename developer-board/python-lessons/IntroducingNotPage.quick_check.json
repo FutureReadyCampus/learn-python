@@ -1,0 +1,71 @@
+{
+  "id": "IntroducingNotPage.quick_check",
+  "lesson_id": "IntroducingNotPage",
+  "lesson": {
+    "title": "반대로 판단하기: not",
+    "sidebar_title": "반대로 판단하기: not",
+    "display_chapter": 3,
+    "display_order": 309,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-19-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "IntroducingNotPage.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-9-flip",
+      "question": "not False의 값은 무엇일까요?",
+      "choices": [
+        "False",
+        "True",
+        "오류"
+      ],
+      "answer": 1,
+      "explanation": "not은 False를 True로 뒤집어요."
+    },
+    {
+      "id": "condition-9-parenthesis",
+      "question": "not (True or False)의 값은 무엇일까요?",
+      "choices": [
+        "True",
+        "오류",
+        "False"
+      ],
+      "answer": 2,
+      "explanation": "괄호 안은 True이고, 이를 뒤집어 False가 돼요."
+    },
+    {
+      "id": "condition-9-priority",
+      "question": "not, and, or 중 먼저 판단하는 것은 무엇일까요?",
+      "choices": [
+        "not",
+        "and",
+        "or"
+      ],
+      "answer": 0,
+      "explanation": "이 세 연산자 중 not, and, or 순으로 판단해요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

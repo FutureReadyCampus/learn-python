@@ -1,0 +1,22 @@
+{
+  "id": "ALEPHTask01.start",
+  "lesson_id": "ALEPHTask01",
+  "template": "explanation",
+  "path": "/python/ch02-08-01",
+  "origin": "authored",
+  "file_edition_active": true,
+  "reading": true,
+  "text": "<p>Chapter 2에서 내 PC에서 Python 파일을 실행하고 Git으로 기록하는 방법을 살펴봤어요. 이제 ALEPH에서 첫 과제 <strong>T01 · 나를 소개하는 한 페이지</strong>를 시작해요.</p>\n<h3>ALEPH에서 T01 찾기</h3>\n<p>ALEPH에 접속해 로그인한 뒤 <strong>Assignment</strong>에서 <strong>T01 · 나를 소개하는 한 페이지</strong>를 찾아 열어요. 과제의 목표와 수행 순서를 읽고 ALEPH에서 진행하고 제출해요. 이 과제는 Learn의 Python 실행 문제와 별도로 진행해요.</p>",
+  "title": "ALEPH 과제 1 시작",
+  "sidebar_title": "과제 1 시작",
+  "display_order": 10,
+  "lesson": {
+    "title": "ALEPH 과제 1 시작",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "ALEPH 과제 1 시작",
+    "display_chapter": 2,
+    "display_order": 208,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  }
+}

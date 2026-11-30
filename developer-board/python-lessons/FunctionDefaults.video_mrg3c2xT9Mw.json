@@ -1,0 +1,35 @@
+{
+  "id": "FunctionDefaults.video_mrg3c2xT9Mw",
+  "lesson_id": "FunctionDefaults",
+  "path": "/python/ch09-05-09",
+  "template": "explanation",
+  "title": "영상 · 키워드값",
+  "sidebar_title": "키워드값 영상",
+  "text": "<p>전달 순서 대신 매개변수의 이름을 써서 값을 넘기는 모습을 봐요. 어느 이름에 값이 들어가는지 확인해요.</p>",
+  "display_order": 1,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-mrg3c2xT9Mw",
+    "video_id": "mrg3c2xT9Mw",
+    "title": "1분 파이썬 - (41) 키워드값",
+    "creator": "나도코딩",
+    "duration_seconds": 89,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=mrg3c2xT9Mw"
+    }
+  ],
+  "lesson": {
+    "title": "이름으로 전달하고 기본값 사용하기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "이름으로 전달하고 기본값 사용하기",
+    "display_chapter": 9,
+    "display_order": 907,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

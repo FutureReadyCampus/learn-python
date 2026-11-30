@@ -1,0 +1,59 @@
+{
+  "lesson_id": "StringComposition",
+  "id": "StringComposition.predict_spaces",
+  "path": "/python/ch02-03-01",
+  "title": "어느 공백이 결과를 바꿀까요?",
+  "template": "quiz",
+  "text": "<p>같은 글자 조각을 두고 공백의 위치만 살펴봐요. 먼저 예상하고 답을 확인한 뒤, 다음 실습에서 직접 실행해 비교해요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 문자열 표현·조합·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    }
+  ],
+  "lesson": {
+    "title": "문구 만들기",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문구 만들기",
+    "display_chapter": 1,
+    "display_order": 108,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "questions": [
+    {
+      "id": "outside-space",
+      "question": "print('부산'+'행')과 print('부산' + '행')의 출력은 어떻게 될까요?",
+      "choices": [
+        "둘 다 부산행이에요.",
+        "둘째만 부산 행이에요.",
+        "둘 다 부산 행이에요."
+      ],
+      "answer": 0,
+      "explanation": "따옴표 밖에서 + 양옆을 띄워도 출력할 글자는 바뀌지 않아요.",
+      "choice_feedback": [
+        "따옴표 밖에서 + 양옆을 띄워도 출력할 글자는 바뀌지 않아요.",
+        "둘째의 공백은 따옴표 밖에 있어요. 코드를 띄워 적어도 출력에 공백이 생기지 않아요.",
+        "두 코드 모두 따옴표 안에 공백 글자가 없어요. 출력은 부산행이에요."
+      ]
+    },
+    {
+      "id": "inside-space",
+      "question": "print('부산 ' + '행')의 출력은 무엇일까요?",
+      "choices": [
+        "부산행",
+        "부산 행",
+        "부산  행 (공백 두 칸)"
+      ],
+      "answer": 1,
+      "explanation": "따옴표 안의 공백 한 칸이 두 조각 사이에 남아요.",
+      "choice_feedback": [
+        "첫 문자열 끝의 공백도 출력할 글자 하나예요. 부산과 행 사이를 한 칸 띄워요.",
+        "따옴표 안의 공백 한 칸이 두 조각 사이에 남아요.",
+        "+ 양옆의 공백은 출력되지 않아요. 따옴표 안의 공백 한 칸만 남아요."
+      ]
+    }
+  ],
+  "sidebar_title": "공백과 출력 예상",
+  "embedded_in": "StringComposition.space_experiment"
+}

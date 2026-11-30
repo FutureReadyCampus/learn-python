@@ -1,0 +1,56 @@
+{
+  "index": 5,
+  "text": "<p>키를 알고 값을 조회하는 방향을 익혔어요. 없는 키를 조회하면 KeyError가 나고, 같은 값이 여러 키에 연결될 수 있어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingDictionaries.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "이름을 키로 찾아 그 이름과 짝인 점수를 읽었어요.",
+    "question": "Mina의 새 점수를 찾으려면 친구 이름이 몇 번째인지도 알아야 할까요? 이름을 키로 쓰는 표에 동명이인이 있다면, 두 사람을 구별할 다른 키는 무엇이 좋을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 58,
+  "original_stage": 6,
+  "original_en": "<p>Sorry, you can't do that either. You can only look up a key to get its value, not the other way around.\nThe dictionary <code>french</code> only has 2 keys: <code>'apple'</code> and <code>'box'</code>. <code>'pomme'</code> is a value, not a key.\nWe'll soon learn why you can't just look up values directly, and what you can do about it.</p>\n<p>Note that both <code>french[0]</code> and <code>french['pomme']</code> raised the same type of error: a <code>KeyError</code>.\nThis error means that the provided key (<code>0</code> or <code>'pomme'</code> in this case) wasn't found in the dictionary.\nIt's not that <code>french[0]</code> isn't <em>allowed</em>, it's just that it means the same thing as always:\nfind the value associated with the key <code>0</code>. In this case it finds that no such key exists.\nBut <code>0</code> <em>could</em> be a key, because many types of keys are allowed, including strings and numbers.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch12-01-06",
+  "lesson_id": "DictLookup",
+  "sidebar_title": "딕셔너리 정리",
+  "lesson": {
+    "title": "자리 대신 키로 값 찾기",
+    "sidebar_title": "자리 대신 키로 값 찾기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 702
+  },
+  "source_lesson_id": "IntroducingDictionaries",
+  "display_order": 850
+}

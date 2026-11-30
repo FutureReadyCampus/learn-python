@@ -1,0 +1,51 @@
+{
+  "id": "SetupEditor.video_uqiHrVAp2ow",
+  "lesson_id": "SetupGit",
+  "path": "/python/ch00-01-03",
+  "template": "explanation",
+  "title": "영상 · GUI와 CLI",
+  "text": "<p>마우스로 하는 일과 명령으로 하는 일을 비교해요. 영상은 Linux 화면이지만 다음 단계에서는 내 운영체제의 터미널과 폴더를 확인해요.</p>",
+  "video": {
+    "id": "ros-0922-setup-variables-lists-s07-uqiHrVAp2ow",
+    "video_id": "uqiHrVAp2ow",
+    "title": "Linux - Why using CLI? 1 - GUI VS CLI",
+    "creator": "생활코딩",
+    "duration_seconds": 284,
+    "start": 0,
+    "end": null
+  },
+  "videos": [
+    {
+      "id": "a01-git-sly2u8BIi9E",
+      "video_id": "sly2u8BIi9E",
+      "title": "쉽게 설명하는 Git 기초 1. add, commit",
+      "creator": "코딩애플",
+      "duration_seconds": 482,
+      "start": 0,
+      "end": 482
+    }
+  ],
+  "sources": [
+    {
+      "label": "생활코딩",
+      "url": "https://www.youtube.com/watch?v=uqiHrVAp2ow"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-uqiHrVAp2ow"
+    }
+  ],
+  "sidebar_title": "GUI와 CLI 영상",
+  "source_lesson_id": "SetupEditor",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "터미널·폴더",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "터미널·폴더",
+    "display_chapter": 2,
+    "display_order": 202,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  }
+}

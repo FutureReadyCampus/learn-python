@@ -1,0 +1,127 @@
+{
+  "id": "IntroducingTheShell.power",
+  "name": "power",
+  "index": 4,
+  "origin": "authored",
+  "file_edition_active": true,
+  "file_edition": "ko-file-v1",
+  "mode": "editor",
+  "reading": false,
+  "title": "3줄로 놓인 칸을 세어 봐요",
+  "text": "<p>이번에는 한 줄에 <strong>3칸</strong>씩, 그런 줄이 <strong>3줄</strong> 있어요.</p><figure class=\"number-model\"><svg viewBox=\"0 0 440 132\" role=\"img\" aria-label=\"한 줄에 3칸씩 3줄, 모두 9칸\"><rect x=\"125\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"205\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"125\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"205\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"125\" y=\"88\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"88\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"205\" y=\"88\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/></svg><figcaption>한 줄에 3칸 × 3줄 = 9칸</figcaption></figure><p>앞에서 배운 제곱 기호 <code>**</code>로 전체 칸 수를 구해 봐요. <code>**</code> 뒤의 수는 이번에도 <strong>2</strong>예요.</p>",
+  "starter": "print()\n",
+  "hints": [
+    "<p><code>**</code> 앞에는 곱할 수를, 뒤에는 그 수를 곱하는 횟수를 적어요.</p>"
+  ],
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "**를 사용해 3의 제곱을 계산하고 9를 출력해요."
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "3",
+      " ",
+      "*",
+      "*",
+      " ",
+      "2",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lines": null
+  },
+  "file": {
+    "grader": "power",
+    "original_mode": "editor",
+    "original_program": "print(3 ** 2)",
+    "form": "program",
+    "prepared": "",
+    "example": "print(3 ** 2)",
+    "starter": "print()\n",
+    "expected_error": null,
+    "expected_output": "9\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "file_expectation": {
+    "output": "9\n",
+    "error": null,
+    "stdin": ""
+  },
+  "sources": [
+    {
+      "label": "추가 연습: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/file_edition.py"
+    }
+  ],
+  "template": "exercise",
+  "path": "/python/ch01-03-02",
+  "lesson_id": "NumberPower",
+  "grading": {
+    "kind": "print-expression",
+    "expression": "3 ** 2",
+    "output": "9\n",
+    "feedback": "답이 9여도 이번에는 제곱 기호 **를 써 봐요. print(3 ** 2)처럼 적어 보세요."
+  },
+  "lesson": {
+    "title": "제곱",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "제곱",
+    "display_chapter": 1,
+    "display_order": 103,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "IntroducingTheShell",
+  "brief": {
+    "kind": "write",
+    "goal": "제곱 기호로 3을 두 번 곱한 값을 보여 줘요.",
+    "instructions": [
+      "print() 안에 **를 사용한 식을 적어 보세요.",
+      "실행 결과를 그림의 전체 칸 수와 비교해 보세요."
+    ],
+    "blocks": []
+  },
+  "sidebar_title": "제곱 계산"
+}

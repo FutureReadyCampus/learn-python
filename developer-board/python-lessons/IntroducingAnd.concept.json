@@ -1,0 +1,35 @@
+{
+  "id": "IntroducingAnd.concept",
+  "lesson_id": "IntroducingAnd",
+  "lesson": {
+    "title": "모두 맞아야: and",
+    "sidebar_title": "모두 맞아야: and",
+    "display_chapter": 3,
+    "display_order": 308,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-18-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "두 조건을 모두 만족할까요?",
+  "sidebar_title": "개념 공부",
+  "text": "<p>10살 이상이고 13살 이하인 학생이 체험에 참여해요. 아래 기준과 위 기준을 모두 만족해야 하므로 and를 써요.</p><table><thead><tr><th>A</th><th>B</th><th>A and B</th></tr></thead><tbody><tr><td>True</td><td>True</td><td>True</td></tr><tr><td>True</td><td>False</td><td>False</td></tr><tr><td>False</td><td>True</td><td>False</td></tr><tr><td>False</td><td>False</td><td>False</td></tr></tbody></table><pre><code>age = 12\nprint(age &gt;= 10 and age &lt;= 13)</code></pre><p>age가 9이면 아래 기준이 거짓이고, 14이면 위 기준이 거짓이에요. 양 끝 10과 13은 둘 다 허용해요.</p><table><thead><tr><th>age</th><th>10 이상</th><th>13 이하</th><th>최종 판단</th></tr></thead><tbody><tr><td>9</td><td>False</td><td>True</td><td>False</td></tr><tr><td>10</td><td>True</td><td>True</td><td>True</td></tr><tr><td>13</td><td>True</td><td>True</td><td>True</td></tr><tr><td>14</td><td>True</td><td>False</td><td>False</td></tr></tbody></table><p>이 식의 and를 or로 바꾸면 9와 14도 통과해요. 범위 안인지 물을 때는 두 기준을 모두 만족해야 해요. and와 or는 첫 조건만으로 결과가 정해지면 오른쪽 검사를 건너뛰어요.</p><p><a href=\"/python/ch03-18-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

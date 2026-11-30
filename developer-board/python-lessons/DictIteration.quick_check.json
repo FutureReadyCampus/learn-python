@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictIteration",
+  "lesson": {
+    "title": "키를 하나씩 읽고 값 처리하기",
+    "sidebar_title": "키를 하나씩 읽고 값 처리하기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 705
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictIteration.quick_check",
+  "path": "/python/ch07-25-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictIteration.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "for key in data의 key에는?",
+      "choices": [
+        "키",
+        "값만",
+        "딕셔너리 전체"
+      ],
+      "answer": 0,
+      "explanation": "딕셔너리를 바로 반복하면 키가 나와요."
+    },
+    {
+      "id": "q2",
+      "question": "현재 키의 값은 어떻게 읽나요?",
+      "choices": [
+        "data[key]",
+        "data[0]",
+        "key[0]"
+      ],
+      "answer": 0,
+      "explanation": "현재 키를 대괄호에 넣어요."
+    },
+    {
+      "id": "q3",
+      "question": "합계의 초기화 위치는?",
+      "choices": [
+        "반복 앞",
+        "매 반복 안",
+        "출력 뒤"
+      ],
+      "answer": 0,
+      "explanation": "처음 한 번만 0으로 시작해요."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "NumericVariables.easy_quiz",
+  "lesson_id": "NumericVariables",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch01-01-12",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "숫자 변수 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>다섯 문제로 이름에 값을 기억하고 꺼내는 방법을 확인해 봐요. 답을 확인한 뒤 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-assign",
+      "question": "Python 코드 x = 3에서 =는 어떤 뜻일까요?",
+      "choices": [
+        "x라는 글자를 화면에 보여 줘요.",
+        "x의 값을 자동으로 찾아 풀어요.",
+        "x라는 이름에 3을 저장해요."
+      ],
+      "answer": 2,
+      "explanation": "Python의 =는 오른쪽 값을 왼쪽 이름에 대입해요. x라는 이름으로 숫자 3을 기억합니다."
+    },
+    {
+      "id": "easy-retrieve",
+      "question": "x = 4를 실행한 뒤 print(x)를 실행하면 무엇이 나올까요?",
+      "choices": [
+        "x",
+        "4",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "따옴표 없는 x를 읽으면 저장된 값 4를 꺼내요."
+    },
+    {
+      "id": "easy-formula",
+      "question": "price = 3, count = 2일 때 물건값 합계를 구하는 식은 무엇일까요?",
+      "choices": [
+        "price * count",
+        "price + count",
+        "price - count"
+      ],
+      "answer": 0,
+      "explanation": "한 개 가격에 개수를 곱해요. 3 * 2이므로 합계는 6이에요."
+    },
+    {
+      "id": "easy-assign-no-output",
+      "question": "pencils = 7 한 줄만 실행하면 어떻게 될까요?",
+      "choices": [
+        "화면에 7이 자동으로 나와요.",
+        "화면에는 나오지 않고, pencils라는 이름에 7을 기억해요.",
+        "pencils와 7이 같은지 비교해요."
+      ],
+      "answer": 1,
+      "explanation": "=는 값을 이름에 기억해요. 화면에 보여 주려면 print(pencils)처럼 print를 사용해야 해요."
+    },
+    {
+      "id": "easy-expression-keeps-value",
+      "question": "x = 3 다음에 x + 2를 계산하면 현재 x는 얼마일까요?",
+      "choices": [
+        "5가 돼요.",
+        "3이에요. 계산 결과는 5지만 x에 다시 대입하지 않았어요.",
+        "0이 돼요."
+      ],
+      "answer": 1,
+      "explanation": "x + 2는 계산만 해요. 계산 결과를 x에 대입하지 않았으므로 현재 x 값은 3이에요."
+    }
+  ],
+  "embedded_in": "IntroducingTheShell.unknown_to_name"
+}

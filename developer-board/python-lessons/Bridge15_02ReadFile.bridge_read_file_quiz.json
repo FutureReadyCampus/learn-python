@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge15_02ReadFile",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/26"
+    }
+  ],
+  "lesson": {
+    "title": "read로 메모를 꺼내 봐요",
+    "chapterTitle": "파일에서 글을 읽고 써요",
+    "display_chapter": 6,
+    "display_order": 604,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  },
+  "template": "quiz",
+  "id": "Bridge15_02ReadFile.bridge_read_file_quiz",
+  "path": "/python/ch15-02-03",
+  "title": "파일에 적힌 글을 읽어 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "파일 내용을 문자열로 꺼내는 명령은 무엇일까요?",
+      "choices": [
+        "note.close()",
+        "note.read()",
+        "note.write()"
+      ],
+      "answer": 1,
+      "explanation": "read()는 읽은 글을 문자열로 돌려줘요.",
+      "id": "read_file-1"
+    },
+    {
+      "question": "앞 단계의 연습 파일이 이번 실행에도 남아 있을까요?",
+      "choices": [
+        "네, 언제나 남아요",
+        "아니요, 이번 준비 코드가 다시 만들어요",
+        "새로고침할 때만 남아요"
+      ],
+      "answer": 1,
+      "explanation": "학습 화면은 실행마다 새 환경을 써요. 필요한 파일도 이번 코드 안에서 준비해요.",
+      "id": "read_file-2"
+    }
+  ],
+  "sidebar_title": "파일 읽기 확인"
+}

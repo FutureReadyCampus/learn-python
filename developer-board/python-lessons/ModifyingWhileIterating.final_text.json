@@ -1,0 +1,55 @@
+{
+  "index": 5,
+  "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 파일 코드 창이 없어요. <a href=\"#ModifyingWhileIterating.make_new_list\">원본 대신 새 리스트를 만드는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p><strong><em>반복으로 살피는 리스트에서 항목을 지우면</em></strong> 다음 항목을 놓칠 수 있어요. 대신 이렇게 해 봐요:</p>\n<ul>\n<li>복사본을 고쳐요</li>\n<li>복사본으로 반복해요</li>\n<li>아무것도 고치지 말고, 대신 새 버전을 만들어요.</li>\n</ul>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "ModifyingWhileIterating.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "지우면서 읽을 때 건너뛴 항목을 찾고, 읽을 목록과 고칠 목록을 나눴어요.",
+    "question": "줄을 선 사람을 앞에서 빼면 다음 사람의 자리 번호는 그대로일까요? 연속으로 지워야 할 항목 두 개가 붙어 있으면 어떤 실수가 더 잘 드러날까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">지우면서 읽을 때 건너뛴 항목을 찾고, 읽을 목록과 고칠 목록을 나눴어요.</p><h3>핵심 개념 다시 보기</h3><p>지우면 뒤 항목이 앞으로 당겨져요. 확인할 목록을 그대로 두고 다른 목록을 고치면 읽는 순서가 바뀌지 않아요.</p><h3>이 방법을 쓰기 전에는</h3><p>항목을 지우면 뒤의 자리 번호가 당겨져 다음에 살펴볼 항목을 건너뛸 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>테스트와 디버깅</h3><p>앞의 값을 지운 뒤 다음 값의 번호가 어떻게 당겨지는지 따라갔어요. 누락이 시작된 순간을 찾는 테스트와 디버깅이에요.</p></li><li><h3>알고리즘 설계</h3><p>복사본을 읽으며 원본을 고치거나 남길 값만 새 목록에 넣는 순서를 정했어요. 누락을 막는 방법을 만드는 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">줄을 선 사람을 앞에서 빼면 다음 사람의 자리 번호는 그대로일까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>연속으로 지워야 할 항목 두 개가 붙어 있으면 어떤 실수가 더 잘 드러날까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 34,
+  "original_stage": 6,
+  "original_en": "<p>To reiterate, <strong><em>never modify something while you iterate over it</em></strong>. Your options are:</p>\n<ul>\n<li>Modify a copy</li>\n<li>Iterate over a copy</li>\n<li>Don't modify anything, make a new version instead.</li>\n</ul>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-13-06",
+  "lesson_id": "ModifyingWhileIterating",
+  "sidebar_title": "반복 중 수정 정리",
+  "lesson": {
+    "title": "반복하는 동안 리스트를 수정해 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  }
+}

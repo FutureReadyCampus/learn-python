@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge14_02Continue",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/21"
+    }
+  ],
+  "lesson": {
+    "title": "continue와 break를 구별해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "quiz",
+  "id": "Bridge14_02Continue.bridge_continue_quiz",
+  "path": "/python/ch14-02-03",
+  "title": "이번 차례만 건너뛰어 볼까요?",
+  "text": "<p>1부터 4까지 반복하며 번호를 출력해요. 단, 2번 차례에는 출력 전에 continue를 실행해요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "continue를 만나면 무엇을 할까요?",
+      "choices": [
+        "반복 전체를 끝내요",
+        "이번 차례를 건너뛰고 다음 차례로 가요",
+        "프로그램 전체를 닫아요"
+      ],
+      "answer": 1,
+      "explanation": "현재 반복의 남은 줄만 건너뛰어요.",
+      "id": "continue-1"
+    },
+    {
+      "question": "이 반복문에서 continue를 break로 바꾸면 무엇이 출력될까요?",
+      "choices": [
+        "1, 3, 4가 나와요",
+        "아무것도 나오지 않아요",
+        "1만 나와요"
+      ],
+      "answer": 2,
+      "explanation": "1을 출력하고, 2번 차례에서 반복 전체를 끝내요.",
+      "id": "continue-2"
+    }
+  ],
+  "sidebar_title": "continue 확인"
+}

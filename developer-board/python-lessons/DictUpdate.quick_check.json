@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictUpdate",
+  "lesson": {
+    "title": "새 키 추가와 값 변경",
+    "sidebar_title": "새 키 추가와 값 변경",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 703
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictUpdate.quick_check",
+  "path": "/python/ch07-23-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictUpdate.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "없는 키에 값을 대입하면?",
+      "choices": [
+        "새 항목 추가",
+        "항상 오류",
+        "첫 항목 삭제"
+      ],
+      "answer": 0,
+      "explanation": "딕셔너리는 새 키를 추가할 수 있어요."
+    },
+    {
+      "id": "q2",
+      "question": "있는 키에 값을 대입하면?",
+      "choices": [
+        "같은 키가 두 개 돼요",
+        "그 키의 값이 바뀌어요",
+        "전체 표가 지워져요"
+      ],
+      "answer": 1,
+      "explanation": "한 키에는 한 값이 연결돼요."
+    },
+    {
+      "id": "q3",
+      "question": "갱신에 사용하는 기호는?",
+      "choices": [
+        "==",
+        "!=",
+        "="
+      ],
+      "answer": 2,
+      "explanation": "=는 대입이에요."
+    }
+  ]
+}

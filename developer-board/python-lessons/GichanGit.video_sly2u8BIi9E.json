@@ -1,0 +1,34 @@
+{
+  "id": "GichanGit.video_sly2u8BIi9E",
+  "lesson_id": "GichanGit",
+  "lesson": {
+    "title": "Git 첫 기록",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "Git 첫 기록",
+    "display_chapter": 2,
+    "display_order": 204,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "path": "/python/ch21-01-03",
+  "template": "explanation",
+  "title": "선택 영상 · 쉽게 설명하는 Git 기초 1. add, commit",
+  "sidebar_title": "선택 · Git 자세히 보기",
+  "display_order": 1000,
+  "text": "<p>선택 자료예요. 앞의 설명과 실습을 마친 뒤 다른 예시로 Git 명령을 복습하고 싶을 때 봐요.</p>",
+  "video": {
+    "id": "a01-git-sly2u8BIi9E",
+    "video_id": "sly2u8BIi9E",
+    "title": "코딩애플 · Git 기초 1 · add, commit",
+    "start": 0,
+    "end": 482,
+    "creator": "코딩애플",
+    "duration_seconds": 482
+  },
+  "sources": [
+    {
+      "label": "코딩애플",
+      "url": "https://www.youtube.com/watch?v=sly2u8BIi9E"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge14_01While",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/21"
+    }
+  ],
+  "lesson": {
+    "title": "while로 남은 수를 확인해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "quiz",
+  "id": "Bridge14_01While.bridge_while_quiz",
+  "path": "/python/ch14-01-03",
+  "title": "조건이 맞는 동안 반복해 볼까요?",
+  "text": "<p>이번 질문에서는 left가 3에서 시작하고, 0보다 큰 동안 출력한 뒤 1씩 줄이는 반복문을 살펴봐요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "while은 언제 안쪽 줄들을 다시 실행할까요?",
+      "choices": [
+        "언제나 한 번만",
+        "조건이 참일 때",
+        "조건이 거짓일 때"
+      ],
+      "answer": 1,
+      "explanation": "한 차례를 끝낼 때마다 조건을 다시 확인해요.",
+      "id": "while-1"
+    },
+    {
+      "question": "이 반복문에서 left를 줄이는 줄을 빼면 어떤 일이 생길까요?",
+      "choices": [
+        "바로 끝나요",
+        "left가 계속 3이어서 반복이 끝나지 않아요",
+        "저절로 0이 돼요"
+      ],
+      "answer": 1,
+      "explanation": "반복문이 자동으로 left를 줄여 주지는 않아요.",
+      "id": "while-2"
+    }
+  ],
+  "sidebar_title": "while 확인"
+}

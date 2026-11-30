@@ -1,0 +1,59 @@
+{
+  "id": "FunctionScope.quick_check",
+  "lesson_id": "FunctionScope",
+  "lesson": {
+    "title": "함수 안과 밖의 변수 구별하기",
+    "sidebar_title": "함수 안과 밖의 변수 구별하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 906,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-26-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "FunctionScope.concept",
+  "questions": [
+    {
+      "question": "첫 예제의 마지막 print(count)는?",
+      "choices": [
+        "3",
+        "6",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "함수의 매개변수 count와 바깥 count는 별개의 이름이에요.",
+      "id": "q1"
+    },
+    {
+      "question": "함수 안의 result를 밖에서 사용하려면?",
+      "choices": [
+        "return으로 돌려받아요",
+        "같은 이름을 쓰면 자동으로 보여요",
+        "def를 지워요"
+      ],
+      "answer": 0,
+      "explanation": "지역 변수는 return으로 필요한 값을 전달해요.",
+      "id": "q2"
+    },
+    {
+      "question": "필요한 fee를 매개변수로 받으면 어떤 점이 좋아지나요?",
+      "choices": [
+        "계산을 하지 않아도 돼요",
+        "호출할 때 필요한 값이 드러나요",
+        "항상 0이 돼요"
+      ],
+      "answer": 1,
+      "explanation": "입력에 의존하는 부분이 함수 정의와 호출에 나타나요.",
+      "id": "q3"
+    }
+  ]
+}

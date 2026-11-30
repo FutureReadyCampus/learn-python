@@ -1,0 +1,26 @@
+{
+  "lesson_id": "NotFunctionPractice",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/17"
+    }
+  ],
+  "template": "explanation",
+  "id": "IntroducingNotPage.bridge_empty_explanation",
+  "path": "/python/ch10-05-06",
+  "title": "목록이 비었는지 살펴봐요",
+  "text": "<p>장바구니가 비었다면 결제를 안내하기보다 물건을 고르라고 알려 주면 좋겠어요. 조건 자리에서 빈 리스트 <code>[]</code>는 거짓으로, 항목이 있는 리스트는 참으로 판단해요.</p><p><code>if not cart:</code>는 장바구니가 비었을 때 안쪽 줄을 실행해요. <code>bool()</code>로 그 판단을 직접 확인할 수도 있어요.</p><table><thead><tr><th>값</th><th>bool()의 결과</th></tr></thead><tbody><tr><td>[]</td><td>False</td></tr><tr><td>[&#x27;tea&#x27;]</td><td>True</td></tr><tr><td>&#x27;0&#x27;</td><td>True</td></tr><tr><td>0</td><td>False</td></tr></tbody></table><p>글자 0은 비어 있지 않아요. 수 0과 구별해 봐요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>cart = []\nif not cart:\n    print(&#x27;choose an item&#x27;)</code></pre><p><strong>실행 결과</strong></p><pre><code>choose an item</code></pre>",
+  "sidebar_title": "빈 리스트",
+  "lesson": {
+    "title": "not·빈 값·파일명에 활용하기",
+    "sidebar_title": "not·빈 값·파일명에 활용하기",
+    "display_chapter": 11,
+    "display_order": 1123,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "chapterTitle": "선택 학습 · 더 알아보기"
+  },
+  "source_lesson_id": "IntroducingNotPage",
+  "display_order": 50
+}

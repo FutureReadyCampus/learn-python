@@ -1,0 +1,59 @@
+{
+  "index": 6,
+  "text": "<p>좋아요! 풀이는 이렇게 할 수 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">players</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"s1\">'Charlie'</span><span class=\"p\">,</span> <span class=\"s1\">'Alice'</span><span class=\"p\">,</span> <span class=\"s1\">'Dylan'</span><span class=\"p\">,</span> <span class=\"s1\">'Bob'</span><span class=\"p\">]</span>\n<span class=\"k\">for</span> <span class=\"n\">i</span> <span class=\"ow\">in</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">players</span><span class=\"p\">)):</span>\n    <span class=\"k\">for</span> <span class=\"n\">j</span> <span class=\"ow\">in</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">players</span><span class=\"p\">)):</span>\n        <span class=\"k\">if</span> <span class=\"n\">i</span> <span class=\"o\">&lt;</span> <span class=\"n\">j</span><span class=\"p\">:</span>\n            <span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"sa\">f</span><span class=\"s1\">'</span><span class=\"si\">{</span><span class=\"n\">players</span><span class=\"p\">[</span><span class=\"n\">i</span><span class=\"p\">]</span><span class=\"si\">}</span><span class=\"s1\"> vs </span><span class=\"si\">{</span><span class=\"n\">players</span><span class=\"p\">[</span><span class=\"n\">j</span><span class=\"p\">]</span><span class=\"si\">}</span><span class=\"s1\">'</span><span class=\"p\">)</span>\n</span></code></pre>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingNestedLoops.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "색 하나마다 크기를 모두 짝짓고, 곱셈표의 한 단마다 곱하는 수를 바꿨어요.",
+    "question": "셔츠 색이 세 개, 크기가 두 개라면 출력할 짝은 몇 개일까요? 각 색의 안쪽 반복은 어디서 시작할까요? 선반 3개에 컵 4개씩 놓으면 안쪽 동작은 모두 몇 번 실행될까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">색 하나마다 크기를 모두 짝짓고, 곱셈표의 한 단마다 곱하는 수를 바꿨어요.</p><h3>핵심 개념 다시 보기</h3><p>중첩 반복문(Nested loop)은 바깥 항목 하나마다 안쪽 반복 전체를 실행해요.</p><h3>이 방법을 쓰기 전에는</h3><p>묶음마다 안쪽 일을 해야 할 때 반복 하나만 쓰면 모든 조합을 빠짐없이 다루기 어려워요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>곱셈표를 &#x27;단 고르기&#x27;와 &#x27;그 단에서 1부터 12까지 곱하기&#x27;로 나눴어요. 전체 일을 작은 일로 나누는 문제 분해예요.</p></li><li><h3>알고리즘 설계</h3><p>한 단을 마친 뒤 다음 단에서 곱하는 수를 다시 처음부터 바꾸도록 정했어요. 빠짐없는 실행 순서를 만드는 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">셔츠 색이 세 개, 크기가 두 개라면 출력할 짝은 몇 개일까요? 각 색의 안쪽 반복은 어디서 시작할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>선반 3개에 컵 4개씩 놓으면 안쪽 동작은 모두 몇 번 실행될까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 37,
+  "original_stage": 7,
+  "original_en": "<p>Excellent! The solution goes like this:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">players</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"s1\">'Charlie'</span><span class=\"p\">,</span> <span class=\"s1\">'Alice'</span><span class=\"p\">,</span> <span class=\"s1\">'Dylan'</span><span class=\"p\">,</span> <span class=\"s1\">'Bob'</span><span class=\"p\">]</span>\n<span class=\"k\">for</span> <span class=\"n\">i</span> <span class=\"ow\">in</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">players</span><span class=\"p\">)):</span>\n    <span class=\"k\">for</span> <span class=\"n\">j</span> <span class=\"ow\">in</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"n\">players</span><span class=\"p\">)):</span>\n        <span class=\"k\">if</span> <span class=\"n\">i</span> <span class=\"o\">&lt;</span> <span class=\"n\">j</span><span class=\"p\">:</span>\n            <span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"sa\">f</span><span class=\"s1\">'</span><span class=\"si\">{</span><span class=\"n\">players</span><span class=\"p\">[</span><span class=\"n\">i</span><span class=\"p\">]</span><span class=\"si\">}</span><span class=\"s1\"> vs </span><span class=\"si\">{</span><span class=\"n\">players</span><span class=\"p\">[</span><span class=\"n\">j</span><span class=\"p\">]</span><span class=\"si\">}</span><span class=\"s1\">'</span><span class=\"p\">)</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch08-01-07",
+  "lesson_id": "IntroducingNestedLoops",
+  "sidebar_title": "중첩 반복 정리",
+  "lesson": {
+    "title": "선택 · 중첩 반복으로 조합 만들기",
+    "sidebar_title": "선택 · 중첩 반복으로 조합 만들기",
+    "chapterTitle": "함수·입력·반환",
+    "chapter_sidebar_title": "함수·입력·반환",
+    "display_chapter_title": "함수·입력·반환",
+    "display_chapter": 9,
+    "display_order": 930,
+    "withdrawn": true
+  },
+  "source_lesson_id": "IntroducingNestedLoops",
+  "display_order": 160
+}

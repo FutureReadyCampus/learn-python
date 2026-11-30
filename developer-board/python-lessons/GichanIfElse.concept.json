@@ -1,0 +1,35 @@
+{
+  "id": "GichanIfElse.concept",
+  "lesson_id": "GichanIfElse",
+  "lesson": {
+    "title": "두 갈래 중 하나 고르기",
+    "sidebar_title": "두 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 304,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-14-01",
+  "display_order": 5,
+  "template": "explanation",
+  "title": "두 안내 중 하나만 골라 봐요",
+  "sidebar_title": "개념 공부",
+  "text": "<p>실패 횟수가 3회 이상이면 추가 확인을 안내하고, 그렇지 않으면 기록을 유지해요. 두 경우 중 한쪽은 반드시 선택해야 하므로 if/else를 써요.</p><pre><code>count = 2\nif count &gt;= 3:\n    print(&quot;추가 확인&quot;)\nelse:\n    print(&quot;기록 유지&quot;)</code></pre><p>if 조건이 참이면 위쪽 본문만, 거짓이면 else 본문만 실행해요. else에는 조건식을 다시 적지 않아요. if와 else의 시작 위치를 맞추고 각 본문은 네 칸 들여써요.</p><table><thead><tr><th>count</th><th>결과</th></tr></thead><tbody><tr><td>2</td><td>기록 유지</td></tr><tr><td>3</td><td>추가 확인</td></tr><tr><td>4</td><td>추가 확인</td></tr></tbody></table><p>count만 3으로 바꾸어 봐요. 두 안내가 동시에 나오는지, 한 안내만 나오는지 확인해요.</p><p><a href=\"/python/ch03-14-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

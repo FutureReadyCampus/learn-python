@@ -1,0 +1,30 @@
+{
+  "lesson_id": "JsonRead",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/33"
+    },
+    {
+      "label": "도구 확인: Python 3.12 json.loads",
+      "url": "https://docs.python.org/3.12/library/json.html#json.loads"
+    }
+  ],
+  "lesson": {
+    "title": "모듈을 불러와 JSON 읽기",
+    "sidebar_title": "모듈을 불러와 JSON 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 806
+  },
+  "template": "explanation",
+  "id": "Bridge17_02Json.bridge_json_explanation",
+  "path": "/python/ch17-02-01",
+  "title": "전달받은 글을 자료로 읽어 봐요",
+  "text": "<p>앞에서 import json으로 불러온 표준 모듈을 사용하는 추가 예제예요. JSON 문자열과 읽은 뒤의 딕셔너리를 구별해요.</p><p>다른 프로그램에서 주문을 <code>{\"item\": \"tea\"}</code>라는 글로 보내 왔어요. 이런 전달 형식 중 하나가 JSON이에요. 따옴표로 둘러싼 문자열 안의 글이라서 곧바로 딕셔너리처럼 찾을 수는 없어요.</p><p><code>json.loads()</code>는 JSON 문자열을 파이썬 값으로 읽어 줘요. 이 예제의 JSON 객체는 딕셔너리가 돼요. <code>loads</code>의 마지막 s는 문자열에서 읽는다는 구분으로 기억해 봐요.</p><p>JSON의 키와 글자 값은 큰따옴표를 써요. json은 파이썬에 포함되어 있어 따로 설치하지 않아요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>import json\ntext = &#x27;{&quot;item&quot;: &quot;tea&quot;}&#x27;\norder = json.loads(text)\nprint(order[&#x27;item&#x27;])</code></pre><p><strong>실행 결과</strong></p><pre><code>tea</code></pre>",
+  "sidebar_title": "JSON 읽기",
+  "source_lesson_id": "Bridge17_02Json",
+  "display_order": 100
+}

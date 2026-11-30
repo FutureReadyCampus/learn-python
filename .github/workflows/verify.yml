@@ -1,0 +1,15 @@
+name: Verify Python source
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python puzzle/py/test_puzzle.py
+      - run: python puzzle/py/check_lessons.py
+      - run: python tools/motion/check_explain.py

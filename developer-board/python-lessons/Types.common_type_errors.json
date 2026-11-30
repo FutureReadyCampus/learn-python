@@ -1,0 +1,159 @@
+{
+  "index": 6,
+  "text": "<p><code>str</code>와 <code>int</code> 사이에 계산 기호를 쓰면 어떻게 될까요? 파일 코드 창에서 다음 코드를 실행해 봐요:</p>\n<pre data-file-role=\"task\" data-file-source=\"Types.common_type_errors\"><code>print(12 + &#x27;34&#x27;)</code></pre>",
+  "name": "common_type_errors",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "1",
+      "2",
+      " ",
+      "+",
+      " ",
+      "'",
+      "3",
+      "4",
+      "'",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "Types.common_type_errors",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c11_tic_tac_toe_project.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "값의 종류를 확인해요",
+    "why": "값의 종류에 따라 같은 +도 다른 일을 해요. 계산 전에 글자를 숫자로 바꿔야 하는지 살펴봐요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 지금 값은 숫자인가요, 글자인가요? 원하는 계산을 하려면 무엇을 바꿔야 하나요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "Types.less_than_sorting_strings",
+  "title": "다른 종류를 함께 계산해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 53,
+  "original_stage": 7,
+  "original_en": "<p>What happens if you use an operator between a <code>str</code> and an <code>int</code>? Try in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"mi\">12</span> <span class=\"o\">+</span> <span class=\"s1\">'34'</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "12 + '34'",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(12 + '34')",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": "TypeError",
+    "expected_output": "Traceback (most recent call last):\n File \"/main.py\", line 1, in <module>\n-->    1 | print(12 + '34')\n                 ^^^^^^^^^\n\nTypeError: unsupported operand type(s) for +: 'int' and 'str'\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "46",
+      "'46'",
+      "1234",
+      "'1234'",
+      "오류"
+    ],
+    "answer": "오류"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "정수와 문자열을 더할 때의 TypeError를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 TypeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "Traceback (most recent call last):\n File \"/main.py\", line 1, in <module>\n-->    1 | print(12 + '34')\n                 ^^^^^^^^^\n\nTypeError: unsupported operand type(s) for +: 'int' and 'str'\n",
+    "error": "TypeError",
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch11-03-07",
+  "lesson_id": "Types",
+  "grading": {
+    "kind": "native",
+    "step_id": "Types.common_type_errors"
+  },
+  "lesson": {
+    "title": "자료형을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

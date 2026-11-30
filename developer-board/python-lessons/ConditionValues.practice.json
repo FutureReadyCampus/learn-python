@@ -1,0 +1,90 @@
+{
+  "id": "ConditionValues.practice",
+  "lesson_id": "ConditionValues",
+  "lesson": {
+    "title": "참·거짓과 값 비교",
+    "sidebar_title": "참·거짓과 값 비교",
+    "display_chapter": 3,
+    "display_order": 301,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-11-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "상자 수 boxes와 붙일 이름표 수 labels가 같은지 출력해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>상자 수 boxes와 붙일 이름표 수 labels가 같은지 출력해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "boxes = 4\nlabels = 4\nprint()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "상자 수 boxes와 붙일 이름표 수 labels가 같은지 출력해요.",
+    "instructions": [
+      "앞의 두 수는 그대로 두고, ==로 비교한 결과를 print로 보여 주세요.",
+      "True를 직접 출력하지 말고 두 변수를 비교해요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "boxes": 4,
+      "labels": 4
+    },
+    "cases": [
+      {
+        "values": {
+          "boxes": 4,
+          "labels": 4
+        },
+        "output": "True\n"
+      },
+      {
+        "values": {
+          "boxes": 4,
+          "labels": 3
+        },
+        "output": "False\n"
+      },
+      {
+        "values": {
+          "boxes": 0,
+          "labels": 0
+        },
+        "output": "True\n"
+      },
+      {
+        "values": {
+          "boxes": 2,
+          "labels": 5
+        },
+        "output": "False\n"
+      }
+    ],
+    "output": "True\n",
+    "program": "boxes = 4\nlabels = 4\nprint(boxes == labels)\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

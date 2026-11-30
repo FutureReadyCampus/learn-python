@@ -1,0 +1,91 @@
+{
+  "lesson_id": "DictLookup",
+  "lesson": {
+    "title": "자리 대신 키로 값 찾기",
+    "sidebar_title": "자리 대신 키로 값 찾기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 702
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictLookup.practice",
+  "path": "/python/ch07-22-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 자리 대신 키로 값 찾기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>quantities에서 item에 연결된 수량을 출력해요. item은 반드시 존재하는 문자열 키예요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "quantities = {'연필': 3, '공책': 2}\nitem = '공책'\n# item을 자리 번호로 바꾸지 말고 키로 사용해요.\nprint()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "quantities에서 item에 연결된 수량을 출력해요. item은 반드시 존재하는 문자열 키예요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "quantities": {
+        "연필": 3,
+        "공책": 2
+      },
+      "item": "공책"
+    },
+    "cases": [
+      {
+        "values": {
+          "quantities": {
+            "연필": 3,
+            "공책": 2
+          },
+          "item": "공책"
+        },
+        "output": "2\n"
+      },
+      {
+        "values": {
+          "quantities": {
+            "물": 0
+          },
+          "item": "물"
+        },
+        "output": "0\n"
+      },
+      {
+        "values": {
+          "quantities": {
+            "a": 1,
+            "b": 1
+          },
+          "item": "a"
+        },
+        "output": "1\n"
+      }
+    ],
+    "result_format": "text",
+    "output": "2\n",
+    "program": "quantities = {'연필': 3, '공책': 2}\nitem = '공책'\nprint(quantities[item])\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요."
+  }
+}

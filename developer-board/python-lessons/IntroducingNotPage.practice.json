@@ -1,0 +1,90 @@
+{
+  "id": "IntroducingNotPage.practice",
+  "lesson_id": "IntroducingNotPage",
+  "lesson": {
+    "title": "반대로 판단하기: not",
+    "sidebar_title": "반대로 판단하기: not",
+    "display_chapter": 3,
+    "display_order": 309,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-19-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "비도 안 오고 바람도 안 불 때만 산책, 나머지는 실내를 출력해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>비도 안 오고 바람도 안 불 때만 산책, 나머지는 실내를 출력해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "raining = False\nwindy = True\nif False:  # 비도 안 오고 바람도 안 부는 조건\n    print(\"산책\")\nelse:\n    print(\"실내\")\n",
+  "brief": {
+    "kind": "write",
+    "goal": "비도 안 오고 바람도 안 불 때만 산책, 나머지는 실내를 출력해요.",
+    "instructions": [
+      "두 불리언 값은 그대로 둬요.",
+      "뒤집을 조건을 괄호로 묶어 보세요. 같은 뜻인 not raining and not windy도 사용할 수 있어요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "raining": false,
+      "windy": true
+    },
+    "cases": [
+      {
+        "values": {
+          "raining": true,
+          "windy": true
+        },
+        "output": "실내\n"
+      },
+      {
+        "values": {
+          "raining": true,
+          "windy": false
+        },
+        "output": "실내\n"
+      },
+      {
+        "values": {
+          "raining": false,
+          "windy": true
+        },
+        "output": "실내\n"
+      },
+      {
+        "values": {
+          "raining": false,
+          "windy": false
+        },
+        "output": "산책\n"
+      }
+    ],
+    "output": "실내\n",
+    "program": "raining = False\nwindy = True\nif not (raining or windy):\n    print(\"산책\")\nelse:\n    print(\"실내\")\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

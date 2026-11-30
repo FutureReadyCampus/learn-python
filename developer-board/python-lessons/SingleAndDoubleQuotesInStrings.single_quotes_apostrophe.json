@@ -1,0 +1,170 @@
+{
+  "index": 0,
+  "text": "<p>지금까지는 작은따옴표로 문자열을 만들었어요. 예를 들어:</p>\n<pre data-file-role=\"reference\" data-file-source=\"SingleAndDoubleQuotesInStrings.single_quotes_apostrophe\"><code>name = &#x27;Alice&#x27;</code></pre>\n<p>그런데 따옴표가 들어 있는 문자열을 만들고 싶으면 어떻게 될까요? 다음을 해 보세요:</p>\n<pre data-file-role=\"task\" data-file-source=\"SingleAndDoubleQuotesInStrings.single_quotes_apostrophe\"><code>print(&#x27;Alice&#x27;s Diner&#x27;)</code></pre>",
+  "name": "single_quotes_apostrophe",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "'",
+      "A",
+      "l",
+      "i",
+      "c",
+      "e",
+      "'",
+      "s",
+      " ",
+      "D",
+      "i",
+      "n",
+      "e",
+      "r",
+      "'",
+      ")"
+    ],
+    "maskedIndices": [
+      7,
+      4,
+      15,
+      12,
+      20,
+      5,
+      10,
+      3,
+      13,
+      21,
+      9,
+      2,
+      8,
+      1,
+      0,
+      6,
+      16,
+      17,
+      19,
+      18,
+      11
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "SingleAndDoubleQuotesInStrings.single_quotes_apostrophe",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c07_a_bit_more_about_strings.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "테두리와 내용을 구별해요",
+    "why": "문자열을 감싸는 따옴표와 값에 들어갈 따옴표를 나눠 봐요. 글자의 경계를 컴퓨터에게 분명하게 알려 줘요.",
+    "question": "어느 따옴표가 문자열의 시작과 끝인가요? 실제 글자에 들어갈 따옴표는 어느 것인가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "title": "작은따옴표를 넣어 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 35,
+  "original_stage": 1,
+  "original_en": "<p>We have been defining strings using single quotes up until now, like:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">name</span> <span class=\"o\">=</span> <span class=\"s1\">'Alice'</span>\n</span></code></pre>\n<p>What happens if we want to define a string that contains an apostrophe? Try this:</p>\n<pre><code>print('Alice's Diner')\n</code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "print('Alice's Diner')",
+    "form": "syntax_error",
+    "prepared": "",
+    "example": "print('Alice's Diner')",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": "SyntaxError",
+    "expected_output": "    print('Alice's Diner')\n                        ^\nSyntaxError: unterminated string literal (detected at line 1)\n줄 1\n",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "작은따옴표로 감싼 내용에 아포스트로피가 있을 때의 문법 오류를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 SyntaxError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "    print('Alice's Diner')\n                        ^\nSyntaxError: unterminated string literal (detected at line 1)\n줄 1\n",
+    "error": "SyntaxError",
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch07-01-01",
+  "lesson_id": "SingleAndDoubleQuotesInStrings",
+  "grading": {
+    "kind": "native",
+    "step_id": "SingleAndDoubleQuotesInStrings.single_quotes_apostrophe"
+  },
+  "sidebar_title": "작은따옴표 포함",
+  "lesson": {
+    "title": "문자열의 작은따옴표와 큰따옴표를 살펴봐요",
+    "chapterTitle": "문자열을 더 알아봐요",
+    "sidebar_title": "작은따옴표·큰따옴표",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기"
+  }
+}

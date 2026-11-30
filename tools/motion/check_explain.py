@@ -17,12 +17,12 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / 'app' / 'py'))
+sys.path.insert(0, str(ROOT / 'puzzle' / 'py'))
 from puzzle import World, build_api, parse_lesson, run  # noqa: E402
 
-EX = ROOT / 'app' / 'explain'
+EX = ROOT / 'puzzle' / 'explain'
 LESSONS = {d['id']: d for f in ('tour', 'basics', 'practice')
-           for d in json.loads((ROOT / 'app' / 'lessons' / f'{f}.json').read_text(encoding='utf8'))}
+           for d in json.loads((ROOT / 'puzzle' / 'lessons' / f'{f}.json').read_text(encoding='utf8'))}
 TOOLS = ['move', 'left', 'right', 'gem', 'sw', 'for', 'while', 'if', 'def', 'var', 'class', 'break', 'continue',
          'fstring', 'listcomp', 'dict', 'try', 'with']
 COLOR = re.compile(r'#[0-9a-fA-F]{3,8}\b(?![-_])|rgba?\(|hsla?\(')

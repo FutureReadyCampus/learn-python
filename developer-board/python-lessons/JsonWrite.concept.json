@@ -1,0 +1,31 @@
+{
+  "lesson_id": "JsonWrite",
+  "lesson": {
+    "title": "처리한 자료를 JSON으로 표현하기",
+    "sidebar_title": "처리한 자료를 JSON으로 표현하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 808
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "JsonWrite.concept",
+  "path": "/python/ch08-28-01",
+  "display_order": 10,
+  "template": "explanation",
+  "title": "처리한 자료를 JSON으로 표현하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>Python에서 만든 결과를 다른 프로그램에 전하려면 JSON 문자열로 바꿀 수 있어요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>json.loads(text)</td><td>JSON 문자열을 Python 값으로</td></tr><tr><td>json.dumps(data)</td><td>Python 값을 JSON 문자열로</td></tr><tr><td>왕복 변환</td><td>다시 읽었을 때 자료의 내용 확인</td></tr></tbody></table><p>dumps의 결과는 딕셔너리 자체가 아니라 문자열이에요. JSON에서는 True가 true, None이 null로 표현돼요. 출력의 공백이나 키 순서만으로 자료가 다른지 판단하지 않아요. 다시 loads로 읽은 자료의 구조와 값을 비교해요.</p><pre><code>data = {&#x27;count&#x27;: 2, &#x27;active&#x27;: True, &#x27;note&#x27;: None}\nimport json\ntext = json.dumps(data)\nprint(text)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

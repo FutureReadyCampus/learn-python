@@ -1,0 +1,36 @@
+{
+  "lesson_id": "Bridge15_02ReadFile",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/26"
+    }
+  ],
+  "lesson": {
+    "title": "read로 메모를 꺼내 봐요",
+    "chapterTitle": "파일에서 글을 읽고 써요",
+    "display_chapter": 6,
+    "display_order": 604,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  },
+  "template": "exercise",
+  "id": "Bridge15_02ReadFile.bridge_read_file_exercise",
+  "path": "/python/ch15-02-02",
+  "title": "이번 실행에서 준비한 메모를 읽어 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>bring water</code></pre>",
+  "goal": "이번 실행에서 준비한 메모를 읽어 봐요.",
+  "instructions": [
+    "위쪽의 파일 준비 코드는 그대로 두세요.",
+    "주석 아래에 note.txt를 읽기 모드로 여는 with문을 써 보세요. 파일을 부를 이름은 note, 글자 저장 방식은 'utf-8'로 해요.",
+    "그 안에서 read()로 꺼낸 글을 print()로 보여 주세요. 들여쓰기도 확인해 보세요."
+  ],
+  "starter": "with open('note.txt', 'w', encoding='utf-8') as note:\n    note.write('bring water')\n# 아래에서 파일을 읽기용으로 열고 글을 출력해 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "bring water\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "with open('note.txt', 'w', encoding='utf-8') as note:\n    note.write('bring water')\nwith open('note.txt', 'r', encoding='utf-8') as note:\n    print(note.read())"
+  },
+  "sidebar_title": "메모 조회"
+}

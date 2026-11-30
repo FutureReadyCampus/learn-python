@@ -1,0 +1,56 @@
+{
+  "index": 5,
+  "text": "<p>바깥 목록의 항목을 먼저 고르고 그 안의 항목을 고르는 두 단계 조회를 익혔어요. 중간 자료를 변수에 담아 나누어 조회해도 같아요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingNestedLists.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "먼저 안쪽 목록을 고르고, 그 목록의 문자열과 문자열 속 글자를 차례로 골랐어요.",
+    "question": "좌석표에서 줄을 고르는 일과 줄 안의 자리를 고르는 일은 어떻게 나뉠까요? 반마다 학생 수가 달라도 중첩 리스트로 나타낼 수 있을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 39,
+  "original_stage": 6,
+  "original_en": "<p>Excellent! You now understand nested subscripting very well.</p>\n<p>We can still use all the list methods and functions we learned before.\nFor example we can add a new word to the last sublist of <code>strings</code> with <code>append</code>,\nto come after <code>'you'</code>:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">strings</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">]</span><span class=\"o\">.</span><span class=\"n\">append</span><span class=\"p\">(</span><span class=\"s2\">\"today?\"</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>After all, the sublist <code>strings[1]</code> is still a list like any other!</p>\n<p>On the next page we will learn about looping over nested lists.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch08-03-06",
+  "lesson_id": "NestedLookup",
+  "sidebar_title": "중첩 리스트 정리",
+  "lesson": {
+    "title": "목록 안의 목록과 두 번의 조회",
+    "sidebar_title": "목록 안의 목록과 두 번의 조회",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 801
+  },
+  "source_lesson_id": "IntroducingNestedLists",
+  "display_order": 850
+}

@@ -1,0 +1,31 @@
+{
+  "lesson_id": "DictAmounts",
+  "lesson": {
+    "title": "수량과 가격으로 금액 계산하기",
+    "sidebar_title": "수량과 가격으로 금액 계산하기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 708
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictAmounts.concept",
+  "path": "/python/ch07-28-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "수량과 가격으로 금액 계산하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>같은 상품 이름으로 수량표와 가격표를 연결해 상품별 금액과 전체 금액을 구해 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>사과: 수량 2, 가격 3</td><td>금액 6</td></tr><tr><td>배: 수량 1, 가격 4</td><td>금액 4</td></tr><tr><td>전체 금액</td><td>6 + 4 = 10</td></tr></tbody></table><p>반복에서는 수량표의 키를 꺼내요. 같은 키로 두 표의 값을 찾아 곱한 뒤 상품별 결과에 담고 전체 금액에도 더해요. 이번 과제에서는 수량표의 모든 키가 가격표에 있다고 가정해요. 가격표에만 있는 다른 상품은 합계에 넣지 않아요.</p><pre><code>quantities = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 1}\nprices = {&#x27;사과&#x27;: 3, &#x27;배&#x27;: 4}\namounts = {}\ntotal = 0\nfor item in quantities:\n    amount = quantities[item] * prices[item]\n    amounts[item] = amount\n    total += amount\nprint({&#x27;amounts&#x27;: amounts, &#x27;total&#x27;: total})\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

@@ -1,0 +1,53 @@
+{
+  "index": 2,
+  "text": "<p>컴퓨터에 계산을 부탁하고, 숫자에 이름을 붙여 같은 계산에 다시 사용했습니다.</p><table><thead><tr><th>구분</th><th>이번에 한 일</th></tr></thead><tbody><tr><td>변수 이름</td><td>x, price, count, fee처럼 값을 다시 찾을 때 쓴 이름입니다.</td></tr><tr><td>현재 값</td><td>실행 중 그 이름에 가장 최근에 대입한 값입니다.</td></tr><tr><td>계산 결과</td><td>현재 값으로 계산한 답입니다. print로 화면에 보여 주었습니다.</td></tr></tbody></table><h3>계산할 수 있는 형태로 바꾸었습니다</h3><ol><li>물건 가격, 개수, 포장비처럼 계산에 필요한 수량을 골랐습니다.</li><li>물건값을 먼저 곱하고 포장비를 한 번 더하는 식으로 표현했습니다.</li><li>개수가 달라지면 파일에 적힌 초기 값을 고쳐 다시 실행했습니다.</li><li>실행 결과를 예상과 비교했습니다.</li></ol><p>문제에서 필요한 정보를 골라 계산할 수 있는 형태로 표현하는 것이 컴퓨팅 사고의 한 예입니다.</p><h3>자기 말로 확인해 봅시다</h3><p>x에 8을 대입하고 x에 2를 더했다면, <strong>현재 x 값은 무엇이고 계산 결과는 무엇인가요?</strong> 물건 개수만 달라지면 어느 줄을 바꾸어야 하나요?</p><p>다음 Lesson에서는 숫자와 글자를 비교해 봐요. 뒤의 문자열 변수 Lesson에서는 숫자에 붙였던 이름을 글자에도 붙여 봐요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingTheShell.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">친구 네 명의 영화표와 팝콘 값을 한 식으로 나타냈어요.</p><h3>핵심 개념 다시 보기</h3><p>이야기 속 수량과 관계를 계산식(Expression)으로 옮기면 어떤 계산이 필요한지 확인할 수 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>영화표는 사람 수만큼 사지만 팝콘과 쿠폰은 한 번만 계산해요. 이 차이를 놓치면 같은 비용을 여러 번 더하거나 할인까지 사람 수만큼 빼게 돼요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>영화 이야기에서 사람 수, 표 값, 팝콘 값, 할인 금액을 골라 계산 기호로 적었어요. 필요한 정보만 골라 나타내는 일이 추상화예요.</p></li><li><h3>알고리즘 설계</h3><p>표 값들을 모으고, 팝콘 값을 더하고, 할인한 뒤, 사람 수로 나누는 순서를 정했어요. 이렇게 실행할 순서를 만드는 일이 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">친구가 다섯 명이고 각자 표 한 장을 산다면, 표 장수와 마지막에 나눌 사람 수는 각각 어떻게 바뀔까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>팝콘을 두 세트 사되 쿠폰은 한 번만 쓴다면 식의 어디를 바꿔야 할까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 1,
+  "original_stage": 3,
+  "original_en": "<p>Excellent! Keep experimenting. When you're ready, click 'Next' to continue.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch01-01-05",
+  "lesson_id": "NumericVariables",
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "title": "숫자 변수 정리",
+  "sidebar_title": "숫자 변수 정리",
+  "display_order": 50,
+  "code_images": true,
+  "source_lesson_id": "IntroducingTheShell"
+}

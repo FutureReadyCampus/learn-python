@@ -1,0 +1,48 @@
+{
+  "lesson_id": "OtherComparisonOperators",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/20"
+    }
+  ],
+  "template": "quiz",
+  "id": "OtherComparisonOperators.bridge_boundary_quiz",
+  "path": "/python/ch05-07-10",
+  "title": "기준에 딱 맞는 값도 살펴볼까요?",
+  "text": "<p>스티커가 5개 이상이면 &#x27;gift&#x27;, 그렇지 않으면 &#x27;wait&#x27;를 보여 주는 규칙이에요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "기준이 5개 이상일 때, 5개도 포함하는 식은 무엇일까요?",
+      "choices": [
+        "stickers < 5",
+        "stickers > 5",
+        "stickers >= 5"
+      ],
+      "answer": 2,
+      "explanation": ">=는 크거나 같다는 뜻이에요.",
+      "id": "boundary-1"
+    },
+    {
+      "question": "stickers가 4라면 위 선물 규칙은 어떤 글자를 보여 줄까요?",
+      "choices": [
+        "gift",
+        "wait",
+        "두 글자 모두"
+      ],
+      "answer": 1,
+      "explanation": "4는 5보다 작아서 else 쪽을 실행해요.",
+      "id": "boundary-2"
+    }
+  ],
+  "sidebar_title": "경계값 확인",
+  "lesson": {
+    "title": "비교로 글자·최솟값 다루기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "sidebar_title": "비교로 글자·최솟값 다루기",
+    "withdrawn": true
+  }
+}

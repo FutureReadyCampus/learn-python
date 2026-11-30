@@ -1,0 +1,64 @@
+{
+  "id": "IntroducingVariables.number_change",
+  "name": "number_change",
+  "text": "<h2>두 자루를 받고 현재 수를 바꿔요</h2><p>연필 7자루에 친구가 2자루를 더 주었어요. 지금은 9자루예요. 첫 줄의 pencils = 7은 그대로 두고, 그 아래 줄에 pencils에 새 값 9를 기억하게 하는 명령을 넣어요. 맨 아래 print(pencils)는 준비되어 있어요. 이름 pencils는 그대로이고, 그 이름으로 찾는 현재 값이 7에서 9로 바뀌어요. 7과 9를 더하는 일이 아니에요.</p>",
+  "hints": [
+    "처음 기억할 때와 같은 = 명령을 한 번 더 써요. 이번 오른쪽 값은 현재 연필 수예요."
+  ],
+  "mode": "editor",
+  "starter": "pencils = 7\n# 여기에 현재 수를 9로 바꿀 한 줄을 써요\nprint(pencils)",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "pencils = 7\npencils = 9\nprint(pencils)"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "처음 값과 현재 값을 차례로 따라가요",
+    "why": "처음 수와 지금 수를 구별해요. 명령을 따라 현재 값이 어떻게 바뀌는지 확인하는 연습이에요.",
+    "question": "연필을 두 자루 더 받았어요. 지금 기억할 수는 무엇일까요? 새 값을 적는 줄을 찾아봐요.",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "previous_exercise": "IntroducingVariables.number_read",
+  "title": "늘어난 연필 수로 바꿔 봐요",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.number_change",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.number_change"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

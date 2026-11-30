@@ -1,0 +1,104 @@
+{
+  "lesson_id": "ListRemoval",
+  "lesson": {
+    "title": "자리로 빼기와 값으로 지우기",
+    "sidebar_title": "자리로 빼기와 값으로 지우기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 406,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListRemoval.practice",
+  "path": "/python/ch04-26-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 자리로 빼기와 값으로 지우기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>items에서 target과 같은 첫 항목을 지운 뒤 남은 리스트를 출력해요. target은 반드시 한 번 이상 들어 있어요.</p><p>맨 위의 입력 자료는 그대로 두고 아래의 핵심 코드를 완성해요. 실행 결과는 현재 자료로 보여 주고, 채점에서는 길이와 값이 다른 자료도 확인해요.</p>",
+  "starter": "items = ['빵', '우유', '빵']\ntarget = '빵'\n# target과 같은 첫 값만 지워요.\nprint(items)\n",
+  "brief": {
+    "kind": "write",
+    "goal": "items에서 target과 같은 첫 항목을 지운 뒤 남은 리스트를 출력해요. target은 반드시 한 번 이상 들어 있어요.",
+    "instructions": [
+      "입력 변수 이름은 유지해요. 주석 아래의 핵심 부분을 완성해요.",
+      "문제에서 요청한 결과만 출력해요. 현재 예제의 결과를 그대로 적지 않아요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "표에 입력 자료와 처리 뒤의 값을 나란히 적어 보세요.",
+    "처리 순서와 마지막 출력 위치를 확인해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "sequence",
+    "inputs": {
+      "items": [
+        "빵",
+        "우유",
+        "빵"
+      ],
+      "target": "빵"
+    },
+    "cases": [
+      {
+        "values": {
+          "items": [
+            "빵",
+            "우유",
+            "빵"
+          ],
+          "target": "빵"
+        },
+        "output": "['우유', '빵']\n"
+      },
+      {
+        "values": {
+          "items": [
+            "물"
+          ],
+          "target": "물"
+        },
+        "output": "[]\n"
+      },
+      {
+        "values": {
+          "items": [
+            "A",
+            "B",
+            "B",
+            "C"
+          ],
+          "target": "B"
+        },
+        "output": "['A', 'B', 'C']\n"
+      },
+      {
+        "values": {
+          "items": [
+            "x",
+            "y"
+          ],
+          "target": "y"
+        },
+        "output": "['x']\n"
+      }
+    ],
+    "output": "['우유', '빵']\n",
+    "program": "items = ['빵', '우유', '빵']\ntarget = '빵'\nitems.remove(target)\nprint(items)\n",
+    "feedback": "목록의 길이와 값이 달라도 규칙에 맞게 동작하는지 확인해요. 초기화·조건의 경계·출력 위치를 살펴보세요."
+  }
+}

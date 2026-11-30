@@ -1,0 +1,59 @@
+{
+  "id": "IntroducingVariables.easy_quiz",
+  "lesson_id": "IntroducingVariables",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch03-01-07",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "문자열 변수 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>네 문제로 이름에 글자를 기억하고, 이름과 따옴표 안의 글자를 구별해 봐요. 답을 확인한 뒤 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-assign-text",
+      "question": "word에 인사말 안녕을 저장하는 코드는 무엇일까요?",
+      "choices": [
+        "word = '안녕'",
+        "print('word')",
+        "'word'"
+      ],
+      "answer": 0,
+      "explanation": "word = '안녕'은 word라는 이름에 문자열 안녕을 저장해요."
+    },
+    {
+      "id": "easy-read-text",
+      "question": "word = '안녕'을 실행한 뒤 print(word)를 실행하면 무엇이 나올까요?",
+      "choices": [
+        "word",
+        "안녕",
+        "아무것도 나오지 않아요."
+      ],
+      "answer": 1,
+      "explanation": "따옴표 없는 word는 이름에 저장된 값 안녕을 꺼내요."
+    },
+    {
+      "id": "easy-literal-name",
+      "question": "word = '안녕'을 실행한 뒤 print('word')를 실행하면 무엇이 나올까요?",
+      "choices": [
+        "안녕",
+        "오류가 나요.",
+        "word"
+      ],
+      "answer": 2,
+      "explanation": "'word'는 따옴표 안의 글자 그대로예요. 변수 word에 저장된 값을 꺼내지 않아요."
+    },
+    {
+      "id": "easy-assign-text-no-output",
+      "question": "word = 'hello' 한 줄만 실행하면 화면에 무엇이 보일까요?",
+      "choices": [
+        "hello",
+        "word",
+        "아무것도 나오지 않아요."
+      ],
+      "answer": 2,
+      "explanation": "word = 'hello'는 hello라는 글자를 word라는 이름으로 기억해요. 화면에 보이게 하려면 print(word)를 실행해야 해요."
+    }
+  ],
+  "embedded_in": "IntroducingVariables.word_assign"
+}

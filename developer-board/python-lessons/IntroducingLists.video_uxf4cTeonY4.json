@@ -1,0 +1,35 @@
+{
+  "id": "IntroducingLists.video_uxf4cTeonY4",
+  "lesson_id": "IntroducingLists",
+  "path": "/python/ch04-21-05",
+  "template": "explanation",
+  "title": "영상 · 리스트",
+  "sidebar_title": "리스트 영상",
+  "text": "<p>여러 값을 하나의 목록에 담고 꺼내는 모습을 봐요. 리스트의 순서가 값의 자리와 어떻게 연결되는지 살펴봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-uxf4cTeonY4",
+    "video_id": "uxf4cTeonY4",
+    "title": "1분 파이썬 - (16) 리스트 1",
+    "creator": "나도코딩",
+    "duration_seconds": 85,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=uxf4cTeonY4"
+    }
+  ],
+  "lesson": {
+    "title": "여러 값을 리스트에 담기",
+    "chapterTitle": "리스트 기초",
+    "sidebar_title": "여러 값을 리스트에 담기",
+    "display_chapter": 4,
+    "display_order": 401,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  }
+}

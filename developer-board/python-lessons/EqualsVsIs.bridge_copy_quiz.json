@@ -1,0 +1,46 @@
+{
+  "lesson_id": "EqualsVsIs",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/18"
+    }
+  ],
+  "template": "quiz",
+  "id": "EqualsVsIs.bridge_copy_quiz",
+  "path": "/python/ch06-12-06",
+  "title": "목록을 따로 바꿔 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "mine = shared만 쓰면 리스트가 하나 더 생길까요?",
+      "choices": [
+        "네, 복사본이 생겨요",
+        "아니요, 같은 리스트를 가리켜요",
+        "리스트가 사라져요"
+      ],
+      "answer": 1,
+      "explanation": "대입만 하면 같은 리스트를 두 이름으로 찾아요.",
+      "id": "copy-1"
+    },
+    {
+      "question": "문자열만 담은 리스트를 따로 바꾸려면 무엇을 쓸까요?",
+      "choices": [
+        "shared == mine",
+        "shared is mine",
+        "shared.copy()"
+      ],
+      "answer": 2,
+      "explanation": "copy()로 바깥 리스트를 따로 만들어요.",
+      "id": "copy-2"
+    }
+  ],
+  "sidebar_title": "리스트 복사 확인",
+  "lesson": {
+    "title": "`==`와 `is`, 하나의 값을 가리키는 여러 이름을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

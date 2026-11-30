@@ -1,0 +1,53 @@
+{
+  "index": 7,
+  "text": "<p>잘했어요! 꽤 어려웠죠.</p>\n<p>이제 여러 줄의 글을 이어 붙여 문자열을 만들고, 플레이어에게 보드를 보여 주는 방법을 알게 됐어요.</p>\n<p>다음에는 파이썬의 타입(값의 종류)에 대해 더 배우고, 타입을 바꾸는 방법과 플레이어에게서 입력을 받는 방법을 배워요.\n벌써 프로젝트의 절반쯤 왔어요. 계속해 보세요!</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "NewlinesAndFormatBoard.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "칸의 글자를 잇고 줄바꿈을 넣어 게임판을 여러 줄 문자열로 만들었어요.",
+    "question": "칸 사이의 |를 다른 선으로 바꾸면, 판에 저장한 X와 O까지 바꿔야 할까요? 마지막 줄 뒤에도 줄바꿈을 붙이면 기대한 문자열과 정확히 같을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">칸의 글자를 잇고 줄바꿈을 넣어 게임판을 여러 줄 문자열로 만들었어요.</p><h3>핵심 개념 다시 보기</h3><p>저장한 판과 보여 줄 글자는 나눠 다룰 수 있어요. \\n은 출력에서 다음 줄로 내려가며, 반환한 문자열은 다른 코드도 사용할 수 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>칸을 전부 바로 붙이면 어느 줄의 표시인지 읽기 어려워요. print로만 보여 주면 다른 함수가 판의 글자를 받아 쓰기도 어려워요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>같은 X와 O를 자료로 보관하는 모양과 화면에 보여 주는 모양을 구별했어요. 목적에 맞는 표현을 정하는 추상화예요.</p></li><li><h3>문제 분해</h3><p>줄 글자 만들기와 게임의 승리 확인을 서로 다른 함수로 나누었어요. 한 기능씩 고칠 수 있게 하는 문제 분해예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">칸 사이의 |를 다른 선으로 바꾸면, 판에 저장한 X와 O까지 바꿔야 할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>마지막 줄 뒤에도 줄바꿈을 붙이면 기대한 문자열과 정확히 같을까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 52,
+  "original_stage": 8,
+  "original_en": "<p>Great work! That was quite challenging.</p>\n<p>Now you have mastered how to build up a string of multiple lines of text, and solved the problem of displaying the board to the players.</p>\n<p>Next you will learn more about types in Python and how to convert them, and how to get input from the players.\nYou are already about halfway done with the project. Keep going!</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch11-02-08",
+  "lesson_id": "NewlinesAndFormatBoard",
+  "lesson": {
+    "title": "줄바꿈 문자와 `format_board`를 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

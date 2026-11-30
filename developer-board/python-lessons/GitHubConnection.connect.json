@@ -1,0 +1,29 @@
+{
+  "id": "GitHubConnection.connect",
+  "lesson_id": "GitHubConnection",
+  "template": "explanation",
+  "path": "/python/ch02-05-01",
+  "origin": "authored",
+  "file_edition_active": true,
+  "reading": true,
+  "text": "<p>앞에서는 내 PC에 커밋을 남겼어요. 이번에는 그 이력을 GitHub에도 보내 봐요. <strong>GitHub 계정의 저장소는 원격(remote) 저장소</strong>, 내 PC에서 작업하는 저장소는 <strong>로컬 저장소</strong>예요. 원격 주소는 사람마다 달라요.</p>\n<h3>웹브라우저 · 빈 저장소 만들기</h3>\n<ol>\n<li><a href=\"https://github.com/\">GitHub</a>에 내 계정으로 로그인해요. 계정이 없다면 화면 안내에 따라 먼저 준비해요.</li>\n<li><strong>+ → New repository</strong>에서 저장소 이름을 <code>security-agent-toolkit</code>으로 정해요. 소유자가 내 계정인지 확인해요.</li>\n<li>학습 코드만 공개하려면 <strong>Public</strong>을 선택할 수 있어요. 개인 자료가 있다면 먼저 공개할 범위를 강사와 확인해요.</li>\n<li><strong>README·.gitignore·License를 추가하지 않고</strong> 빈 저장소를 만들어요. 로컬에 이미 만든 파일과 첫 커밋을 보낼 것이기 때문이에요.</li>\n<li>화면의 <strong>HTTPS 저장소 주소</strong>를 복사해요. <code>https://github.com/내아이디/security-agent-toolkit.git</code> 모양이에요.</li>\n</ol>\n<p>이미 같은 이름의 저장소가 있다면 새로 만들거나 덮어쓰지 않아요. 내 저장소인지, 기록이 있는지 먼저 확인해요. 기존 기록이 있다면 빈 저장소용 순서를 그대로 진행하지 말고 강사·AI와 상태를 비교해요.</p>\n<h3>터미널 · 현재 연결 확인</h3>\n<p>VS Code에서 <strong>security-agent-toolkit 맨 위</strong>의 터미널을 열어 봐요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/02fbcdf8b5bce6634728.png\" alt=\"직접 입력할 코드·명령: pwd\ngit status\ngit remote -v\" width=\"147\" height=\"92\" loading=\"lazy\"></figure><p><code>pwd</code>가 프로젝트 이름으로 끝나고 현재 줄기가 <code>main</code>인지 확인해요. 원격이 아직 없으면 <code>remote -v</code>에 주소가 나오지 않아도 정상이에요. 주소가 이미 나오면 내 저장소와 맞는지 먼저 읽어 봐요.</p>\n<h3>터미널 · 내 원격 주소 등록</h3>\n<p><strong>origin이 아직 없을 때만</strong> 아래 주소를 내 GitHub의 HTTPS 주소로 바꾸어 실행해요. <code>origin</code>은 이번 원격 저장소에 붙이는 짧은 이름이에요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/a909f6fc8e827a119545.png\" alt=\"직접 입력할 코드·명령: git remote add origin https://github.com/내아이디/security-agent-toolkit.git\ngit remote -v\" width=\"746\" height=\"68\" loading=\"lazy\"></figure><p>fetch·push 두 줄의 origin이 내 계정의 같은 저장소를 가리키면 돼요. 이 단어들은 원격 주소의 용도 표시예요. 이미 올바른 origin이 있으면 <code>remote add</code>를 반복하지 않아요. 다른 주소가 보이면 자동으로 지우거나 바꾸지 말고 확인해요.</p>\n<h3>터미널 · 첫 푸시</h3>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/1d5a030cec312c911954.png\" alt=\"직접 입력할 코드·명령: git push -u origin main\" width=\"242\" height=\"44\" loading=\"lazy\"></figure><p><strong>push</strong>는 로컬 커밋을 원격 저장소로 보내는 일이에요. <code>-u</code>는 앞으로 <code>main</code>을 보낼 곳을 기억하게 해요. 이후에는 같은 원격으로 <code>git push</code>만 사용할 수 있어요. GitHub 로그인이 필요하면 안내된 브라우저에서 내 계정으로 인증해요. 비밀번호·인증 코드·토큰은 AI 채팅에 보내지 않아요.</p>\n<h3>웹브라우저 · 파일과 커밋 확인</h3>\n<p>내 GitHub 저장소를 새로고침해 <strong>agent_core/main.py</strong>, <strong>.gitignore</strong>, 첫 커밋 메시지를 확인해요. <code>main.py</code>를 열어 <code>x = 3</code>이 있는지도 읽어 봐요. Git은 파일을 기록하므로 아직 파일이 없는 <code>docs</code> 폴더는 보이지 않아도 정상이에요.</p>\n<p><code>rejected</code>나 <code>fetch first</code>가 나오면 원격에 다른 이력이 있을 수 있어요. 오류 문장과 현재 상태를 강사·AI와 확인해요. 강제 푸시나 reset으로 맞추지 않아요.</p>\n<p><strong>여기까지 확인:</strong> 내 PC의 첫 커밋과 파일 내용이 내 GitHub 저장소에도 보여요. 코드를 실행한 출력은 자동으로 올라가지 않아요. 다음에는 같은 파일을 고치고 차이를 확인해요.</p>\n",
+  "title": "빈 저장소 연결·푸시",
+  "sidebar_title": "빈 저장소 연결·푸시",
+  "code_images": true,
+  "display_order": 10,
+  "lesson": {
+    "title": "GitHub 연결",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "GitHub 연결",
+    "display_chapter": 2,
+    "display_order": 205,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "sources": [
+    {
+      "label": "GitHub 공식 · 로컬 코드 연결",
+      "url": "https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github"
+    }
+  ]
+}

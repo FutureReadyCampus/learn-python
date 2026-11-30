@@ -1,0 +1,35 @@
+{
+  "id": "FunctionScope.video_lMeKbV8FOX8",
+  "lesson_id": "FunctionScope",
+  "path": "/python/ch09-26-04",
+  "template": "explanation",
+  "title": "영상 · 전역변수",
+  "sidebar_title": "전역변수 영상",
+  "text": "<p>함수 밖의 값을 읽는 경우와 바꾸는 경우를 구별해요. 예시의 global은 함수 안팎의 이름을 비교하는 참고로 봐요.</p>",
+  "display_order": 1,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-lMeKbV8FOX8",
+    "video_id": "lMeKbV8FOX8",
+    "title": "1분 파이썬 - (44) 전역변수",
+    "creator": "나도코딩",
+    "duration_seconds": 80,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=lMeKbV8FOX8"
+    }
+  ],
+  "lesson": {
+    "title": "함수 안과 밖의 변수 구별하기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "함수 안과 밖의 변수 구별하기",
+    "display_chapter": 9,
+    "display_order": 906,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

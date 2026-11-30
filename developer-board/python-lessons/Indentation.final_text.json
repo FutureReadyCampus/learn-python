@@ -1,0 +1,55 @@
+{
+  "index": 4,
+  "text": "<p>반복 본문은 매 항목마다, 반복 밖은 반복이 끝난 뒤 실행돼요. 들여쓰기를 바꾸면 실행 횟수와 순서가 달라져요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "Indentation.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "반복할 줄과 반복 밖에서 한 번 할 줄을 구별했어요.",
+    "question": "도시락을 하나씩 포장하고 마지막에 상자를 닫는다면 어느 일을 반복 밖에 둘까요? 포장을 세 번 하고 마지막에 완료라고 한 번 쓰려면 어느 줄을 반복 밖에 둘까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 10,
+  "original_stage": 5,
+  "original_en": "<p>When you indent, you should always indent by 4 spaces. Any consistent indentation is actually acceptable, but 4 spaces is the convention that almost everyone follows. Note that the editor generally makes this easy for you. For example, if you press the 'Tab' key on your keyboard in the editor, it will insert 4 spaces for you.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch04-02-05",
+  "lesson_id": "Indentation",
+  "sidebar_title": "들여쓰기 정리",
+  "lesson": {
+    "title": "반복 안과 밖의 실행 구별하기",
+    "sidebar_title": "반복 안과 밖의 실행 구별하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 502,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "display_order": 140
+}

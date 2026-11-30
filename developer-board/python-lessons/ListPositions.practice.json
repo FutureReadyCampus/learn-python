@@ -1,0 +1,99 @@
+{
+  "lesson_id": "ListPositions",
+  "lesson": {
+    "title": "개수와 자리 구별하기",
+    "sidebar_title": "개수와 자리 구별하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 402,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListPositions.practice",
+  "path": "/python/ch04-22-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 개수와 자리 구별하기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>항목이 하나 이상인 names의 개수를 먼저 출력하고 마지막 항목을 다음 줄에 출력해요.</p><p>맨 위의 입력 자료는 그대로 두고 아래의 핵심 코드를 완성해요. 실행 결과는 현재 자료로 보여 주고, 채점에서는 길이와 값이 다른 자료도 확인해요.</p>",
+  "starter": "names = ['민수', '지수', '영희']\n# 개수와 마지막 값을 순서대로 출력해요.\nprint()\nprint()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "항목이 하나 이상인 names의 개수를 먼저 출력하고 마지막 항목을 다음 줄에 출력해요.",
+    "instructions": [
+      "입력 변수 이름은 유지해요. 주석 아래의 핵심 부분을 완성해요.",
+      "문제에서 요청한 결과만 출력해요. 현재 예제의 결과를 그대로 적지 않아요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "표에 입력 자료와 처리 뒤의 값을 나란히 적어 보세요.",
+    "처리 순서와 마지막 출력 위치를 확인해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "sequence",
+    "inputs": {
+      "names": [
+        "민수",
+        "지수",
+        "영희"
+      ]
+    },
+    "cases": [
+      {
+        "values": {
+          "names": [
+            "민수",
+            "지수",
+            "영희"
+          ]
+        },
+        "output": "3\n영희\n"
+      },
+      {
+        "values": {
+          "names": [
+            "수진"
+          ]
+        },
+        "output": "1\n수진\n"
+      },
+      {
+        "values": {
+          "names": [
+            "가",
+            "나"
+          ]
+        },
+        "output": "2\n나\n"
+      },
+      {
+        "values": {
+          "names": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "output": "4\nd\n"
+      }
+    ],
+    "output": "3\n영희\n",
+    "program": "names = ['민수', '지수', '영희']\nprint(len(names))\nprint(names[len(names) - 1])\n",
+    "feedback": "목록의 길이와 값이 달라도 규칙에 맞게 동작하는지 확인해요. 초기화·조건의 경계·출력 위치를 살펴보세요."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "IntroducingTheShell.easy_quiz",
+  "lesson_id": "IntroducingTheShell",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch01-01-11",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "첫 계산과 출력 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-add",
+      "question": "print(2 + 3)을 실행하면 무엇이 나올까요?",
+      "choices": [
+        "2",
+        "5",
+        "23"
+      ],
+      "answer": 1,
+      "explanation": "+는 두 수를 더해요. 2와 3을 더한 5가 나와요."
+    },
+    {
+      "id": "easy-multiply",
+      "question": "Python에서 곱하기를 할 때 쓰는 기호는 무엇일까요?",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "answer": 2,
+      "explanation": "곱하기는 *로 적어요. 예를 들어 2 * 3은 6이에요."
+    },
+    {
+      "id": "easy-print",
+      "question": "print(4 + 1)에서 print는 어떤 일을 할까요?",
+      "choices": [
+        "괄호 안의 값을 화면에 보여 줘요.",
+        "숫자 4를 지워요.",
+        "덧셈을 뺄셈으로 바꿔요."
+      ],
+      "answer": 0,
+      "explanation": "print는 괄호 안의 값을 화면에 보여 줘요. 이 코드는 계산 결과 5를 보여 줘요."
+    }
+  ],
+  "embedded_in": "IntroducingTheShell.first_expression"
+}

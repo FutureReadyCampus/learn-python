@@ -1,0 +1,63 @@
+{
+  "id": "NavigatingShellHistory.square",
+  "name": "square",
+  "text": "<p>가로 여섯 칸짜리 줄이 세로로 여섯 줄 있어요. 한 줄 수를 여섯 번 모으므로 <code>6 * 6</code>이에요. <code>** 2</code>는 앞의 수를 두 개 곱한다는 표시예요. 두 배인 <code>* 2</code>와 구별해요.</p><h2>정사각형의 타일 수</h2><p>정사각형 바닥의 한 변에 타일을 6개씩 놓아요. 가로 6개, 세로 6개라면 모두 몇 개가 필요할까요? 6과 2, 제곱 연산자 **를 사용해 계산식 한 개를 써 보세요. 6 ** 2는 6 * 6처럼 6을 두 개 곱한다는 뜻이에요.</p>",
+  "hints": [
+    "6 * 2는 여섯 개를 두 묶음 모으는 계산이에요. 정사각형은 여섯 줄에 여섯 개씩 있어요.",
+    "제곱 연산자는 별표 두 개 **예요. 6의 제곱은 6 ** 2로 적어요."
+  ],
+  "solution": {
+    "tokens": [
+      "6 ** 2"
+    ],
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>문제에 나온 두 수와 새 연산자로 식 한 개를 써요.</p>"
+    }
+  ],
+  "mode": "shell",
+  "starter": "",
+  "reading": false,
+  "thinking": {
+    "focus": "반복되는 곱셈을 짧은 규칙으로 써요",
+    "why": "여섯 줄의 타일을 하나씩 세는 대신 한 변의 길이를 두 번 곱해요. 같은 모양의 다른 크기에도 쓸 수 있는 규칙이에요.",
+    "question": "한 변이 8개라면 식의 어느 숫자를 바꾸면 될까요? 6 * 2와 6 ** 2는 왜 다른가요?",
+    "activity": "반복되는 관계를 표현해요"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/number_operators.py"
+    }
+  ],
+  "previous_exercise": "NavigatingShellHistory.remainder",
+  "title": "타일은 몇 개 필요할까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/NavigatingShellHistory.square",
+  "lesson_id": "NavigatingShellHistory",
+  "grading": {
+    "kind": "native",
+    "step_id": "NavigatingShellHistory.square"
+  },
+  "lesson": {
+    "title": "파일의 코드를 고쳐 다시 실행해 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

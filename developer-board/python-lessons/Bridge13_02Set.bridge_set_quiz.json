@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge13_02Set",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/1015"
+    }
+  ],
+  "lesson": {
+    "title": "중복을 빼고 종류를 세어 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "quiz",
+  "id": "Bridge13_02Set.bridge_set_quiz",
+  "path": "/python/ch13-02-03",
+  "title": "서로 다른 종류만 세어 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "같은 pear가 두 번 담긴 리스트를 집합으로 바꾸면 pear는 몇 개 남을까요?",
+      "choices": [
+        "1개",
+        "2개",
+        "0개"
+      ],
+      "answer": 0,
+      "explanation": "집합에는 같은 값을 중복해서 넣지 않아요.",
+      "id": "set-1"
+    },
+    {
+      "question": "집합에서 맨 앞 항목을 [0]으로 꺼낼 수 있을까요?",
+      "choices": [
+        "정수 집합에서만 가능해요",
+        "네",
+        "아니요"
+      ],
+      "answer": 2,
+      "explanation": "집합은 위치 번호로 항목을 꺼내지 않아요.",
+      "id": "set-2"
+    }
+  ],
+  "sidebar_title": "집합 확인"
+}

@@ -1,0 +1,66 @@
+{
+  "lesson_id": "NestedIteration",
+  "lesson": {
+    "title": "안쪽 목록까지 차례로 처리하기",
+    "sidebar_title": "안쪽 목록까지 차례로 처리하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 802
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedIteration.quick_check",
+  "path": "/python/ch08-22-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "NestedIteration.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "바깥 반복 변수 group에는?",
+      "choices": [
+        "안쪽 목록 하나",
+        "전체 길이만",
+        "항상 숫자 하나"
+      ],
+      "answer": 0,
+      "explanation": "바깥 목록의 항목이 안쪽 목록이에요."
+    },
+    {
+      "id": "q2",
+      "question": "안쪽 목록이 비어 있으면?",
+      "choices": [
+        "안쪽 본문 0번",
+        "항상 오류",
+        "전체 반복 중단"
+      ],
+      "answer": 0,
+      "explanation": "다음 바깥 항목으로 계속 가요."
+    },
+    {
+      "id": "q3",
+      "question": "모든 값을 읽으려면 안쪽 for는 무엇을 순회하나요?",
+      "choices": [
+        "현재 group",
+        "항상 groups 전체",
+        "숫자 개수만"
+      ],
+      "answer": 0,
+      "explanation": "바깥 반복이 선택한 목록을 읽어요."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "lesson_id": "Bridge17_01Modules",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/29"
+    },
+    {
+      "label": "도구 확인: Python 3.12 math.ceil",
+      "url": "https://docs.python.org/3.12/library/math.html#math.ceil"
+    }
+  ],
+  "lesson": {
+    "title": "선택 · math 모듈로 올림 계산하기",
+    "sidebar_title": "선택 · math 모듈로 올림 계산하기",
+    "chapterTitle": "함수·입력·반환",
+    "chapter_sidebar_title": "함수·입력·반환",
+    "display_chapter_title": "함수·입력·반환",
+    "display_chapter": 9,
+    "display_order": 938,
+    "withdrawn": true
+  },
+  "template": "exercise",
+  "id": "Bridge17_01Modules.bridge_module_exercise",
+  "path": "/python/ch17-01-02",
+  "title": "열한 개를 네 개씩 담을 상자 수를 구해 봐요.",
+  "text": "<p>선택 응용: 필수 과정의 딕셔너리·중첩 자료를 익힌 뒤 풀어요.</p><p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>3</code></pre>",
+  "goal": "열한 개를 네 개씩 담을 상자 수를 구해 봐요.",
+  "instructions": [
+    "import math는 그대로 두세요.",
+    "물건 11개를 상자 하나에 4개씩 담아요. 남는 물건도 모두 담을 상자 수를 math.ceil()로 구해 출력해 보세요."
+  ],
+  "starter": "import math\nprint()",
+  "grading": {
+    "kind": "program",
+    "output": "3\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "import math\nprint(math.ceil(11 / 4))"
+  },
+  "sidebar_title": "상자 수 계산",
+  "source_lesson_id": "Bridge17_01Modules",
+  "display_order": 100
+}

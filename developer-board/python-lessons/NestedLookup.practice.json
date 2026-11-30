@@ -1,0 +1,113 @@
+{
+  "lesson_id": "NestedLookup",
+  "lesson": {
+    "title": "목록 안의 목록과 두 번의 조회",
+    "sidebar_title": "목록 안의 목록과 두 번의 조회",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 801
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedLookup.practice",
+  "path": "/python/ch08-21-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 목록 안의 목록과 두 번의 조회",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>groups의 row번 목록에서 column번 값을 출력해요. 두 자리 번호는 모두 존재하는 위치예요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "groups = [[1, 2], [5, 6]]\nrow = 1\ncolumn = 0\n# 먼저 바깥 목록, 그다음 안쪽 자리를 골라요.\nprint()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "groups의 row번 목록에서 column번 값을 출력해요. 두 자리 번호는 모두 존재하는 위치예요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "groups": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "row": 1,
+      "column": 0
+    },
+    "cases": [
+      {
+        "values": {
+          "groups": [
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "row": 1,
+          "column": 0
+        },
+        "output": "5\n"
+      },
+      {
+        "values": {
+          "groups": [
+            [
+              8
+            ]
+          ],
+          "row": 0,
+          "column": 0
+        },
+        "output": "8\n"
+      },
+      {
+        "values": {
+          "groups": [
+            [],
+            [
+              7,
+              9,
+              3
+            ]
+          ],
+          "row": 1,
+          "column": 2
+        },
+        "output": "3\n"
+      }
+    ],
+    "result_format": "text",
+    "output": "5\n",
+    "program": "groups = [[1, 2], [5, 6]]\nrow = 1\ncolumn = 0\nprint(groups[row][column])\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요."
+  }
+}

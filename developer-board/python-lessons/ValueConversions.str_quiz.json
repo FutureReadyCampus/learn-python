@@ -1,0 +1,47 @@
+{
+  "id": "ValueConversions.str_quiz",
+  "lesson_id": "ValueConversions",
+  "template": "quiz",
+  "path": "/python/ch01-12-02",
+  "title": "변환 결과 확인",
+  "sidebar_title": "변환 결과 확인",
+  "origin": "authored",
+  "file_edition_active": true,
+  "text": "<p>숫자 계산과 문자열 연결의 결과를 구별해 봐요. 안내 문장에 수를 넣는 방법도 골라 봐요.</p>",
+  "lesson": {
+    "title": "자료형 변환",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 변환",
+    "display_chapter": 1,
+    "display_order": 113,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "display_order": 50,
+  "questions": [
+    {
+      "id": "str-concat-result",
+      "question": "print(str(4) + str(2))를 실행하면 무엇이 출력될까요?",
+      "choices": [
+        "42",
+        "6",
+        "'42'",
+        "TypeError"
+      ],
+      "answer": 0,
+      "explanation": "str(4)와 str(2)는 문자열 '4'와 '2'예요. 연결한 결과는 42이고 바깥 따옴표는 출력하지 않아요."
+    },
+    {
+      "id": "str-count-message",
+      "question": "정수 4를 사용해 개수: 4를 출력하려면 어떤 코드를 쓰면 될까요?",
+      "choices": [
+        "print('개수: ' + str(4))",
+        "print('개수: ' + 4)",
+        "print('개수: ' + int('4'))"
+      ],
+      "answer": 0,
+      "explanation": "문자열 연결에는 문자열이 필요해요. str(4)로 바꾸면 연결할 수 있고, int('4')는 정수라서 그대로 연결할 수 없어요."
+    }
+  ],
+  "embedded_in": "StoringCalculationsInVariables.bridge_conversion_explanation"
+}

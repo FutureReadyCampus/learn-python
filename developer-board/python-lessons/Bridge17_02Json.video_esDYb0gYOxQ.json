@@ -1,0 +1,40 @@
+{
+  "id": "Bridge17_02Json.video_esDYb0gYOxQ",
+  "lesson_id": "JsonRead",
+  "path": "/python/ch17-02-04",
+  "template": "explanation",
+  "title": "영상 · JSON이란",
+  "text": "<p>프로그램끼리 주고받는 JSON의 모양을 봐요. 다음 단계에서는 JSON 문자열을 Python 값으로 바꿔요.</p>",
+  "video": {
+    "id": "ros-1006-am-llm-prompt-s23v-esDYb0gYOxQ",
+    "video_id": "esDYb0gYOxQ",
+    "title": "[넓고 얕은 IT 지식 #2] JSON이란?",
+    "creator": "제주코딩베이스캠프",
+    "duration_seconds": 280,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "제주코딩베이스캠프",
+      "url": "https://www.youtube.com/watch?v=esDYb0gYOxQ"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-esDYb0gYOxQ"
+    }
+  ],
+  "sidebar_title": "JSON이란 영상",
+  "source_lesson_id": "Bridge17_02Json",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "모듈을 불러와 JSON 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "sidebar_title": "모듈을 불러와 JSON 읽기",
+    "display_chapter": 8,
+    "display_order": 806,
+    "display_chapter_title": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON"
+  }
+}

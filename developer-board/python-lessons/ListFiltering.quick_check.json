@@ -1,0 +1,66 @@
+{
+  "lesson_id": "ListFiltering",
+  "lesson": {
+    "title": "필요한 값만 새 리스트에 담기",
+    "sidebar_title": "필요한 값만 새 리스트에 담기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 508,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListFiltering.quick_check",
+  "path": "/python/ch05-28-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ListFiltering.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "선별 뒤 결과 항목 수는?",
+      "choices": [
+        "항상 같아요",
+        "줄어들 수 있어요",
+        "항상 1개예요"
+      ],
+      "answer": 1,
+      "explanation": "조건에 맞는 값만 남아요."
+    },
+    {
+      "id": "q2",
+      "question": "선별에서 append는 어디에 두나요?",
+      "choices": [
+        "조건이 맞는 if 안",
+        "반복이 끝난 뒤만",
+        "초기화 앞"
+      ],
+      "answer": 0,
+      "explanation": "조건이 참인 항목만 추가해요."
+    },
+    {
+      "id": "q3",
+      "question": "조건에 맞는 값이 없으면?",
+      "choices": [
+        "[]",
+        "None",
+        "오류"
+      ],
+      "answer": 0,
+      "explanation": "결과 리스트는 빈 채로 남아요."
+    }
+  ]
+}

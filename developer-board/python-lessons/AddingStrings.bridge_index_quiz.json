@@ -1,0 +1,51 @@
+{
+  "lesson_id": "ListPositions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "quiz",
+  "id": "AddingStrings.bridge_index_quiz",
+  "path": "/python/ch02-02-06",
+  "title": "글자의 자리를 찾아볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "'BUS'[1]은 어떤 글자일까요?",
+      "choices": [
+        "U",
+        "S",
+        "B"
+      ],
+      "answer": 0,
+      "explanation": "맨 앞 B의 번호가 0이므로 1번은 U예요.",
+      "id": "index-1"
+    },
+    {
+      "question": "'BUS'의 맨 뒤 글자를 꺼내는 코드는 무엇일까요?",
+      "choices": [
+        "'BUS'[0]",
+        "'BUS'[-1]",
+        "'BUS'[3]"
+      ],
+      "answer": 1,
+      "explanation": "-1은 맨 뒤 위치예요. 3번 위치는 없어요.",
+      "id": "index-2"
+    }
+  ],
+  "sidebar_title": "위치 확인 문제",
+  "lesson": {
+    "title": "개수와 자리 구별하기",
+    "sidebar_title": "개수와 자리 구별하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 402,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "source_lesson_id": "AddingStrings",
+  "display_order": 120,
+  "embedded_in": "AddingStrings.bridge_index_explanation"
+}

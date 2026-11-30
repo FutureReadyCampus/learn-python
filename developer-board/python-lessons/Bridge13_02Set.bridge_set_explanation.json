@@ -1,0 +1,25 @@
+{
+  "lesson_id": "Bridge13_02Set",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/1015"
+    }
+  ],
+  "lesson": {
+    "title": "중복을 빼고 종류를 세어 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "sidebar_title": "집합",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "explanation",
+  "id": "Bridge13_02Set.bridge_set_explanation",
+  "path": "/python/ch13-02-01",
+  "title": "서로 다른 종류만 세어 봐요",
+  "text": "<p>같은 친구가 출석 목록에 두 번 적혀 있어요. 기록 횟수 대신 서로 다른 이름이 몇 개인지 알고 싶어요. <code>set()</code>으로 집합(set)을 만들면 같은 값은 하나만 남아요.</p><p><code>len()</code>으로 항목 수를 세어 봐요. 집합은 앞뒤 순서를 정해 두지 않으므로 첫째나 둘째 항목을 위치 번호로 찾지 않아요. 빈 집합은 <code>set()</code>예요. <code>{}</code>는 빈 딕셔너리예요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>names = [&#x27;Mina&#x27;, &#x27;Jin&#x27;, &#x27;Mina&#x27;]\nprint(len(set(names)))</code></pre><p><strong>실행 결과</strong></p><pre><code>2</code></pre>",
+  "sidebar_title": "중복 제외",
+  "display_order": 2
+}

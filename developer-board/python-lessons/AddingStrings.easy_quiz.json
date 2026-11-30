@@ -1,0 +1,48 @@
+{
+  "id": "AddingStrings.easy_quiz",
+  "lesson_id": "AddingStrings",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch02-02-08",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "문자열 연결 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-join",
+      "question": "print('안녕' + '친구')를 실행하면 무엇이 나올까요?",
+      "choices": [
+        "안녕 친구",
+        "안녕친구",
+        "친구안녕"
+      ],
+      "answer": 1,
+      "explanation": "문자열의 +는 왼쪽 글자 뒤에 오른쪽 글자를 붙여요. 공백은 자동으로 생기지 않아요."
+    },
+    {
+      "id": "easy-space",
+      "question": "안녕 친구처럼 단어 사이를 한 칸 띄우려면 어떤 코드를 쓸까요?",
+      "choices": [
+        "print('안녕' + '친구')",
+        "print('안녕'+'친구')",
+        "print('안녕 ' + '친구')"
+      ],
+      "answer": 2,
+      "explanation": "'안녕 '의 따옴표 안에 공백이 있어요. 이 공백도 함께 연결돼요."
+    },
+    {
+      "id": "easy-text-digits",
+      "question": "print('2' + '3')을 실행하면 무엇이 나올까요?",
+      "choices": [
+        "23",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "'2'와 '3'은 문자열이에요. 계산하지 않고 두 글자를 이어서 23을 보여 줘요."
+    }
+  ],
+  "embedded_in": "AddingStrings.hello_world_concat"
+}

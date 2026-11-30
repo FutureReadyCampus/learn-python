@@ -1,0 +1,66 @@
+{
+  "lesson_id": "Indentation",
+  "lesson": {
+    "title": "반복 안과 밖의 실행 구별하기",
+    "sidebar_title": "반복 안과 밖의 실행 구별하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 502,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "Indentation.quick_check",
+  "path": "/python/ch05-22-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "Indentation.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "반복이 끝난 뒤 한 번 출력하려면?",
+      "choices": [
+        "for 안에 둬요",
+        "for 밖에 둬요",
+        "출력을 없애요"
+      ],
+      "answer": 1,
+      "explanation": "들여쓰지 않은 줄은 반복 뒤 한 번 실행돼요."
+    },
+    {
+      "id": "q2",
+      "question": "세 항목을 반복하며 본문 안에서 완료를 출력하면?",
+      "choices": [
+        "1번",
+        "2번",
+        "3번"
+      ],
+      "answer": 2,
+      "explanation": "각 항목마다 실행돼요."
+    },
+    {
+      "id": "q3",
+      "question": "빈 목록일 때 반복 밖의 출력은?",
+      "choices": [
+        "실행돼요",
+        "실행되지 않아요",
+        "두 번 실행돼요"
+      ],
+      "answer": 0,
+      "explanation": "반복 본문과 밖의 줄은 구별돼요."
+    }
+  ]
+}

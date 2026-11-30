@@ -1,0 +1,22 @@
+{
+  "lesson_id": "EqualsVsIs",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/18"
+    }
+  ],
+  "template": "explanation",
+  "id": "EqualsVsIs.bridge_copy_explanation",
+  "path": "/python/ch06-12-04",
+  "title": "목록을 따로 바꿔 봐요",
+  "text": "<p>같은 장보기 목록에서 나만 우유를 더 사고 싶어요. <code>mine = shared</code>는 같은 리스트에 이름만 하나 더 붙여요. <code>shared.copy()</code>는 바깥 리스트를 따로 만들어요.</p><table><thead><tr><th>코드</th><th>mine.append 뒤 shared도 바뀔까요?</th></tr></thead><tbody><tr><td>mine = shared</td><td>네, 같은 리스트예요</td></tr><tr><td>mine = shared.copy()</td><td>아니요, 바깥 리스트가 따로예요</td></tr></tbody></table><p>여기서는 문자열만 담은 평평한 리스트를 써요. 리스트 안에 또 리스트가 있다면 copy()만으로 안쪽까지 따로 복사되지는 않아요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>shared = [&#x27;bread&#x27;]\nmine = shared.copy()\nmine.append(&#x27;milk&#x27;)\nprint(shared)</code></pre><p><strong>실행 결과</strong></p><pre><code>[&#x27;bread&#x27;]</code></pre>",
+  "sidebar_title": "리스트 복사",
+  "lesson": {
+    "title": "`==`와 `is`, 하나의 값을 가리키는 여러 이름을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

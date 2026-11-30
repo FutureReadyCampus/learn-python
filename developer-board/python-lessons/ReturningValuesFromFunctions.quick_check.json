@@ -1,0 +1,59 @@
+{
+  "id": "ReturningValuesFromFunctions.quick_check",
+  "lesson_id": "ReturningValuesFromFunctions",
+  "lesson": {
+    "title": "결과를 돌려받아 사용하기",
+    "sidebar_title": "결과를 돌려받아 사용하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 903,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-23-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "ReturningValuesFromFunctions.final_text",
+  "questions": [
+    {
+      "question": "pencil_count(2)의 반환값은?",
+      "choices": [
+        "2",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "2에 3을 곱한 6을 돌려줘요.",
+      "id": "q1"
+    },
+    {
+      "question": "반환값을 result에 저장하는 코드는?",
+      "choices": [
+        "result = pencil_count(2)",
+        "return result(2)",
+        "def result = pencil_count"
+      ],
+      "answer": 0,
+      "explanation": "호출 결과를 대입문 오른쪽에 쓸 수 있어요.",
+      "id": "q2"
+    },
+    {
+      "question": "반환값으로 할 수 있는 일은?",
+      "choices": [
+        "함수 이름 바꾸기만 가능",
+        "화면 출력만 가능",
+        "저장하고 다음 계산에 사용하기"
+      ],
+      "answer": 2,
+      "explanation": "돌려받은 값은 다른 값과 같은 방식으로 사용할 수 있어요.",
+      "id": "q3"
+    }
+  ]
+}

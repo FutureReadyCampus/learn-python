@@ -1,0 +1,71 @@
+{
+  "id": "IntroducingIfStatements.quick_check",
+  "lesson_id": "IntroducingIfStatements",
+  "lesson": {
+    "title": "조건이 맞을 때 실행하기",
+    "sidebar_title": "조건이 맞을 때 실행하기",
+    "display_chapter": 3,
+    "display_order": 303,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-13-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "IntroducingIfStatements.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-3-skip",
+      "question": "if False 아래에 들여쓴 print는 어떻게 될까요?",
+      "choices": [
+        "실행해요.",
+        "건너뛰어요.",
+        "항상 오류가 나요."
+      ],
+      "answer": 1,
+      "explanation": "조건이 거짓이면 들여쓴 본문을 건너뛰어요."
+    },
+    {
+      "id": "condition-3-outside",
+      "question": "조건문 밖의 print(\"끝\")는 언제 실행할까요?",
+      "choices": [
+        "참일 때만",
+        "거짓일 때만",
+        "두 경우 모두"
+      ],
+      "answer": 2,
+      "explanation": "조건문 밖의 줄은 분기에 묶여 있지 않아요."
+    },
+    {
+      "id": "condition-3-colon",
+      "question": "if의 조건 뒤에 붙이는 기호는 무엇일까요?",
+      "choices": [
+        ":",
+        ";",
+        ","
+      ],
+      "answer": 0,
+      "explanation": "조건 뒤에 콜론을 붙이고 본문을 들여써요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

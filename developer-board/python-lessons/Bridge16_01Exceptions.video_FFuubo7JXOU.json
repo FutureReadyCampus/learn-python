@@ -1,0 +1,39 @@
+{
+  "id": "Bridge16_01Exceptions.video_FFuubo7JXOU",
+  "lesson_id": "Bridge16_01Exceptions",
+  "path": "/python/ch16-01-04",
+  "template": "explanation",
+  "title": "영상 · 예외처리",
+  "text": "<p>오류가 날 수 있는 코드와 오류가 났을 때 할 일을 나누어 봐요. try와 except가 실행되는 경우를 구별해요.</p>",
+  "video": {
+    "id": "ros-0928-am-exceptions-logging-s12-FFuubo7JXOU",
+    "video_id": "FFuubo7JXOU",
+    "title": "1분 파이썬 - (59) 예외처리",
+    "creator": "나도코딩",
+    "duration_seconds": 176,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=FFuubo7JXOU"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-FFuubo7JXOU"
+    }
+  ],
+  "sidebar_title": "예외처리 영상",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "try와 except로 오류를 처리해 봐요",
+    "chapterTitle": "파일·예외 처리",
+    "sidebar_title": "예외처리",
+    "display_chapter": 6,
+    "display_order": 601,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  }
+}

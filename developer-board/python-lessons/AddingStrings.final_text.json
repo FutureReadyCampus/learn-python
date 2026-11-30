@@ -1,0 +1,56 @@
+{
+  "index": 2,
+  "text": "<p>문자열 사이의 공백도 글자예요. 공백을 어느 문자열에 넣느냐에 따라 여러 가지로 연결할 수 있어요.</p><p>내 풀이에서 공백은 어느 조각에 들어 있나요? 이제 다른 위치에 넣은 방법과 비교해 보세요. 따옴표 밖에서 <code>+</code> 양옆을 띄우는 것은 출력에 공백을 넣지 않아요.</p><p>아래 세 줄은 각각 한 줄짜리 파일에 쓸 수 있는 서로 다른 풀이예요. 어느 한 줄을 사용해도 <code>hello world</code>가 출력돼요.</p><pre><code>print('hello ' + 'world')</code></pre><pre><code>print('hello' + ' world')</code></pre><pre><code>print('hello' + ' ' + 'world')</code></pre>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "AddingStrings.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "짧은 글자 조각을 이어 한 문장을 만들었어요.",
+    "question": "이름 앞에 인사말을 붙일 때 공백은 어느 조각에 넣어도 될까요? 빈칸 조각을 한 칸에서 두 칸으로 바꾸면 결과에서 어느 부분이 달라질까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">짧은 글자 조각을 이어 한 문장을 만들었어요.</p><h3>핵심 개념 다시 보기</h3><p>문자열 연결(Concatenation)은 작은 글자 조각의 순서와 사이를 정해 새 글을 만드는 일이에요.</p><h3>이 방법을 쓰기 전에는</h3><p>문장 조각을 이을 때 공백까지 정하지 않으면 이름과 인사말이 붙어 읽기 어려워져요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>hello world를 hello, 빈칸 한 칸, world의 세 조각으로 나누었어요. 큰 결과를 작은 부분으로 나누는 문제 분해예요.</p></li><li><h3>알고리즘 설계</h3><p>hello 뒤에 빈칸을 붙이고 그 뒤에 world를 붙였어요. 어떤 조각을 먼저 붙일지 정하는 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">이름 앞에 인사말을 붙일 때 공백은 어느 조각에 넣어도 될까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>빈칸 조각을 한 칸에서 두 칸으로 바꾸면 결과에서 어느 부분이 달라질까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 4,
+  "original_stage": 3,
+  "original_en": "<p>Well done! Any of the following are valid solutions:</p>\n<pre><code class=\"codehilite\"><span><span class=\"s1\">'hello '</span> <span class=\"o\">+</span> <span class=\"s1\">'world'</span>\n<span class=\"s1\">'hello'</span> <span class=\"o\">+</span> <span class=\"s1\">' world'</span>\n<span class=\"s1\">'hello'</span> <span class=\"o\">+</span> <span class=\"s1\">' '</span> <span class=\"o\">+</span> <span class=\"s1\">'world'</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch02-02-03",
+  "lesson_id": "AddingStrings",
+  "sidebar_title": "문자열 연결 정리",
+  "lesson": {
+    "title": "문자열 연결",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 연결",
+    "display_chapter": 1,
+    "display_order": 107,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

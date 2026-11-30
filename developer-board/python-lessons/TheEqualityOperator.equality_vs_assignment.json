@@ -1,0 +1,149 @@
+{
+  "index": 1,
+  "text": "<p>두 값이 같으면 같다 표현식(두 값이 같은지 묻는 코드)은 <code>True</code>가 되고, 같지 않으면 <code>False</code>가 돼요.</p>\n<p>같다 연산자 <code>==</code>와 한 개짜리 <code>=</code>는 다르다는 점을 꼭 기억하세요. 한 개짜리는 지금까지 대입 문장(이름에 값을 붙이는 문장)에서 본 것처럼 뜻이 달라요. 이전 프로그램에서 <code>=</code> 하나를 지우면 어떻게 되는지 확인해 보세요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"TheEqualityOperator.equality_vs_assignment\"><code>print(1 + 2 = 3)</code></pre>",
+  "name": "equality_vs_assignment",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "1",
+      " ",
+      "+",
+      " ",
+      "2",
+      " ",
+      "=",
+      " ",
+      "3",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>앞 단계의 코드에서 <code>==</code> 중 하나를 <code>=</code>로 바꾸고 실행해 봐요.</p>"
+    }
+  ],
+  "id": "TheEqualityOperator.equality_vs_assignment",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c05_if_statements.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "비교와 변경을 구별해요",
+    "why": "==는 두 값이 같은지 확인해요. =로 값을 붙이는 일과 구별해서 읽어 봐요.",
+    "question": "같은지 확인하는 줄은 어디인가요? 값을 바꾸는 줄과 어떤 기호가 다른가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "TheEqualityOperator.introducing_equality",
+  "title": "기억하기와 비교를 구별해 봐요",
+  "origin": "futurecoder",
+  "original_page": 19,
+  "original_stage": 2,
+  "original_en": "<p>As you can see, if the values are equal, the equality expression evaluates to <code>True</code>,\notherwise it's <code>False</code>.</p>\n<p>Note the difference between the equality operator <code>==</code> and a single <code>=</code> which has different meanings,\nparticularly in assignment statements as you've seen them so far. What happens if you try\nremoving a single <code>=</code> from the previous program?</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "print(1 + 2 = 3)",
+    "form": "syntax_error",
+    "prepared": "",
+    "example": "print(1 + 2 = 3)",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": "SyntaxError",
+    "expected_output": "    print(1 + 2 = 3)\n          ^^^^^^^\nSyntaxError: expression cannot contain assignment, perhaps you meant \"==\"?\n줄 1\n",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "비교 기호 ==를 대입 기호 =로 바꾸면 생기는 문법 오류를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 SyntaxError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "    print(1 + 2 = 3)\n          ^^^^^^^\nSyntaxError: expression cannot contain assignment, perhaps you meant \"==\"?\n줄 1\n",
+    "error": "SyntaxError",
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch05-05-02",
+  "lesson_id": "TheEqualityOperator",
+  "grading": {
+    "kind": "native",
+    "step_id": "TheEqualityOperator.equality_vs_assignment"
+  },
+  "sidebar_title": "대입과 비교",
+  "lesson": {
+    "title": "값이 같은지 비교해 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  }
+}

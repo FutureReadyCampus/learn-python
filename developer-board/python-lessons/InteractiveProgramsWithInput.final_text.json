@@ -1,0 +1,53 @@
+{
+  "index": 2,
+  "text": "<p>완벽해요!</p>\n<p>여기서 쓸 수 있는 해결 방법은 크게 두 가지예요. 입력을 숫자로 바꿀 수 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"nb\">int</span><span class=\"p\">(</span><span class=\"n\">guess</span><span class=\"p\">)</span> <span class=\"o\">==</span> <span class=\"n\">super_secret_number</span><span class=\"p\">:</span>\n</span></code></pre>\n<p>또는 정답을 문자열로 바꿀 수 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">guess</span> <span class=\"o\">==</span> <span class=\"nb\">str</span><span class=\"p\">(</span><span class=\"n\">super_secret_number</span><span class=\"p\">):</span>\n</span></code></pre>\n<p>두 방법의 중요한 차이는 이거예요. 첫 번째 방법은 사용자가 숫자가 아닌 걸 입력하면 오류가 나요. 이게 원하는 결과일 수도 있고, 아닐 수도 있어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "InteractiveProgramsWithInput.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "입력으로 받은 문자열을 필요한 수로 읽고 계산과 비교에 사용했어요.",
+    "question": "나이를 묻는 입력칸에서 12를 받았어요. 한 살을 더하려면 글자와 수 중 무엇으로 써야 할까요? 입력한 글자가 숫자로 읽히지 않으면 어떤 안내를 보여 주면 좋을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">입력으로 받은 문자열을 필요한 수로 읽고 계산과 비교에 사용했어요.</p><h3>핵심 개념 다시 보기</h3><p>input()의 결과는 문자열이에요. 사용자가 수처럼 생긴 글자를 입력했어도 계산하려면 int로 읽어야 해요.</p><h3>이 방법을 쓰기 전에는</h3><p>7을 입력해도 받은 값은 글자 &#x27;7&#x27;이에요. 그대로 수 7과 비교하면 모양은 같아도 다른 값이에요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>글 받기, 수로 읽기, 계산하기를 나누었어요. 입력을 받아 계산할 때까지의 일을 나누는 문제 분해예요.</p></li><li><h3>테스트와 디버깅</h3><p>정답 숫자를 실제 입력해 보고 비교가 맞는지 확인했어요. 입력값과 미리 둔 수의 종류가 같은지도 살피는 테스트예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">나이를 묻는 입력칸에서 12를 받았어요. 한 살을 더하려면 글자와 수 중 무엇으로 써야 할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>입력한 글자가 숫자로 읽히지 않으면 어떤 안내를 보여 주면 좋을까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 54,
+  "original_stage": 3,
+  "original_en": "<p>Perfect!</p>\n<p>There's two main fixes that would work here. You can convert the input to a number:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"nb\">int</span><span class=\"p\">(</span><span class=\"n\">guess</span><span class=\"p\">)</span> <span class=\"o\">==</span> <span class=\"n\">super_secret_number</span><span class=\"p\">:</span>\n</span></code></pre>\n<p>or convert the correct answer to a string:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">guess</span> <span class=\"o\">==</span> <span class=\"nb\">str</span><span class=\"p\">(</span><span class=\"n\">super_secret_number</span><span class=\"p\">):</span>\n</span></code></pre>\n<p>An important difference between these two approaches is that the first approach will raise an error\nif the user types something that isn't a number, which may or may not be what you want.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch11-04-03",
+  "lesson_id": "InteractiveProgramsWithInput",
+  "lesson": {
+    "title": "`input()`으로 사용자 입력을 받아 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

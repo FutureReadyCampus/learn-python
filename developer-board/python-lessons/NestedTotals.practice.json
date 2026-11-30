@@ -1,0 +1,112 @@
+{
+  "lesson_id": "NestedTotals",
+  "lesson": {
+    "title": "묶음별 결과와 전체 결과 구별하기",
+    "sidebar_title": "묶음별 결과와 전체 결과 구별하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 803
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedTotals.practice",
+  "path": "/python/ch08-23-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 묶음별 결과와 전체 결과 구별하기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>각 행의 합계 목록을 rows에, 전체 합계를 total에 담은 딕셔너리를 출력해요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "groups = [[2, 3], [], [1]]\nrow_totals = []\ntotal = 0\nfor group in groups:\n    row_total = 0\n    for number in group:\n        # 행의 합계를 갱신해요.\n        row_total = row_total\n    row_totals.append(row_total)\n    # 전체 합계도 갱신해요.\nprint({'rows': row_totals, 'total': total})\n",
+  "brief": {
+    "kind": "write",
+    "goal": "각 행의 합계 목록을 rows에, 전체 합계를 total에 담은 딕셔너리를 출력해요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "groups": [
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          1
+        ]
+      ]
+    },
+    "cases": [
+      {
+        "values": {
+          "groups": [
+            [
+              2,
+              3
+            ],
+            [],
+            [
+              1
+            ]
+          ]
+        },
+        "output": "{'rows': [5, 0, 1], 'total': 6}\n"
+      },
+      {
+        "values": {
+          "groups": []
+        },
+        "output": "{'rows': [], 'total': 0}\n"
+      },
+      {
+        "values": {
+          "groups": [
+            [],
+            []
+          ]
+        },
+        "output": "{'rows': [0, 0], 'total': 0}\n"
+      },
+      {
+        "values": {
+          "groups": [
+            [
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ]
+        },
+        "output": "{'rows': [3, 7], 'total': 10}\n"
+      }
+    ],
+    "result_format": "python",
+    "output": "{'rows': [5, 0, 1], 'total': 6}\n",
+    "program": "groups = [[2, 3], [], [1]]\nrow_totals = []\ntotal = 0\nfor group in groups:\n    row_total = 0\n    for number in group:\n        row_total += number\n    row_totals.append(row_total)\n    total += row_total\nprint({'rows': row_totals, 'total': total})\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요."
+  }
+}

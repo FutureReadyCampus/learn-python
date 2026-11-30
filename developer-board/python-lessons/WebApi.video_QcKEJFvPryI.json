@@ -1,0 +1,29 @@
+{
+  "id": "WebApi.video_QcKEJFvPryI",
+  "lesson_id": "WebApi",
+  "lesson": {
+    "title": "API와 HTTP를 알아봐요",
+    "chapterTitle": "Python 활용을 살펴봐요",
+    "active": false
+  },
+  "path": "/python/ch20-01-02",
+  "template": "explanation",
+  "title": "영상 · HTTP 메서드와 상태코드",
+  "text": "<p>HTTP는 웹에서 요청과 응답을 주고받는 약속이에요. 요청의 종류를 나타내는 메서드와 응답 결과를 나타내는 상태 코드를 살펴봐요.</p>",
+  "video": {
+    "id": "ros-0929-pm-rules-api-s17b2-QcKEJFvPryI",
+    "video_id": "QcKEJFvPryI",
+    "title": "HTTP 메서드와 상태코드",
+    "start": 0,
+    "end": null,
+    "creator": "우아한테크",
+    "duration_seconds": 671
+  },
+  "sources": [
+    {
+      "label": "우아한테크",
+      "url": "https://www.youtube.com/watch?v=QcKEJFvPryI"
+    }
+  ],
+  "sidebar_title": "HTTP 영상"
+}

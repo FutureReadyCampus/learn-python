@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictCounts",
+  "lesson": {
+    "title": "같은 항목이 몇 번 나왔는지 세기",
+    "sidebar_title": "같은 항목이 몇 번 나왔는지 세기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 706
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictCounts.quick_check",
+  "path": "/python/ch07-26-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictCounts.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "처음 나온 항목의 기존 개수는 무엇으로 볼까요?",
+      "choices": [
+        "0",
+        "1",
+        "전체 길이"
+      ],
+      "answer": 0,
+      "explanation": "처음에는 0에서 시작해서 1을 더해요."
+    },
+    {
+      "id": "q2",
+      "question": "같은 항목이 또 나오면?",
+      "choices": [
+        "1로 덮어써요",
+        "기존 개수에 1을 더해요",
+        "다른 키를 만들어요"
+      ],
+      "answer": 1,
+      "explanation": "이전 개수를 유지하며 누적해요."
+    },
+    {
+      "id": "q3",
+      "question": "counts = {}를 반복 안에 두면?",
+      "choices": [
+        "이전 기록이 사라져요",
+        "자동으로 합쳐져요",
+        "항상 두 배가 돼요"
+      ],
+      "answer": 0,
+      "explanation": "매번 새 빈 딕셔너리로 초기화돼요."
+    }
+  ]
+}

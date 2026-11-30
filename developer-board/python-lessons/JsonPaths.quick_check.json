@@ -1,0 +1,66 @@
+{
+  "lesson_id": "JsonPaths",
+  "lesson": {
+    "title": "JSON에서 필요한 값 찾아가기",
+    "sidebar_title": "JSON에서 필요한 값 찾아가기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 807
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "JsonPaths.quick_check",
+  "path": "/python/ch08-27-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "JsonPaths.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "JSON 배열을 읽으면 어떤 자료가 되나요?",
+      "choices": [
+        "리스트",
+        "항상 문자열",
+        "함수"
+      ],
+      "answer": 0,
+      "explanation": "배열은 리스트로 변환돼요."
+    },
+    {
+      "id": "q2",
+      "question": "JSON의 true는 Python에서?",
+      "choices": [
+        "true",
+        "True",
+        "'true'"
+      ],
+      "answer": 1,
+      "explanation": "Python 불리언 True가 돼요."
+    },
+    {
+      "id": "q3",
+      "question": "JSON의 null을 읽으면?",
+      "choices": [
+        "0",
+        "False",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "None은 값이 없음을 나타내요."
+    }
+  ]
+}

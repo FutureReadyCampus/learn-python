@@ -1,0 +1,66 @@
+{
+  "lesson_id": "LoopCounts",
+  "lesson": {
+    "title": "조건에 맞는 개수와 합계 구하기",
+    "sidebar_title": "조건에 맞는 개수와 합계 구하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 506,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopCounts.quick_check",
+  "path": "/python/ch05-26-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "LoopCounts.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "해당하는 값 하나를 세려면 count에 무엇을 더하나요?",
+      "choices": [
+        "현재 값",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "개수는 한 항목마다 1씩 늘어요."
+    },
+    {
+      "id": "q2",
+      "question": "조건에 맞는 값이 하나도 없다면 합계는?",
+      "choices": [
+        "0",
+        "목록 길이",
+        "마지막 값"
+      ],
+      "answer": 0,
+      "explanation": "갱신하지 않으면 초기값 0이에요."
+    },
+    {
+      "id": "q3",
+      "question": "개수와 합계를 함께 구하려면?",
+      "choices": [
+        "변수 하나면 항상 충분해요",
+        "각각의 변수를 써요",
+        "매번 초기화해요"
+      ],
+      "answer": 1,
+      "explanation": "두 결과가 나타내는 뜻과 갱신 값이 달라요."
+    }
+  ]
+}

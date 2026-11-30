@@ -1,0 +1,26 @@
+{
+  "lesson_id": "LoopRange",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/22"
+    }
+  ],
+  "template": "explanation",
+  "id": "BasicTerminology.bridge_range_explanation",
+  "path": "/python/ch04-06-02",
+  "title": "번호를 차례로 만들어 봐요",
+  "text": "<p>출석 번호 1번부터 3번까지 차례로 부르려 해요. <code>range(1, 4)</code>는 1, 2, 3을 차례로 내줘요. 끝에 적은 4는 포함하지 않아요.</p><table><thead><tr><th>코드</th><th>차례로 나오는 수</th></tr></thead><tbody><tr><td>range(1, 4)</td><td>1, 2, 3</td></tr><tr><td>range(3)</td><td>0, 1, 2</td></tr></tbody></table><p><code>for</code> 아래에 들여 쓴 줄은 수 하나마다 실행해요. 번호가 늘어나도 같은 print 줄을 여러 번 복사할 필요가 없어요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>for number in range(1, 4):\n    print(number)</code></pre><p><strong>실행 결과</strong></p><pre><code>1\n2\n3</code></pre>",
+  "sidebar_title": "번호 만들기",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "source_lesson_id": "BasicTerminology",
+  "display_order": 170
+}

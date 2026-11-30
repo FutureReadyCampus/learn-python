@@ -1,0 +1,56 @@
+{
+  "index": 11,
+  "text": "<p>값만 필요하면 항목을 바로 순회하고, 자리도 필요하면 range(len(목록))로 번호를 만들어요. range의 끝은 포함하지 않아요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "GettingElementsAtPosition.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "0번부터 붙인 자리 번호로 값을 고르고, 목록 길이가 바뀌어도 마지막 항목을 찾았어요.",
+    "question": "항목이 다섯 개라면 첫 번호와 마지막 번호는 각각 무엇일까요? 물건을 맨 앞에 하나 넣으면 원래 물건들의 인덱스는 어떻게 달라질까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 25,
+  "original_stage": 12,
+  "original_en": "<p>If you're still not quite comfortable with <code>range</code> and/or <code>len</code>, practice and experiment with it for a bit.\nHere are some simple exercises you can try on your own if you want.</p>\n<ul>\n<li>Print the numbers from <code>1</code> to <code>100</code> inclusive.</li>\n<li>Print your name 100 times.</li>\n<li>Print each word in a list <code>words</code> except for the last one.</li>\n<li>Print each word in <code>words</code> in reverse order, i.e. print the last word, then the second last word, etc.</li>\n<li>Revisit the bonus problem at the end of the <a href=\"#IntroducingLists\">Introducing Lists page</a>,\nwhether or not you completed it. It's now much easier with <code>range</code> and <code>len</code>!</li>\n</ul>\n<p>When you're ready, continue to the next page for something a bit more challenging.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-04-12",
+  "lesson_id": "LoopRange",
+  "sidebar_title": "위치 조회 정리",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "display_order": 850,
+  "source_lesson_id": "GettingElementsAtPosition"
+}

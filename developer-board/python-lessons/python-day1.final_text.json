@@ -1,0 +1,44 @@
+{
+  "id": "m1-day1.final_text",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [],
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">실패라는 조건으로 로그를 고르고 그 기록의 이름을 순서대로 모았어요.</p><h3>핵심 개념 다시 보기</h3><p>모든 기록에 같은 질문을 적용해 맞는 것만 새 결과에 넣는 일을 필터링(Filtering)이라고 해요. 이번 비교 글자는 대문자 FAIL이에요.</p><h3>이 방법을 쓰기 전에는</h3><p>기록을 눈으로 읽어 옮기면 성공 이름이 섞이거나 실패 이름을 놓칠 수 있어요. 기준을 코드에 한 번 적어 모두에게 적용해요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>기록에서 고르는 기준인 상태와 답에 넣을 이름을 구별했어요. 필요한 정보만 골라 쓰는 추상화예요.</p></li><li><h3>알고리즘 설계</h3><p>빈 결과로 시작해 기록을 하나씩 묻고 맞는 이름을 뒤에 붙이는 순서를 만들었어요. 반복할 절차를 정하는 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">Bo가 실패한 기록을 하나 더 넣으면 이 과제의 이름 목록은 어떻게 달라질까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>실패 기록이 하나도 없으면 이름 목록에는 무엇이 들어가야 할까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "recap": true,
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "실패라는 조건으로 로그를 고르고 그 기록의 이름을 순서대로 모았어요.",
+    "question": "Bo가 실패한 기록을 하나 더 넣으면 이 과제의 이름 목록은 어떻게 달라질까요? 실패 기록이 하나도 없으면 이름 목록에는 무엇이 들어가야 할까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "origin": "authored",
+  "template": "explanation",
+  "path": "/python/archive/m1-day1.final_text",
+  "lesson_id": "m1-day1",
+  "lesson": {
+    "title": "실패한 기록만 모아요",
+    "active": false
+  }
+}

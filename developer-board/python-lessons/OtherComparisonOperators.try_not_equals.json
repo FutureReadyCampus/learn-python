@@ -1,0 +1,152 @@
+{
+  "index": 0,
+  "text": "<p>같다 연산자 <code>==</code>의 반대는 <em>not equals</em>(같지 않다) 연산자 <code>!=</code>예요. 눈을 가늘게 뜨고 보면 ≠와 조금 닮았어요. 두 값이... 같지 않을 때 <code>True</code>가 돼요. 파일 코드 창에 <code>print(1 != 2)</code>를 적고 실행해 봐요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"OtherComparisonOperators.try_not_equals\"><code>print(1 != 2)</code></pre>",
+  "name": "try_not_equals",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "1",
+      " ",
+      "!",
+      "=",
+      " ",
+      "2",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "OtherComparisonOperators.try_not_equals",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c05_if_statements.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "기준에 걸친 값도 봐요",
+    "why": "크다, 작다, 같다의 뜻을 기호와 연결해 봐요. 기준에 딱 맞는 값도 시험해 봐요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 기준과 딱 같은 값을 넣으면 어떻게 되나요? 그 값도 넣고 싶다면 어떤 기호를 써야 하나요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "title": "서로 다른 수를 비교해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 21,
+  "original_stage": 1,
+  "original_en": "<p>The opposite of the equals operator <code>==</code> is the <em>not equals</em> operator <code>!=</code>. If you squint it sort of looks like ≠. It evaluates to <code>True</code> when two values are...not equal. Try <code>1 != 2</code> for yourself in the shell.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "1 != 2",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(1 != 2)",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "True\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "True",
+      "False",
+      "오류"
+    ],
+    "answer": "True"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "두 수가 다른지 비교한 True 또는 False를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "True\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch05-07-01",
+  "lesson_id": "ConditionValues",
+  "grading": {
+    "kind": "native",
+    "step_id": "OtherComparisonOperators.try_not_equals"
+  },
+  "sidebar_title": "같지 않음",
+  "lesson": {
+    "title": "참·거짓과 값 비교",
+    "sidebar_title": "참·거짓과 값 비교",
+    "display_chapter": 3,
+    "display_order": 301,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "source_lesson_id": "OtherComparisonOperators",
+  "display_order": 30
+}

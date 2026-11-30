@@ -1,0 +1,130 @@
+{
+  "index": 1,
+  "text": "<p>사과 <strong>9개</strong> 중 <strong>4개</strong>를 먹었습니다. 남은 사과가 몇 개인지 계산해 봅시다.</p><p>빼기 기호 <code>-</code>를 사용해 계산식을 적고, <code>print</code>로 결과를 보여 줍니다. 답 숫자만 적지 말고 계산할 식을 적으십시오.</p>",
+  "name": "more_calculation",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "9",
+      " ",
+      "-",
+      " ",
+      "4",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "9에서 4를 빼는 계산식을 print()로 보여 줘요."
+    }
+  ],
+  "id": "IntroducingTheShell.more_calculation",
+  "mode": "editor",
+  "starter": "# 남은 사과의 개수를 계산해 보세요.\nprint()\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "원문 문제: Futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c01_the_shell.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "previous_exercise": "IntroducingTheShell.first_expression",
+  "title": "남은 사과는 몇 개일까요?",
+  "origin": "futurecoder",
+  "original_page": 1,
+  "original_stage": 2,
+  "original_en": "<p>Great! Python evaluated <code>1+2</code> and got the result <code>3</code>, so the shell displays that.</p>\n<p>The shell is probably your most important tool for learning Python, and you should spend lots of time experimenting and exploring in it. Be curious! Constantly ask yourself \"What would happen if I ran X?\" and then immediately answer that question by running it. Never be scared to try something out - if you get something wrong, nothing bad will happen.</p>\n<p>Try doing some more calculations now. You can multiply numbers with <code>*</code>, divide with <code>/</code>, and subtract with <code>-</code>. You can also use parentheses, i.e. <code>(</code> and <code>)</code>.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "5 - 6",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(9 - 4)",
+    "starter": "# 남은 사과의 개수를 계산해 보세요.\nprint()\n",
+    "expected_error": null,
+    "expected_output": "5\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "file_expectation": {
+    "output": "5\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch01-01-04",
+  "lesson_id": "IntroducingTheShell",
+  "grading": {
+    "kind": "print-expression",
+    "expression": "9 - 4",
+    "output": "5\n",
+    "feedback": "9에서 4를 빼는 계산식을 print() 안에 적어 보세요. 결과만 적지 말고 -를 써 봐요."
+  },
+  "lesson": {
+    "title": "첫 계산과 출력",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "첫 계산과 출력",
+    "display_chapter": 1,
+    "display_order": 101,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "9개에서 4개를 뺀 개수를 계산합니다.",
+    "instructions": [
+      "결과를 예상한 뒤 print의 괄호 안에 9에서 4를 빼는 식을 적습니다.",
+      "실행 결과와 예상한 개수를 비교합니다."
+    ],
+    "blocks": []
+  },
+  "sidebar_title": "남은 수 계산",
+  "display_order": 40,
+  "code_images": true
+}

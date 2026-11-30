@@ -1,0 +1,46 @@
+{
+  "lesson_id": "StringMethodsUnderstandingMutation",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "quiz",
+  "id": "StringMethodsUnderstandingMutation.bridge_split_join_quiz",
+  "path": "/python/ch06-09-08",
+  "title": "한 줄의 글을 나누고 모아 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "'tea,milk'.split(',')는 어떤 종류의 값일까요?",
+      "choices": [
+        "리스트",
+        "정수",
+        "문자열"
+      ],
+      "answer": 0,
+      "explanation": "나눈 문자열들을 리스트에 담아 줘요.",
+      "id": "split_join-1"
+    },
+    {
+      "question": "' / '.join(['tea', 'milk'])의 결과는 무엇일까요?",
+      "choices": [
+        "tea,milk",
+        "tea / milk",
+        "teamilk"
+      ],
+      "answer": 1,
+      "explanation": "사이에 지정한 문자열 / 를 넣어요. 여기에는 양쪽 빈칸도 있어요.",
+      "id": "split_join-2"
+    }
+  ],
+  "sidebar_title": "split·join 확인",
+  "lesson": {
+    "title": "문자열 메서드와 불변성을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

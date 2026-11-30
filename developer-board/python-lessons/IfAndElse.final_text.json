@@ -1,0 +1,56 @@
+{
+  "index": 8,
+  "text": "<p>조건과 반복을 활용해 문자열을 변환했어요. 새 문자를 누적할 때는 결과 문자열과 현재 상태를 구별하고, 각 갈래에서 필요한 변수가 준비되는지 확인해요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IfAndElse.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "조건이 맞는지 확인한 뒤 두 가지 일 중 하나만 했어요.",
+    "question": "입장권이 있으면 입장하고 없으면 구매하게 하려면 두 갈래에 무엇을 적을까요? True일 때만 실행해 봤다면 False 길에서 쓰는 변수에도 값이 준비돼 있는지 알 수 있을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 18,
+  "original_stage": 9,
+  "original_en": "<p>Perfect! Take a moment to be proud of what you've achieved. Can you feel your brain growing?</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch05-04-09",
+  "lesson_id": "IfAndElse",
+  "sidebar_title": "문자열 변환 정리",
+  "lesson": {
+    "title": "조건문으로 문자열 변환하기",
+    "sidebar_title": "조건문으로 문자열 변환하기",
+    "chapterTitle": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1131,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "source_lesson_id": "IfAndElse",
+  "display_order": 160
+}

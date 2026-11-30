@@ -1,0 +1,35 @@
+{
+  "id": "IntroducingOr.concept",
+  "lesson_id": "IntroducingOr",
+  "lesson": {
+    "title": "하나라도 맞으면: or",
+    "sidebar_title": "하나라도 맞으면: or",
+    "display_chapter": 3,
+    "display_order": 307,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-17-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "하나라도 맞는지 확인해 봐요",
+  "sidebar_title": "개념 공부",
+  "text": "<p>담당자 또는 교사에게 안내를 보여 주려고 해요. 둘 중 하나라도 맞으면 되는 조건은 or로 묶어요. 둘 다 참이어도 결과는 참이에요.</p><table><thead><tr><th>A</th><th>B</th><th>A or B</th></tr></thead><tbody><tr><td>True</td><td>True</td><td>True</td></tr><tr><td>True</td><td>False</td><td>True</td></tr><tr><td>False</td><td>True</td><td>True</td></tr><tr><td>False</td><td>False</td><td>False</td></tr></tbody></table><pre><code>role = &quot;teacher&quot;\nif role == &quot;staff&quot; or role == &quot;teacher&quot;:\n    print(&quot;안내 열기&quot;)\nelse:\n    print(&quot;대기&quot;)</code></pre><p>두 쪽에 비교식을 각각 적어요. <code>role == \"staff\" or \"teacher\"</code>는 올바른 역할 비교가 아니에요. 오른쪽에도 <code>role ==</code>를 적어야 해요. role을 guest로 바꿔 잘못 허용하지 않는지 확인해요.</p><p><a href=\"/python/ch03-17-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "NumericVariables.video_th23PxXSYpY",
+  "lesson_id": "NumericVariables",
+  "path": "/python/ch01-01-14",
+  "template": "explanation",
+  "title": "영상 · 변수 이름",
+  "sidebar_title": "변수 이름 영상",
+  "text": "<p>변수 이름으로 쓸 수 있는 글자와 숫자의 위치를 살펴봐요. 값의 뜻을 알아볼 수 있는 이름을 골라 봐요.</p>",
+  "display_order": 1,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-th23PxXSYpY",
+    "video_id": "th23PxXSYpY",
+    "title": "1분 파이썬 - (5) 변수 이름",
+    "creator": "나도코딩",
+    "duration_seconds": 70,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=th23PxXSYpY"
+    }
+  ],
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

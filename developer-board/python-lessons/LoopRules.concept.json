@@ -1,0 +1,31 @@
+{
+  "lesson_id": "LoopRules",
+  "lesson": {
+    "title": "규칙을 적용하고 결과 검증하기",
+    "sidebar_title": "규칙을 적용하고 결과 검증하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 509,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopRules.concept",
+  "path": "/python/ch05-29-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "규칙을 적용하고 결과 검증하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>여러 계정의 로그인 실패 횟수 중 점검 기준 이상인 값만 모으고, 해당 개수와 합계를 구해 봐요.</p><table><thead><tr><th>실패 횟수</th><th>기준 3일 때</th></tr></thead><tbody><tr><td>2</td><td>제외</td></tr><tr><td>3</td><td>선별·개수 +1·합계 +3</td></tr><tr><td>4</td><td>선별·개수 +1·합계 +4</td></tr></tbody></table><p>입력, 검사 기준, 필요한 결과를 먼저 나눠요. 결과 변수는 반복 앞에서 초기화하고, 각 항목에 조건을 적용한 뒤 세 결과를 함께 갱신해요. 마지막에 출력 순서를 확인해요. 기준 바로 아래·같은 값·바로 위를 넣어 누락을 찾아요.</p><pre><code>failures = [2, 3, 4]\nlimit = 3\nselected = []\ncount = 0\ntotal = 0\nfor failure in failures:\n    if failure &gt;= limit:\n        selected.append(failure)\n        count += 1\n        total += failure\nprint(selected)\nprint(count)\nprint(total)</code></pre><p>기준이 3일 때 [2, 3, 4], [], [1, 2], [3, 4]를 각각 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

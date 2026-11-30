@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1023Pm.local",
+  "lesson_id": "GichanPractice1023Pm",
+  "lesson": {
+    "title": "Assignment 04 · 조건에 맞는 값과 합계 구하기",
+    "chapterTitle": "Assignment 04 · 조건에 맞는 값과 합계 구하기",
+    "display_chapter": 4,
+    "display_order": 411,
+    "display_chapter_title": "리스트·반복·집계 · 10/23",
+    "chapter_sidebar_title": "리스트·반복·집계 · 10/23",
+    "sidebar_title": "A04 · 필터·집계"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-05-01",
+  "title": "Assignment 04 · 조건에 맞는 값과 합계 구하기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A04 · 필터·집계"
+}

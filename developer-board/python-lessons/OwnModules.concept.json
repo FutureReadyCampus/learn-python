@@ -1,0 +1,39 @@
+{
+  "id": "OwnModules.concept",
+  "lesson_id": "OwnModules",
+  "lesson": {
+    "title": "함수를 다른 파일에서 불러오기",
+    "sidebar_title": "함수를 다른 파일에서 불러오기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1005,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-25-01",
+  "template": "explanation",
+  "title": "함수를 다른 파일에서 불러오기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>물건값 계산을 여러 파일에서 쓰려고 해요. 함수는 <code>prices.py</code>에 두고, 실행하는 코드는 <code>main.py</code>에 두어 봐요. 두 파일을 같은 폴더에 저장해요.</p><table><thead><tr><th>prices.py · 계산을 맡는 파일</th><th>main.py · 함수를 사용하는 파일</th></tr></thead><tbody><tr><td><pre data-example=\"module-library\"><code>def total(price, count):\n    return price * count\n</code></pre><details><summary>예상한 결과와 비교해요</summary><p>화면에는 아무것도 출력되지 않아요.</p></details></td><td><pre data-example=\"module-import\"><code>import prices\n\namount = prices.total(3, 2)\nprint(amount)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>6\n</code></pre></details></td></tr></tbody></table><table><thead><tr><th>코드</th><th>연결되는 곳</th></tr></thead><tbody><tr><td>import prices</td><td>같은 폴더의 prices.py 모듈</td></tr><tr><td>prices.total</td><td>그 모듈에 정의된 total 함수</td></tr><tr><td>prices.total(3, 2)</td><td>3과 2를 전달해 함수를 호출</td></tr></tbody></table><p>모듈은 불러 사용할 수 있는 Python 코드의 묶음이에요. 여기서는 .py 파일 하나가 모듈이에요. import 뒤에는 파일 확장자 .py를 붙이지 않아요. Ch8의 <code>json.loads()</code>도 모듈 이름 뒤 점으로 기능을 사용하는 같은 형태예요. json은 Python에 포함된 모듈이고 prices는 우리가 만든 모듈이에요.</p><h3>이름을 직접 불러오는 형태도 읽어 봐요</h3><pre data-example=\"module-from\"><code>from prices import total\n\nprint(total(3, 2))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>6\n</code></pre></details><p>이 형태에서는 total을 직접 불러왔으므로 앞에 prices를 붙이지 않아요. total(3, 4)로 바꾸면 두 방식 모두 12를 반환해요. VS Code에서 두 파일을 저장한 뒤 그 폴더의 터미널에서 <code>python main.py</code>를 실행해요. 이 페이지의 두 파일 예제는 완성된 읽기 자료예요.</p><p>두 파일의 역할과 호출 결과를 예상한 뒤, 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

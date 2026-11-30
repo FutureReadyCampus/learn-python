@@ -1,0 +1,31 @@
+{
+  "lesson_id": "ListUpdates",
+  "lesson": {
+    "title": "원하는 자리의 값 바꾸기",
+    "sidebar_title": "원하는 자리의 값 바꾸기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 404,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListUpdates.concept",
+  "path": "/python/ch04-24-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "원하는 자리의 값 바꾸기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>준비물 중 두 번째 물건을 다른 것으로 바꿔 봐요. 리스트 전체를 새로 적을 필요가 없어요.</p><table><thead><tr><th>단계</th><th>목록</th></tr></thead><tbody><tr><td>처음</td><td>[&#x27;물&#x27;, &#x27;모자&#x27;]</td></tr><tr><td>items[1] = replacement</td><td>[&#x27;물&#x27;, &#x27;우산&#x27;]</td></tr></tbody></table><p><code>items[1] = replacement</code>는 1번 자리의 값만 바꿔요. 항목 수와 다른 자리는 그대로예요. 값 조회는 <code>print(items[1])</code>, 수정은 대괄호 뒤에 <code>=</code>를 써요. 문자열의 글자는 조회할 수 있지만 같은 방식으로 글자 하나에 대입할 수는 없어요.</p><pre><code>items = [&#x27;물&#x27;, &#x27;모자&#x27;]\nreplacement = &#x27;우산&#x27;\nitems[1] = replacement\nprint(items)</code></pre><p>바꿀 자리를 0으로 바꾸면 어떤 항목이 달라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

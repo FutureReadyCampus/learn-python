@@ -1,0 +1,35 @@
+{
+  "id": "IntroducingStrings.video_kr-uIzwVcv8",
+  "lesson_id": "IntroducingStrings",
+  "path": "/python/ch02-01-06",
+  "template": "explanation",
+  "title": "영상 · 숫자와 글자",
+  "sidebar_title": "숫자와 글자 영상",
+  "text": "<p>따옴표로 감싼 글자와 계산에 쓰는 수의 차이를 살펴봐요. 이번에는 문자열을 표현하는 따옴표에 집중해요. 전화번호처럼 계산하지 않는 번호는 앞의 0을 보존하도록 문자열로 다뤄요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-kr-uIzwVcv8",
+    "video_id": "kr-uIzwVcv8",
+    "title": "1분 파이썬 - (3) 자료형",
+    "creator": "나도코딩",
+    "duration_seconds": 70,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=kr-uIzwVcv8"
+    }
+  ],
+  "lesson": {
+    "title": "문자열",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열",
+    "display_chapter": 1,
+    "display_order": 105,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

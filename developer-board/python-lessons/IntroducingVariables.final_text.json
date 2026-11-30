@@ -1,0 +1,56 @@
+{
+  "index": 4,
+  "text": "<p>따옴표 없는 <code>sunshine</code>는 이름처럼 보이므로 Python이 그 이름의 값을 찾으려 해요. 이번 파일에서는 그 이름에 값을 대입하지 않았으므로 <code>NameError</code>가 나요.</p><p>글자 자체를 쓰려면 따옴표로 감싸고, 이름이 가리키는 값을 쓰려면 따옴표 없이 적어요. 파일에서 값을 화면에 보여 줄 때는 <code>print(...)</code>를 써요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingVariables.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "연필 수를 기억하고 읽고 바꿨어요. 수 7과 글자 7의 종류를 확인하고, 계산이나 안내문에 맞게 종류를 바꿨어요.",
+    "question": "게임 점수처럼 바뀌는 값에는 어떤 이름표를 붙이면 좋을까요? 점수와 남은 시간을 나타내는 이름을 서로 바꿔 붙이면 코드를 읽는 사람이 무엇을 잘못 예상할까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">연필 수를 기억하고 읽고 바꿨어요. 수 7과 글자 7의 종류를 확인하고, 계산이나 안내문에 맞게 종류를 바꿨어요.</p><h3>핵심 개념 다시 보기</h3><p>따옴표 없는 이름은 기억한 값을 찾고, 따옴표 안 글자는 그대로 다뤄요. 개수 계산에는 수를, 글자 붙이기에는 문자열을 준비해요.</p><h3>이 방법을 쓰기 전에는</h3><p>긴 숫자를 여러 곳에 직접 적으면 무엇을 뜻하는지 기억하기 어렵고 고칠 곳도 놓칠 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>연필 수를 pencils라는 이름으로 기억해 무슨 수인지 드러냈어요. 값의 역할을 이름으로 나타내는 추상화예요.</p></li><li><h3>테스트와 디버깅</h3><p>새 개수로 바꾼 뒤 읽어 보고, 수와 글자의 종류도 확인했어요. 예상한 종류와 현재 값이 맞는지 시험했어요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">게임 점수처럼 바뀌는 값에는 어떤 이름표를 붙이면 좋을까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>점수와 남은 시간을 나타내는 이름을 서로 바꿔 붙이면 코드를 읽는 사람이 무엇을 잘못 예상할까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 5,
+  "original_stage": 5,
+  "original_en": "<p>The answer is that <code>sunshine</code> looks like a variable, so Python tries to look up its value, but since we never defined a variable with that name we get an error.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch03-01-05",
+  "lesson_id": "IntroducingVariables",
+  "sidebar_title": "변수 정리",
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

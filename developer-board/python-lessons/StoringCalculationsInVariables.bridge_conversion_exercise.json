@@ -1,0 +1,38 @@
+{
+  "lesson_id": "ValueConversions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/18"
+    }
+  ],
+  "template": "exercise",
+  "id": "StoringCalculationsInVariables.bridge_conversion_exercise",
+  "path": "/python/ch03-04-05",
+  "title": "글자로 준비된 개수에 두 개를 더해 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>8</code></pre>",
+  "goal": "글자로 준비된 개수에 두 개를 더해 봐요.",
+  "instructions": [
+    "count_text = '6'은 그대로 두세요.",
+    "개수를 계산하려면 먼저 글자를 수로 바꿔야 해요. int()로 정수로 바꾼 값에 2를 더해 출력해 보세요."
+  ],
+  "starter": "count_text = '6'\nprint()",
+  "grading": {
+    "kind": "program",
+    "output": "8\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "count_text = '6'\nprint(int(count_text) + 2)"
+  },
+  "sidebar_title": "변환 후 덧셈",
+  "lesson": {
+    "title": "자료형 변환",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 변환",
+    "display_chapter": 1,
+    "display_order": 113,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "StoringCalculationsInVariables",
+  "display_order": 20
+}

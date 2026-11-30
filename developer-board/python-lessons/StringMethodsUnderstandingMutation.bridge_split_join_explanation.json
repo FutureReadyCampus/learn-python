@@ -1,0 +1,22 @@
+{
+  "lesson_id": "StringMethodsUnderstandingMutation",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "explanation",
+  "id": "StringMethodsUnderstandingMutation.bridge_split_join_explanation",
+  "path": "/python/ch06-09-06",
+  "title": "한 줄의 글을 나누고 모아 봐요",
+  "text": "<p>주문 목록이 <code>'tea,milk'</code>라는 한 줄로 왔어요. <code>split(',')</code>은 쉼표를 기준으로 글을 나누어 리스트로 만들어요.</p><p>반대로 <code>' / '.join(목록)</code>은 문자열들을 사이에 구분 글자를 넣어 이어 줘요. 문자열마다 같은 구분을 손으로 붙이지 않아도 돼요. join에 넣을 항목은 모두 문자열이어야 해요.</p><table><thead><tr><th>도구</th><th>하는 일</th></tr></thead><tbody><tr><td>split(&#x27;,&#x27;)</td><td>한 문자열 → 문자열 목록</td></tr><tr><td>&#x27; / &#x27;.join(...)</td><td>문자열 목록 → 한 문자열</td></tr></tbody></table><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>items = &#x27;tea,milk&#x27;.split(&#x27;,&#x27;)\nprint(&#x27; / &#x27;.join(items))</code></pre><p><strong>실행 결과</strong></p><pre><code>tea / milk</code></pre>",
+  "sidebar_title": "split·join",
+  "lesson": {
+    "title": "문자열 메서드와 불변성을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

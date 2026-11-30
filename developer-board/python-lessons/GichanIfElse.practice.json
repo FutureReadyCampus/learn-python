@@ -1,0 +1,79 @@
+{
+  "id": "GichanIfElse.practice",
+  "lesson_id": "GichanIfElse",
+  "lesson": {
+    "title": "두 갈래 중 하나 고르기",
+    "sidebar_title": "두 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 304,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-14-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "재고가 1개 이상이면 주문 가능, 0개면 품절을 출력해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>재고가 1개 이상이면 주문 가능, 0개면 품절을 출력해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "stock = 0\nif False:  # 재고를 확인하는 조건으로 바꿔요.\n    print(\"주문 가능\")\nelse:\n    print(\"품절\")\n",
+  "brief": {
+    "kind": "write",
+    "goal": "재고가 1개 이상이면 주문 가능, 0개면 품절을 출력해요.",
+    "instructions": [
+      "stock은 그대로 두고 if/else의 조건과 두 안내를 완성해요.",
+      "두 안내 중 하나만 출력돼야 해요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "stock": 0
+    },
+    "cases": [
+      {
+        "values": {
+          "stock": 0
+        },
+        "output": "품절\n"
+      },
+      {
+        "values": {
+          "stock": 1
+        },
+        "output": "주문 가능\n"
+      },
+      {
+        "values": {
+          "stock": 2
+        },
+        "output": "주문 가능\n"
+      }
+    ],
+    "output": "품절\n",
+    "program": "stock = 0\nif stock > 0:\n    print(\"주문 가능\")\nelse:\n    print(\"품절\")\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

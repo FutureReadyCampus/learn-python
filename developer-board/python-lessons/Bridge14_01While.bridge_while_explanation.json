@@ -1,0 +1,25 @@
+{
+  "lesson_id": "Bridge14_01While",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/21"
+    }
+  ],
+  "lesson": {
+    "title": "while로 남은 수를 확인해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "sidebar_title": "while",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "explanation",
+  "id": "Bridge14_01While.bridge_while_explanation",
+  "path": "/python/ch14-01-01",
+  "title": "조건이 맞는 동안 반복해 봐요",
+  "text": "<p>상자에 공이 세 개 있어요. 하나를 꺼내기 전에 남아 있는 공의 수를 보여 주려 해요. <code>while</code>은 조건을 확인하고, 참이면 들여 쓴 줄들을 실행한 뒤 다시 조건을 확인해요.</p><table><thead><tr><th>남은 수</th><th>left &gt; 0</th><th>이번에 보여 줄 수</th></tr></thead><tbody><tr><td>3</td><td>True</td><td>3</td></tr><tr><td>2</td><td>True</td><td>2</td></tr><tr><td>1</td><td>True</td><td>1</td></tr><tr><td>0</td><td>False</td><td>반복을 끝내요</td></tr></tbody></table><p><code>left = left - 1</code>이 있어야 남은 수가 줄어요. 이 줄을 빼면 같은 조건이 계속 참이어서 반복이 끝나지 않을 수 있어요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>left = 3\nwhile left &gt; 0:\n    print(left)\n    left = left - 1</code></pre><p><strong>실행 결과</strong></p><pre><code>3\n2\n1</code></pre>",
+  "sidebar_title": "조건부 반복",
+  "display_order": 1
+}

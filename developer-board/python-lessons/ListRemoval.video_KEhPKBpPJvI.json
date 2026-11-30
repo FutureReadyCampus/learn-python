@@ -1,0 +1,35 @@
+{
+  "id": "ListRemoval.video_KEhPKBpPJvI",
+  "lesson_id": "ListRemoval",
+  "path": "/python/ch04-26-05",
+  "template": "explanation",
+  "title": "영상 · 복습 · 리스트 삭제",
+  "sidebar_title": "복습 · 리스트 삭제 영상",
+  "text": "<p>앞에서 본 리스트 영상을 복습해요. 값을 지우거나 자리에서 꺼낸 뒤 남는 목록을 예상해 봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-KEhPKBpPJvI",
+    "video_id": "KEhPKBpPJvI",
+    "title": "1분 파이썬 - (17) 리스트 2",
+    "creator": "나도코딩",
+    "duration_seconds": 84,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=KEhPKBpPJvI"
+    }
+  ],
+  "lesson": {
+    "title": "자리로 빼기와 값으로 지우기",
+    "chapterTitle": "리스트 기초",
+    "sidebar_title": "자리로 빼기와 값으로 지우기",
+    "display_chapter": 4,
+    "display_order": 406,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  }
+}

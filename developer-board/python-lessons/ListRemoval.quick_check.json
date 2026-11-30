@@ -1,0 +1,66 @@
+{
+  "lesson_id": "ListRemoval",
+  "lesson": {
+    "title": "자리로 빼기와 값으로 지우기",
+    "sidebar_title": "자리로 빼기와 값으로 지우기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 406,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListRemoval.quick_check",
+  "path": "/python/ch04-26-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ListRemoval.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "items.pop(0)이 고르는 기준은?",
+      "choices": [
+        "값 0",
+        "첫 자리",
+        "마지막 자리"
+      ],
+      "answer": 1,
+      "explanation": "괄호 안의 수는 자리 번호예요."
+    },
+    {
+      "id": "q2",
+      "question": "같은 값이 두 번 있을 때 remove는?",
+      "choices": [
+        "둘 다 지워요",
+        "첫 번째만 지워요",
+        "아무것도 안 해요"
+      ],
+      "answer": 1,
+      "explanation": "처음 만난 같은 값 하나만 삭제해요."
+    },
+    {
+      "id": "q3",
+      "question": "빈 리스트에서 pop()을 하면?",
+      "choices": [
+        "[]",
+        "None",
+        "IndexError"
+      ],
+      "answer": 2,
+      "explanation": "꺼낼 마지막 항목이 없어요."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "lesson_id": "Bridge19_01Receipt",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/35"
+    }
+  ],
+  "lesson": {
+    "title": "자료와 계산과 출력을 나누어 봐요",
+    "chapterTitle": "작은 프로그램을 완성해요",
+    "active": false
+  },
+  "template": "explanation",
+  "id": "Bridge19_01Receipt.bridge_receipt_explanation",
+  "path": "/python/ch19-01-01",
+  "title": "작은 계산을 모아 영수증을 만들어 봐요",
+  "text": "<p>두 물건의 값을 모두 더해 영수증에 적으려 해요. 먼저 입력으로 쓸 가격 목록, 계산할 규칙, 보여 줄 결과를 나누어 봐요.</p><table><thead><tr><th>역할</th><th>이번 예제</th></tr></thead><tbody><tr><td>입력 자료</td><td>[500, 700]</td></tr><tr><td>계산 규칙</td><td>total을 0에서 시작해 가격마다 더해요</td></tr><tr><td>출력</td><td>합계 1200</td></tr></tbody></table><p><code>total = total + price</code>는 지금까지 모은 값에 이번 가격을 더해 다시 보관해요. 물건이 늘어나도 같은 반복문으로 계산할 수 있어요. 아직 새로운 문법은 필요하지 않아요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>prices = [500, 700]\ntotal = 0\nfor price in prices:\n    total = total + price\nprint(total)</code></pre><p><strong>실행 결과</strong></p><pre><code>1200</code></pre>"
+}

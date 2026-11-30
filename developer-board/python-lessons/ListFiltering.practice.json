@@ -1,0 +1,117 @@
+{
+  "lesson_id": "ListFiltering",
+  "lesson": {
+    "title": "필요한 값만 새 리스트에 담기",
+    "sidebar_title": "필요한 값만 새 리스트에 담기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 508,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListFiltering.practice",
+  "path": "/python/ch05-28-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 필요한 값만 새 리스트에 담기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>numbers에서 limit 이상인 값만 새 리스트에 담아 출력해요. 순서와 중복을 유지하고 원래 목록은 바꾸지 않아요.</p><p>맨 위의 입력 자료는 그대로 두고 아래의 핵심 코드를 완성해요. 실행 결과는 현재 자료로 보여 주고, 채점에서는 길이와 값이 다른 자료도 확인해요.</p>",
+  "starter": "numbers = [2, 3, 4, 3]\nlimit = 3\nresult = []\nfor number in numbers:\n    # 조건에 맞는 값만 담아요.\n    result = result\nprint(result)\n",
+  "brief": {
+    "kind": "write",
+    "goal": "numbers에서 limit 이상인 값만 새 리스트에 담아 출력해요. 순서와 중복을 유지하고 원래 목록은 바꾸지 않아요.",
+    "instructions": [
+      "입력 변수 이름은 유지해요. 주석 아래의 핵심 부분을 완성해요.",
+      "문제에서 요청한 결과만 출력해요. 현재 예제의 결과를 그대로 적지 않아요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "표에 입력 자료와 처리 뒤의 값을 나란히 적어 보세요.",
+    "처리 순서와 마지막 출력 위치를 확인해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "sequence",
+    "inputs": {
+      "numbers": [
+        2,
+        3,
+        4,
+        3
+      ],
+      "limit": 3
+    },
+    "cases": [
+      {
+        "values": {
+          "numbers": [
+            2,
+            3,
+            4,
+            3
+          ],
+          "limit": 3
+        },
+        "output": "[3, 4, 3]\n"
+      },
+      {
+        "values": {
+          "numbers": [],
+          "limit": 3
+        },
+        "output": "[]\n"
+      },
+      {
+        "values": {
+          "numbers": [
+            1,
+            2
+          ],
+          "limit": 3
+        },
+        "output": "[]\n"
+      },
+      {
+        "values": {
+          "numbers": [
+            3,
+            3,
+            4
+          ],
+          "limit": 3
+        },
+        "output": "[3, 3, 4]\n"
+      },
+      {
+        "values": {
+          "numbers": [
+            4,
+            2,
+            3
+          ],
+          "limit": 3
+        },
+        "output": "[4, 3]\n"
+      }
+    ],
+    "output": "[3, 4, 3]\n",
+    "program": "numbers = [2, 3, 4, 3]\nlimit = 3\nresult = []\nfor number in numbers:\n    if number >= limit:\n        result.append(number)\nprint(result)\n",
+    "feedback": "목록의 길이와 값이 달라도 규칙에 맞게 동작하는지 확인해요. 초기화·조건의 경계·출력 위치를 살펴보세요.",
+    "preserve_inputs": [
+      "numbers"
+    ]
+  }
+}

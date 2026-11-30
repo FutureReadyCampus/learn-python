@@ -1,0 +1,31 @@
+{
+  "lesson_id": "JsonPaths",
+  "lesson": {
+    "title": "JSON에서 필요한 값 찾아가기",
+    "sidebar_title": "JSON에서 필요한 값 찾아가기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 807
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "JsonPaths.concept",
+  "path": "/python/ch08-27-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "JSON에서 필요한 값 찾아가기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>JSON의 객체와 배열이 섞인 자료도 읽은 뒤에는 키와 자리 번호로 한 단계씩 찾아가요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>JSON 객체 / 배열</td><td>Python 딕셔너리 / 리스트</td></tr><tr><td>true / false</td><td>True / False</td></tr><tr><td>null</td><td>None: 값이 없음을 나타내는 값</td></tr></tbody></table><p>JSON의 true·false·null은 Python 코드에 그대로 적는 이름이 아니에요. loads가 알맞은 값으로 바꿔 줘요. None은 숫자 0이나 False와 같은 뜻이 아니에요. 이번 과제의 JSON은 올바른 형식이고 필요한 키와 위치가 있다고 가정해요.</p><pre><code>text = &#x27;{&quot;members&quot;: [{&quot;name&quot;: &quot;민수&quot;, &quot;active&quot;: true}], &quot;note&quot;: null}&#x27;\nimport json\ndata = json.loads(text)\nprint(data[&#x27;members&#x27;][0][&#x27;active&#x27;])\nprint(data[&#x27;note&#x27;])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

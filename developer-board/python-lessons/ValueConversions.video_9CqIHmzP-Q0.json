@@ -1,0 +1,35 @@
+{
+  "id": "ValueConversions.video_9CqIHmzP-Q0",
+  "lesson_id": "ValueConversions",
+  "path": "/python/ch03-04-08",
+  "template": "explanation",
+  "title": "영상 · 형 변환",
+  "sidebar_title": "형 변환 영상",
+  "text": "<p>같은 값도 숫자와 문자열로 표현할 수 있어요. 어떤 계산을 하려면 자료형을 바꿔야 하는지 살펴봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-9CqIHmzP-Q0",
+    "video_id": "9CqIHmzP-Q0",
+    "title": "1분 파이썬 - (6) 형 변환",
+    "creator": "나도코딩",
+    "duration_seconds": 95,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=9CqIHmzP-Q0"
+    }
+  ],
+  "lesson": {
+    "title": "자료형 변환",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 변환",
+    "display_chapter": 1,
+    "display_order": 113,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

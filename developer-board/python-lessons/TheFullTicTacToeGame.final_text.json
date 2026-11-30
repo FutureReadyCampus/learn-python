@@ -1,0 +1,53 @@
+{
+  "index": 1,
+  "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 파일 코드 창이 없어요. <a href=\"#TheFullTicTacToeGame.the_full_game\">완성한 게임의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><h3>게임을 완성했어요!</h3>\n<p>친구와 번갈아 두며 게임이 잘 되는지 확인해 봐요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "TheFullTicTacToeGame.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "한 차례의 입력과 말 놓기를 반복하고 승리나 무승부에서 끝나도록 연결했어요.",
+    "question": "승리한 줄이 생긴 다음에도 새 입력을 기다린다면, 어느 확인 순서를 살펴봐야 할까요? 마지막 빈칸에 놓아 판이 차는 동시에 승리했다면 승리와 무승부 중 무엇을 먼저 확인해야 할까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">한 차례의 입력과 말 놓기를 반복하고 승리나 무승부에서 끝나도록 연결했어요.</p><h3>핵심 개념 다시 보기</h3><p>통합(Integration)은 작은 기능을 순서대로 이어 전체 일을 완성하는 것이에요. 여기서는 말을 놓은 뒤 승리와 남은 칸을 확인하고 다음 차례를 정해요.</p><h3>이 방법을 쓰기 전에는</h3><p>한 차례가 잘돼도 계속 반복하거나 끝내는 순서가 빠지면 게임이 끝나지 않아요. 이긴 뒤 차례를 먼저 바꾸면 다른 사람을 승자로 알릴 수도 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>입력·판 만들기·말 놓기·승리 판단을 역할별 함수로 나누었어요. 각 함수가 하는 일을 정하는 문제 분해예요.</p></li><li><h3>반복 개선</h3><p>한 차례에서 여러 차례로 늘리고, 승리와 무승부까지 확인했어요. 작은 완성본에서 조건을 더해 가는 반복 개선이에요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">승리한 줄이 생긴 다음에도 새 입력을 기다린다면, 어느 확인 순서를 살펴봐야 할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>마지막 빈칸에 놓아 판이 차는 동시에 승리했다면 승리와 무승부 중 무엇을 먼저 확인해야 할까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 57,
+  "original_stage": 2,
+  "original_en": "<h3><strong><em>CONGRATULATIONS!!!</em></strong></h3>\n<p>You did it!</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch11-07-02",
+  "lesson_id": "TheFullTicTacToeGame",
+  "lesson": {
+    "title": "틱택토 게임을 완성해 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ConditionComparisons.explore",
+  "lesson_id": "ConditionComparisons",
+  "lesson": {
+    "title": "크기 비교와 경계값",
+    "sidebar_title": "크기 비교와 경계값",
+    "display_chapter": 3,
+    "display_order": 302,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-12-04",
+  "display_order": 10,
+  "template": "exercise",
+  "title": "예상하고 값을 바꾸어 실행해 봐요",
+  "sidebar_title": "바꿔 실행하기",
+  "text": "<p>개념 페이지에서 본 예제예요. 실행하기 전에 나올 결과를 예상해요. 한 값만 바꾼 뒤 어떤 줄과 출력이 달라지는지 비교해 봐요.</p>",
+  "starter": "age = 10\nprint(age >= 10)\n",
+  "brief": {
+    "kind": "run",
+    "goal": "조건을 바꾸어 예상과 실제 실행 결과를 비교해요.",
+    "instructions": [
+      "코드를 읽고 첫 실행의 결과를 예상한 뒤 실행해요.",
+      "age를 9, 10, 11로 바꿔요.",
+      "원래 결과와 바꾼 결과가 달라진 이유를 조건식과 연결해 말해 봐요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "age": 10
+    },
+    "cases": [
+      {
+        "values": {
+          "age": 9
+        },
+        "output": "False\n"
+      },
+      {
+        "values": {
+          "age": 10
+        },
+        "output": "True\n"
+      },
+      {
+        "values": {
+          "age": 11
+        },
+        "output": "True\n"
+      }
+    ],
+    "output": "True\n",
+    "program": "age = 10\nprint(age >= 10)\n",
+    "feedback": "입력 값은 바꿔도 돼요. 여러 값에서도 설명한 규칙대로 출력되도록 조건식과 본문을 확인해 보세요."
+  },
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true,
+  "solution": null
+}

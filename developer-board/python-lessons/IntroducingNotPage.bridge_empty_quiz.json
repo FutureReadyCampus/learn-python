@@ -1,0 +1,50 @@
+{
+  "lesson_id": "NotFunctionPractice",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/17"
+    }
+  ],
+  "template": "quiz",
+  "id": "IntroducingNotPage.bridge_empty_quiz",
+  "path": "/python/ch10-05-08",
+  "title": "목록이 비었는지 살펴볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "bool([])의 값은 무엇일까요?",
+      "choices": [
+        "False",
+        "빈 문자열",
+        "True"
+      ],
+      "answer": 0,
+      "explanation": "빈 리스트는 조건에서 거짓으로 판단해요.",
+      "id": "empty-1"
+    },
+    {
+      "question": "bool('0')의 값은 무엇일까요?",
+      "choices": [
+        "오류",
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "0이라는 글자가 들어 있어서 빈 문자열이 아니에요.",
+      "id": "empty-2"
+    }
+  ],
+  "sidebar_title": "빈 값 확인",
+  "lesson": {
+    "title": "not·빈 값·파일명에 활용하기",
+    "sidebar_title": "not·빈 값·파일명에 활용하기",
+    "display_chapter": 11,
+    "display_order": 1123,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "chapterTitle": "선택 학습 · 더 알아보기"
+  },
+  "source_lesson_id": "IntroducingNotPage",
+  "display_order": 70
+}

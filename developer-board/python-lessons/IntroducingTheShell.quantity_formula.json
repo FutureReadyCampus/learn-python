@@ -1,0 +1,63 @@
+{
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumericVariables",
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "code_images": true,
+  "mode": "editor",
+  "starter": "# 설명을 읽고 아래에 직접 입력하십시오.\n",
+  "hints": [
+    "같은 가격의 물건 4개를 사므로 한 개 가격과 개수를 먼저 곱합니다.",
+    "포장비는 한 번만 더합니다. 마지막 계산에는 숫자 대신 앞서 정한 세 이름을 사용합니다."
+  ],
+  "solution": {
+    "tokens": [
+      "price = 3000\ncount = 4\nfee = 2000\nprint(price * count + fee)\n"
+    ],
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingTheShell.quantity_formula",
+  "path": "/python/ch01-01-10",
+  "display_order": 40,
+  "title": "이름에 뜻을 담아 계산해 봅시다",
+  "sidebar_title": "이름에 뜻을 담아 계산해 봅시다",
+  "text": "<p>물건 한 개 가격이 <strong>3,000원</strong>이고 <strong>4개</strong>를 삽니다. 포장비는 전체 주문에 <strong>2,000원 한 번</strong>만 붙습니다. 모두 얼마가 필요할까요?</p><p>지금까지 쓴 x 대신, 무엇을 나타내는지 알 수 있는 이름을 사용하겠습니다.</p><table><thead><tr><th>이름</th><th>뜻</th><th>정할 값</th></tr></thead><tbody><tr><td>price</td><td>물건 한 개 가격</td><td>3000</td></tr><tr><td>count</td><td>물건 개수</td><td>4</td></tr><tr><td>fee</td><td>전체 주문의 포장비</td><td>2000</td></tr></tbody></table><p>첫 줄은 이렇게 시작합니다. 코드의 숫자에는 천 단위 쉼표를 넣지 않습니다.</p><figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"직접 입력할 코드 예시\"><img src=\"/git-code/bbdae7f1f52c2b106aa5.png\" alt=\"직접 입력할 명령·코드: price = 3000\" width=\"138\" height=\"44\" loading=\"lazy\"></figure><p>같은 방법으로 count와 fee도 정하십시오. 마지막 줄은 <strong>price에 count를 곱한 뒤 fee를 더하는 순서</strong>로 식을 적고, print로 보여 줍니다. 포장비까지 개수만큼 곱하지 않도록 주의하십시오.</p><p>예상 결과는 <strong>14000</strong>입니다. 결과 숫자만 출력하지 말고, 앞서 정한 변수 세 개를 모두 식에 사용합니다.</p><p><strong>값을 바꿔 확인하기:</strong> count를 5로 바꾼다면 어느 줄이 달라지고 결과는 무엇일까요? 예상한 뒤 실행해 17000인지 확인하십시오. 확인을 마치면 count를 4로 되돌려 기본 문제를 완료합니다.</p>",
+  "template": "exercise",
+  "reading": false,
+  "grading": {
+    "kind": "program",
+    "program": "price = 3000\ncount = 4\nfee = 2000\nprint(price * count + fee)\n",
+    "output": "14000\n",
+    "feedback": "설명에서 정한 이름과 값, 줄 순서와 계산식을 확인하십시오. 답 숫자만 출력하지 말고 변수 이름을 사용합니다."
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "가격·개수·포장비를 이름으로 나타내어 필요한 돈을 계산합니다.",
+    "instructions": [
+      "표의 순서대로 price, count, fee에 숫자를 대입합니다.",
+      "마지막 줄에 print를 쓰고, 괄호 안에는 price 곱하기 count, 그 뒤 fee를 더하는 식을 적습니다.",
+      "예상한 금액과 결과를 비교하고, count만 바꾸어 같은 식을 다시 사용합니다. 기본 완료 값은 count가 4인 경우입니다."
+    ],
+    "blocks": []
+  },
+  "source_lesson_id": "IntroducingTheShell"
+}

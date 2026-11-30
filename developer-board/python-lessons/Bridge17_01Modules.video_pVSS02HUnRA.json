@@ -1,0 +1,40 @@
+{
+  "id": "Bridge17_01Modules.video_pVSS02HUnRA",
+  "lesson_id": "OwnModules",
+  "path": "/python/ch17-01-04",
+  "template": "explanation",
+  "title": "영상 · 모듈",
+  "text": "<p>다른 파일에 있는 기능을 import로 가져오는 모습을 봐요. 다음 단계에서 두 파일의 역할을 구별해요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-sv06-pVSS02HUnRA",
+    "video_id": "pVSS02HUnRA",
+    "title": "1분 파이썬 - (61) 모듈",
+    "creator": "나도코딩",
+    "duration_seconds": 150,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=pVSS02HUnRA"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-pVSS02HUnRA"
+    }
+  ],
+  "sidebar_title": "모듈 영상",
+  "source_lesson_id": "Bridge17_01Modules",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "함수를 다른 파일에서 불러오기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "sidebar_title": "함수를 다른 파일에서 불러오기",
+    "display_chapter": 10,
+    "display_order": 1005,
+    "display_chapter_title": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "index": 4,
+  "text": "<p>물건값을 계산한 뒤 배송비를 더하려 해요. 각 함수가 한 가지 계산을 맡고, 반환값으로 두 일을 연결해 봐요.</p><pre data-example=\"compose-functions\"><code>def item_cost(price, count):\n    return price * count\n\ndef add_delivery(amount):\n    return amount + 2\n\ndef order_total(price, count):\n    amount = item_cost(price, count)\n    return add_delivery(amount)\n\nprint(order_total(3, 2))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>8\n</code></pre></details><table><thead><tr><th>호출</th><th>입력</th><th>반환값</th></tr></thead><tbody><tr><td>item_cost</td><td>3, 2</td><td>6</td></tr><tr><td>add_delivery</td><td>6</td><td>8</td></tr><tr><td>order_total</td><td>3, 2</td><td>8</td></tr></tbody></table><p>바깥의 order_total이 item_cost를 호출하면 그 결과를 기다려요. 6이 돌아오면 amount에 저장하고 add_delivery에 건네요. 다른 함수를 호출한다는 뜻이지, 함수 안에 또 def를 작성해야 한다는 뜻은 아니에요.</p><h3>물건 개수만 바꾸어 따라가 봐요</h3><p><code>order_total(3, 4)</code>는 물건값 12를 계산한 뒤 배송비 2를 더해 14를 반환해요. 전달할 값과 돌아올 값이 드러나는 함수 이름·매개변수 이름을 쓰면 전체 흐름을 읽기 쉬워요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "name": "final_text",
+  "id": "CallingFunctionsWithinFunctions.final_text",
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "origin": "futurecoder",
+  "original_page": 42,
+  "original_stage": 5,
+  "original_en": "<p><code>birdseye</code> only shows one frame (function call) at a time. At first you see the global frame.\nAt the bottom is the call to <code>print_twice</code>. Click on the little blue arrow to take\nyou into that frame, and then click on the next one to enter <code>print_many</code>.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch09-02-05",
+  "lesson_id": "CallingFunctionsWithinFunctions",
+  "sidebar_title": "개념 공부",
+  "lesson": {
+    "title": "작은 함수를 연결하기",
+    "sidebar_title": "작은 함수를 연결하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1001,
+    "active": true,
+    "withdrawn": false
+  },
+  "title": "작은 함수를 연결하기",
+  "file_edition_active": true,
+  "display_order": 10
+}

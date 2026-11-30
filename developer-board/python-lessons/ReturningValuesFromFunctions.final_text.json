@@ -1,0 +1,46 @@
+{
+  "index": 3,
+  "text": "<p>한 묶음에 3개씩 든 연필을 몇 묶음 살지 정했어요. 함수가 계산한 개수를 돌려주면, 바깥 코드에서 다른 물건의 개수와 더할 수 있어요.</p><pre data-example=\"return-value\"><code>def pencil_count(bags):\n    return bags * 3\n\npencils = pencil_count(2)\ntotal = pencils + 1\nprint(total)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>7\n</code></pre></details><table><thead><tr><th>순서</th><th>값의 흐름</th></tr></thead><tbody><tr><td>pencil_count(2)</td><td>bags에 2를 전달해요.</td></tr><tr><td>return bags * 3</td><td>계산한 6을 호출한 곳으로 돌려줘요.</td></tr><tr><td>pencils = pencil_count(2)</td><td>돌아온 6을 pencils에 저장해요.</td></tr><tr><td>pencils + 1</td><td>반환값으로 다른 계산을 이어 가요.</td></tr></tbody></table><p><strong>반환(return)</strong>은 함수의 결과를 호출한 곳에 돌려주는 일이에요. 반환값은 숫자뿐 아니라 문자열·불리언·리스트·딕셔너리일 수도 있어요. 화면에서 보려면 바깥에서 <code>print()</code>로 출력해요.</p><h3>묶음 수를 하나만 바꿔 봐요</h3><p><code>pencil_count(4)</code>로 바꾸면 pencils는 12이고 total은 13이에요. <code>print(pencil_count(2))</code>처럼 반환값을 바로 출력할 수도 있어요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "name": "final_text",
+  "id": "ReturningValuesFromFunctions.final_text",
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "origin": "futurecoder",
+  "original_page": 43,
+  "original_stage": 4,
+  "original_en": "<p>Well done! Here are two possible solutions:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">def</span> <span class=\"nf\">quadruple</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">):</span>\n    <span class=\"n\">x</span> <span class=\"o\">=</span> <span class=\"n\">double</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span>\n    <span class=\"n\">x</span> <span class=\"o\">=</span> <span class=\"n\">double</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span>\n    <span class=\"k\">return</span> <span class=\"n\">x</span>\n\n<span class=\"k\">def</span> <span class=\"nf\">quadruple</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">):</span>\n    <span class=\"k\">return</span> <span class=\"n\">double</span><span class=\"p\">(</span><span class=\"n\">double</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">))</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch09-03-04",
+  "lesson_id": "ReturningValuesFromFunctions",
+  "sidebar_title": "개념 공부",
+  "lesson": {
+    "title": "결과를 돌려받아 사용하기",
+    "sidebar_title": "결과를 돌려받아 사용하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 903,
+    "active": true,
+    "withdrawn": false
+  },
+  "title": "결과를 돌려받아 사용하기",
+  "file_edition_active": true,
+  "display_order": 10
+}

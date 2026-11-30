@@ -1,0 +1,66 @@
+{
+  "lesson_id": "RecordPaths",
+  "lesson": {
+    "title": "한 기록과 그 안의 기록 읽기",
+    "sidebar_title": "한 기록과 그 안의 기록 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 804
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "RecordPaths.quick_check",
+  "path": "/python/ch08-24-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "RecordPaths.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "중첩 딕셔너리를 조회할 때 먼저 확인할 것은?",
+      "choices": [
+        "바깥 키",
+        "전체 길이만",
+        "문자열 길이만"
+      ],
+      "answer": 0,
+      "explanation": "한 단계씩 구조를 따라가요."
+    },
+    {
+      "id": "q2",
+      "question": "안쪽 딕셔너리를 변수에 담아도 되나요?",
+      "choices": [
+        "네",
+        "아니요",
+        "숫자만 가능해요"
+      ],
+      "answer": 0,
+      "explanation": "중간 자료에 이름을 붙여 조회할 수 있어요."
+    },
+    {
+      "id": "q3",
+      "question": "목록과 딕셔너리의 선택 기준은?",
+      "choices": [
+        "둘 다 숫자 자리만",
+        "목록은 자리, 딕셔너리는 키",
+        "둘 다 문자열만"
+      ],
+      "answer": 1,
+      "explanation": "현재 자료형을 확인해요."
+    }
+  ]
+}

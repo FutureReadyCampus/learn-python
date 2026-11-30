@@ -1,0 +1,42 @@
+{
+  "lesson_id": "NumberTypes",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/12"
+    }
+  ],
+  "template": "exercise",
+  "id": "IntroducingTheShell.bridge_numbers_exercise",
+  "path": "/python/ch01-04-02",
+  "title": "2.5리터짜리 물 세 병은 모두 몇 리터일까요?",
+  "text": "<p>물 한 병에 <strong>2.5리터</strong>씩 들어 있어요. 이런 병 <strong>3개</strong>에 들어 있는 물의 양을 구해 봐요.</p>",
+  "starter": "print()\n",
+  "grading": {
+    "kind": "print-expression",
+    "output": "7.5\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "expression": "2.5 * 3"
+  },
+  "lesson": {
+    "title": "자료형 구별",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 구별",
+    "display_chapter": 1,
+    "display_order": 106,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "IntroducingTheShell",
+  "reading": false,
+  "brief": {
+    "kind": "write",
+    "goal": "2.5와 3을 곱한 값을 보여 줘요.",
+    "instructions": [
+      "print() 안에서 2.5와 3을 *로 곱해 보세요.",
+      "실행 결과가 세 병에 들어 있는 물의 양인지 확인해 보세요."
+    ],
+    "blocks": []
+  },
+  "sidebar_title": "물 세 병의 양"
+}

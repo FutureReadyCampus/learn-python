@@ -1,0 +1,46 @@
+{
+  "lesson_id": "IntroducingFstrings",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "quiz",
+  "id": "IntroducingFstrings.bridge_format_quiz",
+  "path": "/python/ch07-02-09",
+  "title": "계산한 값을 문장에 넣어 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "f'{2 + 3}'에서 중괄호 안은 어떻게 될까요?",
+      "choices": [
+        "항상 오류가 나요",
+        "2 + 3이라는 글자로 남아요",
+        "계산한 5가 들어가요"
+      ],
+      "answer": 2,
+      "explanation": "f 문자열의 중괄호 안 식은 계산해요.",
+      "id": "format-1"
+    },
+    {
+      "question": "f를 빼고 'left: {stock}'만 출력하면 어떨까요?",
+      "choices": [
+        "stock 값이 들어가요",
+        "left: {stock}이 그대로 나와요",
+        "숫자만 나와요"
+      ],
+      "answer": 1,
+      "explanation": "보통 문자열에서는 중괄호도 글자예요.",
+      "id": "format-2"
+    }
+  ],
+  "sidebar_title": "문장 삽입 확인",
+  "lesson": {
+    "title": "f 문자열을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "index": 9,
+  "text": "<p>index(값)는 같은 값이 처음 나오는 자리를 돌려줘요. 직접 반복하며 위치를 찾는 방법과 비교할 수 있어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "FunctionsAndMethodsForLists.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "목록의 끝에 넣기, 번호로 빼기, 값으로 찾아 지우기, 한 자리 덮어쓰기를 구별했어요.",
+    "question": "목록에서 숫자 1을 지우는 일과 1번 자리의 값을 빼는 일은 언제 다른 결과가 될까요? 항목을 추가한 다음에는 바뀐 목록과 반환값 중 무엇을 출력해야 새 내용을 볼까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 28,
+  "original_stage": 10,
+  "original_en": "<p>Great job!</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-07-10",
+  "lesson_id": "FunctionsAndMethodsForLists",
+  "sidebar_title": "리스트 수정 정리",
+  "lesson": {
+    "title": "값의 위치 찾기",
+    "sidebar_title": "값의 위치 찾기",
+    "chapterTitle": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1134,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  },
+  "source_lesson_id": "FunctionsAndMethodsForLists",
+  "display_order": 110
+}

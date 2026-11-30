@@ -1,0 +1,66 @@
+{
+  "lesson_id": "LoopConditions",
+  "lesson": {
+    "title": "각 값에 조건 적용하기",
+    "sidebar_title": "각 값에 조건 적용하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 505,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopConditions.quick_check",
+  "path": "/python/ch05-25-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "LoopConditions.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "for 안의 if는 무엇을 검사하나요?",
+      "choices": [
+        "현재 항목",
+        "항상 첫 항목",
+        "목록 길이만"
+      ],
+      "answer": 0,
+      "explanation": "반복 변수에 들어온 값을 검사해요."
+    },
+    {
+      "id": "q2",
+      "question": "점수 80이 score >= 80에 맞나요?",
+      "choices": [
+        "맞아요",
+        "아니에요",
+        "알 수 없어요"
+      ],
+      "answer": 0,
+      "explanation": "이상은 같은 값을 포함해요."
+    },
+    {
+      "id": "q3",
+      "question": "한 점수의 if/elif/else에서 실행되는 갈래는?",
+      "choices": [
+        "모두",
+        "처음 맞는 한 갈래",
+        "항상 else"
+      ],
+      "answer": 1,
+      "explanation": "Ch3에서 배운 분기 선택을 각 항목에 적용해요."
+    }
+  ]
+}

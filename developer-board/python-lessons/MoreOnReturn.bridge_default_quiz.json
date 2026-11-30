@@ -1,0 +1,66 @@
+{
+  "lesson_id": "FunctionDefaults",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/24"
+    }
+  ],
+  "template": "quiz",
+  "id": "MoreOnReturn.bridge_default_quiz",
+  "path": "/python/ch09-05-08",
+  "title": "개념 확인",
+  "text": "<p>이 질문의 greet는 받은 이름으로 인사하는 함수이고, name의 기본값은 'guest'예요.</p>",
+  "questions": [
+    {
+      "question": "greet()처럼 이름을 생략하면 무엇을 쓸까요?",
+      "choices": [
+        "guest",
+        "name",
+        "오류"
+      ],
+      "answer": 0,
+      "explanation": "정의할 때 정해 둔 기본값 guest를 써요.",
+      "id": "default-1"
+    },
+    {
+      "question": "greet('Jin')처럼 이름을 주면 무엇을 쓸까요?",
+      "choices": [
+        "Jin",
+        "두 이름 모두",
+        "guest"
+      ],
+      "answer": 0,
+      "explanation": "기본값보다 호출할 때 준 값을 사용해요.",
+      "id": "default-2"
+    },
+    {
+      "question": "cost(count=2, price=3)에서 각 값은 무엇을 기준으로 전달되나요?",
+      "choices": [
+        "항상 적힌 순서",
+        "변수 이름의 길이",
+        "키워드로 적은 매개변수 이름"
+      ],
+      "answer": 2,
+      "explanation": "count에는 2, price에는 3을 전달해요.",
+      "id": "q3"
+    }
+  ],
+  "sidebar_title": "개념 확인",
+  "lesson": {
+    "title": "이름으로 전달하고 기본값 사용하기",
+    "sidebar_title": "이름으로 전달하고 기본값 사용하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 907,
+    "active": true,
+    "withdrawn": false
+  },
+  "display_order": 900,
+  "origin": "authored",
+  "file_edition_active": true,
+  "embedded_in": "MoreOnReturn.bridge_default_explanation",
+  "source_lesson_id": "MoreOnReturn"
+}

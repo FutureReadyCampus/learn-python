@@ -1,0 +1,35 @@
+{
+  "id": "FormattedOutput.video_jCSEElJDixk",
+  "lesson_id": "FormattedOutput",
+  "path": "/python/ch10-24-04",
+  "template": "explanation",
+  "title": "영상 · 탈출 문자",
+  "sidebar_title": "탈출 문자 영상",
+  "text": "<p>줄바꿈과 따옴표를 문자열 안에 넣는 방법을 봐요. 코드에 적은 모양과 실제 출력 모양을 비교해요.</p>",
+  "display_order": 1,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-jCSEElJDixk",
+    "video_id": "jCSEElJDixk",
+    "title": "1분 파이썬 - (15) 탈출 문자",
+    "creator": "나도코딩",
+    "duration_seconds": 100,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=jCSEElJDixk"
+    }
+  ],
+  "lesson": {
+    "title": "값을 넣어 출력 문장 만들기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "sidebar_title": "값을 넣어 출력 문장 만들기",
+    "display_chapter": 10,
+    "display_order": 1004,
+    "display_chapter_title": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증"
+  }
+}

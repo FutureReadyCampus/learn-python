@@ -1,0 +1,59 @@
+{
+  "id": "KeyboardInput.quick_check",
+  "lesson_id": "KeyboardInput",
+  "lesson": {
+    "title": "키보드 입력을 값으로 바꾸기",
+    "sidebar_title": "키보드 입력을 값으로 바꾸기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1003,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-23-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "KeyboardInput.concept",
+  "questions": [
+    {
+      "question": "input에 3을 입력하면 처음 돌려받는 값의 자료형은?",
+      "choices": [
+        "정수",
+        "문자열",
+        "리스트"
+      ],
+      "answer": 1,
+      "explanation": "숫자처럼 보여도 input의 결과는 문자열이에요.",
+      "id": "q1"
+    },
+    {
+      "question": "입력한 개수에 숫자 1을 더하려면?",
+      "choices": [
+        "int(text) + 1",
+        "text + '1'",
+        "input + 1"
+      ],
+      "answer": 0,
+      "explanation": "숫자로 변환한 뒤 계산해요.",
+      "id": "q2"
+    },
+    {
+      "question": "함수에 인수를 전달할 때마다 input이 필요한가요?",
+      "choices": [
+        "항상 필요해요",
+        "return이 있으면 필요해요",
+        "아니요, 코드에서 값을 전달할 수 있어요"
+      ],
+      "answer": 2,
+      "explanation": "함수의 인수와 키보드 입력은 다른 일이에요.",
+      "id": "q3"
+    }
+  ]
+}

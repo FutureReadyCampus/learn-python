@@ -1,0 +1,25 @@
+{
+  "lesson_id": "Bridge15_01WriteFile",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/26"
+    }
+  ],
+  "lesson": {
+    "title": "with와 write로 메모를 적어 봐요",
+    "chapterTitle": "파일에서 글을 읽고 써요",
+    "sidebar_title": "파일 저장",
+    "chapter_sidebar_title": "파일·예외 처리",
+    "display_chapter": 6,
+    "display_order": 603,
+    "display_chapter_title": "파일·예외 처리"
+  },
+  "template": "explanation",
+  "id": "Bridge15_01WriteFile.bridge_write_file_explanation",
+  "path": "/python/ch15-01-01",
+  "title": "글을 파일에 적어 봐요",
+  "text": "<p>화면에 보여 준 메모를 파일에도 남기려 해요. <code>open()</code>에 파일 이름과 <code>'w'</code>를 주면 쓰기용으로 열어요. 같은 이름의 파일이 있으면 기존 내용은 지워져요.</p><p><code>with ... as note:</code> 안에서 note로 파일을 다뤄요. 들여 쓴 부분을 마치면 파일을 닫아 줘요. <code>note.write()</code>는 파일에 글을 적어요. <code>encoding='utf-8'</code>은 한글 같은 글자를 저장할 방식을 정해요.</p><p>이 학습 화면의 파일은 실행 중에만 쓰는 연습 파일이에요. 다시 실행하면 새 환경에서 시작하며, 내 컴퓨터에 영구 저장되지는 않아요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>with open(&#x27;note.txt&#x27;, &#x27;w&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    note.write(&#x27;bring a hat&#x27;)\nprint(&#x27;saved&#x27;)</code></pre><p><strong>실행 결과</strong></p><pre><code>saved</code></pre>",
+  "sidebar_title": "파일 쓰기",
+  "display_order": 2
+}

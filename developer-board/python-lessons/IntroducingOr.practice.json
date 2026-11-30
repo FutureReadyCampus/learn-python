@@ -1,0 +1,85 @@
+{
+  "id": "IntroducingOr.practice",
+  "lesson_id": "IntroducingOr",
+  "lesson": {
+    "title": "하나라도 맞으면: or",
+    "sidebar_title": "하나라도 맞으면: or",
+    "display_chapter": 3,
+    "display_order": 307,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-17-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "admin 또는 editor만 허용하고 나머지 역할은 거절해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>admin 또는 editor만 허용하고 나머지 역할은 거절해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "role = 'viewer'\nif False:  # admin 또는 editor인지 비교해요.\n    print(\"허용\")\nelse:\n    print(\"거절\")\n",
+  "brief": {
+    "kind": "write",
+    "goal": "admin 또는 editor만 허용하고 나머지 역할은 거절해요.",
+    "instructions": [
+      "role은 그대로 두고 양쪽 비교식을 or로 연결해요.",
+      "viewer나 guest도 잘못 허용하지 않는지 살펴봐요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "role": "viewer"
+    },
+    "cases": [
+      {
+        "values": {
+          "role": "viewer"
+        },
+        "output": "거절\n"
+      },
+      {
+        "values": {
+          "role": "admin"
+        },
+        "output": "허용\n"
+      },
+      {
+        "values": {
+          "role": "editor"
+        },
+        "output": "허용\n"
+      },
+      {
+        "values": {
+          "role": "guest"
+        },
+        "output": "거절\n"
+      }
+    ],
+    "output": "거절\n",
+    "program": "role = 'viewer'\nif role == \"admin\" or role == \"editor\":\n    print(\"허용\")\nelse:\n    print(\"거절\")\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

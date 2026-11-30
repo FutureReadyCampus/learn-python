@@ -1,0 +1,62 @@
+{
+  "id": "NavigatingShellHistory.remainder",
+  "name": "remainder",
+  "text": "<h2>봉지에 담고 남은 사탕</h2><p>사탕 17개를 한 봉지에 5개씩 담아요. 꽉 찬 봉지에 넣고 남는 사탕은 몇 개일까요? 17과 5, 나머지 연산자 %를 사용해 계산식 한 개를 써 보세요.</p>",
+  "hints": [
+    "17 // 5는 꽉 찬 봉지 수예요. 지금 묻는 것은 남은 사탕 수예요.",
+    "나머지는 %로 구해요. 사탕 수 % 한 봉지에 넣을 수처럼 적어 봐요."
+  ],
+  "solution": {
+    "tokens": [
+      "17 % 5"
+    ],
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>문제에 나온 두 수와 새 연산자로 식 한 개를 써요.</p>"
+    }
+  ],
+  "mode": "shell",
+  "starter": "",
+  "reading": false,
+  "thinking": {
+    "focus": "같은 나누기에서도 필요한 답을 골라요",
+    "why": "봉지 수와 남은 사탕 수는 서로 달라요. 질문이 무엇을 묻는지 보고 //와 % 중 맞는 연산을 골라요.",
+    "question": "사탕 수가 20개라면 남는 수는 얼마일까요? 꽉 찬 봉지 수와 어떻게 다른가요?",
+    "activity": "필요한 연산을 골라요"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/number_operators.py"
+    }
+  ],
+  "title": "남은 사탕을 세어 볼까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/NavigatingShellHistory.remainder",
+  "lesson_id": "NavigatingShellHistory",
+  "grading": {
+    "kind": "native",
+    "step_id": "NavigatingShellHistory.remainder"
+  },
+  "lesson": {
+    "title": "파일의 코드를 고쳐 다시 실행해 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

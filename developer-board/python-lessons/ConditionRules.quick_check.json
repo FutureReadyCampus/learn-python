@@ -1,0 +1,71 @@
+{
+  "id": "ConditionRules.quick_check",
+  "lesson_id": "ConditionRules",
+  "lesson": {
+    "title": "규칙을 코드로 만들고 검증하기",
+    "sidebar_title": "규칙을 코드로 만들고 검증하기",
+    "display_chapter": 3,
+    "display_order": 310,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-20-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ConditionRules.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-10-locked",
+      "question": "locked가 True이고 role이 admin이면 결과는 무엇일까요?",
+      "choices": [
+        "허용",
+        "거절",
+        "차단"
+      ],
+      "answer": 2,
+      "explanation": "잠금 규칙이 역할보다 먼저 적용돼요."
+    },
+    {
+      "id": "condition-10-edge",
+      "question": "3회 이상을 검사하려면 어떤 값을 함께 시험하면 좋을까요?",
+      "choices": [
+        "2, 3, 4",
+        "0만",
+        "100만"
+      ],
+      "answer": 0,
+      "explanation": "기준 바로 아래, 같은 값, 바로 위를 함께 확인해요."
+    },
+    {
+      "id": "condition-10-one",
+      "question": "분류 결과가 겹치지 않게 한 안내만 출력하려면 어떤 구조를 쓸까요?",
+      "choices": [
+        "조건과 관계없이 print 세 개",
+        "if/elif/else",
+        "같은 조건의 if 세 개"
+      ],
+      "answer": 1,
+      "explanation": "검사 순서를 정한 if/elif/else로 한 갈래만 골라요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

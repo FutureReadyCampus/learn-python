@@ -1,0 +1,66 @@
+{
+  "lesson_id": "JsonWrite",
+  "lesson": {
+    "title": "처리한 자료를 JSON으로 표현하기",
+    "sidebar_title": "처리한 자료를 JSON으로 표현하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 808
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "JsonWrite.quick_check",
+  "path": "/python/ch08-28-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "JsonWrite.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "json.dumps(data)의 결과 자료형은?",
+      "choices": [
+        "문자열",
+        "항상 딕셔너리",
+        "함수"
+      ],
+      "answer": 0,
+      "explanation": "자료를 JSON 글자로 표현해요."
+    },
+    {
+      "id": "q2",
+      "question": "Python True는 JSON에서?",
+      "choices": [
+        "True",
+        "true",
+        "'True'"
+      ],
+      "answer": 1,
+      "explanation": "JSON의 불리언 표기는 소문자예요."
+    },
+    {
+      "id": "q3",
+      "question": "같은 객체의 JSON에 공백이 다르면 내용도 항상 다른가요?",
+      "choices": [
+        "아니요",
+        "네",
+        "반드시 오류예요"
+      ],
+      "answer": 0,
+      "explanation": "구조와 값을 비교해야 해요."
+    }
+  ]
+}

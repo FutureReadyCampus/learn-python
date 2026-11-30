@@ -1,0 +1,40 @@
+{
+  "id": "DefiningFunctions.video_oM-MBmAvYkM",
+  "lesson_id": "FunctionDefaults",
+  "path": "/python/ch09-01-10",
+  "template": "explanation",
+  "title": "영상 · 기본값",
+  "text": "<p>전달값을 생략했을 때 사용할 값을 미리 정하는 모습을 봐요. 생략한 호출과 값을 넣은 호출을 비교해요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-sv03-oM-MBmAvYkM",
+    "video_id": "oM-MBmAvYkM",
+    "title": "1분 파이썬 - (40) 기본값",
+    "creator": "나도코딩",
+    "duration_seconds": 85,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=oM-MBmAvYkM"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-oM-MBmAvYkM"
+    }
+  ],
+  "sidebar_title": "기본값 영상",
+  "source_lesson_id": "DefiningFunctions",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "이름으로 전달하고 기본값 사용하기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "이름으로 전달하고 기본값 사용하기",
+    "display_chapter": 9,
+    "display_order": 907,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

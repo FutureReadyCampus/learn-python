@@ -1,0 +1,59 @@
+{
+  "id": "CallingFunctionsWithinFunctions.quick_check",
+  "lesson_id": "CallingFunctionsWithinFunctions",
+  "lesson": {
+    "title": "작은 함수를 연결하기",
+    "sidebar_title": "작은 함수를 연결하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1001,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-21-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "CallingFunctionsWithinFunctions.final_text",
+  "questions": [
+    {
+      "question": "order_total(3, 2)의 결과는?",
+      "choices": [
+        "6",
+        "8",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "물건값 6에 배송비 2를 더해요.",
+      "id": "q1"
+    },
+    {
+      "question": "item_cost의 반환값은 다음에 어디로 전달되나요?",
+      "choices": [
+        "add_delivery의 amount",
+        "print의 함수 이름",
+        "count의 기본값"
+      ],
+      "answer": 0,
+      "explanation": "amount에 저장한 결과를 다음 함수의 인수로 건네요.",
+      "id": "q2"
+    },
+    {
+      "question": "다른 함수를 호출할 때 꼭 필요한 것은?",
+      "choices": [
+        "함수 안에 def를 다시 쓰기",
+        "모든 함수를 한 줄로 합치기",
+        "호출할 함수와 필요한 입력 알기"
+      ],
+      "answer": 2,
+      "explanation": "역할과 입력·반환값으로 함수를 연결해요.",
+      "id": "q3"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lesson_id": "ListPositions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "exercise",
+  "id": "AddingStrings.bridge_index_exercise",
+  "path": "/python/ch02-02-05",
+  "title": "TRAIN의 맨 뒤 글자를 꺼내 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>N</code></pre>",
+  "goal": "TRAIN의 맨 뒤 글자를 꺼내 봐요.",
+  "instructions": [
+    "문자열 'TRAIN'에서 맨 뒤 글자 하나를 위치 번호로 꺼내 보세요.",
+    "꺼낸 글자를 print()로 보여 주세요."
+  ],
+  "starter": "# TRAIN의 맨 뒤 글자를 꺼내 보세요.\nprint()",
+  "grading": {
+    "kind": "print-expression",
+    "output": "N\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "expression": "'TRAIN'[-1]"
+  },
+  "sidebar_title": "마지막 글자",
+  "lesson": {
+    "title": "개수와 자리 구별하기",
+    "sidebar_title": "개수와 자리 구별하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 402,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "source_lesson_id": "AddingStrings",
+  "display_order": 110
+}

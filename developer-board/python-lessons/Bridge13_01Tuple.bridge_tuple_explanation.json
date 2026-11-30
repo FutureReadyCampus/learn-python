@@ -1,0 +1,24 @@
+{
+  "lesson_id": "Bridge13_01Tuple",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/15"
+    }
+  ],
+  "lesson": {
+    "title": "한 묶음의 값을 튜플로 다뤄 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "sidebar_title": "튜플",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "explanation",
+  "id": "Bridge13_01Tuple.bridge_tuple_explanation",
+  "path": "/python/ch13-01-01",
+  "title": "한 묶음의 값을 그대로 보관해 봐요",
+  "text": "<p>좌석 이름 두 개를 한 묶음으로 다루려 해요. <code>('window', 'aisle')</code>처럼 묶은 값은 튜플(tuple)이에요. 리스트처럼 위치로 꺼내지만, 만들어진 뒤 각 자리에 다른 값을 대입할 수는 없어요.</p><p>목록을 바꿀 계획이라면 리스트를, 자리별 값을 유지하며 전달하려면 튜플을 고려해 봐요. 항목이 하나일 때는 <code>('window',)</code>처럼 쉼표도 넣어요.</p><table><thead><tr><th>형태</th><th>자리의 값을 바꿀 수 있나요?</th></tr></thead><tbody><tr><td>[&#x27;window&#x27;, &#x27;aisle&#x27;]</td><td>네, 리스트예요</td></tr><tr><td>(&#x27;window&#x27;, &#x27;aisle&#x27;)</td><td>아니요, 튜플이에요</td></tr></tbody></table><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>seats = (&#x27;window&#x27;, &#x27;aisle&#x27;)\nprint(seats[0])</code></pre><p><strong>실행 결과</strong></p><pre><code>window</code></pre>",
+  "sidebar_title": "튜플 보관"
+}

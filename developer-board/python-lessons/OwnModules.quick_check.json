@@ -1,0 +1,59 @@
+{
+  "id": "OwnModules.quick_check",
+  "lesson_id": "OwnModules",
+  "lesson": {
+    "title": "함수를 다른 파일에서 불러오기",
+    "sidebar_title": "함수를 다른 파일에서 불러오기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1005,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-25-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "OwnModules.concept",
+  "questions": [
+    {
+      "question": "prices.py를 불러오는 코드는?",
+      "choices": [
+        "import prices.py",
+        "import prices",
+        "def prices"
+      ],
+      "answer": 1,
+      "explanation": "import에는 모듈 이름을 써요.",
+      "id": "q1"
+    },
+    {
+      "question": "import prices 다음 total을 호출하는 형태는?",
+      "choices": [
+        "prices.total(3, 2)",
+        "prices(3, 2)",
+        "return prices"
+      ],
+      "answer": 0,
+      "explanation": "모듈 이름 뒤 점으로 함수에 접근해요.",
+      "id": "q2"
+    },
+    {
+      "question": "from prices import total 다음 사용할 수 있는 호출은?",
+      "choices": [
+        "prices.py.total()",
+        "import.total()",
+        "total(3, 2)"
+      ],
+      "answer": 2,
+      "explanation": "불러온 함수 이름으로 직접 호출해요.",
+      "id": "q3"
+    }
+  ]
+}

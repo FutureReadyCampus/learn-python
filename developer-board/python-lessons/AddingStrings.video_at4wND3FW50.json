@@ -1,0 +1,35 @@
+{
+  "id": "AddingStrings.video_at4wND3FW50",
+  "lesson_id": "AddingStrings",
+  "path": "/python/ch02-02-07",
+  "template": "explanation",
+  "title": "선택 영상 · 문자열 처리 자세히",
+  "text": "<p>선택 자료예요. 문자열을 이어 붙이고 일부를 꺼내는 예시를 더 보고 싶을 때 봐요.</p>",
+  "video": {
+    "id": "supplement-strings-at4wND3FW50",
+    "video_id": "at4wND3FW50",
+    "title": "WEB2-Python-5.2.문법-데이터타입-문자열의 처리",
+    "creator": "생활코딩",
+    "duration_seconds": 501,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "생활코딩",
+      "url": "https://www.youtube.com/watch?v=at4wND3FW50"
+    }
+  ],
+  "sidebar_title": "선택 · 문자열 처리 자세히 영상",
+  "display_order": 1000,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "문자열 연결",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 연결",
+    "display_chapter": 1,
+    "display_order": 107,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

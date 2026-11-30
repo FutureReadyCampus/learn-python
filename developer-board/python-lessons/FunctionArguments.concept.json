@@ -1,0 +1,39 @@
+{
+  "id": "FunctionArguments.concept",
+  "lesson_id": "FunctionArguments",
+  "lesson": {
+    "title": "함수에 값을 넘겨주기",
+    "sidebar_title": "함수에 값을 넘겨주기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 902,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-22-01",
+  "template": "explanation",
+  "title": "함수에 값을 넘겨주기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>안내하는 방법은 같지만 준비물의 이름은 달라져요. 바뀌는 값을 함수 바깥에서 건네면 같은 함수를 다시 쓸 수 있어요.</p><pre data-example=\"one-argument\"><code>def show_item(item):\n    print(item)\n\nshow_item(&#x27;물&#x27;)\nshow_item(&#x27;모자&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>물\n모자\n</code></pre></details><p>정의의 <code>item</code>은 받은 값에 붙이는 이름인 <strong>매개변수(parameter)</strong>예요. 호출의 <code>'물'</code>은 실제로 건네는 값인 <strong>인수(argument)</strong>예요. 이름은 함수가 받는 값의 뜻을 보여 주도록 지어요.</p><h3>값 두 개를 순서대로 전달해요</h3><pre data-example=\"two-arguments\"><code>def show_stock(item, count):\n    print(item)\n    print(count)\n\nshow_stock(&#x27;연필&#x27;, 3)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필\n3\n</code></pre></details><table><thead><tr><th>호출할 때 건넨 값</th><th>함수 안에서 사용하는 이름</th></tr></thead><tbody><tr><td>첫 번째: &#x27;연필&#x27;</td><td>item</td></tr><tr><td>두 번째: 3</td><td>count</td></tr></tbody></table><p><code>show_stock('지우개', 2)</code>로 바꾸면 지우개와 2를 출력해요. <code>show_stock(3, '연필')</code>처럼 순서를 바꾸면 item에 3이, count에 '연필'이 들어가요. Python이 뜻을 보고 순서를 고쳐 주지는 않아요. 필요한 값을 빠뜨리거나 너무 많이 건네면 <code>TypeError</code>가 나요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

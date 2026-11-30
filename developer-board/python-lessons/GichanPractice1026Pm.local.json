@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1026Pm.local",
+  "lesson_id": "GichanPractice1026Pm",
+  "lesson": {
+    "title": "Assignment 06 · 결과를 파일에 남기기",
+    "chapterTitle": "Assignment 06 · 결과를 파일에 남기기",
+    "display_chapter": 6,
+    "display_order": 605,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리",
+    "sidebar_title": "A06 · 파일 저장"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-07-01",
+  "title": "Assignment 06 · 결과를 파일에 남기기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A06 · 파일 저장"
+}

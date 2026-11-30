@@ -1,0 +1,29 @@
+{
+  "id": "AiTools.video_r7kU1OoUEQg",
+  "lesson_id": "AiTools",
+  "lesson": {
+    "title": "LLM과 AI 도구를 알아봐요",
+    "chapterTitle": "Python 활용을 살펴봐요",
+    "active": false
+  },
+  "path": "/python/ch20-02-02",
+  "template": "explanation",
+  "title": "영상 · GPT 해킹하기",
+  "text": "<p>AI에게 건넨 글이 의도한 지시와 다르게 해석되는 예를 살펴봐요. 외부에서 가져온 글을 그대로 명령으로 믿으면 어떤 문제가 생기는지 알아봐요.</p>",
+  "video": {
+    "id": "ros-1006-am-llm-prompt-s21v-r7kU1OoUEQg",
+    "video_id": "r7kU1OoUEQg",
+    "title": "GPT 해킹하기",
+    "start": 0,
+    "end": null,
+    "creator": "코딩애플",
+    "duration_seconds": 50
+  },
+  "sources": [
+    {
+      "label": "코딩애플",
+      "url": "https://www.youtube.com/watch?v=r7kU1OoUEQg"
+    }
+  ],
+  "sidebar_title": "프롬프트 보안 영상"
+}

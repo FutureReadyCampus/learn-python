@@ -1,0 +1,95 @@
+{
+  "lesson_id": "ListRules",
+  "lesson": {
+    "title": "목록 변경을 예상하고 검증하기",
+    "sidebar_title": "목록 변경을 예상하고 검증하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 407,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListRules.practice",
+  "path": "/python/ch04-27-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 목록 변경을 예상하고 검증하기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>항목이 하나 이상인 supplies의 첫 항목을 replacement로 바꾸고, extra를 끝에 추가한 다음, 첫 항목을 삭제해요. 마지막에 전체 리스트만 출력해요.</p><p>맨 위의 입력 자료는 그대로 두고 아래의 핵심 코드를 완성해요. 실행 결과는 현재 자료로 보여 주고, 채점에서는 길이와 값이 다른 자료도 확인해요.</p>",
+  "starter": "supplies = ['연필', '공책']\nreplacement = '펜'\nextra = '지우개'\n# 1. 첫 항목 수정\n# 2. 끝에 추가\n# 3. 첫 항목 삭제\nprint(supplies)\n",
+  "brief": {
+    "kind": "write",
+    "goal": "항목이 하나 이상인 supplies의 첫 항목을 replacement로 바꾸고, extra를 끝에 추가한 다음, 첫 항목을 삭제해요. 마지막에 전체 리스트만 출력해요.",
+    "instructions": [
+      "입력 변수 이름은 유지해요. 주석 아래의 핵심 부분을 완성해요.",
+      "문제에서 요청한 결과만 출력해요. 현재 예제의 결과를 그대로 적지 않아요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "표에 입력 자료와 처리 뒤의 값을 나란히 적어 보세요.",
+    "처리 순서와 마지막 출력 위치를 확인해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "sequence",
+    "inputs": {
+      "supplies": [
+        "연필",
+        "공책"
+      ],
+      "replacement": "펜",
+      "extra": "지우개"
+    },
+    "cases": [
+      {
+        "values": {
+          "supplies": [
+            "연필",
+            "공책"
+          ],
+          "replacement": "펜",
+          "extra": "지우개"
+        },
+        "output": "['공책', '지우개']\n"
+      },
+      {
+        "values": {
+          "supplies": [
+            "물"
+          ],
+          "replacement": "차",
+          "extra": "모자"
+        },
+        "output": "['모자']\n"
+      },
+      {
+        "values": {
+          "supplies": [
+            "a",
+            "b",
+            "c"
+          ],
+          "replacement": "x",
+          "extra": "y"
+        },
+        "output": "['b', 'c', 'y']\n"
+      }
+    ],
+    "output": "['공책', '지우개']\n",
+    "program": "supplies = ['연필', '공책']\nreplacement = '펜'\nextra = '지우개'\nsupplies[0] = replacement\nsupplies.append(extra)\nsupplies.pop(0)\nprint(supplies)\n",
+    "feedback": "목록의 길이와 값이 달라도 규칙에 맞게 동작하는지 확인해요. 초기화·조건의 경계·출력 위치를 살펴보세요."
+  }
+}

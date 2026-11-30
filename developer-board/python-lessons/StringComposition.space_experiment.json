@@ -1,0 +1,41 @@
+{
+  "lesson_id": "StringComposition",
+  "id": "StringComposition.space_experiment",
+  "path": "/python/ch02-03-02",
+  "title": "공백 위치만 바꿔 실행해 봐요",
+  "template": "exercise",
+  "text": "<p>편집기에 같은 코드가 세 줄 있어요. 한 줄은 비교 기준으로 두고, 다른 두 줄에서 공백 위치만 바꿔요. 글자나 <code>+</code>는 바꾸지 않아요.</p><p>세 줄의 결과를 예상해 주석에 적은 뒤 실행해 보세요. 어떤 공백이 결과에 남았나요? 예상과 달랐다면 따옴표의 경계부터 살펴봐요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 문자열 표현·조합·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    }
+  ],
+  "lesson": {
+    "title": "문구 만들기",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문구 만들기",
+    "display_chapter": 1,
+    "display_order": 108,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "goal": "따옴표 밖의 공백과 안의 공백이 출력에 미치는 영향을 비교해요.",
+  "instructions": [
+    "첫째 줄은 그대로 두어요.",
+    "둘째 줄은 따옴표 밖의 + 양옆만 한 칸씩 띄워요.",
+    "셋째 줄은 둘째 줄처럼 띄운 뒤, 부산 뒤의 따옴표 안에 공백 한 칸을 넣어요.",
+    "예상한 결과를 주석에 적고 실행해요. 세 줄의 실제 결과와 비교해요."
+  ],
+  "starter": "# 실행 전 예상: 첫째 / 둘째 / 셋째 줄은 어떻게 나올까요?\nprint('부산'+'행')\nprint('부산'+'행')\nprint('부산'+'행')\n",
+  "grading": {
+    "kind": "program",
+    "program": "print('부산'+'행')\nprint('부산' + '행')\nprint('부산 ' + '행')",
+    "output": "부산행\n부산행\n부산 행\n",
+    "feedback": "첫째·둘째 줄은 부산행, 셋째 줄은 부산 행이 되도록 해요. 세 줄 모두 부산과 행 두 조각을 +로 잇고, 셋째 줄의 첫 조각 끝에만 공백을 넣어 보세요."
+  },
+  "hints": [
+    "<p>따옴표 밖의 공백은 코드를 띄워 쓰는 데 사용해요. 따옴표 안의 공백은 출력할 글자예요.</p>"
+  ],
+  "sidebar_title": "공백 위치 변경"
+}

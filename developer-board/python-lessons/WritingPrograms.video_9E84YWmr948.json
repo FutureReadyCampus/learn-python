@@ -1,0 +1,35 @@
+{
+  "id": "WritingPrograms.video_9E84YWmr948",
+  "lesson_id": "WritingPrograms",
+  "path": "/python/ch03-03-04",
+  "template": "explanation",
+  "title": "영상 · 주석",
+  "sidebar_title": "주석 영상",
+  "text": "<p>실행할 코드와 설명으로 남기는 주석을 구별해요. 주석은 실행 결과로 출력되지 않아요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-9E84YWmr948",
+    "video_id": "9E84YWmr948",
+    "title": "1분 파이썬 - (9) 주석",
+    "creator": "나도코딩",
+    "duration_seconds": 86,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=9E84YWmr948"
+    }
+  ],
+  "lesson": {
+    "title": "여러 줄 실행",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "여러 줄 실행",
+    "display_chapter": 1,
+    "display_order": 111,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

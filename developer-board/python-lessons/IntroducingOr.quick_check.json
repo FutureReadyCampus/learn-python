@@ -1,0 +1,71 @@
+{
+  "id": "IntroducingOr.quick_check",
+  "lesson_id": "IntroducingOr",
+  "lesson": {
+    "title": "하나라도 맞으면: or",
+    "sidebar_title": "하나라도 맞으면: or",
+    "display_chapter": 3,
+    "display_order": 307,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-17-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "IntroducingOr.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-7-either",
+      "question": "True or False의 값은 무엇일까요?",
+      "choices": [
+        "True",
+        "False",
+        "오류"
+      ],
+      "answer": 0,
+      "explanation": "하나라도 참이면 or의 결과는 참이에요."
+    },
+    {
+      "id": "condition-7-both",
+      "question": "True or True의 값은 무엇일까요?",
+      "choices": [
+        "False",
+        "True",
+        "오류"
+      ],
+      "answer": 1,
+      "explanation": "둘 다 참인 경우도 하나 이상 참인 경우에 포함돼요."
+    },
+    {
+      "id": "condition-7-compare",
+      "question": "두 역할을 올바르게 비교한 식은 무엇일까요?",
+      "choices": [
+        "role == \"admin\" or \"editor\"",
+        "role = \"admin\" or role = \"editor\"",
+        "role == \"admin\" or role == \"editor\""
+      ],
+      "answer": 2,
+      "explanation": "or의 양쪽에서 role을 각각 비교해요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

@@ -1,0 +1,155 @@
+{
+  "index": 3,
+  "text": "<p>따옴표가 있고 없고에 따라 뜻이 달라져요. <code>'word'</code>는 코드에 직접 적은 문자열 리터럴이에요. <code>word</code>는 이름이므로 그 이름이 가리키는 값을 찾아요.</p><p><code>'sunshine'</code>도 문자열이지만, 따옴표 없는 <code>sunshine</code>는 이름으로 해석해요. 이번 파일에는 그 이름을 만든 적이 없어요. <code>print(sunshine)</code>를 실행하면 어떤 오류가 나오는지 확인해 봐요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingVariables.sunshine_undefined_check\"><code>print(sunshine)</code></pre>",
+  "name": "sunshine_undefined_check",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "s",
+      "u",
+      "n",
+      "s",
+      "h",
+      "i",
+      "n",
+      "e",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "IntroducingVariables.sunshine_undefined_check",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c03_variables.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "이름과 값을 구별해요",
+    "why": "pencils는 기억할 이름이고 7은 연필의 개수예요. 이름과 그 이름으로 찾는 현재 값을 따로 짚어 보는 연습이에요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 변수 이름은 무엇이고, 지금 가리키는 값은 무엇인가요? 따옴표 안의 글자와 어떻게 다른가요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "IntroducingVariables.word_string_check",
+  "title": "없는 이름을 찾아보면 어떨까요?",
+  "origin": "futurecoder",
+  "original_page": 5,
+  "original_stage": 4,
+  "original_en": "<p>As you can see, the quotes make all the difference. <code>'word'</code> is literally just <code>'word'</code>, hence it's technically called a <em>string literal</em>. On the other hand, <code>word</code> is a variable, whose value may be anything.</p>\n<p>Similarly, <code>'sunshine'</code> is <code>'sunshine'</code>, but what's <code>sunshine</code> without quotes?</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "sunshine",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(sunshine)",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": "NameError",
+    "expected_output": "Traceback (most recent call last):\n File \"/main.py\", line 1, in <module>\n-->    1 | print(sunshine)\n                 ^^^^^^^^\n\nNameError: name 'sunshine' is not defined\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "sunshine",
+      "'sunshine'",
+      "Hello",
+      "'Hello'",
+      "오류"
+    ],
+    "answer": "오류"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "정의하지 않은 sunshine 이름을 읽을 때의 NameError를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 NameError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "Traceback (most recent call last):\n File \"/main.py\", line 1, in <module>\n-->    1 | print(sunshine)\n                 ^^^^^^^^\n\nNameError: name 'sunshine' is not defined\n",
+    "error": "NameError",
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch03-01-04",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.sunshine_undefined_check"
+  },
+  "sidebar_title": "없는 변수",
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

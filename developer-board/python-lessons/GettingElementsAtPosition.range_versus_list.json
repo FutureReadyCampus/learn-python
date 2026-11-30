@@ -1,0 +1,182 @@
+{
+  "index": 7,
+  "text": "<p><code>0</code>은 시작하는 값이에요. 시작을 따로 정하지 않으면 <code>0</code>부터예요. 그래서 <code>range(4)</code>와 <code>range(0, 4)</code>는 같은 순서의 수를 만들어요.</p>\n<p>끝으로 정한 <code>4</code>는 들어가지 않아요. 마지막 값은 <code>3</code>예요.</p>\n<p><code>range(4)</code>는 리스트가 아니에요. 모든 수를 한꺼번에 담지 않고, 반복할 때 필요한 수를 차례로 꺼낼 수 있어요. 리스트로 바꿔 보고 싶다면 <code>print(list(range(4)))</code>를 적고 실행해 봐요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"GettingElementsAtPosition.range_versus_list\"><code>print(list(range(4)))</code></pre>",
+  "name": "range_versus_list",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "l",
+      "i",
+      "s",
+      "t",
+      "(",
+      "r",
+      "a",
+      "n",
+      "g",
+      "e",
+      "(",
+      "4",
+      ")",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "GettingElementsAtPosition.range_versus_list",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "값과 자리를 구별해요",
+    "why": "값과 자리 번호를 구별해요. len()으로 개수를 알고 range()로 번호를 살펴볼 수 있어요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 찾는 값의 자리 번호는 무엇인가요? 마지막 자리 번호와 전체 개수는 어떻게 다른가요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "GettingElementsAtPosition.range_almost_the_same_as_list",
+  "title": "번호를 목록으로 바꿔 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 25,
+  "original_stage": 8,
+  "original_en": "<p>That's probably a bit surprising. If you're curious, the <code>0</code> represents the start of the range.\n<code>0</code> is the default start, so <code>range(4)</code> is equal to <code>range(0, 4)</code>.\n<code>4</code> is the end of the range, but the end is always excluded, so the last value is <code>3</code>.\nIf you're confused now, don't worry about it.</p>\n<p>There's a good reason for why <code>range(4)</code> is not actually a list - it makes programs faster and more efficient.\nIt's not worth explaining that more right now.</p>\n<p>But you can easily convert it to a list: try <code>list(range(4))</code> in the shell.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "list(range(4))",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(list(range(4)))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "[0, 1, 2, 3]\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "range(4)",
+      "range(0, 4)",
+      "list(range(4))",
+      "list(range(0, 4))",
+      "range(0, 1, 2, 3)",
+      "(0, 1, 2, 3)",
+      "[0, 1, 2, 3]",
+      "오류"
+    ],
+    "answer": "[0, 1, 2, 3]"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "range(4)를 list로 바꾼 값을 print로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "[0, 1, 2, 3]\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-04-08",
+  "lesson_id": "LoopRange",
+  "grading": {
+    "kind": "native",
+    "step_id": "GettingElementsAtPosition.range_versus_list"
+  },
+  "sidebar_title": "range를 리스트로",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "display_order": 150,
+  "source_lesson_id": "GettingElementsAtPosition"
+}

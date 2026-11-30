@@ -1,0 +1,35 @@
+{
+  "id": "AddingStrings.video_j06b2RdJB-s",
+  "lesson_id": "AddingStrings",
+  "path": "/python/ch02-02-09",
+  "template": "explanation",
+  "title": "영상 · 문자열 처리",
+  "sidebar_title": "문자열 처리 영상",
+  "text": "<p>두 문자열을 +로 잇는 부분을 봐요. 다음 실습에서는 단어 사이에 공백을 넣어 새 문구를 만들어요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-j06b2RdJB-s",
+    "video_id": "j06b2RdJB-s",
+    "title": "1분 파이썬 - (11) 문자열 처리",
+    "creator": "나도코딩",
+    "duration_seconds": 99,
+    "start": 0,
+    "end": 18
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=j06b2RdJB-s"
+    }
+  ],
+  "lesson": {
+    "title": "문자열 연결",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 연결",
+    "display_chapter": 1,
+    "display_order": 107,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

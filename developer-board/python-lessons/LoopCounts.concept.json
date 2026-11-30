@@ -1,0 +1,31 @@
+{
+  "lesson_id": "LoopCounts",
+  "lesson": {
+    "title": "조건에 맞는 개수와 합계 구하기",
+    "sidebar_title": "조건에 맞는 개수와 합계 구하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 506,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopCounts.concept",
+  "path": "/python/ch05-26-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "조건에 맞는 개수와 합계 구하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>기준 이상을 받은 사람이 몇 명이고 그 점수 합계는 얼마인지 구해 봐요.</p><table><thead><tr><th>점수</th><th>80 이상이면</th></tr></thead><tbody><tr><td>70</td><td>그대로</td></tr><tr><td>80</td><td>개수 +1, 합계 +80</td></tr><tr><td>90</td><td>개수 +1, 합계 +90</td></tr></tbody></table><p>개수와 합계는 서로 다른 변수로 0에서 시작해요. 조건이 맞을 때 개수에는 1을, 합계에는 현재 값을 더해요. 조건이 거짓이면 둘 다 갱신하지 않아요.</p><pre><code>scores = [70, 80, 90]\ncount = 0\ntotal = 0\nfor score in scores:\n    if score &gt;= 80:\n        count += 1\n        total += score\nprint(count)\nprint(total)</code></pre><p>count에 score를 더하면 왜 인원수가 아닌 값이 될까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

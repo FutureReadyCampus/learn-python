@@ -1,0 +1,21 @@
+{
+  "id": "NumberTypes.meet_type",
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumberTypes",
+  "lesson": {
+    "title": "자료형 구별",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 구별",
+    "display_chapter": 1,
+    "display_order": 106,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "path": "/python/ch01-04-03",
+  "template": "explanation",
+  "title": "3, 3.0, '3'의 자료형 비교",
+  "text": "<p><code>3</code>과 <code>3.0</code>은 같은 양을 나타내지만, Python에서 다루는 종류는 달라요. 따옴표로 감싼 <code>'3'</code>은 숫자 모양의 글자예요.</p><p>값의 종류를 <strong>자료형(type)</strong>이라고 해요. 이미 사용한 세 가지 값을 비교해 봐요.</p><table><thead><tr><th>값</th><th>자료형</th><th>뜻</th></tr></thead><tbody><tr><td><code>3</code></td><td><code>int</code></td><td>정수(integer)</td></tr><tr><td><code>3.0</code></td><td><code>float</code></td><td>소수점이 있는 수를 다루는 자료형</td></tr><tr><td><code>'3'</code></td><td><code>str</code></td><td>문자열(string)</td></tr></tbody></table><p><code>type(...)</code>은 괄호 안 값의 자료형을 알려 줘요. 결과를 화면에 보이게 하려면 바깥을 <code>print(...)</code>로 감싸요.</p><pre><code>print(type(3))\nprint(type(3.0))\nprint(type('3'))</code></pre><p>실행 결과는 위에서부터 다음과 같아요.</p><pre><code>&lt;class 'int'&gt;\n&lt;class 'float'&gt;\n&lt;class 'str'&gt;</code></pre><p>긴 모양을 외울 필요는 없어요. 안의 <code>int</code>, <code>float</code>, <code>str</code>이 자료형 이름이라는 점을 살펴봐요. 같은 3처럼 보여도 계산할 수와 글자는 달라요.</p>",
+  "reading": true,
+  "sidebar_title": "int·float·str 비교"
+}

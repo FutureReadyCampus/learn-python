@@ -1,0 +1,207 @@
+{
+  "index": 2,
+  "text": "<p>이 두 메서드(값 뒤에 점을 찍고 붙여 쓰는 함수)는 리스트에서처럼 문자열에서도 쓸 수 있어요.\n<code>index</code>는 긴 문자열 <code>'feed the dog and the cat'</code> 안에서 찾을 단어 <code>'the'</code>가 <em>시작하는 위치</em>를 반환해요(돌려줘요). 이 경우에는 <code>5</code> 값이 나와요.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">1</th>\n<th style=\"text-align: center;\">2</th>\n<th style=\"text-align: center;\">3</th>\n<th style=\"text-align: center;\">4</th>\n<th style=\"text-align: center;\"><strong>5</strong></th>\n<th style=\"text-align: center;\">6</th>\n<th style=\"text-align: center;\">7</th>\n<th style=\"text-align: center;\">8</th>\n<th style=\"text-align: center;\">...</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">f</td>\n<td style=\"text-align: center;\">e</td>\n<td style=\"text-align: center;\">e</td>\n<td style=\"text-align: center;\">d</td>\n<td style=\"text-align: center;\"></td>\n<td style=\"text-align: center;\"><strong>t</strong></td>\n<td style=\"text-align: center;\">h</td>\n<td style=\"text-align: center;\">e</td>\n<td style=\"text-align: center;\"></td>\n<td style=\"text-align: center;\">...</td>\n</tr>\n</tbody>\n</table>\n<p>리스트 자체를 직접 바꾸는 메서드인 <code>append</code>, <code>insert</code>, <code>remove</code>는 대부분 <code>None</code>을 돌려줘요. 나머지 함수와 메서드는 원래 인수(함수에 건네는 값)를 바꾸지 않고 새로운 값을 돌려줘요. 예외는 <code>pop</code> 메서드예요.</p>\n<p>값을 그 자리에서 직접 바꾸는 것을 <em>수정(mutation)</em>이라고 해요. 직접 바꿀 수 있는 자료형(값의 종류)은 <em>가변(mutable)</em>, 바꿀 수 없는 자료형은 <em>불변(immutable)</em>이라고 해요. 리스트는 가변 자료형이에요.\n문자열은 불변 자료형이에요. <code>append</code> 같은 메서드도 없고, 위치 번호를 써서 특정 문자 하나에 새 값을 대입하는 것(붙이는 것)도 할 수 없어요. 직접 확인해 보세요.</p>\n<pre data-file-role=\"task\" data-file-source=\"StringMethodsUnderstandingMutation.mutation_string_append\"><code>print(&#x27;Python&#x27;.append(&#x27; is cool!&#x27;))</code></pre>",
+  "name": "mutation_string_append",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "'",
+      "P",
+      "y",
+      "t",
+      "h",
+      "o",
+      "n",
+      "'",
+      ".",
+      "a",
+      "p",
+      "p",
+      "e",
+      "n",
+      "d",
+      "(",
+      "'",
+      " ",
+      "i",
+      "s",
+      " ",
+      "c",
+      "o",
+      "o",
+      "l",
+      "!",
+      "'",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "StringMethodsUnderstandingMutation.mutation_string_append",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "어느 값이 달라졌나요?",
+    "why": "문자열의 글자를 바꾸는 메서드는 새 문자열을 돌려줘요. 새 값을 따로 받지 않으면 기존 변수는 그대로예요.",
+    "question": "원래 변수 값이 바뀌었나요? 새로 만든 값을 다음 줄에서도 쓰려면 어떻게 해야 하나요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "StringMethodsUnderstandingMutation.string_count_index",
+  "title": "문자열에도 추가할 수 있을까요?",
+  "origin": "futurecoder",
+  "original_page": 30,
+  "original_stage": 3,
+  "original_en": "<p>Again these two methods also work on strings similar to how they work on lists.\n<code>index</code> returns the <em>beginning index</em> of the search word <code>'the'</code> in the longer string\n<code>'feed the dog and the cat'</code>, which is <code>5</code>.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">1</th>\n<th style=\"text-align: center;\">2</th>\n<th style=\"text-align: center;\">3</th>\n<th style=\"text-align: center;\">4</th>\n<th style=\"text-align: center;\"><strong>5</strong></th>\n<th style=\"text-align: center;\">6</th>\n<th style=\"text-align: center;\">7</th>\n<th style=\"text-align: center;\">8</th>\n<th style=\"text-align: center;\">...</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">f</td>\n<td style=\"text-align: center;\">e</td>\n<td style=\"text-align: center;\">e</td>\n<td style=\"text-align: center;\">d</td>\n<td style=\"text-align: center;\"></td>\n<td style=\"text-align: center;\"><strong>t</strong></td>\n<td style=\"text-align: center;\">h</td>\n<td style=\"text-align: center;\">e</td>\n<td style=\"text-align: center;\"></td>\n<td style=\"text-align: center;\">...</td>\n</tr>\n</tbody>\n</table>\n<p>Note that in most cases, methods which <em>modify a list in place</em> (<code>append</code>, <code>insert</code>, <code>remove</code>) merely return <code>None</code>,\nwhile the remaining functions/methods return a new useful value without changing the original argument.\nThe only exception is the <code>pop</code> method.</p>\n<p>Modifying a value directly is called <em>mutation</em> - types of values which can be mutated are <em>mutable</em>,\nwhile those that can't are <em>immutable</em>. Lists are mutable.\nStrings are immutable - they don't have any methods like <code>append</code> or even subscript assignment.\nSee for yourself:</p>\n<pre><code class=\"codehilite copyable\"><span><span class=\"s1\">'Python'</span><span class=\"o\">.</span><span class=\"n\">append</span><span class=\"p\">(</span><span class=\"s1\">' is cool!'</span><span class=\"p\">)</span>\n</span><button class=\"btn btn-primary copy-button\">Copy</button></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "'Python'.append(' is cool!')",
+    "form": "expression",
+    "prepared": "",
+    "example": "print('Python'.append(' is cool!'))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": "AttributeError",
+    "expected_output": "Traceback (most recent call last):\n File \"/main.py\", line 1, in <module>\n-->    1 | print('Python'.append(' is cool!'))\n                 ^^^^^^^^^^^^^^^\n\nAttributeError: 'str' object has no attribute 'append'\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "문자열에 append를 사용할 때의 AttributeError를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 AttributeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "Traceback (most recent call last):\n File \"/main.py\", line 1, in <module>\n-->    1 | print('Python'.append(' is cool!'))\n                 ^^^^^^^^^^^^^^^\n\nAttributeError: 'str' object has no attribute 'append'\n",
+    "error": "AttributeError",
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-09-03",
+  "lesson_id": "StringMethodsUnderstandingMutation",
+  "grading": {
+    "kind": "native",
+    "step_id": "StringMethodsUnderstandingMutation.mutation_string_append"
+  },
+  "sidebar_title": "문자열 변경 오류",
+  "lesson": {
+    "title": "문자열 메서드와 불변성을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

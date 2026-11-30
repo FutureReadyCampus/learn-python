@@ -1,0 +1,26 @@
+{
+  "lesson_id": "ListSlices",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "explanation",
+  "id": "GettingElementsAtPosition.bridge_slice_explanation",
+  "path": "/python/ch06-04-13",
+  "title": "필요한 부분만 잘라 봐요",
+  "text": "<p>코드 ABCD 전체 대신 가운데 두 글자 BC만 화면에 보여 주려 해요. <code>[시작:끝]</code>은 시작 위치부터 끝 위치 바로 앞까지 꺼내요. 이 방법을 슬라이싱(slicing)이라고 해요.</p><table><thead><tr><th>코드</th><th>꺼낸 부분</th></tr></thead><tbody><tr><td>&#x27;ABCD&#x27;[1:3]</td><td>BC</td></tr><tr><td>&#x27;ABCD&#x27;[:2]</td><td>AB</td></tr><tr><td>&#x27;ABCD&#x27;[2:]</td><td>CD</td></tr></tbody></table><p>왼쪽 번호를 비우면 맨 앞부터, 오른쪽 번호를 비우면 맨 뒤까지예요. 원래 문자열은 바뀌지 않아요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>print(&#x27;ABCD&#x27;[1:3])</code></pre><p><strong>실행 결과</strong></p><pre><code>BC</code></pre>",
+  "sidebar_title": "슬라이싱",
+  "lesson": {
+    "title": "뒤에서 꺼내고 일부 고르기",
+    "sidebar_title": "뒤에서 꺼내고 일부 고르기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 403,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "display_order": 100,
+  "source_lesson_id": "GettingElementsAtPosition"
+}

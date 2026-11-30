@@ -1,0 +1,48 @@
+{
+  "id": "UsingVariables.easy_quiz",
+  "lesson_id": "UsingVariables",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch03-02-09",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "변수 활용과 재대입 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-greeting",
+      "question": "name = '민수'일 때 print('안녕 ' + name)의 결과는 무엇일까요?",
+      "choices": [
+        "안녕 name",
+        "안녕 민수",
+        "민수 안녕"
+      ],
+      "answer": 1,
+      "explanation": "name에서 민수를 꺼내 인사말 뒤에 붙여요. 인사말 끝의 공백도 남아요."
+    },
+    {
+      "id": "easy-replace",
+      "question": "word = '안녕' 다음에 word = '잘 가'를 실행했어요. print(word)의 결과는 무엇일까요?",
+      "choices": [
+        "안녕",
+        "안녕잘 가",
+        "잘 가"
+      ],
+      "answer": 2,
+      "explanation": "같은 이름에 새 값을 대입하면 현재 값이 바뀌어요. word의 현재 값은 잘 가예요."
+    },
+    {
+      "id": "easy-named-pieces",
+      "question": "word = '안녕', name = '지우'일 때 안녕 지우를 출력하는 코드는 무엇일까요?",
+      "choices": [
+        "print(word + ' ' + name)",
+        "print(word + name)",
+        "print('word name')"
+      ],
+      "answer": 0,
+      "explanation": "word와 name 사이에 공백 문자열을 붙이면 안녕 지우가 돼요."
+    }
+  ],
+  "embedded_in": "UsingVariables.name_assign"
+}

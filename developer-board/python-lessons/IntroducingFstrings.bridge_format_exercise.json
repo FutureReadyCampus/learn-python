@@ -1,0 +1,34 @@
+{
+  "lesson_id": "IntroducingFstrings",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "exercise",
+  "id": "IntroducingFstrings.bridge_format_exercise",
+  "path": "/python/ch07-02-08",
+  "title": "열 개에서 세 개를 쓴 뒤 남은 수를 알려 줘요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>left: 7</code></pre>",
+  "goal": "열 개에서 세 개를 쓴 뒤 남은 수를 알려 줘요.",
+  "instructions": [
+    "stock = 10은 그대로 두세요.",
+    "f 문자열로 left: 뒤에 stock - 3의 값을 넣어 출력해 보세요. ':' 뒤에는 빈칸을 하나 넣어요."
+  ],
+  "starter": "stock = 10\nprint()",
+  "grading": {
+    "kind": "program",
+    "output": "left: 7\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "stock = 10\nprint(f'left: {stock - 3}')"
+  },
+  "sidebar_title": "남은 수 안내",
+  "lesson": {
+    "title": "f 문자열을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

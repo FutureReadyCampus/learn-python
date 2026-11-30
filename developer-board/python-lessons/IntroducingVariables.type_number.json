@@ -1,0 +1,64 @@
+{
+  "id": "IntroducingVariables.type_number",
+  "name": "type_number",
+  "text": "<p>이번에 묻는 것은 연필의 개수가 아니라 기억한 값의 종류예요. <code>type(pencils)</code>가 종류를 구하고, 바깥의 <code>print(...)</code>가 그 답을 보여 줘요. 안쪽 괄호를 먼저 닫고 바깥 괄호를 닫아 오른쪽에 <code>))</code> 두 개가 필요해요.</p><h2>7의 종류를 물어봐요</h2><p>연필 수 pencils에는 따옴표 없는 7이 들어 있어요. type(이름)은 그 값의 종류를 알려 주는 도구예요. print(type(pencils))를 마지막 줄에 써 보세요. int는 integer의 줄임말이며 소수점 없는 수인 정수를 뜻해요. 화면의 &lt;class &#x27;int&#x27;&gt;는 ‘이 값의 종류는 정수’라는 안내예요.</p>",
+  "hints": [
+    "type(pencils)로 종류를 묻고, 그것을 print의 괄호 안에 넣어 보여 줘요."
+  ],
+  "mode": "editor",
+  "starter": "pencils = 7\n# pencils에 든 값의 종류를 보여 주세요\n",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "pencils = 7\nprint(type(pencils))"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "겉모양을 추측하지 않고 도구로 종류를 확인해요",
+    "why": "화면에 보이는 모양만 보고 판단하지 않아요. 도구로 종류를 확인하면 그 값으로 계산할 수 있는지 알 수 있어요.",
+    "question": "7이라는 값을 보는 것과 int라는 종류를 보는 것은 무엇이 다를까요?",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "previous_exercise": "IntroducingVariables.sunshine_undefined_check",
+  "title": "연필 수는 어떤 종류일까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.type_number",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.type_number"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

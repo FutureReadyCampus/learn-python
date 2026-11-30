@@ -1,0 +1,20 @@
+{
+  "id": "GichanPortfolio.assignment",
+  "lesson_id": "GichanPortfolio",
+  "lesson": {
+    "title": "Assignment 01 · 나의 Python 학습 포트폴리오 게시",
+    "chapterTitle": "Assignment 01 · 나의 Python 학습 포트폴리오 게시",
+    "display_chapter": 2,
+    "display_order": 205,
+    "display_chapter_title": "Git·README · 10/22 전반",
+    "chapter_sidebar_title": "Git·README · 10/22 전반",
+    "sidebar_title": "A01 · 포트폴리오"
+  },
+  "template": "assignment",
+  "title": "Assignment 01 · 나의 Python 학습 포트폴리오 게시",
+  "path": "/python/ch21-15-01",
+  "text": "",
+  "sidebar_title": "A01 · 포트폴리오",
+  "origin": "authored",
+  "file_edition_active": true
+}

@@ -1,0 +1,26 @@
+{
+  "lesson_id": "ValueConversions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/18"
+    }
+  ],
+  "template": "explanation",
+  "id": "StoringCalculationsInVariables.bridge_conversion_explanation",
+  "path": "/python/ch03-04-04",
+  "title": "글자로 받은 수를 계산해 봐요",
+  "text": "<p>주문서에는 개수가 <code>'4'</code>라는 글자로 적혀 있어요. 여기에 수 2를 바로 더하면 오류가 나요. <code>int()</code>는 정수 모양의 글자를 계산에 쓸 정수로 바꿔 줘요.</p><table><thead><tr><th>변환 전</th><th>변환 후</th></tr></thead><tbody><tr><td>int(&#x27;4&#x27;)</td><td>4</td></tr><tr><td>int(&#x27;007&#x27;)</td><td>7</td></tr></tbody></table><p>개수를 계산할 때는 변환이 도움이 돼요. 사물함 이름 <code>'007'</code>처럼 앞의 0도 필요한 이름은 문자열로 남겨 둬요. <code>int('pear')</code>처럼 정수로 읽을 수 없는 글자는 바꿀 수 없어요. 이때 <code>ValueError</code>가 나요. 함수는 있지만 건넨 값으로 요청한 변환을 할 수 없다는 뜻이에요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>count_text = &#x27;4&#x27;\nprint(int(count_text) + 2)</code></pre><p><strong>실행 결과</strong></p><pre><code>6</code></pre>",
+  "sidebar_title": "문자열을 수로 변환",
+  "lesson": {
+    "title": "자료형 변환",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 변환",
+    "display_chapter": 1,
+    "display_order": 113,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "StoringCalculationsInVariables",
+  "display_order": 10
+}

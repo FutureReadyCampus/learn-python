@@ -1,0 +1,87 @@
+{
+  "id": "ConditionRules.explore",
+  "lesson_id": "ConditionRules",
+  "lesson": {
+    "title": "규칙을 코드로 만들고 검증하기",
+    "sidebar_title": "규칙을 코드로 만들고 검증하기",
+    "display_chapter": 3,
+    "display_order": 310,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-20-04",
+  "display_order": 10,
+  "template": "exercise",
+  "title": "예상하고 값을 바꾸어 실행해 봐요",
+  "sidebar_title": "바꿔 실행하기",
+  "text": "<p>개념 페이지에서 본 예제예요. 실행하기 전에 나올 결과를 예상해요. 한 값만 바꾼 뒤 어떤 줄과 출력이 달라지는지 비교해 봐요.</p>",
+  "starter": "sold_out = False\nmember = True\nif sold_out:\n    print(\"예약 불가\")\nelif member:\n    print(\"회원 예약\")\nelse:\n    print(\"일반 예약\")\n",
+  "brief": {
+    "kind": "run",
+    "goal": "조건을 바꾸어 예상과 실제 실행 결과를 비교해요.",
+    "instructions": [
+      "코드를 읽고 첫 실행의 결과를 예상한 뒤 실행해요.",
+      "sold_out을 True로 바꿔요. member가 True여도 예약할 수 있는지 확인해요.",
+      "원래 결과와 바꾼 결과가 달라진 이유를 조건식과 연결해 말해 봐요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "sold_out": false,
+      "member": true
+    },
+    "cases": [
+      {
+        "values": {
+          "sold_out": true,
+          "member": true
+        },
+        "output": "예약 불가\n"
+      },
+      {
+        "values": {
+          "sold_out": true,
+          "member": false
+        },
+        "output": "예약 불가\n"
+      },
+      {
+        "values": {
+          "sold_out": false,
+          "member": true
+        },
+        "output": "회원 예약\n"
+      },
+      {
+        "values": {
+          "sold_out": false,
+          "member": false
+        },
+        "output": "일반 예약\n"
+      }
+    ],
+    "output": "회원 예약\n",
+    "program": "sold_out = False\nmember = True\nif sold_out:\n    print(\"예약 불가\")\nelif member:\n    print(\"회원 예약\")\nelse:\n    print(\"일반 예약\")\n",
+    "feedback": "입력 값은 바꿔도 돼요. 여러 값에서도 설명한 규칙대로 출력되도록 조건식과 본문을 확인해 보세요."
+  },
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true,
+  "solution": null
+}

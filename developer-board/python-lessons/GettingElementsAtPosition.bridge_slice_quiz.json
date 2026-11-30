@@ -1,0 +1,51 @@
+{
+  "lesson_id": "ListSlices",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "quiz",
+  "id": "GettingElementsAtPosition.bridge_slice_quiz",
+  "path": "/python/ch06-04-15",
+  "title": "필요한 부분만 잘라 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "'ABCD'[1:3]에 3번 글자 D도 들어갈까요?",
+      "choices": [
+        "문자열 전체가 나와요",
+        "네, 들어가요",
+        "아니요, C까지만 들어가요"
+      ],
+      "answer": 2,
+      "explanation": "끝 번호의 글자는 포함하지 않아요.",
+      "id": "slice-1"
+    },
+    {
+      "question": "문자열을 슬라이싱하면 원래 문자열은 어떻게 될까요?",
+      "choices": [
+        "잘린 부분이 사라져요",
+        "그대로 남아요",
+        "리스트로 바뀌어요"
+      ],
+      "answer": 1,
+      "explanation": "꺼낸 부분을 새 값으로 만들고 원래 문자열은 유지해요.",
+      "id": "slice-2"
+    }
+  ],
+  "sidebar_title": "슬라이싱 확인",
+  "lesson": {
+    "title": "뒤에서 꺼내고 일부 고르기",
+    "sidebar_title": "뒤에서 꺼내고 일부 고르기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 403,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "display_order": 120,
+  "source_lesson_id": "GettingElementsAtPosition",
+  "embedded_in": "GettingElementsAtPosition.bridge_slice_explanation"
+}

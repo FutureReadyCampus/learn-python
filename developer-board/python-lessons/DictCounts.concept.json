@@ -1,0 +1,31 @@
+{
+  "lesson_id": "DictCounts",
+  "lesson": {
+    "title": "같은 항목이 몇 번 나왔는지 세기",
+    "sidebar_title": "같은 항목이 몇 번 나왔는지 세기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 706
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictCounts.concept",
+  "path": "/python/ch07-26-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "같은 항목이 몇 번 나왔는지 세기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>학생들이 고른 과일을 종류별로 세어 봐요. 처음 나온 과일도 수량 0에서 시작하면 같은 규칙으로 셀 수 있어요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>처음 사과</td><td>0 + 1 → 1</td></tr><tr><td>다시 사과</td><td>1 + 1 → 2</td></tr><tr><td>처음 배</td><td>0 + 1 → 1</td></tr></tbody></table><p>빈 딕셔너리를 반복 앞에서 만들고, 현재 항목의 기존 개수에 1을 더해 저장해요. <code>counts.get(item, 0)</code>는 처음 나온 항목의 출발점을 0으로 정해 줘요. 반복 안에서 딕셔너리를 매번 비우지 않아요.</p><pre><code>choices = [&#x27;사과&#x27;, &#x27;배&#x27;, &#x27;사과&#x27;]\ncounts = {}\nfor item in choices:\n    counts[item] = counts.get(item, 0) + 1\nprint(counts)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

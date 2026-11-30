@@ -1,0 +1,59 @@
+{
+  "id": "ProgramEntry.quick_check",
+  "lesson_id": "ProgramEntry",
+  "lesson": {
+    "title": "직접 실행과 import 구별하기",
+    "sidebar_title": "직접 실행과 import 구별하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1006,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-26-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "ProgramEntry.concept",
+  "questions": [
+    {
+      "question": "report.py를 python report.py로 직접 실행할 때 __name__의 값은?",
+      "choices": [
+        "'report'",
+        "'__main__'",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "직접 실행한 파일의 __name__은 __main__이에요.",
+      "id": "q1"
+    },
+    {
+      "question": "main이라는 이름의 함수를 정의하면 자동으로 호출되나요?",
+      "choices": [
+        "아니요, 호출 코드가 필요해요",
+        "네, 이름만 있으면 돼요",
+        "import할 때만 자동 호출돼요"
+      ],
+      "answer": 0,
+      "explanation": "main도 우리가 이름을 붙인 보통 함수예요.",
+      "id": "q2"
+    },
+    {
+      "question": "가드가 있는 report.py를 import report만 하면 점검 시작이 출력되나요?",
+      "choices": [
+        "두 번 출력돼요",
+        "항상 출력돼요",
+        "출력되지 않아요"
+      ],
+      "answer": 2,
+      "explanation": "이때 __name__은 report라서 if 아래 호출을 건너뛰어요.",
+      "id": "q3"
+    }
+  ]
+}

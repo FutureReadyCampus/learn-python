@@ -1,0 +1,66 @@
+{
+  "lesson_id": "IntroducingLists",
+  "lesson": {
+    "title": "여러 값을 리스트에 담기",
+    "sidebar_title": "여러 값을 리스트에 담기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 401,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "IntroducingLists.quick_check",
+  "path": "/python/ch04-21-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "IntroducingLists.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "['물', '모자']에 담긴 항목은 몇 개인가요?",
+      "choices": [
+        "1개",
+        "2개",
+        "0개"
+      ],
+      "answer": 1,
+      "explanation": "쉼표로 나눈 두 값이 들어 있어요."
+    },
+    {
+      "id": "q2",
+      "question": "빈 리스트는 어느 것인가요?",
+      "choices": [
+        "[]",
+        "''",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "대괄호 안에 값이 없으면 빈 리스트예요."
+    },
+    {
+      "id": "q3",
+      "question": "리스트에 같은 값 두 개를 넣으면 어떻게 되나요?",
+      "choices": [
+        "하나만 남아요",
+        "오류가 나요",
+        "두 항목 모두 남아요"
+      ],
+      "answer": 2,
+      "explanation": "리스트는 중복된 값도 순서대로 보관해요."
+    }
+  ]
+}

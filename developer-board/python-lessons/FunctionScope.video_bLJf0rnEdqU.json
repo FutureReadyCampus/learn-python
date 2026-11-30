@@ -1,0 +1,35 @@
+{
+  "id": "FunctionScope.video_bLJf0rnEdqU",
+  "lesson_id": "FunctionScope",
+  "path": "/python/ch09-26-03",
+  "template": "explanation",
+  "title": "영상 · 지역변수",
+  "sidebar_title": "지역변수 영상",
+  "text": "<p>함수 안에서 붙인 이름을 어느 범위에서 쓸 수 있는지 살펴봐요. 함수 밖의 같은 이름과 구별해요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-bLJf0rnEdqU",
+    "video_id": "bLJf0rnEdqU",
+    "title": "1분 파이썬 - (43) 지역변수",
+    "creator": "나도코딩",
+    "duration_seconds": 68,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=bLJf0rnEdqU"
+    }
+  ],
+  "lesson": {
+    "title": "함수 안과 밖의 변수 구별하기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "함수 안과 밖의 변수 구별하기",
+    "display_chapter": 9,
+    "display_order": 906,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

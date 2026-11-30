@@ -1,0 +1,48 @@
+{
+  "id": "NumberDivision.easy_quiz",
+  "lesson_id": "NumberDivision",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch01-02-07",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "나눗셈·나머지 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-share",
+      "question": "물 5리터를 두 통에 똑같이 나눠요. print(5 / 2)의 결과는 무엇일까요?",
+      "choices": [
+        "2",
+        "1",
+        "2.5"
+      ],
+      "answer": 2,
+      "explanation": "/는 나눈 값을 구해요. 5리터를 둘로 나누면 한 통에 2.5리터예요."
+    },
+    {
+      "id": "easy-bags",
+      "question": "사탕 7개를 3개씩 담아요. print(7 // 3)으로 구하는 가득 찬 봉지는 몇 개일까요?",
+      "choices": [
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "3개씩 두 봉지를 채우면 6개를 담아요. //는 몫 2를 구해요."
+    },
+    {
+      "id": "easy-remainder",
+      "question": "사탕 7개를 3개씩 담아요. print(7 % 3)으로 구하는 남은 사탕은 몇 개일까요?",
+      "choices": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "7개에서 두 봉지에 담은 6개를 빼면 1개가 남아요. %는 나머지를 구해요."
+    }
+  ],
+  "embedded_in": "NumberDivision.sharing_water"
+}

@@ -1,0 +1,53 @@
+{
+  "index": 4,
+  "text": "<p>잘했어요!</p>\n<p>이제 보드를 보고 누가 이겼는지 알아내는 코드가 생겼어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingTicTacToe.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "같은 표시로 채운 줄과 빈 줄을 구별하고 가로·세로·대각선의 승리를 확인했어요.",
+    "question": "X 세 개 중 가운데 하나를 O로 바꾸면 그 줄은 여전히 이긴 줄일까요? 가로로 이긴 판 하나만 맞게 검사했다면, 세로와 대각선 판도 맞다고 말할 수 있을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">같은 표시로 채운 줄과 빈 줄을 구별하고 가로·세로·대각선의 승리를 확인했어요.</p><h3>핵심 개념 다시 보기</h3><p>한 줄이 이기려면 모두 같은 표시이고 빈칸은 아니어야 해요. 가로·세로·대각선 중 하나라도 이기면 판에 승자가 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>빈칸도 서로 같아요. 같다는 조건 하나로만 판단하면 아무도 두지 않은 줄을 승리라고 잘못 셀 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>게임 전체를 한 번에 쓰지 않고 가로 확인·세로 확인·대각선 확인으로 나누었어요. 큰 일을 작은 일로 떼어 내는 문제 분해예요.</p></li><li><h3>추상화</h3><p>눈으로 보는 표시를 리스트 값으로, 이기는 약속을 비교와 and/or로 나타냈어요. 필요한 규칙을 코드로 표현하는 추상화예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">X 세 개 중 가운데 하나를 O로 바꾸면 그 줄은 여전히 이긴 줄일까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>가로로 이긴 판 하나만 맞게 검사했다면, 세로와 대각선 판도 맞다고 말할 수 있을까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 51,
+  "original_stage": 5,
+  "original_en": "<p>Great work!</p>\n<p>Now we have the code to determine a winning state on the board.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch11-01-05",
+  "lesson_id": "IntroducingTicTacToe",
+  "lesson": {
+    "title": "게임판에서 승리를 확인해 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "NumberPower.easy_quiz",
+  "lesson_id": "NumberPower",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch01-03-03",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "제곱 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-symbol",
+      "question": "Python에서 2의 제곱을 적은 코드는 무엇일까요?",
+      "choices": [
+        "2 * 2 * 2",
+        "2 ** 2",
+        "2 + 2 + 2"
+      ],
+      "answer": 1,
+      "explanation": "2 ** 2는 2를 두 번 곱한 2 × 2를 뜻해요."
+    },
+    {
+      "id": "easy-value",
+      "question": "print(3 ** 2)를 실행하면 무엇이 나올까요?",
+      "choices": [
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "3 ** 2는 3 × 3이므로 9예요."
+    },
+    {
+      "id": "easy-grid",
+      "question": "한 줄에 4칸씩 4줄인 정사각형은 모두 몇 칸일까요?",
+      "choices": [
+        "16칸",
+        "8칸",
+        "4칸"
+      ],
+      "answer": 0,
+      "explanation": "4 × 4이므로 16칸이에요. Python에서는 4 ** 2로도 계산할 수 있어요."
+    }
+  ],
+  "embedded_in": "NumberPower.square_grid"
+}

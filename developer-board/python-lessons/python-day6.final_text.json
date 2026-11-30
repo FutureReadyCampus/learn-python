@@ -1,0 +1,44 @@
+{
+  "id": "m1-day6.final_text",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [],
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">AI의 답이라고 가정한 자료에서 도구 이름을 읽고 허용 이름만 돌려줬어요.</p><h3>핵심 개념 다시 보기</h3><p>이번 도구 라우팅(Tool routing)은 이름을 실제 실행하지 않고 search, summarize 중 하나인지 확인해 이름 또는 reject를 돌려주는 일이에요.</p><h3>이 방법을 쓰기 전에는</h3><p>그럴듯한 이름이라도 허용 목록에 없으면 이 과제에서는 거부해야 해요. tool 키가 없는 답도 올 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>답에서 이름 읽기와 허용 여부 판단하기를 나누었어요. 제안과 선택을 다른 일로 구별하는 문제 분해예요.</p></li><li><h3>알고리즘 설계</h3><p>허용 이름에는 이름을, 그 외에는 reject를 돌려주는 절차를 정했어요. 입력에 따른 동작을 정하는 알고리즘 설계예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">tool이 없는 빈 답과 tool이 delete인 답은 이번 과제에서 각각 무엇을 돌려줘야 할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>허용 이름 하나가 새로 생기면 어떤 판단 규칙을 바꿔야 할까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "recap": true,
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "AI의 답이라고 가정한 자료에서 도구 이름을 읽고 허용 이름만 돌려줬어요.",
+    "question": "tool이 없는 빈 답과 tool이 delete인 답은 이번 과제에서 각각 무엇을 돌려줘야 할까요? 허용 이름 하나가 새로 생기면 어떤 판단 규칙을 바꿔야 할까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "origin": "authored",
+  "template": "explanation",
+  "path": "/python/archive/m1-day6.final_text",
+  "lesson_id": "m1-day6",
+  "lesson": {
+    "title": "해도 되는 도구인지 살펴요",
+    "active": false
+  }
+}

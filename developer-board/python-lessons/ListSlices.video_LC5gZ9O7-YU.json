@@ -1,0 +1,35 @@
+{
+  "id": "ListSlices.video_LC5gZ9O7-YU",
+  "lesson_id": "ListSlices",
+  "path": "/python/ch04-23-05",
+  "template": "explanation",
+  "title": "영상 · 복습 · 슬라이싱",
+  "sidebar_title": "복습 · 슬라이싱 영상",
+  "text": "<p>앞에서 본 인덱스 영상을 복습해요. 시작 위치는 포함하고 끝 위치는 포함하지 않는 슬라이싱에 집중해요. 다음 실습은 리스트로 해요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-LC5gZ9O7-YU",
+    "video_id": "LC5gZ9O7-YU",
+    "title": "1분 파이썬 - (10) 인덱스와 슬라이싱",
+    "creator": "나도코딩",
+    "duration_seconds": 129,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=LC5gZ9O7-YU"
+    }
+  ],
+  "lesson": {
+    "title": "뒤에서 꺼내고 일부 고르기",
+    "chapterTitle": "리스트 기초",
+    "sidebar_title": "뒤에서 꺼내고 일부 고르기",
+    "display_chapter": 4,
+    "display_order": 403,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  }
+}

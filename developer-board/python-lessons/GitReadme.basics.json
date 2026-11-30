@@ -1,0 +1,29 @@
+{
+  "id": "GitReadme.basics",
+  "lesson_id": "GitReadme",
+  "template": "explanation",
+  "path": "/python/ch02-07-01",
+  "origin": "authored",
+  "file_edition_active": true,
+  "reading": true,
+  "text": "<p>코드와 이력만 보고는 어떤 파일을 어떻게 실행하는지 알기 어려울 수 있어요. 이번에는 <strong>사람이 읽을 안내와 실제 확인한 결과</strong>를 남겨 봐요.</p>\n<p><strong>README.md</strong>는 저장소를 처음 보는 사람에게 프로젝트를 소개하는 문서예요. <code>.md</code>는 <strong>Markdown</strong> 형식의 글이라는 표시예요. Python 코드와 달리, 제목·목록 같은 글의 모양을 간단한 기호로 표현해요.</p>\n<h3>VS Code · README 만들기</h3>\n<p>프로젝트 맨 위에 <code>README.md</code>를 만들고 다음 예시를 내 실행 환경에 맞게 적어 봐요. 이미 있다면 기존 내용을 읽고 필요한 부분만 고쳐요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/7fe13851178bf88ec24a.png\" alt=\"직접 입력할 코드·명령: # Python 학습 기록\n\n- Python 파일: agent_core/main.py\n- 실행 방법: Windows 터미널에서 `py -3 agent_core/main.py`\n- 현재 결과: 10\" width=\"575\" height=\"140\" loading=\"lazy\"></figure><p>macOS에서 실행했다면 실행 방법을 <code>python3 agent_core/main.py</code>로 적어요. 제목의 <code>#</code>, 목록의 <code>-</code>, 명령을 감싼 역따옴표는 Markdown 표기예요. 실제 Python 파일에는 이 안내문을 넣지 않아요. VS Code에서 <strong>Open Preview</strong> 또는 <strong>Ctrl+Shift+V</strong>로 글 모양을 확인해요. macOS는 <strong>⌘+Shift+V</strong>예요.</p>\n<h3>VS Code · 실제로 확인한 내용 적기</h3>\n<p><code>docs</code> 안에 <code>learning.md</code>를 만들고, 다음 질문에 내가 실행해서 확인한 내용으로 답해 봐요. 날짜를 적고 싶다면 실제 실습한 날짜를 써도 돼요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/e2f7a1364242de97ed26.png\" alt=\"직접 입력할 코드·명령: # 실행과 변경 기록\n\n- 처음 적은 x의 값과 출력:\n- 고친 x의 값과 출력:\n- 저장·커밋·푸시의 차이:\n- 막혔던 곳과 확인한 방법:\" width=\"271\" height=\"164\" loading=\"lazy\"></figure><p>AI가 글 정리를 도와주어도 실제로 하지 않은 실행·오류·성과를 만들지 않아요. 읽은 설명, 내가 실행한 것, AI가 도와준 것을 구별해 적어 봐요.</p>\n<h3>터미널 · 배운 순서 적용</h3>\n<p>이제 새 Git 명령을 배우는 것이 아니라 <strong>앞에서 배운 기록 순서를 문서에도 적용</strong>해요. 프로젝트 맨 위에서 한 줄씩 실행해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/eb081a9e86b1dd115fde.png\" alt=\"직접 입력할 코드·명령: git status\ngit diff\" width=\"119\" height=\"68\" loading=\"lazy\"></figure><p>새 README·학습 노트는 아직 추적하지 않은 파일일 수 있어요. 이때는 VS Code에서 두 파일을 열어 내용을 확인해요. <code>.env</code>·<code>.venv</code>가 목록에 보이면 진행 전에 제외 설정을 확인해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/41707ebf409cdfca2256.png\" alt=\"직접 입력할 코드·명령: git add .\ngit status\ngit diff --cached\ngit commit -m &quot;실행 방법과 학습 내용 기록&quot;\ngit push\" width=\"423\" height=\"140\" loading=\"lazy\"></figure><h3>웹브라우저 · 안내와 기록 확인</h3>\n<p>GitHub 저장소 첫 화면에 내 README가 보이는지, <code>docs/learning.md</code>에 실제 확인한 내용이 있는지 읽어 봐요. <strong>코드, 실행 방법, 바꾼 이유가 함께 남았는지</strong> 확인하면 돼요. 사이트 게시나 과제 제출은 이 Chapter의 목표가 아니에요.</p>\n<p>다음 확인 퀴즈에서 저장·커밋·푸시와 기록 확인 방법을 구별해 봐요. 퀴즈 결과가 내 PC의 설치·실행을 자동으로 확인해 주지는 않아요.</p>\n",
+  "title": "README·학습 노트",
+  "sidebar_title": "README·학습 노트",
+  "code_images": true,
+  "display_order": 10,
+  "lesson": {
+    "title": "README·학습 기록",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "README·학습 기록",
+    "display_chapter": 2,
+    "display_order": 207,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "sources": [
+    {
+      "label": "GitHub 공식 Markdown 안내",
+      "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+    }
+  ]
+}

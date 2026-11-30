@@ -1,0 +1,38 @@
+{
+  "lesson_id": "ListSlices",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "exercise",
+  "id": "GettingElementsAtPosition.bridge_slice_exercise",
+  "path": "/python/ch06-04-14",
+  "title": "회원 코드에서 앞의 두 글자만 꺼내 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>KR</code></pre>",
+  "goal": "회원 코드에서 앞의 두 글자만 꺼내 봐요.",
+  "instructions": [
+    "준비된 member는 'KR2048'이에요.",
+    "슬라이싱으로 앞의 두 글자만 꺼내 print()로 보여 주세요. 끝 위치의 글자는 포함하지 않아요."
+  ],
+  "starter": "member = 'KR2048'\nprint()",
+  "grading": {
+    "kind": "program",
+    "output": "KR\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "member = 'KR2048'\nprint(member[:2])"
+  },
+  "sidebar_title": "앞 두 글자",
+  "lesson": {
+    "title": "뒤에서 꺼내고 일부 고르기",
+    "sidebar_title": "뒤에서 꺼내고 일부 고르기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 403,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "display_order": 110,
+  "source_lesson_id": "GettingElementsAtPosition"
+}

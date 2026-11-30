@@ -1,0 +1,44 @@
+{
+  "lesson_id": "Bridge18_02Methods",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/28"
+    }
+  ],
+  "lesson": {
+    "title": "메서드로 각자의 값을 바꿔 봐요",
+    "chapterTitle": "클래스로 값을 나누어 보관해요",
+    "active": false
+  },
+  "template": "quiz",
+  "id": "Bridge18_02Methods.bridge_method_quiz",
+  "path": "/python/ch18-02-03",
+  "title": "각자의 도장을 따로 모아 볼까요?",
+  "text": "<p>red와 blue는 각각 새로 만든 StampCard 객체예요. 두 카드의 stamps는 0이고, add()는 그 카드의 stamps만 1 늘려요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "red.add()만 한 번 부르면 blue.stamps는 어떻게 될까요?",
+      "choices": [
+        "0으로 남아요",
+        "두 카드 모두 사라져요",
+        "1이 돼요"
+      ],
+      "answer": 0,
+      "explanation": "이 예제의 각 카드에는 정수인 도장 수를 따로 보관해요.",
+      "id": "method-1"
+    },
+    {
+      "question": "메서드를 호출하는 코드는 무엇일까요?",
+      "choices": [
+        "class StampCard:",
+        "red.add()",
+        "red.stamps"
+      ],
+      "answer": 1,
+      "explanation": "red.add()는 빨간 카드를 대상으로 add 메서드를 실행해요.",
+      "id": "method-2"
+    }
+  ],
+  "sidebar_title": "메서드 확인"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ReadingErrors.video_XFYGmzMzaHU",
+  "lesson_id": "ReadingErrors",
+  "path": "/python/ch10-28-03",
+  "template": "explanation",
+  "title": "영상 · 에러",
+  "sidebar_title": "에러 영상",
+  "text": "<p>오류가 난 위치와 오류 종류를 읽는 모습을 봐요. 다음 단계에서는 호출한 함수의 흐름을 거슬러 올라가요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-XFYGmzMzaHU",
+    "video_id": "XFYGmzMzaHU",
+    "title": "1분 파이썬 - (60) 에러",
+    "creator": "나도코딩",
+    "duration_seconds": 158,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=XFYGmzMzaHU"
+    }
+  ],
+  "lesson": {
+    "title": "오류 메시지와 호출 흐름 읽기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "sidebar_title": "오류 메시지와 호출 흐름 읽기",
+    "display_chapter": 10,
+    "display_order": 1008,
+    "display_chapter_title": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증"
+  }
+}

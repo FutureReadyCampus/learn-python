@@ -1,0 +1,64 @@
+{
+  "id": "IntroducingVariables.convert_text",
+  "name": "convert_text",
+  "text": "<p>이번에는 덧셈이 아니라 안내문을 만들어요. 두 조각을 <code>+</code>로 이으려면 둘 다 글자여야 해요. 수를 글자로 바꾸는 <code>str(...)</code>로 앞 조각을 준비해요. 값의 종류를 묻는 <code>type(...)</code>와 값을 바꾸는 <code>str(...)</code>는 하는 일이 달라요.</p><h2>수를 글자로 바꾸어 안내문을 만들어요</h2><p>이번에는 계산한 연필 수 뒤에 &#x27;자루&#x27;를 붙이려 해요. 수 7과 글자 &#x27;자루&#x27;는 바로 이어 붙일 수 없어요. str(이름)는 수를 글자로 바꿔 줘요. 빈 줄에 label = str(count)를 쓰세요. 마지막 줄이 두 문자열을 붙여 7자루라고 보여 줘요. 이렇게 값의 종류를 바꾸는 일을 형 변환(Type conversion)이라고 불러요.</p>",
+  "hints": [
+    "이번 목적은 덧셈이 아니라 안내문 만들기예요. str(count)로 수를 문자열로 바꿔요."
+  ],
+  "mode": "editor",
+  "starter": "count = 7\n# count의 수를 글자로 바꾸어 label에 기억해요\nprint(label + '자루')",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "count = 7\nlabel = str(count)\nprint(label + '자루')"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "하려는 일에 맞추어 표현을 골라요",
+    "why": "계산에 쓴 수를 사람이 읽을 안내문으로 바꾸어요. 목적에 맞는 표현을 고르는 연습이에요.",
+    "question": "2를 더할 때는 int, 뒤에 '자루'를 붙일 때는 str을 썼어요. 종류를 바꾸기 전에 무엇부터 결정해야 할까요?",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "previous_exercise": "IntroducingVariables.convert_number",
+  "title": "개수에 자루를 붙여 볼까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.convert_text",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.convert_text"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

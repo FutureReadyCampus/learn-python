@@ -1,0 +1,21 @@
+{
+  "id": "ValueConversions.str_explanation",
+  "lesson_id": "ValueConversions",
+  "template": "explanation",
+  "path": "/python/ch01-12-01",
+  "title": "숫자를 문자열로 바꾸기",
+  "sidebar_title": "숫자를 문자열로 바꾸기",
+  "origin": "authored",
+  "file_edition_active": true,
+  "text": "<p>앞에서는 글자로 적힌 개수를 <code>int()</code>로 정수로 바꾸어 계산했어요. 반대로 계산한 수를 안내 문장에 넣으려면 문자열로 바꾸면 돼요.</p><h3>서로 다른 자료형은 바로 연결할 수 없어요</h3><pre><code>count = 4\nprint('개수: ' + count)</code></pre><p>이 파일은 <code>TypeError</code>로 멈춰요. 문자열과 정수에는 같은 방식의 <code>+</code>를 적용할 수 없기 때문이에요. 이 오류는 연산에 맞지 않는 자료형을 사용했음을 알려 줘요.</p><h3>str()로 문자열로 바꾸어요</h3><p><code>str(4)</code>는 정수 4를 문자열 <code>'4'</code>로 바꾸어요. 이제 문자열끼리 연결할 수 있어요.</p><pre><code>count = 4\nprint('개수: ' + str(count))</code></pre><p>결과는 <code>개수: 4</code>예요. 변환 결과를 변수에 다시 대입하지 않았으므로 count 자체는 여전히 정수 4예요.</p><table><thead><tr><th>코드</th><th>출력</th><th>하는 일</th></tr></thead><tbody><tr><td><code>print(4 + 2)</code></td><td>6</td><td>수를 계산해요</td></tr><tr><td><code>print(str(4) + str(2))</code></td><td>42</td><td>글자를 연결해요</td></tr></tbody></table><p><code>print</code>는 문자열의 바깥 따옴표를 출력하지 않아요. 같은 숫자 모양이어도 어떤 자료형으로 어떤 일을 했는지 코드까지 확인해 봐요.</p>",
+  "lesson": {
+    "title": "자료형 변환",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 변환",
+    "display_chapter": 1,
+    "display_order": 113,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "display_order": 40
+}

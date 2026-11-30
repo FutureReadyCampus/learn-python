@@ -1,0 +1,31 @@
+{
+  "lesson_id": "Bridge17_01Modules",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/29"
+    },
+    {
+      "label": "도구 확인: Python 3.12 math.ceil",
+      "url": "https://docs.python.org/3.12/library/math.html#math.ceil"
+    }
+  ],
+  "lesson": {
+    "title": "선택 · math 모듈로 올림 계산하기",
+    "sidebar_title": "선택 · math 모듈로 올림 계산하기",
+    "chapterTitle": "함수·입력·반환",
+    "chapter_sidebar_title": "함수·입력·반환",
+    "display_chapter_title": "함수·입력·반환",
+    "display_chapter": 9,
+    "display_order": 938,
+    "withdrawn": true
+  },
+  "template": "explanation",
+  "id": "Bridge17_01Modules.bridge_module_explanation",
+  "path": "/python/ch17-01-01",
+  "title": "필요한 도구를 불러와 써 봐요",
+  "text": "<p>선택 응용: 필수 과정의 딕셔너리·중첩 자료를 익힌 뒤 풀어요.</p><p>일곱 개의 물건을 상자 하나에 세 개씩 담으려 해요. 두 상자에는 여섯 개만 들어가서, 남은 한 개를 담을 상자가 하나 더 필요해요. 이렇게 남는 물건도 담으려면 올림 도구를 쓸 수 있어요.</p><p><code>import math</code>는 파이썬과 함께 온 math 모듈(module)을 불러와요. <code>math.ceil()</code>은 주어진 수 이상인 가장 작은 정수를 돌려줘요. 예를 들어 2.1보다 작지 않은 가장 작은 정수는 3이에요.</p><p>모듈은 관련된 도구들을 이름으로 묶어 둔 것이에요. 이 math는 따로 설치하지 않아도 돼요. 이 예제에서는 올림만 사용해 봐요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>import math\nprint(math.ceil(7 / 3))</code></pre><p><strong>실행 결과</strong></p><pre><code>3</code></pre>",
+  "sidebar_title": "모듈 사용",
+  "source_lesson_id": "Bridge17_01Modules",
+  "display_order": 130
+}

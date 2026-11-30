@@ -1,0 +1,37 @@
+{
+  "lesson_id": "Bridge14_02Continue",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/21"
+    }
+  ],
+  "lesson": {
+    "title": "continue와 break를 구별해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  },
+  "template": "exercise",
+  "id": "Bridge14_02Continue.bridge_continue_exercise",
+  "path": "/python/ch14-02-02",
+  "title": "3번만 건너뛰고 다른 번호는 보여 줘요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>1\n2\n4</code></pre>",
+  "goal": "3번만 건너뛰고 다른 번호는 보여 줘요.",
+  "instructions": [
+    "준비된 for문은 1번부터 4번까지 반복해요.",
+    "number == 3이면 continue를 실행해 보세요.",
+    "그 조건문 뒤에서 number를 출력해 보세요. print 줄은 for 안에, if 밖에 있어야 해요."
+  ],
+  "starter": "for number in range(1, 5):\n    # 3번인 차례만 건너뛰어 보세요.\n    print(number)\n",
+  "grading": {
+    "kind": "program",
+    "output": "1\n2\n4\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "for number in range(1, 5):\n    if number == 3:\n        continue\n    print(number)"
+  },
+  "sidebar_title": "번호 건너뛰기"
+}

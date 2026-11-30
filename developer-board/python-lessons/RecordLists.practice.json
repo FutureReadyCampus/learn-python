@@ -1,0 +1,130 @@
+{
+  "lesson_id": "RecordLists",
+  "lesson": {
+    "title": "여러 기록을 목록으로 다루기",
+    "sidebar_title": "여러 기록을 목록으로 다루기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 805
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "RecordLists.practice",
+  "path": "/python/ch08-25-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 여러 기록을 목록으로 다루기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>score가 limit 이상인 이름 목록을 names에, 해당 개수를 count에 담아 출력해요. 각 기록에는 name과 score가 있어요. 순서와 중복을 유지해요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "records = [{'name': 'A', 'score': 2}, {'name': 'B', 'score': 3}, {'name': 'C', 'score': 4}]\nlimit = 3\nnames = []\nfor record in records:\n    # 현재 기록의 점수를 검사하고 이름을 담아요.\n    names = names\nprint({'names': names, 'count': len(names)})\n",
+  "brief": {
+    "kind": "write",
+    "goal": "score가 limit 이상인 이름 목록을 names에, 해당 개수를 count에 담아 출력해요. 각 기록에는 name과 score가 있어요. 순서와 중복을 유지해요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "records": [
+        {
+          "name": "A",
+          "score": 2
+        },
+        {
+          "name": "B",
+          "score": 3
+        },
+        {
+          "name": "C",
+          "score": 4
+        }
+      ],
+      "limit": 3
+    },
+    "cases": [
+      {
+        "values": {
+          "records": [
+            {
+              "name": "A",
+              "score": 2
+            },
+            {
+              "name": "B",
+              "score": 3
+            },
+            {
+              "name": "C",
+              "score": 4
+            }
+          ],
+          "limit": 3
+        },
+        "output": "{'names': ['B', 'C'], 'count': 2}\n"
+      },
+      {
+        "values": {
+          "records": [],
+          "limit": 3
+        },
+        "output": "{'names': [], 'count': 0}\n"
+      },
+      {
+        "values": {
+          "records": [
+            {
+              "name": "A",
+              "score": 1
+            }
+          ],
+          "limit": 3
+        },
+        "output": "{'names': [], 'count': 0}\n"
+      },
+      {
+        "values": {
+          "records": [
+            {
+              "name": "A",
+              "score": 3
+            },
+            {
+              "name": "A",
+              "score": 4
+            }
+          ],
+          "limit": 3
+        },
+        "output": "{'names': ['A', 'A'], 'count': 2}\n"
+      }
+    ],
+    "result_format": "python",
+    "output": "{'names': ['B', 'C'], 'count': 2}\n",
+    "program": "records = [{'name': 'A', 'score': 2}, {'name': 'B', 'score': 3}, {'name': 'C', 'score': 4}]\nlimit = 3\nnames = []\nfor record in records:\n    if record['score'] >= limit:\n        names.append(record['name'])\nprint({'names': names, 'count': len(names)})\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요.",
+    "preserve_inputs": [
+      "records"
+    ]
+  }
+}

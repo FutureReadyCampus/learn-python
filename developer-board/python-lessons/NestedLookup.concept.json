@@ -1,0 +1,31 @@
+{
+  "lesson_id": "NestedLookup",
+  "lesson": {
+    "title": "목록 안의 목록과 두 번의 조회",
+    "sidebar_title": "목록 안의 목록과 두 번의 조회",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 801
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedLookup.concept",
+  "path": "/python/ch08-21-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "목록 안의 목록과 두 번의 조회",
+  "sidebar_title": "개념 공부",
+  "text": "<p>반마다 준비물 수량이 여러 개 있어요. 바깥 목록에서 반을 고르고, 안쪽 목록에서 수량 하나를 골라요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>groups[0]</td><td>첫 반의 목록</td></tr><tr><td>groups[0][1]</td><td>첫 반 목록의 두 번째 값</td></tr><tr><td>두 번의 대괄호</td><td>바깥 선택 → 안쪽 선택</td></tr></tbody></table><p>중첩 리스트(nested list)는 리스트 안에 리스트를 담은 자료예요. 안쪽 길이는 서로 달라도 돼요. <code>row = groups[0]</code> 다음 <code>row[1]</code>로 나눠 써도 같아요. 문자열 리스트에서 문자열을 고른 뒤 글자를 고르는 것도 같은 조회 순서예요.</p><pre><code>groups = [[2, 4], [3]]\nprint(groups[0][1])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

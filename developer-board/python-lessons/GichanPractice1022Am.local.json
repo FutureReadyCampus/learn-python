@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1022Am.local",
+  "lesson_id": "GichanPractice1022Am",
+  "lesson": {
+    "title": "Assignment 02 · 조건에 따라 기록 판단하기",
+    "chapterTitle": "Assignment 02 · 조건에 따라 기록 판단하기",
+    "display_chapter": 3,
+    "display_order": 302,
+    "display_chapter_title": "조건문 · 10/22 후반",
+    "chapter_sidebar_title": "조건문 · 10/22 후반",
+    "sidebar_title": "A02 · 조건 판단"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-03-01",
+  "title": "Assignment 02 · 조건에 따라 기록 판단하기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A02 · 조건 판단"
+}

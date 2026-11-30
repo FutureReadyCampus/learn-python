@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictAmounts",
+  "lesson": {
+    "title": "수량과 가격으로 금액 계산하기",
+    "sidebar_title": "수량과 가격으로 금액 계산하기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 708
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictAmounts.quick_check",
+  "path": "/python/ch07-28-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictAmounts.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "상품별 금액 계산은?",
+      "choices": [
+        "수량 + 가격",
+        "수량 × 가격",
+        "가격만"
+      ],
+      "answer": 1,
+      "explanation": "한 개 가격에 개수를 곱해요."
+    },
+    {
+      "id": "q2",
+      "question": "두 표를 연결하는 기준은?",
+      "choices": [
+        "같은 키",
+        "항상 같은 자리",
+        "항목 수만"
+      ],
+      "answer": 0,
+      "explanation": "상품 이름으로 각각 조회해요."
+    },
+    {
+      "id": "q3",
+      "question": "가격표에만 있는 상품은?",
+      "choices": [
+        "무조건 더해요",
+        "이번 수량 합계에서 제외해요",
+        "오류예요"
+      ],
+      "answer": 1,
+      "explanation": "수량표에 있는 상품만 계산해요."
+    }
+  ]
+}

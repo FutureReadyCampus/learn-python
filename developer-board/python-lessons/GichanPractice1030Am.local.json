@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1030Am.local",
+  "lesson_id": "GichanPractice1030Am",
+  "lesson": {
+    "title": "Assignment 11 · CSV·JSON으로 작은 보고서 만들기",
+    "chapterTitle": "Assignment 11 · CSV·JSON으로 작은 보고서 만들기",
+    "display_chapter": 10,
+    "display_order": 1000,
+    "display_chapter_title": "파일 분석·README 완성",
+    "chapter_sidebar_title": "파일 분석·README 완성",
+    "sidebar_title": "A11 · CSV·JSON 보고서"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-12-01",
+  "title": "Assignment 11 · CSV·JSON으로 작은 보고서 만들기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A11 · CSV·JSON 보고서"
+}

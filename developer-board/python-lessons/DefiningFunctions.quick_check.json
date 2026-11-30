@@ -1,0 +1,59 @@
+{
+  "id": "DefiningFunctions.quick_check",
+  "lesson_id": "DefiningFunctions",
+  "lesson": {
+    "title": "여러 줄의 일에 이름 붙이기",
+    "sidebar_title": "여러 줄의 일에 이름 붙이기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 901,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-21-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "DefiningFunctions.final_text",
+  "questions": [
+    {
+      "question": "함수를 정의만 하고 호출하지 않으면 본문의 print는 실행될까요?",
+      "choices": [
+        "실행돼요",
+        "실행되지 않아요",
+        "두 번 실행돼요"
+      ],
+      "answer": 1,
+      "explanation": "본문은 함수를 호출할 때 실행돼요.",
+      "id": "q1"
+    },
+    {
+      "question": "show_notice 함수를 호출하는 코드는?",
+      "choices": [
+        "show_notice()",
+        "def show_notice():",
+        "show_notice = 3"
+      ],
+      "answer": 0,
+      "explanation": "이름 뒤 괄호로 호출해요.",
+      "id": "q2"
+    },
+    {
+      "question": "두 줄을 출력하는 함수를 두 번 호출하면 출력은 몇 줄인가요?",
+      "choices": [
+        "1줄",
+        "2줄",
+        "4줄"
+      ],
+      "answer": 2,
+      "explanation": "호출할 때마다 본문의 두 줄이 실행돼요.",
+      "id": "q3"
+    }
+  ]
+}

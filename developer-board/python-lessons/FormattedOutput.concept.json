@@ -1,0 +1,39 @@
+{
+  "id": "FormattedOutput.concept",
+  "lesson_id": "FormattedOutput",
+  "lesson": {
+    "title": "값을 넣어 출력 문장 만들기",
+    "sidebar_title": "값을 넣어 출력 문장 만들기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1004,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-24-01",
+  "template": "explanation",
+  "title": "값을 넣어 출력 문장 만들기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>물건 이름과 개수를 한 문장으로 보여 주려 해요. 문자열을 여러 조각으로 잇는 대신 값이 들어갈 자리를 표시할 수 있어요.</p><pre data-example=\"formatted-output\"><code>item = &#x27;연필&#x27;\ncount = 3\nprint(f&#x27;{item} {count}개&#x27;)\nprint(f&#x27;한 개 더 담으면 {count + 1}개&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필 3개\n한 개 더 담으면 4개\n</code></pre></details><table><thead><tr><th>부분</th><th>뜻</th></tr></thead><tbody><tr><td>f&#x27;…&#x27;</td><td>값을 넣을 자리가 있는 문자열</td></tr><tr><td>{item}</td><td>item의 현재 값을 넣는 자리</td></tr><tr><td>{count + 1}</td><td>식을 계산한 값을 넣는 자리</td></tr></tbody></table><p>따옴표 앞의 <code>f</code>와 중괄호를 함께 쓰는 형식을 <strong>f-string</strong>이라고 해요. 중괄호 밖은 적힌 글자 그대로이고, 안은 변수나 식의 값을 문장에 넣어요. 이 과정이 count 자체를 바꾸지는 않아요.</p><h3>문자열 연결과 비교해요</h3><pre data-example=\"concat-comparison\"><code>item = &#x27;연필&#x27;\ncount = 3\nprint(item + &#x27; &#x27; + str(count) + &#x27;개&#x27;)\nprint(f&#x27;{item} {count}개&#x27;)\nprint(&#x27;{item} {count}개&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필 3개\n연필 3개\n{item} {count}개\n</code></pre></details><p>앞의 두 줄은 같은 결과예요. 마지막 줄은 f가 없어서 중괄호도 그대로 보여요. count를 5로 바꾸면 f-string에는 5가 들어가요. 정렬·소수 자릿수 같은 추가 형식은 이번에 다루지 않아요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

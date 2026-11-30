@@ -1,0 +1,320 @@
+{
+  "id": "ConditionRules.practice",
+  "lesson_id": "ConditionRules",
+  "lesson": {
+    "title": "규칙을 코드로 만들고 검증하기",
+    "sidebar_title": "규칙을 코드로 만들고 검증하기",
+    "display_chapter": 3,
+    "display_order": 310,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-20-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "잠금·실패 횟수·역할 규칙을 코드로 옮겨 차단, 허용, 거절 중 하나를 출력해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>잠금·실패 횟수·역할 규칙을 코드로 옮겨 차단, 허용, 거절 중 하나를 출력해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "locked = False\nfailures = 2\nrole = 'guest'\nif False:  # 먼저 차단할 조건\n    print(\"차단\")\nelif False:  # 그 외에 허용할 역할\n    print(\"허용\")\nelse:\n    print(\"거절\")\n",
+  "brief": {
+    "kind": "write",
+    "goal": "잠금·실패 횟수·역할 규칙을 코드로 옮겨 차단, 허용, 거절 중 하나를 출력해요.",
+    "instructions": [
+      "앞의 세 입력 값은 그대로 두고 규칙표를 조건문으로 옮겨요.",
+      "먼저 차단할 경우를 판단하고, 그렇지 않을 때 역할을 확인해요.",
+      "각 입력에서 안내 하나만 출력하고, 예상 결과 표와 비교해요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "locked": false,
+      "failures": 2,
+      "role": "guest"
+    },
+    "cases": [
+      {
+        "values": {
+          "locked": false,
+          "failures": 0,
+          "role": "admin"
+        },
+        "output": "허용\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 0,
+          "role": "staff"
+        },
+        "output": "허용\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 0,
+          "role": "guest"
+        },
+        "output": "거절\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 2,
+          "role": "admin"
+        },
+        "output": "허용\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 2,
+          "role": "staff"
+        },
+        "output": "허용\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 2,
+          "role": "guest"
+        },
+        "output": "거절\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 3,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 3,
+          "role": "staff"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 3,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 4,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 4,
+          "role": "staff"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 4,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 0,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 0,
+          "role": "staff"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 0,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 2,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 2,
+          "role": "staff"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 2,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 3,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 3,
+          "role": "staff"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 3,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 4,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 4,
+          "role": "staff"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 4,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 0,
+          "role": "viewer"
+        },
+        "output": "거절\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 2,
+          "role": "viewer"
+        },
+        "output": "거절\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 3,
+          "role": "viewer"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 0,
+          "role": "viewer"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 2,
+          "role": "viewer"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": true,
+          "failures": 3,
+          "role": "viewer"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 8,
+          "role": "admin"
+        },
+        "output": "차단\n"
+      },
+      {
+        "values": {
+          "locked": false,
+          "failures": 8,
+          "role": "guest"
+        },
+        "output": "차단\n"
+      }
+    ],
+    "output": "거절\n",
+    "program": "locked = False\nfailures = 2\nrole = 'guest'\nif locked or failures >= 3:\n    print(\"차단\")\nelif role == \"admin\" or role == \"staff\":\n    print(\"허용\")\nelse:\n    print(\"거절\")\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

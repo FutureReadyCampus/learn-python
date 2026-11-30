@@ -1,0 +1,63 @@
+{
+  "id": "IntroducingVariables.number_assign",
+  "name": "number_assign",
+  "text": "<h2>연필 일곱 자루를 기억해요</h2><p>책상 위에 연필이 7자루 있어요. 지금 자루 수 7을 pencils라는 이름으로 기억해 두려고 해요. pencils = 7 한 줄을 써 보세요. =는 여기서 ‘같다’는 질문이 아니라 ‘오른쪽 값을 이 이름으로 기억하자’는 명령이에요. 아직 화면에 보이는 글자가 없어도 괜찮아요.</p>",
+  "hints": [
+    "pencils를 왼쪽에, 연필 수 7을 오른쪽에 두고 =로 이어요. 개수에는 따옴표를 붙이지 않아요."
+  ],
+  "mode": "editor",
+  "starter": "# pencils라는 이름으로 연필 7자루를 기억해요\n",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "pencils = 7"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "실제 물건에서 필요한 정보만 골라요",
+    "why": "연필의 색이나 길이 대신 지금 필요한 개수만 골라 기억해요. 물건에서 계산에 쓸 정보를 골라내는 연습이에요.",
+    "question": "연필 색이나 길이는 적지 않았어요. 지금 기억하려는 것은 무엇인가요?",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "title": "연필 수를 기억해 볼까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.number_assign",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.number_assign"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

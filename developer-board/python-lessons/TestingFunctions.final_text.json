@@ -1,0 +1,46 @@
+{
+  "index": 5,
+  "text": "<p>함수가 맞는지 확인하려면 먼저 어떤 입력에서 어떤 결과가 나와야 하는지 정해야 해요. 반복되는 확인은 코드로 적어 둘 수 있어요.</p><table><thead><tr><th>검사할 입력</th><th>예상 반환값</th><th>확인하려는 경우</th></tr></thead><tbody><tr><td>[2, 3]</td><td>5</td><td>여러 항목</td></tr><tr><td>[0]</td><td>0</td><td>0 하나</td></tr><tr><td>[]</td><td>0</td><td>빈 목록</td></tr></tbody></table><pre data-example=\"assert-pass\"><code>def total(numbers):\n    result = 0\n    for number in numbers:\n        result = result + number\n    return result\n\nassert total([2, 3]) == 5\nassert total([0]) == 0\nassert total([]) == 0\nprint(&#x27;세 검사 통과&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>세 검사 통과\n</code></pre></details><p><code>assert 조건식</code>은 조건이 참인지 검사하는 Python 문장이에요. 참이면 다음 줄로 넘어가고, 거짓이면 <code>AssertionError</code>를 내며 멈춰요. assert는 함수 이름이 아니에요. 여기서는 개발 중 예상 결과를 검사하는 데 사용해요. 사용자 입력 오류 처리는 Ch6의 try·except처럼 별도로 다뤄요.</p><h3>기준과 같은 값도 확인해요</h3><pre data-example=\"assert-boundary\"><code>def passed(score):\n    return score &gt;= 60\n\nassert passed(59) == False\nassert passed(60) == True\nassert passed(61) == True\nprint(&#x27;경계 검사 통과&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>경계 검사 통과\n</code></pre></details><p>>=를 >로 잘못 적으면 59와 61 검사는 통과해도 60 검사는 실패해요. 예상값을 실행 결과에 맞춰 바꾸지 말고 문제의 규칙에서 정해야 해요.</p><pre data-example=\"assert-fail\"><code>def passed(score):\n    return score &gt; 60\n\nassert passed(60) == True\nprint(&#x27;여기는 실행되지 않아요&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><p><code>AssertionError</code>가 나요. 이 예제는 오류가 나는 위치를 관찰하기 위한 코드예요.</p></details><p>이 코드는 일부러 실패를 관찰하는 예예요. 조건을 >=로 고치면 검사가 통과해요. 모든 검사를 통과했다는 것은 적어 둔 경우에서 맞았다는 뜻이며, 가능한 모든 경우를 자동으로 증명한 것은 아니에요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "name": "final_text",
+  "id": "TestingFunctions.final_text",
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "origin": "futurecoder",
+  "original_page": 44,
+  "original_stage": 6,
+  "original_en": "<p>Great work! These tools will be very helpful in coming chapters.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch09-04-06",
+  "lesson_id": "TestingFunctions",
+  "sidebar_title": "개념 공부",
+  "lesson": {
+    "title": "예상값과 실제 결과 비교하기",
+    "sidebar_title": "예상값과 실제 결과 비교하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1007,
+    "active": true,
+    "withdrawn": false
+  },
+  "title": "예상값과 실제 결과 비교하기",
+  "file_edition_active": true,
+  "display_order": 10
+}

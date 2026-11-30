@@ -1,0 +1,176 @@
+{
+  "index": 3,
+  "text": "<p>마지막으로 이걸 해 보세요:</p>\n<pre data-file-role=\"task\" data-file-source=\"IntroducingOr.FalseOrFalse\"><code>print(False or False)</code></pre>",
+  "name": "FalseOrFalse",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "F",
+      "a",
+      "l",
+      "s",
+      "e",
+      " ",
+      "o",
+      "r",
+      " ",
+      "F",
+      "a",
+      "l",
+      "s",
+      "e",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "IntroducingOr.FalseOrFalse",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c10_boolean operators.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "하나 이상 맞는지 봐요",
+    "why": "or는 조건 중 하나 이상이 맞으면 True예요. 한쪽만 맞거나 양쪽이 모두 맞는 경우를 살펴봐요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 두 조건이 모두 맞을 때, 하나만 맞을 때, 모두 아닐 때는 각각 어떻게 되나요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "IntroducingOr.TrueOrFalse",
+  "title": "모두 아니면 답은 무엇일까요?",
+  "origin": "futurecoder",
+  "original_page": 46,
+  "original_stage": 4,
+  "original_en": "<p>Finally, try:</p>\n<pre><code class=\"codehilite\"><span><span class=\"kc\">False</span> <span class=\"ow\">or</span> <span class=\"kc\">False</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "False or False",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(False or False)",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "False\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "True",
+      "False",
+      "오류"
+    ],
+    "answer": "False"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "False or False의 값을 출력해 or의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "False\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch10-01-04",
+  "lesson_id": "IntroducingOr",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingOr.FalseOrFalse"
+  },
+  "sidebar_title": "거짓 or 거짓",
+  "lesson": {
+    "title": "하나라도 맞으면: or",
+    "sidebar_title": "하나라도 맞으면: or",
+    "display_chapter": 3,
+    "display_order": 307,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "display_order": 40
+}

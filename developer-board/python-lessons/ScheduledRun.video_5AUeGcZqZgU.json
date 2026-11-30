@@ -1,0 +1,31 @@
+{
+  "id": "ScheduledRun.video_5AUeGcZqZgU",
+  "lesson_id": "ScheduledRun",
+  "lesson": {
+    "title": "파일을 정해진 시간에 실행해요",
+    "chapterTitle": "Python 활용을 살펴봐요",
+    "sidebar_title": "예약 실행",
+    "chapter_sidebar_title": "API·AI·자동화",
+    "active": false
+  },
+  "path": "/python/ch20-03-01",
+  "template": "explanation",
+  "title": "영상 · 윈도우 작업 스케줄러 등록하기",
+  "text": "<p>내 컴퓨터에서 실행할 수 있는 Python 파일을 정해진 시간에 실행할 수도 있어요. Windows 작업 스케줄러에서 실행할 프로그램과 시간을 지정하는 모습을 살펴봐요.</p>",
+  "video": {
+    "id": "ros-1002-pm-trigger-scheduler-s40v-5AUeGcZqZgU",
+    "video_id": "5AUeGcZqZgU",
+    "title": "윈도우 작업 스케줄러 등록하기",
+    "start": 0,
+    "end": null,
+    "creator": "5분 코딩",
+    "duration_seconds": 351
+  },
+  "sources": [
+    {
+      "label": "5분 코딩",
+      "url": "https://www.youtube.com/watch?v=5AUeGcZqZgU"
+    }
+  ],
+  "sidebar_title": "작업 스케줄러 영상"
+}

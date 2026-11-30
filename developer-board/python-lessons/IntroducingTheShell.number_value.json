@@ -1,0 +1,62 @@
+{
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumericVariables",
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "code_images": true,
+  "mode": "editor",
+  "starter": "# 설명을 읽고 아래에 직접 입력하십시오.\n",
+  "hints": [
+    "첫 줄은 x에 3을 대입하는 명령입니다.",
+    "둘째 줄의 print 괄호 안에는 따옴표 없이 x를 적습니다."
+  ],
+  "solution": {
+    "tokens": [
+      "x = 3\nprint(x)\n"
+    ],
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingTheShell.number_value",
+  "path": "/python/ch01-01-08",
+  "display_order": 20,
+  "title": "x에 값을 정하고 꺼내 봅시다",
+  "sidebar_title": "x에 값을 정하고 꺼내 봅시다",
+  "text": "<p>x라는 이름으로 숫자 3을 기억한 뒤, 그 값을 화면에 보여 주겠습니다. 아래 두 줄을 이미지로 보며 직접 입력해 봐요.</p><figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"직접 입력할 코드 예시\"><img src=\"/git-code/83644998948f773df640.png\" alt=\"직접 입력할 명령·코드: x = 3\nprint(x)\" width=\"100\" height=\"68\" loading=\"lazy\"></figure><p>첫 줄의 <code>=</code>는 오른쪽 값을 왼쪽 이름에 대입합니다. 둘째 줄은 현재 x 값을 꺼내 화면에 보여 줍니다.</p><p>첫 줄만 입력해 실행하면 화면에 숫자가 나오지 않아도 정상입니다. 둘째 줄을 더하고 다시 실행하면 <strong>3</strong>이 나옵니다. 파일은 실행할 때마다 위에서 아래로 처음부터 읽습니다.</p><p>첫 줄만 실행하는 것은 값을 대입하는 모습을 확인하는 연습입니다. <strong>두 줄을 모두 완성해 3을 출력하면 이 문제를 통과합니다.</strong></p>",
+  "template": "exercise",
+  "reading": false,
+  "grading": {
+    "kind": "program",
+    "program": "x = 3\nprint(x)\n",
+    "output": "3\n",
+    "feedback": "첫 줄만 실행했다면 값을 대입한 상태입니다. 둘째 줄에 print로 x를 출력하고 파일 전체를 다시 실행하십시오. x에는 따옴표를 붙이지 않습니다."
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "대입과 출력을 구분하고 x의 값 3을 확인합니다.",
+    "instructions": [
+      "첫 줄만 직접 입력하고 실행합니다. 화면에 숫자가 나오는지 확인합니다.",
+      "둘째 줄을 더하고 다시 실행합니다. 왜 이제 3이 보이는지 설명합니다."
+    ],
+    "blocks": []
+  },
+  "source_lesson_id": "IntroducingTheShell"
+}

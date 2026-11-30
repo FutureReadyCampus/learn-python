@@ -1,0 +1,551 @@
+{
+  "edition": "ko-file-v1",
+  "basis": "Preserved Korean Futurecoder narrative; file execution changes only. Runtime registry owns executable examples.",
+  "steps": {
+    "IntroducingTheShell.first_expression": {
+      "text": "<p>이 코드 창에는 Python으로 실행할 파일을 적어요. 코드를 적고 실행 버튼을 누르면 파일의 첫 줄부터 실행해요.</p><p><code>1+2</code>는 1과 2를 더하는 계산식이에요. <code>print(...)</code>는 괄호 안의 값을 화면에 보여 달라는 부탁이에요.</p><ol><li>파일에 <code>print(1+2)</code>를 적어요.</li><li>실행 버튼을 눌러요.</li><li>실행 결과에 <code>3</code>이 나오는지 확인해요.</li></ol>",
+      "goal": "print(1+2)를 파일로 실행해 계산한 값 3을 확인해요."
+    },
+    "IntroducingTheShell.more_calculation": {
+      "text": "<p>Python이 <code>1+2</code>를 계산하고, <code>print</code>가 그 값인 <code>3</code>을 보여 줬어요.</p><p>코드를 조금씩 바꾸며 실험해 봐요. “이렇게 실행하면 어떻게 될까?”라고 생각한 것을 직접 실행해 확인할 수 있어요. 틀려도 괜찮아요. 결과를 보고 고쳐서 다시 실행하면 돼요.</p><p>이번에는 <code>+</code> 대신 곱하기 <code>*</code>, 나누기 <code>/</code>, 빼기 <code>-</code> 중 하나로 계산해 봐요. 괄호 <code>( )</code>로 먼저 계산할 부분을 묶을 수도 있어요. 새 계산식을 <code>print(...)</code> 안에 넣고 파일을 실행해 봐요.</p>",
+      "goal": "다른 계산식을 print 안에 넣어 실행하고 결과를 확인해요."
+    },
+    "NavigatingShellHistory.final_text": {
+      "text": "<p>실험한 코드는 파일 코드 창에 남아 있으므로 같은 코드를 처음부터 다시 적지 않고 고쳐 쓸 수 있어요. 실행할 때마다 파일의 첫 줄부터 새로 시작해요.</p><p>파일 코드 창의 위쪽·아래쪽 화살표는 글을 쓰는 위치를 움직여요. Enter 키는 새 줄을 만들고, 실행 버튼은 파일 전체를 실행해요.</p><p>더 실험하고 싶다면 <a href=\"#IntroducingTheShell.more_calculation\">앞의 계산 문제</a>로 돌아갈 수 있어요. 준비되면 다음 페이지로 가요.</p>"
+    },
+    "IntroducingStrings.hello_string": {
+      "text": "<p>이제 숫자 대신 글을 다뤄 봐요. 이런 글자 조각을 문자열(String)이라고 해요. <code>'hello'</code>처럼 따옴표로 시작과 끝을 표시해요.</p><p>따옴표가 있으면 같은 기호도 다르게 다뤄요. 두 코드를 비교해 봐요.</p><table><thead><tr><th>코드</th><th>실행 결과</th></tr></thead><tbody><tr><td><code>print(1+2)</code></td><td><code>3</code></td></tr><tr><td><code>print('1+2')</code></td><td><code>1+2</code></td></tr></tbody></table><p>따옴표가 없으면 <code>1+2</code>를 계산해요. 따옴표로 감싸면 <code>1+2</code> 전체가 글자예요. 이때 <code>+</code>도 글자라서 덧셈하지 않아요. 바깥 따옴표는 출력되지 않아요.</p><p>이제 문자열을 <code>print(...)</code> 안에 넣고 파일을 실행해 봐요. 따옴표도 코드에 함께 적어요. 실행 결과에는 따옴표 안의 내용인 <code>hello</code>가 나와요.</p>",
+      "goal": "문자열 hello를 print로 출력해요."
+    },
+    "IntroducingStrings.final_text": {
+      "text": "<p><code>print('hello')</code>는 문자열 안의 내용인 <code>hello</code>를 보여 줘요. 코드에 적은 바깥 따옴표는 출력되지 않아요.</p><p>문자열은 글자를 순서대로 모은 값이에요. 알파벳, 숫자, 문장 부호, 공백도 모두 글자예요. 이 문자열에는 <code>hello</code>라는 다섯 글자가 들어 있어요.</p><p>따옴표는 문자열의 내용이 아니라 시작과 끝을 표시하는 기호예요. 사람과 컴퓨터에게 따옴표 사이의 글자들이 하나의 문자열이라고 알려 줘요.</p><h3>숫자와 문자열의 종류를 비교해 봐요</h3><p><code>type(...)</code>으로 두 값의 종류도 확인할 수 있어요.</p><pre><code>print(type(1+2))\nprint(type('1+2'))</code></pre><p>두 줄의 실행 결과는 차례대로 이렇게 나와요.</p><pre><code>&lt;class 'int'&gt;\n&lt;class 'str'&gt;</code></pre><p>첫 줄의 <code>int</code>는 정수(integer)를 뜻해요. 계산한 값 <code>3</code>의 종류예요. 둘째 줄의 <code>str</code>는 문자열(string)을 뜻해요. 따옴표 안의 글자 <code>1+2</code>의 종류예요.</p><p>직접 비교해 보고 싶다면 <a href=\"#IntroducingStrings.hello_string\">문자열 실행 화면</a>으로 돌아갈 수 있어요.</p>"
+    },
+    "AddingStrings.hello_world_concat": {
+      "text": "<p>문자열도 <code>+</code>로 더할 수 있어요. 숫자를 더하는 것과는 뜻이 달라요. 두 문자열의 끝과 끝을 이어 하나의 문자열로 만들어요.</p><p><code>'hello' + 'world'</code>를 <code>print(...)</code> 안에 넣고 실행해 봐요. 결과에 공백이 생기는지도 살펴봐요.</p>",
+      "goal": "두 문자열을 이어 붙인 값을 print로 확인해요."
+    },
+    "AddingStrings.hello_world_space": {
+      "text": "<p><code>+</code>로 두 문자열을 잇는 것을 문자열 연결이라고 해요. 공백도 문자열 안에 직접 적어야 해요.</p><p>이번 파일에는 공백 없이 이어 붙이는 코드 <code>print('hello' + 'world')</code>가 준비되어 있어요. 이 코드를 고쳐서 출력 내용이 <code>hello world</code>가 되게 해 봐요. 두 단어 사이에는 공백 한 칸이 있어야 해요.</p><p>막히면 힌트를 필요한 만큼 펼쳐 봐요.</p>",
+      "goal": "문자열 두 조각 이상을 이어 hello world를 출력해요.",
+      "starter": "print('hello' + 'world')\n",
+      "instructions": [
+        "준비된 print 코드를 살펴봐요. 지금은 두 단어 사이에 공백이 없어요.",
+        "따옴표 안에 공백 한 칸을 넣어 문자열을 연결하고 파일을 실행해요.",
+        "출력 내용이 hello world인지 확인해요."
+      ]
+    },
+    "IntroducingVariables.word_assign": {
+      "text": "<p>프로그램에서는 미리 알 수 없거나 나중에 바뀌는 값을 다룰 때가 있어요. 값을 다시 찾을 수 있도록 이름을 붙여요. 이런 이름을 변수(Variable)라고 해요.</p><p>아래 코드를 실행해 봐요. <code>word</code>라는 이름이 문자열 <code>'Hello'</code>를 가리키게 해요.</p><p>이 줄은 값을 기억하는 대입이에요. <code>print</code>가 없으므로 실행 결과에 글이 나오지 않아도 정상이에요.</p>",
+      "goal": "word에 문자열 Hello를 대입해요. 이 단계는 출력이 없어요."
+    },
+    "IntroducingVariables.word_check": {
+      "text": "<p><code>word = 'Hello'</code>는 <code>word</code>라는 이름으로 문자열 <code>'Hello'</code>를 찾을 수 있게 해요. 이름이 가리킬 값을 정하는 일을 대입(Assignment)이라고 해요.</p><p>이번 파일에도 먼저 이 대입을 적어 두었어요. 그 아래에서 <code>print(word)</code>를 실행해 봐요. <code>word</code>를 따옴표로 감싸지 않으면 이름이 가리키는 값을 찾아요. 결과에는 <code>Hello</code>가 나와요.</p>",
+      "goal": "준비된 word의 값을 print(word)로 출력해요."
+    },
+    "IntroducingVariables.word_string_check": {
+      "text": "<p>이번에는 <code>print('word')</code>를 실행해 봐요. <code>word</code>에 따옴표를 붙여 문자열 자체로 적었어요.</p><p>앞 단계의 <code>print(word)</code>는 이름이 가리키는 <code>Hello</code>를 보여 줬어요. 이번 출력은 문자열에 직접 적은 <code>word</code>예요. 바깥 따옴표는 출력 내용이 아니에요.</p>",
+      "goal": "print(word)와 print('word')의 차이를 확인해요."
+    },
+    "IntroducingVariables.sunshine_undefined_check": {
+      "text": "<p>따옴표가 있고 없고에 따라 뜻이 달라져요. <code>'word'</code>는 코드에 직접 적은 문자열 리터럴이에요. <code>word</code>는 이름이므로 그 이름이 가리키는 값을 찾아요.</p><p><code>'sunshine'</code>도 문자열이지만, 따옴표 없는 <code>sunshine</code>는 이름으로 해석해요. 이번 파일에는 그 이름을 만든 적이 없어요. <code>print(sunshine)</code>를 실행하면 어떤 오류가 나오는지 확인해 봐요.</p>",
+      "goal": "정의하지 않은 sunshine 이름을 읽을 때의 NameError를 확인해요."
+    },
+    "IntroducingVariables.final_text": {
+      "text": "<p>따옴표 없는 <code>sunshine</code>는 이름처럼 보이므로 Python이 그 이름의 값을 찾으려 해요. 이번 파일에서는 그 이름에 값을 대입하지 않았으므로 <code>NameError</code>가 나요.</p><p>글자 자체를 쓰려면 따옴표로 감싸고, 이름이 가리키는 값을 쓰려면 따옴표 없이 적어요. 파일에서 값을 화면에 보여 줄 때는 <code>print(...)</code>를 써요.</p>"
+    },
+    "UsingVariables.name_assign": {
+      "text": "<p>앞에서는 <code>word = 'Hello'</code>로 <code>word</code>라는 이름에 문자열을 대입했어요. 이번에는 <code>your_name</code>이라는 이름에 다른 문자열을 대입해 봐요.</p><p>이름에 들어 있는 <code>_</code>는 밑줄(underscore)이에요. 여러 단어로 이름을 만들 때 단어 사이에 넣어요. 보통 Shift 키와 빼기 기호 <code>-</code> 키를 함께 눌러 입력할 수 있어요.</p><p>문자열을 대입하는 줄만 실행해요. 출력이 없는 것이 정상이에요. 다음 단계에서 이 이름의 값을 사용해 볼 거예요.</p>",
+      "goal": "your_name이라는 이름에 문자열을 대입해요."
+    },
+    "UsingVariables.word_plus_name_with_space": {
+      "text": "<p>단어와 이름을 바로 붙이면 사이에 공백이 없어요. 이번 파일에 준비된 <code>word</code>와 <code>your_name</code>을 사용해, 단어와 이름 사이에 공백 한 칸이 들어가도록 연결해 봐요.</p><p>연결한 식을 <code>print(...)</code> 안에 넣어 출력해요. 준비된 값으로 실행하면 <code>Hello Alex</code>가 나와야 해요.</p>",
+      "goal": "준비된 두 이름과 공백 문자열을 이어 Hello Alex를 출력해요."
+    },
+    "UsingVariables.word_assign_goodbye": {
+      "text": "<p>변수가 가리키는 값은 나중에 바꿀 수 있어요. 이번 파일은 먼저 <code>word = 'Hello'</code>로 시작해요.</p><p>그 아래에서 같은 이름에 <code>'Goodbye'</code>를 새로 대입해 봐요. 처음 값을 정할 때와 같은 <code>=</code> 기호를 써요. 대입만 하는 파일이므로 출력이 없어도 정상이에요.</p>",
+      "goal": "word에 새 문자열 Goodbye를 대입해요."
+    },
+    "UsingVariables.goodbye_plus_name": {
+      "text": "<p>이번 파일은 바뀐 값 <code>word = 'Goodbye'</code>와 <code>your_name = 'Alex'</code>를 준비해 두었어요.</p><p><code>word + ' ' + your_name</code>를 <code>print(...)</code> 안에 넣고 실행해 봐요. 앞에서 <code>Hello Alex</code>가 나왔던 자리에서 무엇이 달라지는지 살펴봐요.</p>",
+      "goal": "바뀐 word 값을 사용해 Goodbye Alex를 출력해요."
+    },
+    "UsingVariables.first_print": {
+      "text": "<p>앞에서 파일의 값을 볼 때 <code>print</code>를 사용했어요. 이번에는 두 변수와 공백을 이어 만든 값을 다시 살펴봐요.</p><p><code>print(word + ' ' + your_name)</code>를 실행해 봐요. <code>print</code>는 계산한 문자열의 실제 내용을 보여 줘요. 코드에 적은 바깥 따옴표까지 출력하는 것은 아니에요.</p>",
+      "goal": "문자열을 계산하는 일과 print로 내용을 보여 주는 일을 구분해요."
+    },
+    "UsingVariables.final_text": {
+      "text": "<p><code>print(...)</code>는 괄호 안의 값을 화면에 보여 줘요. 문자열이라면 코드에 쓰는 바깥 따옴표가 아니라 실제 글자 내용을 출력해요.</p><p>파일에는 값을 구하는 식만 적어 둘 수도 있지만, 그 값이 자동으로 화면에 나오지는 않아요. 보고 싶은 값은 <code>print</code>에 건네줘요. 여기서 print는 종이에 인쇄한다는 뜻이 아니에요.</p>"
+    },
+    "WritingPrograms.editor_hello_world": {
+      "text": "<p>이제 여러 줄로 된 프로그램을 한 파일에 적어 봐요. 아래 프로그램 전체를 적고 실행해 봐요.</p><pre><code>word = 'Hello'\nname = 'World'\nprint(word + ' ' + name)\nword = 'Goodbye'\nprint(word + ' ' + name)</code></pre>",
+      "goal": "여러 줄의 파일을 실행해 Hello World와 Goodbye World를 차례로 출력해요."
+    },
+    "WritingPrograms.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#WritingPrograms.editor_hello_world\">여러 줄 프로그램의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>여러 줄로 된 프로그램을 실행했어요! Python은 위에서 아래로 한 줄씩 실행해요. 각 줄에서 무슨 일이 일어나는지 머릿속으로 따라가 봐요. <code>word</code>의 값이 바뀌면 뒤의 출력이 어떻게 달라지는지도 살펴봐요.</p><p><code>print</code>를 여러 번 쓰면 <code>Hello World</code>와 <code>Goodbye World</code>가 각각 새 줄에 나와요.</p><ul><li>한 번 실행하는 동안 변수는 그 파일에서 마지막으로 대입한 값을 가리켜요. 이 파일에서 <code>name</code>의 마지막 값은 <code>'World'</code>예요.</li><li>다시 실행하면 이전 실행의 변수는 이어지지 않고 처음부터 새로 시작해요. 첫 줄을 지우고 실행하면 이번 파일에서 아직 만들지 않은 <code>word</code>를 읽으므로 오류가 나요.</li><li>한 줄이든 여러 줄이든 파일에서는 값을 구하는 식만으로 자동 출력되지 않아요. 두 출력 줄을 <code>word + ' ' + name</code>로 바꾸면 계산은 하지만 화면에는 나오지 않아요.</li></ul><p>각 경우를 직접 바꿔 실행하고 결과를 확인해 봐요.</p>"
+    },
+    "NewlinesAndFormatBoard.discovering_newline": {
+      "text": "<p>따옴표 세 개로 감싼 문자열은 여러 줄에 걸쳐 적을 수 있고, <code>print</code>로 출력하면 줄 모양도 나타나요. 작은따옴표와 큰따옴표처럼 문자열을 적는 또 다른 방법일 뿐, 새로운 자료형은 아니에요.</p><p>이번에는 준비된 <code>string</code> 안의 줄바꿈 문자를 코드 표기 형태로 확인해 봐요. <code>repr(string)</code>은 문자열을 따옴표와 이스케이프 표시를 포함한 표기로 바꿔 줘요. 그 표기를 화면에서 보려면 <code>print(repr(string))</code>로 출력해요.</p><p>여기서는 줄이 실제로 바뀌는 대신 <code>\\n</code>이라는 표시가 보이는지 살펴봐요. 이 표시는 다음 단계에서 자세히 볼 거예요.</p>",
+      "goal": "repr로 문자열의 줄바꿈 표기를 확인해요."
+    },
+    "SingleAndDoubleQuotesInStrings.double_quote_exercise": {
+      "text": "<p>작은따옴표와 큰따옴표는 같은 문자열을 나타낼 수 있어요. 다만 문자열 내용에 따옴표가 들어 있으면 바깥 표시와 구분해야 해요.</p><p>아래 글을 그대로 출력하는 파일을 만들어 봐요.</p><pre><code>Special cases aren't special enough to break the rules.</code></pre><p><code>print()</code>를 써서 한 줄로 만들고, 변수나 문자열 연결은 사용하지 않아요.</p>",
+      "goal": "아포스트로피가 들어 있는 문장을 한 줄의 print로 출력해요.",
+      "hints": [
+        "<p>문자열의 시작과 끝을 어떤 따옴표로 감싸야 할까요?</p>",
+        "<p>내용에 작은따옴표가 있으므로 바깥에는 큰따옴표를 써요.</p>",
+        "<p>문자열은 하나만 있으면 돼요.</p>",
+        "<p>문자열을 이어 붙이지 않아요.</p>"
+      ]
+    },
+    "UnderstandingProgramsWithSnoop.print_tail_snoop": {
+      "replacements": [
+        [
+          "<code>snoop</code> 버튼을 클릭해서 같은 프로그램을 실행하고",
+          "실행 버튼으로 같은 파일을 실행하고 변수 변화 자료에서"
+        ]
+      ],
+      "goal": "파일을 실행하고 변수 변화 자료에서 반복 과정을 살펴봐요."
+    },
+    "UnderstandingProgramsWithPythonTutor.run_with_python_tutor": {
+      "replacements": [
+        [
+          "아래 코드를 에디터(코드를 적는 칸)에 복사한 다음, 새로 생긴 \"Python Tutor\" 버튼을 클릭하세요.",
+          "아래 프로그램을 파일 코드 창에 적고 실행해 봐요."
+        ],
+        [
+          "이 버튼을 누르면 pythontutor.com에서 프로그램이 실행되는 모습을 그림으로 보여 주는 새 탭이 열려요.",
+          "실행 결과의 한 줄씩 실행 자료에서 프로그램이 진행되는 모습을 살펴봐요."
+        ],
+        [
+          "거기에서 \"Prev\"나 \"Next\" 버튼을 눌러 프로그램을 한 단계씩 따라가거나, 슬라이더를 왼쪽 오른쪽으로 끌어 볼 수 있어요. 또 오른쪽에서 변수의 값도 확인할 수 있어요.",
+          "단계 이동과 슬라이더로 실행한 줄을 따라가며, 각 단계의 변수 값을 확인해 봐요."
+        ]
+      ],
+      "goal": "파일을 실행하고 한 줄씩 실행 자료에서 변수 값을 따라가요."
+    },
+    "UsingVariables.hello_plus_name": {
+      "goal": "고정 인사말과 your_name의 값을 이어 출력해요."
+    },
+    "UsingVariables.word_plus_name": {
+      "goal": "word와 your_name이 가리키는 문자열을 이어 출력해요."
+    },
+    "BuildingUpStrings.empty_string": {
+      "goal": "빈 문자열 여러 개를 연결한 결과를 print로 확인해요."
+    },
+    "TheEqualityOperator.equality_vs_assignment": {
+      "goal": "비교 기호 ==를 대입 기호 =로 바꾸면 생기는 문법 오류를 확인해요."
+    },
+    "OtherComparisonOperators.try_not_equals": {
+      "goal": "두 수가 다른지 비교한 True 또는 False를 출력해요."
+    },
+    "OtherComparisonOperators.introducing_less_than": {
+      "goal": "두 수를 < 또는 >로 비교한 값을 print로 출력해요."
+    },
+    "OtherComparisonOperators.comparing_strings": {
+      "goal": "두 문자열의 순서를 비교한 값을 print로 출력해요."
+    },
+    "GettingElementsAtPosition.index_error": {
+      "goal": "네 항목짜리 words에서 4번 항목을 읽을 때의 IndexError를 확인해요."
+    },
+    "GettingElementsAtPosition.indices_out_of_bounds": {
+      "goal": "range(4)에서 4번 항목을 읽을 때의 IndexError를 확인해요."
+    },
+    "GettingElementsAtPosition.range_almost_the_same_as_list": {
+      "goal": "range(4)를 출력해 리스트와 다른 표현을 확인해요."
+    },
+    "GettingElementsAtPosition.range_versus_list": {
+      "goal": "range(4)를 list로 바꾼 값을 print로 확인해요."
+    },
+    "CallingFunctionsTerminology.introducing_callable": {
+      "goal": "len을 호출할 수 있는지 callable로 확인해 출력해요."
+    },
+    "FunctionsAndMethodsForLists.index_predict_exercise": {
+      "goal": "리스트에서 8이 처음 나오는 인덱스를 출력해요."
+    },
+    "MoreListFunctionsAndMethods.sorted_predict_exercise": {
+      "goal": "sorted가 돌려주는 오름차순 리스트를 출력해요."
+    },
+    "MoreListFunctionsAndMethods.sum_predict_exercise": {
+      "goal": "sum이 구한 리스트의 합계를 출력해요."
+    },
+    "MoreListFunctionsAndMethods.count_predict_exercise": {
+      "goal": "리스트에서 값 2가 나오는 횟수를 출력해요."
+    },
+    "StringMethodsUnderstandingMutation.string_in_step": {
+      "goal": "문자열 안에 the가 있는지 확인해 출력해요."
+    },
+    "StringMethodsUnderstandingMutation.mutation_string_append": {
+      "goal": "문자열에 append를 사용할 때의 AttributeError를 확인해요."
+    },
+    "HowToFindInformationWithGoogleAndMore.sum_list": {
+      "goal": "리스트의 최댓값을 구하는 함수를 찾아 결과 91을 출력해요.",
+      "text": "<p>방금 배운 함수들을 알아 두면 쓸모 있어요. 하지만 함수를 전부 배우기는 어렵고, 그 밖에도 함수가 아주 많아요. 그래서 더 중요한 건 필요한 걸 찾아보는 힘이에요. 예를 들어 위에 나온 함수 이름을 잊어버렸다면 구글에서 이렇게 검색할 수 있어요:</p>\n<ul>\n<li><code>append</code><ul>\n<li>python add element to list</li>\n<li>python add item at end of list</li>\n</ul>\n</li>\n<li><code>len</code><ul>\n<li>python size of list</li>\n<li>python number of elements in list</li>\n<li>python how many characters in string</li>\n</ul>\n</li>\n<li><code>sum</code><ul>\n<li>python add list of numbers</li>\n<li>python total of numbers</li>\n</ul>\n</li>\n<li><code>in</code><ul>\n<li>python check if list contains value</li>\n<li>python test if list has element</li>\n</ul>\n</li>\n<li><code>index</code><ul>\n<li>python get position of element</li>\n<li>python get index of value</li>\n</ul>\n</li>\n</ul>\n<p>이제 찾아보는 연습을 해 봐요. 리스트에서 다른 값들보다 큰 값, 곧 가장 큰 값을 돌려주는(반환하는) 함수/메서드를 찾아보세요. 예를 들어 리스트 <code>[21, 55, 4, 91, 62, 49]</code>가 주어지면 <code>91</code>를 돌려줘야 해요. 찾은 함수가 구한 값을 print로 출력하는 짧은 파일을 적고 실행해요. 예를 들어 함수 <code>sum</code>를 찾는 거라면 <code>print(sum([21, 55, 4, 91, 62, 49]))</code>처럼 적으면 돼요. 루프를 써서 직접 구하지 마세요. 찾아야 하는 함수는 앞에서 나온 적이 없어요.</p>"
+    },
+    "HowToFindInformationWithGoogleAndMore.dir_list": {
+      "goal": "dir([])를 출력해 리스트의 속성과 메서드 이름을 살펴봐요."
+    },
+    "SingleAndDoubleQuotesInStrings.single_quotes_apostrophe": {
+      "goal": "작은따옴표로 감싼 내용에 아포스트로피가 있을 때의 문법 오류를 확인해요."
+    },
+    "SingleAndDoubleQuotesInStrings.double_quotes": {
+      "goal": "큰따옴표로 아포스트로피를 포함한 문자열을 만들어 출력해요."
+    },
+    "SingleAndDoubleQuotesInStrings.single_double_quotes_equal": {
+      "goal": "작은따옴표와 큰따옴표로 만든 같은 문자열을 비교해 출력해요."
+    },
+    "SingleAndDoubleQuotesInStrings.single_quote_exercise": {
+      "goal": "큰따옴표가 포함된 인용문을 한 줄의 print로 출력해요.",
+      "hints": [
+        "<p>출력할 문장에는 큰따옴표가 내용으로 들어 있어요.</p>",
+        "<p>문자열 내용의 큰따옴표와 바깥의 시작·끝 표시가 겹치지 않게 해요.</p>",
+        "<p>이 문장은 작은따옴표로 감싸면 내용의 큰따옴표를 그대로 넣을 수 있어요.</p>"
+      ]
+    },
+    "IntroducingFstrings.eval_expr_inside_f_string": {
+      "goal": "f-string의 중괄호 안 계산이 들어간 문자열을 출력해요."
+    },
+    "IntroducingOr.TrueOrTrue": {
+      "goal": "True or True의 값을 출력해 or의 규칙을 확인해요."
+    },
+    "IntroducingOr.TrueOrFalse": {
+      "goal": "True or False의 값을 출력해 or의 규칙을 확인해요."
+    },
+    "IntroducingOr.FalseOrFalse": {
+      "goal": "False or False의 값을 출력해 or의 규칙을 확인해요."
+    },
+    "IntroducingAnd.TrueAndTrue": {
+      "goal": "True and True의 값을 출력해 and의 규칙을 확인해요."
+    },
+    "IntroducingAnd.TrueAndFalse": {
+      "goal": "True and False의 값을 출력해 and의 규칙을 확인해요."
+    },
+    "IntroducingAnd.FalseAndFalse": {
+      "goal": "False and False의 값을 출력해 and의 규칙을 확인해요."
+    },
+    "CombiningAndAndOr.CombiningAndOr": {
+      "goal": "and와 or를 함께 쓴 식의 값을 출력해 계산 순서를 확인해요."
+    },
+    "IntroducingNotPage.IntroducingNot": {
+      "goal": "not True의 값을 출력해 not의 규칙을 확인해요."
+    },
+    "IntroducingNotPage.NotFalse": {
+      "goal": "not False의 값을 출력해 not의 규칙을 확인해요."
+    },
+    "NewlinesAndFormatBoard.introducing_newline": {
+      "goal": "줄바꿈 문자의 길이를 print(len(...))로 확인해요."
+    },
+    "Types.check_type_manually": {
+      "goal": "type(3)이 int인지 비교한 값을 출력해요."
+    },
+    "Types.common_type_errors": {
+      "goal": "정수와 문자열을 더할 때의 TypeError를 확인해요."
+    },
+    "IntroducingDictionaries.first_dict": {
+      "goal": "키와 값의 쌍 두 개를 담은 french 딕셔너리를 만들어요."
+    },
+    "IntroducingDictionaries.dict_access": {
+      "goal": "딕셔너리에 없는 숫자 키 0을 읽을 때의 KeyError를 확인해요."
+    },
+    "IntroducingDictionaries.dict_access2": {
+      "goal": "french에서 apple 키에 연결된 프랑스어를 출력해요."
+    },
+    "IntroducingDictionaries.dict_access3": {
+      "goal": "french에서 box 키에 연결된 프랑스어를 출력해요."
+    },
+    "IntroducingDictionaries.dict_access4": {
+      "goal": "값을 키처럼 찾아 읽을 때의 KeyError를 확인해요."
+    },
+    "IntroducingForLoops.first_for_loop": {
+      "goal": "for 반복문을 파일로 실행해 같은 코드가 반복되는 모습을 확인해요."
+    },
+    "Indentation.missing_indentation": {
+      "goal": "반복문 본문에 들여쓰기가 없을 때의 오류를 확인해요."
+    },
+    "Indentation.two_indented_lines": {
+      "goal": "같이 들여쓴 두 줄이 반복문 안에서 함께 실행되는지 확인해요."
+    },
+    "Indentation.mismatched_indentations": {
+      "goal": "본문의 들여쓰기 칸 수가 서로 다를 때의 오류를 확인해요."
+    },
+    "IntroducingIfStatements.introducing_booleans": {
+      "goal": "True와 False라는 두 불리언 값을 출력해요."
+    },
+    "CombiningCompoundStatements.for_inside_if": {
+      "goal": "if 안에 for 반복문을 넣었을 때 실행되는 순서를 확인해요."
+    },
+    "IfAndElse.if_upper_else_lower": {
+      "goal": "if와 else 중 조건에 맞는 한쪽만 실행되는 모습을 확인해요."
+    },
+    "IfAndElse.capitalise": {
+      "goal": "sentence의 첫 글자만 대문자로, 나머지는 소문자로 바꿔 출력해요."
+    },
+    "TheEqualityOperator.introducing_equality": {
+      "goal": "==로 두 값이 같은지 비교하는 프로그램을 실행해요."
+    },
+    "GettingElementsAtPosition.range_len": {
+      "goal": "직접 적은 인덱스 목록을 range(4)로 바꿔 실행해요."
+    },
+    "CallingFunctionsTerminology.len_of_none": {
+      "goal": "None을 len에 건넸을 때의 오류를 확인해요."
+    },
+    "CallingFunctionsTerminology.methods_of_str": {
+      "goal": "문자열의 upper와 lower 메서드를 호출해 결과를 확인해요."
+    },
+    "FunctionsAndMethodsForLists.append_vs_concatenate": {
+      "goal": "append가 원본을 바꾸는 일과 +가 새 리스트를 만드는 일을 비교해요."
+    },
+    "FunctionsAndMethodsForLists.pop_predict_exercise": {
+      "goal": "pop으로 꺼낸 값과 리스트에 남은 값을 확인해요."
+    },
+    "FunctionsAndMethodsForLists.subscript_assignment_exercise": {
+      "goal": "목록에서 한 줄을 골라 x의 마지막 값을 첫 번째 값으로 바꿔요."
+    },
+    "StringMethodsUnderstandingMutation.string_count_index": {
+      "goal": "문자열의 count와 index가 구하는 값을 확인해요."
+    },
+    "StringMethodsUnderstandingMutation.string_lower_upper": {
+      "goal": "lower가 돌려준 새 문자열을 word에 대입해요."
+    },
+    "IntroducingNestedLoops.player_vs_player_exercise": {
+      "goal": "각 선수가 다른 모든 선수와 양쪽 순서로 경기하는 짝을 출력해요."
+    },
+    "IntroducingNestedLoops.player_vs_player_bonus": {
+      "goal": "선수 목록의 순서를 지키며 각 선수 쌍을 한 번씩만 출력해요."
+    },
+    "IntroducingNestedLists.double_subscripting": {
+      "goal": "인덱싱을 두 번 이어 쓰는 프로그램의 실행 과정을 살펴봐요."
+    },
+    "IntroducingNestedLists.first_nested_list_example": {
+      "goal": "리스트 안의 리스트를 두 번 인덱싱해 값을 꺼내요."
+    },
+    "DefiningFunctions.define_greet": {
+      "goal": "greet 함수를 정의하고 두 번 호출해 출력 결과를 확인해요."
+    },
+    "ReturningValuesFromFunctions.losing_return_value": {
+      "goal": "함수가 돌려준 값을 사용하지 않으면 어떻게 되는지 확인해요."
+    },
+    "ReturningValuesFromFunctions.quadruple_exercise": {
+      "goal": "double만 호출해서 x의 네 배를 돌려주는 quadruple 함수를 만들어요."
+    },
+    "TestingFunctions.introducing_assert_equal": {
+      "goal": "현재 파일에 정의된 assert_equal로 실제 값과 예상 값을 비교해요.",
+      "replacements": [
+        [
+          "이 함수는 파이썬에 원래 들어 있는 기능은 아니에요. 비슷한 기능은 따로 있어요. 하지만 여러분이 코딩하는 이곳에 이 함수를 넣어 두었으니 언제든 쓸 수 있어요. 아래는 이 함수를 쓰는 예예요. 실행해 보세요:",
+          "assert_equal은 Python의 기본 함수가 아니에요. 이번 파일의 준비 코드에 함수 정의를 넣어 두었어요. 그 정의를 그대로 두고 아래 예제를 실행해 봐요. 새 파일에서 쓰려면 그 파일에도 함수 정의가 있어야 해요."
+        ]
+      ]
+    },
+    "IntroducingOr.InputAliceBob": {
+      "goal": "이름이 Alice 또는 Bob인지 검사하는 함수를 실행해요."
+    },
+    "IntroducingOr.InspectWithBirdseye": {
+      "goal": "잘못된 is_friend 함수의 반환값을 표현식 값 자료에서 살펴봐요."
+    },
+    "IntroducingOr.AnExercise": {
+      "goal": "or를 사용해 0 이상 100 이하인지 판별하는 함수를 만들어요."
+    },
+    "MultiLineExpressions.invalid_multiline": {
+      "goal": "식을 줄 바꿈만으로 나눴을 때의 문법 오류를 확인해요."
+    },
+    "MultiLineExpressions.valid_multiline": {
+      "goal": "괄호 안에 식을 넣어 여러 줄로 이어 적어요."
+    },
+    "CombiningAndAndOr.AndHasHigherPriority": {
+      "goal": "and와 or를 조합해 같은 말로 채운 대각선을 판별해요."
+    },
+    "IntroducingNotPage.NotPriority": {
+      "goal": "if 없이 return 표현식 한 줄로 invalid_image를 다시 써요."
+    },
+    "IntroducingTicTacToe.intro_row_winner": {
+      "goal": "빈칸 없이 같은 말로 채운 행이 있는지 판별하는 row_winner를 만들어요."
+    },
+    "IntroducingTicTacToe.winner": {
+      "goal": "준비된 행·열·대각선 검사 함수를 사용해 winner를 완성해요."
+    },
+    "Types.five_different_types": {
+      "goal": "type 함수로 다섯 가지 값의 자료형을 확인해요."
+    },
+    "Types.less_than_has_two_meanings": {
+      "goal": "정수 비교와 문자열 비교에서 <의 의미가 어떻게 다른지 확인해요."
+    },
+    "InteractiveProgramsWithInput.convert_input_to_int": {
+      "goal": "입력받은 글자를 정수로 바꿔 비밀 숫자와 비교해요."
+    },
+    "NestedListAssignment.nested_assignment_input": {
+      "goal": "입력받은 행과 열에 player를 적도록 play_move를 완성해요."
+    },
+    "TheFullTicTacToeGame.the_full_game": {
+      "goal": "어떤 크기의 보드에서도 승리나 무승부까지 진행하는 play_game를 완성해요."
+    },
+    "UsingDictionaries.dna_part1": {
+      "goal": "각 DNA 염기를 짝이 맞는 염기로 바꾸는 함수를 실행해요."
+    },
+    "UsingDictionaries.dna_part2": {
+      "goal": "대응 딕셔너리 d를 받아 글자를 바꾸도록 substitute를 고쳐요."
+    },
+    "DictionaryKeysAndValues.keys_are_iterable2": {
+      "goal": "keys() 없이 딕셔너리 자체를 반복해 키를 읽어요."
+    },
+    "CreatingKeyValuePairs.list_append_reminder": {
+      "goal": "딕셔너리에 쌍을 추가하기 전에 리스트에 값을 추가하는 방법을 확인해요."
+    },
+    "CreatingKeyValuePairs.total_cost_per_item_exercise": {
+      "goal": "물건별 총 금액을 담은 새 딕셔너리를 돌려주는 함수를 만들어요."
+    },
+    "CreatingKeyValuePairs.swap_keys_values_exercise": {
+      "goal": "입력 딕셔너리의 키와 값을 바꾼 새 딕셔너리를 만들어요."
+    },
+    "CreatingKeyValuePairs.avocado_or_lawyer": {
+      "goal": "서로 같은 값을 가진 키들이 역변환에서 어떻게 처리되는지 확인해요."
+    },
+    "UnderstandingProgramsWithSnoop.print_tail": {
+      "goal": "문자열의 첫 글자를 건너뛰고 나머지를 모으는 프로그램을 실행해요."
+    },
+    "OtherComparisonOperators.min_three_exercise": {
+      "goal": "x1, x2, x3 중 가장 작은 값을 출력해요."
+    },
+    "IntroducingLists.strings_sum": {
+      "goal": "words의 문자열들을 순서대로 이어 출력해요."
+    },
+    "IntroducingLists.strings_sum_bonus": {
+      "goal": "words의 단어 사이에 separator를 넣어 이어 출력해요."
+    },
+    "BuildingNewLists.double_numbers": {
+      "goal": "각 숫자를 두 배로 만든 새 리스트를 출력해요."
+    },
+    "BuildingNewLists.filter_numbers": {
+      "goal": "append를 사용해 5보다 큰 숫자만 담은 새 리스트를 출력해요."
+    },
+    "UsingBreak.list_contains_exercise": {
+      "goal": "리스트에 찾는 값이 있는지 확인해 True 또는 False를 출력해요."
+    },
+    "GettingElementsAtPositionExercises.index_exercise": {
+      "goal": "things에서 to_find가 처음 나오는 인덱스를 출력해요."
+    },
+    "GettingElementsAtPositionExercises.zip_longest_exercise": {
+      "goal": "길이가 다른 두 문자열을 나란히 출력하고 모자란 글자는 공백으로 채워요."
+    },
+    "IntroducingBirdseye.birdseye_loop_example": {
+      "goal": "반복되는 코드의 작은 표현식들이 만드는 값을 살펴봐요."
+    },
+    "IntroducingNestedLists.string_list_exercise": {
+      "goal": "문자열 리스트에서 두 번째 문자열의 첫 글자를 출력해요."
+    },
+    "MoreOnReturn.double_return_in_one_function": {
+      "goal": "return 뒤의 코드가 실행되는지 확인해요."
+    },
+    "IntroducingOr.ImprovingWithOr": {
+      "goal": "같은 결과를 반환하는 if와 elif를 or 조건 하나로 합쳐요."
+    },
+    "DictionaryKeysAndValues.english_to_german": {
+      "goal": "같은 키로 두 사전을 읽어 영어·프랑스어·독일어를 출력해요."
+    },
+    "IntroducingTheShell.final_text": {
+      "text": "<p>계산할 내용을 <code>print(...)</code> 안에 적어 파일로 실행하는 방법을 알아봤어요. 곱하기는 <code>*</code>, 나누기는 <code>/</code>, 빼기는 <code>-</code>로 적을 수 있어요.</p><p>직접 실행해 보고 싶다면 <a href=\"#IntroducingTheShell.more_calculation\">다른 계산식 실행 화면</a>으로 돌아갈 수 있어요. 준비되면 다음 페이지로 가요.</p>"
+    },
+    "AddingStrings.final_text": {
+      "text": "<p>문자열 사이의 공백도 글자예요. 공백을 어느 문자열에 넣느냐에 따라 여러 가지로 연결할 수 있어요.</p><p>아래 세 줄은 각각 한 줄짜리 파일에 쓸 수 있는 서로 다른 풀이예요. 어느 한 줄을 사용해도 <code>hello world</code>가 출력돼요.</p><pre><code>print('hello ' + 'world')</code></pre><pre><code>print('hello' + ' world')</code></pre><pre><code>print('hello' + ' ' + 'world')</code></pre>"
+    },
+    "Indentation.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#Indentation.two_indented_lines\">들여쓴 두 줄의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>같은 묶음의 줄은 앞쪽 빈칸 수를 맞춰요. 보통 한 단계에 공백 4개를 써요.</p>\n<p>이번 코드도 공백 4개씩 맞춰 봐요. 같은 일을 하는 줄인지 들여쓰기로 구별할 수 있어요.</p>\n<p>편집기가 자동으로 들여쓰기를 넣었다면 4개가 들어갔는지 확인해 봐요.</p>"
+    },
+    "IntroducingIfStatements.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#IntroducingIfStatements.excited_confused_exercise\">조건의 네 가지 조합을 시험하는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>잘했어요! 이 프로그램은 <code>excited</code>와 <code>confused</code>를 어떻게 짝짓느냐에 따라 4가지 다른 일을 할 수 있어요. 원하면 하나씩 해 보세요.</p>"
+    },
+    "OtherComparisonOperators.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#OtherComparisonOperators.introducing_less_than\">두 값을 비교하는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>잘했어요!</p>\n<p>이 문제는 여러 방법으로 풀 수 있어요. 한 가지 풀이는 이래요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">if</span> <span class=\"n\">x1</span> <span class=\"o\">&lt;</span> <span class=\"n\">x2</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">x1</span> <span class=\"o\">&lt;</span> <span class=\"n\">x3</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x1</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">x2</span> <span class=\"o\">&lt;</span> <span class=\"n\">x3</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x2</span>\n    <span class=\"k\">else</span><span class=\"p\">:</span>\n        <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">first</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>다른 방법도 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x1</span>\n\n<span class=\"k\">if</span> <span class=\"n\">x2</span> <span class=\"o\">&lt;</span> <span class=\"n\">first</span><span class=\"p\">:</span>\n    <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x2</span>\n\n<span class=\"k\">if</span> <span class=\"n\">x3</span> <span class=\"o\">&lt;</span> <span class=\"n\">first</span><span class=\"p\">:</span>\n    <span class=\"n\">first</span> <span class=\"o\">=</span> <span class=\"n\">x3</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">first</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>이 프로그램들은(여러분이 만든 프로그램도요) 숫자에도, 문자열(글자를 이어 놓은 값)에도 똑같이 잘 돌아가요. 그래서:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">x1</span> <span class=\"o\">=</span> <span class=\"s1\">'Charlie'</span>\n<span class=\"n\">x2</span> <span class=\"o\">=</span> <span class=\"s1\">'Alice'</span>\n<span class=\"n\">x3</span> <span class=\"o\">=</span> <span class=\"s1\">'Bob'</span>\n</span></code></pre>\n<p>이렇게 하면 알파벳 순서로 가장 앞에 오는 문자열인 <code>Alice</code>를 출력해요.</p>\n<p><code>&lt;</code>와 <code>&gt;</code>는 비교하는 두 값이 같으면 False가 돼요. 예를 들어 3은 3보다 작지 않으니까 <code>3 &lt; 3</code>와 <code>3 &gt; 3</code> 둘 다 False예요.\n같은 값까지 포함하고 싶으면 <code>&lt;=</code>와 <code>&gt;=</code>를 쓰세요.\n눈을 가늘게 뜨고 보면 이 연산자들이 ≤, ≥와 조금 닮아 보여요.\n참고로 <code>=</code>는 항상 두 번째 자리에 와요. <code>=&lt;</code>나 <code>=&gt;</code> 같은 연산자는 없어요.\n순서를 기억하려면 영어로 \"less than or equal to\"(작거나 같다), \"greater than or equal to\"(크거나 같다)라고 읽어 보세요.</p>\n<p>정리하면, 중요한 비교 연산자(두 값을 비교하는 기호)는 <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>예요.\n계산 기호가 헷갈리면 파일 코드 창에서 작은 예를 직접 실행해 봐요.</p>"
+    },
+    "BuildingNewLists.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#BuildingNewLists.filter_numbers\">숫자를 골라 새 리스트를 만드는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>필요한 값만 골라 새 리스트를 만들었어요. 다른 숫자로도 시험해 봐요.</p>"
+    },
+    "UsingBreak.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#UsingBreak.list_contains_exercise\">값을 찾는 반복문의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>좋아요!</p>\n<p>보통 답은 이런 모양일 거예요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">False</span>\n<span class=\"k\">for</span> <span class=\"n\">thing</span> <span class=\"ow\">in</span> <span class=\"n\">things</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">thing</span> <span class=\"o\">==</span> <span class=\"n\">thing_to_find</span><span class=\"p\">:</span>\n        <span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">found</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>여러분의 답도 아마 비슷할 거예요. 틀린 건 아니지만 조금 비효율적이에요(하지 않아도 될 일을 더 해요).\n원소(리스트 안의 값)가 맨 앞에 있어도 리스트 전체를 끝까지 반복하기 때문이에요.\n반복을 중간에 멈추려면 <code>break</code> 문장을 쓸 수 있어요. 예를 들면 이렇게요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">for</span> <span class=\"n\">thing</span> <span class=\"ow\">in</span> <span class=\"n\">things</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">thing</span> <span class=\"o\">==</span> <span class=\"n\">thing_to_find</span><span class=\"p\">:</span>\n        <span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n        <span class=\"k\">break</span>\n</span></code></pre>\n<p>이것도 맞는 답이지만, 원소를 찾은 뒤에는 필요 없는 반복과 검사를 건너뛰어요.\n<code>snoop</code>를 써서 차이를 확인해 볼 수 있어요.</p>"
+    },
+    "GettingElementsAtPosition.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#GettingElementsAtPosition.print_indices_and_words\">인덱스와 단어를 출력하는 실행 화면</a> · <a href=\"#IntroducingLists.strings_sum_bonus\">리스트의 선택 보너스 문제</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p><p>아래의 추가 연습들은 선택해서 풀어 보는 참고 문제예요. 새로 통과해야 하는 단계는 아니며, 연결된 실행 화면의 채점은 그 화면의 원래 문제를 기준으로 해요.</p></aside><p><code>range</code>나 <code>len</code>, 또는 둘 다 아직 좀 낯설다면 잠깐 시간을 내서 연습하고 이것저것 실험해 보세요.\n원한다면 아래 간단한 연습문제를 혼자 풀어 봐도 좋아요.</p>\n<ul>\n<li><code>1</code>부터 <code>100</code>까지의 숫자를 출력하세요.</li>\n<li>이름을 100번 출력하세요.</li>\n<li>리스트 <code>words</code>의 단어를 하나씩 출력하되, 마지막 단어는 빼세요.</li>\n<li><code>words</code>의 단어를 거꾸로 출력하세요. 마지막 단어부터 시작해서, 그다음엔 끝에서 두 번째 단어, 이런 순서로 출력해요.</li>\n<li><a href=\"#IntroducingLists\">리스트 소개 페이지</a> 마지막에 있던 보너스 문제를 다시 봐 보세요. 그때 풀었든 못 풀었든 괜찮아요. 이제 <code>range</code>와 <code>len</code>를 쓰면 훨씬 쉽게 풀 수 있어요!</li>\n</ul>\n<p>준비가 되면 조금 더 어려운 내용이 나오는 다음 페이지로 넘어가 보세요.</p>"
+    },
+    "EqualsVsIs.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#EqualsVsIs.two_separate_lists\">서로 다른 두 리스트의 실행 화면</a> · <a href=\"#EqualsVsIs.same_list\">같은 리스트를 가리키는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>이제 <code>list1 is list2</code>는 <code>True</code>가 돼요. <em>리스트가 딱 하나뿐이기 때문이에요.</em> 변수 <code>list1</code>와 <code>list2</code>는 둘 다 이 같은 리스트를 가리켜요. <code>list1.append(4)</code>는 이 하나뿐인 리스트에 요소(리스트 안에 든 값)를 추가해요. 그래서 <code>print(list1)</code>와 <code>print(list2)</code> 양쪽에서 결과가 보여요. 두 줄 모두 같은 리스트를 다른 방법으로 출력하는 것뿐이니까요.</p>\n<p>두 버전은 위의 각 실행 화면으로 돌아가 비교할 수 있어요. 리스트를 바꾸는 줄 앞뒤에 print 문을 넣으면 값이 어떻게 달라지는지 확인할 수 있어요. 두 이름이 같은 리스트를 가리킬 때는 두 이름으로 본 내용이 함께 달라져요.</p>\n<p><code>list2 = list1</code>는 변수끼리 영원히 묶어 두지 않아요. <em>어느 변수든</em> 새 값을 대입하면(예: <code>list1 = [7, 8, 9]</code>), 다른 변수는 영향을 받지 않고 여전히 원래 리스트를 가리켜요.</p>\n<p>정리하면, 아래와 같은 대입은:</p>\n<pre><code>list2 = &lt;expression&gt;\n</code></pre>\n<p>'변수 <code>list2</code>가 <code>&lt;expression&gt;</code>를 계산한 값을 가리키게 해요'라는 뜻이에요. 대입은 이름에 값을 붙이는 거예요. 값을 복사하지 않기 때문에 두 변수가 같은 리스트를 가리킬 수 있어요. 하지만 전에 배운 것처럼 <code>list2</code>는 <code>&lt;expression&gt;</code>를 기억하지 않고, 값만 기억해요. 다른 변수에 대해서는 전혀 몰라요.</p>\n<p>리스트를 복사하려면 <code>copy</code> 메서드를 쓸 수 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">list2</span> <span class=\"o\">=</span> <span class=\"n\">list1</span><span class=\"o\">.</span><span class=\"n\">copy</span><span class=\"p\">()</span>\n</span></code></pre>\n<p>이제 프로그램이 첫 번째 버전과 똑같이 동작해요.</p>\n<p>이런 문제를 만났는데 아직 이 개념이 잘 이해되지 않으면, <a href=\"https://nedbatchelder.com/text/names.html\">Python 이름과 값에 대한 사실과 오해</a>라는 글을 읽어 보세요.</p>"
+    },
+    "ModifyingWhileIterating.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#ModifyingWhileIterating.make_new_list\">원본 대신 새 리스트를 만드는 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p><strong><em>반복으로 살피는 리스트에서 항목을 지우면</em></strong> 다음 항목을 놓칠 수 있어요. 대신 이렇게 해 봐요:</p>\n<ul>\n<li>복사본을 고쳐요</li>\n<li>복사본으로 반복해요</li>\n<li>아무것도 고치지 말고, 대신 새 버전을 만들어요.</li>\n</ul>"
+    },
+    "IntroducingNestedLists.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#IntroducingNestedLists.first_nested_list_example\">중첩된 리스트의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>좋아요! 이제 중첩된 인덱스(대괄호를 여러 번 이어서 쓰는 것)를 아주 잘 이해했어요.</p>\n<p>전에 배운 리스트 메서드와 함수도 모두 그대로 쓸 수 있어요.\n예를 들어, <code>strings</code>의 마지막 안쪽 리스트에 <code>append</code>로 새 단어를 붙일 수 있어요. <code>'you'</code> 뒤에 어떤 단어가 붙는지 실행해 봐요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">strings</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">]</span><span class=\"o\">.</span><span class=\"n\">append</span><span class=\"p\">(</span><span class=\"s2\">\"today?\"</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>결국 서브리스트 <code>strings[1]</code>도 다른 리스트와 똑같은 리스트니까요!</p>\n<p>다음 페이지에서는 중첩된 리스트를 반복하는 방법을 배울 거예요.</p><p>위 실행 화면에서 append를 시험할 때는 그 다음 줄에 <code>print(strings)</code>도 적으면 새 단어가 들어간 목록 전체를 볼 수 있어요.</p>"
+    },
+    "TheFullTicTacToeGame.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#TheFullTicTacToeGame.the_full_game\">완성한 게임의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><h3>게임을 완성했어요!</h3>\n<p>친구와 번갈아 두며 게임이 잘 되는지 확인해 봐요.</p>"
+    },
+    "CreatingKeyValuePairs.final_text": {
+      "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 코드 창이 없어요. <a href=\"#CreatingKeyValuePairs.avocado_or_lawyer\">키와 값을 뒤집는 프로그램의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>결과는 원래 딕셔너리의 키 순서에 따라 달라져요!\n왜 그런지 잘 모르겠다면, <code>snoop</code>나 다른 디버거로 코드를 실행해 보세요. 디버거는 코드가 한 줄씩 어떻게 실행되는지 보여 주는 도구예요.</p>\n<p>하지만 딕셔너리의 값들이 서로 <em>겹치지 않는다고</em> 확신할 수 있는 경우도 많아요. 그리고 이렇게 키와 값을 '뒤집는' 일이 쓸모 있는 경우도 많아요. 예를 들어, 이 장 앞부분에서 <a href=\"#UsingDictionaries\">이 코드를 본 적이 있어요</a>:</p>\n<pre><code class=\"codehilite copyable\"><span><span class=\"k\">def</span> <span class=\"nf\">substitute</span><span class=\"p\">(</span><span class=\"n\">string</span><span class=\"p\">,</span> <span class=\"n\">d</span><span class=\"p\">):</span>\n    <span class=\"n\">result</span> <span class=\"o\">=</span> <span class=\"s2\">\"\"</span>\n    <span class=\"k\">for</span> <span class=\"n\">letter</span> <span class=\"ow\">in</span> <span class=\"n\">string</span><span class=\"p\">:</span>\n        <span class=\"n\">result</span> <span class=\"o\">+=</span> <span class=\"n\">d</span><span class=\"p\">[</span><span class=\"n\">letter</span><span class=\"p\">]</span>\n    <span class=\"k\">return</span> <span class=\"n\">result</span>\n\n<span class=\"n\">plaintext</span> <span class=\"o\">=</span> <span class=\"s1\">'helloworld'</span>\n<span class=\"n\">encrypted</span> <span class=\"o\">=</span> <span class=\"s1\">'qpeefifmez'</span>\n<span class=\"n\">letters</span> <span class=\"o\">=</span> <span class=\"p\">{</span><span class=\"s1\">'h'</span><span class=\"p\">:</span> <span class=\"s1\">'q'</span><span class=\"p\">,</span> <span class=\"s1\">'e'</span><span class=\"p\">:</span> <span class=\"s1\">'p'</span><span class=\"p\">,</span> <span class=\"s1\">'l'</span><span class=\"p\">:</span> <span class=\"s1\">'e'</span><span class=\"p\">,</span> <span class=\"s1\">'o'</span><span class=\"p\">:</span> <span class=\"s1\">'f'</span><span class=\"p\">,</span> <span class=\"s1\">'w'</span><span class=\"p\">:</span> <span class=\"s1\">'i'</span><span class=\"p\">,</span> <span class=\"s1\">'r'</span><span class=\"p\">:</span> <span class=\"s1\">'m'</span><span class=\"p\">,</span> <span class=\"s1\">'d'</span><span class=\"p\">:</span> <span class=\"s1\">'z'</span><span class=\"p\">}</span>\n<span class=\"n\">reverse</span> <span class=\"o\">=</span> <span class=\"p\">{</span><span class=\"s1\">'q'</span><span class=\"p\">:</span> <span class=\"s1\">'h'</span><span class=\"p\">,</span> <span class=\"s1\">'p'</span><span class=\"p\">:</span> <span class=\"s1\">'e'</span><span class=\"p\">,</span> <span class=\"s1\">'e'</span><span class=\"p\">:</span> <span class=\"s1\">'l'</span><span class=\"p\">,</span> <span class=\"s1\">'f'</span><span class=\"p\">:</span> <span class=\"s1\">'o'</span><span class=\"p\">,</span> <span class=\"s1\">'i'</span><span class=\"p\">:</span> <span class=\"s1\">'w'</span><span class=\"p\">,</span> <span class=\"s1\">'m'</span><span class=\"p\">:</span> <span class=\"s1\">'r'</span><span class=\"p\">,</span> <span class=\"s1\">'z'</span><span class=\"p\">:</span> <span class=\"s1\">'d'</span><span class=\"p\">}</span>\n<span class=\"n\">assert_equal</span><span class=\"p\">(</span><span class=\"n\">substitute</span><span class=\"p\">(</span><span class=\"n\">plaintext</span><span class=\"p\">,</span> <span class=\"n\">letters</span><span class=\"p\">),</span> <span class=\"n\">encrypted</span><span class=\"p\">)</span>\n<span class=\"n\">assert_equal</span><span class=\"p\">(</span><span class=\"n\">substitute</span><span class=\"p\">(</span><span class=\"n\">encrypted</span><span class=\"p\">,</span> <span class=\"n\">reverse</span><span class=\"p\">),</span> <span class=\"n\">plaintext</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>이제 <code>reverse</code> 딕셔너리를 자동으로 만들 수 있어요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">reverse</span> <span class=\"o\">=</span> <span class=\"n\">swap_keys_values</span><span class=\"p\">(</span><span class=\"n\">letters</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>이렇게 하려면 <code>letters</code>의 값들이 모두 서로 다른지 확인하기만 하면 돼요.\n그렇지 않으면 암호를 다시 풀 수(복호화할 수) 없게 돼요. 만약 암호로 바꿀 때 <code>'h'</code>와 <code>'j'</code>가 둘 다 <code>'q'</code>로 바뀐다면, <code>'qpeef'</code>가 <code>'hello'</code>를 뜻하는지 <code>'jello'</code>를 뜻하는지 알 수 없어요!</p>\n<p>축하해요! 지금까지의 강의를 모두 마쳤어요. 앞으로 더 많은 내용이 기다리고 있어요!</p>"
+    }
+  },
+  "page_titles": {
+    "IntroducingTheShell": "Python 파일에서 첫 계산을 실행해 봐요",
+    "NavigatingShellHistory": "파일의 코드를 고쳐 다시 실행해 봐요",
+    "IntroducingStrings": "문자열을 알아봐요",
+    "AddingStrings": "문자열을 이어 붙여 봐요",
+    "IntroducingVariables": "변수를 알아봐요",
+    "UsingVariables": "변수와 `print()`를 사용해 봐요",
+    "WritingPrograms": "여러 줄의 프로그램을 작성해 봐요",
+    "StoringCalculationsInVariables": "계산 결과를 변수에 저장해 봐요",
+    "IntroducingForLoops": "for 반복문을 알아봐요",
+    "Indentation": "들여쓰기를 알아봐요",
+    "BasicForLoopExercises": "for 반복문의 기초를 연습해 봐요",
+    "BuildingUpStrings": "문자열을 조금씩 만들어 봐요",
+    "BuildingUpStringsExercises": "문자열 만들기를 연습해 봐요",
+    "BasicTerminology": "코드를 설명하는 기본 용어를 알아봐요",
+    "IntroducingIfStatements": "if 조건문을 알아봐요",
+    "CombiningCompoundStatements": "반복문과 조건문을 함께 사용해 봐요",
+    "UnderstandingProgramsWithSnoop": "`snoop`으로 프로그램의 실행을 살펴봐요",
+    "IfAndElse": "`if`와 `else`를 함께 써 봐요",
+    "TheEqualityOperator": "값이 같은지 비교해 봐요",
+    "IntroducingElif": "`elif`를 알아봐요",
+    "OtherComparisonOperators": "다른 비교 연산자를 알아봐요",
+    "IntroducingLists": "리스트를 알아봐요",
+    "BuildingNewLists": "새로운 리스트를 만들어 봐요",
+    "UsingBreak": "`break`로 반복을 일찍 끝내 봐요",
+    "GettingElementsAtPosition": "위치로 항목을 찾고 `range()`와 `len()`을 알아봐요",
+    "GettingElementsAtPositionExercises": "`range()`와 `len()`을 연습해 봐요",
+    "CallingFunctionsTerminology": "함수와 메서드를 호출한다는 뜻을 알아봐요",
+    "FunctionsAndMethodsForLists": "리스트 함수와 메서드를 사용해 봐요",
+    "MoreListFunctionsAndMethods": "리스트 함수와 메서드를 더 알아봐요",
+    "StringMethodsUnderstandingMutation": "문자열 메서드와 불변성을 알아봐요",
+    "HowToFindInformationWithGoogleAndMore": "검색으로 필요한 정보를 찾아봐요",
+    "UnderstandingProgramsWithPythonTutor": "Python Tutor로 프로그램의 실행을 살펴봐요",
+    "EqualsVsIs": "`==`와 `is`, 하나의 값을 가리키는 여러 이름을 알아봐요",
+    "ModifyingWhileIterating": "반복하는 동안 리스트를 수정해 봐요",
+    "SingleAndDoubleQuotesInStrings": "문자열의 작은따옴표와 큰따옴표를 살펴봐요",
+    "IntroducingFstrings": "f 문자열을 알아봐요",
+    "IntroducingNestedLoops": "중첩 반복문을 알아봐요",
+    "IntroducingBirdseye": "`birdseye`로 프로그램의 실행을 살펴봐요",
+    "IntroducingNestedLists": "중첩 리스트를 알아봐요",
+    "LoopingOverNestedLists": "중첩 리스트를 반복하며 살펴봐요",
+    "DefiningFunctions": "직접 함수를 정의해 봐요",
+    "CallingFunctionsWithinFunctions": "함수 안에서 함수를 호출해 봐요",
+    "ReturningValuesFromFunctions": "함수에서 값을 돌려주는 방법을 알아봐요",
+    "TestingFunctions": "함수를 검사해 봐요",
+    "MoreOnReturn": "`return`으로 함수 호출을 끝내 봐요",
+    "IntroducingOr": "`or`를 알아봐요",
+    "IntroducingAnd": "`and`를 알아봐요",
+    "MultiLineExpressions": "여러 줄로 나누어 써 봐요",
+    "CombiningAndAndOr": "`and`와 `or`를 함께 사용해 봐요",
+    "IntroducingNotPage": "`not`을 알아봐요",
+    "IntroducingTicTacToe": "게임판에서 승리를 확인해 봐요",
+    "NewlinesAndFormatBoard": "줄바꿈 문자와 `format_board`를 알아봐요",
+    "Types": "자료형을 알아봐요",
+    "InteractiveProgramsWithInput": "`input()`으로 사용자 입력을 받아 봐요",
+    "NestedListAssignment": "중첩 리스트를 수정해 게임판에 표시해 봐요",
+    "MakingTheBoard": "게임판을 만들어 봐요",
+    "TheFullTicTacToeGame": "틱택토 게임을 완성해 봐요",
+    "IntroducingDictionaries": "딕셔너리를 알아봐요",
+    "UsingDictionaries": "딕셔너리를 활용해 봐요",
+    "DictionaryKeysAndValues": "딕셔너리의 키를 반복하며 살펴봐요",
+    "CreatingKeyValuePairs": "키와 값의 쌍을 만들어 봐요"
+  },
+  "chapter_titles": {
+    "1": "Python 파일을 실행해 봐요",
+    "7": "문자열을 더 알아봐요"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Bridge15_01WriteFile.video_o1sTax907Dc",
+  "lesson_id": "Bridge15_01WriteFile",
+  "path": "/python/ch15-01-05",
+  "template": "explanation",
+  "title": "영상 · with",
+  "text": "<p>파일 사용을 마치면 자동으로 닫히는 with의 모양을 봐요. 다음 단계에서는 with와 write로 메모를 저장해요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-sv05-o1sTax907Dc",
+    "video_id": "o1sTax907Dc",
+    "title": "1분 파이썬 - (47) with",
+    "creator": "나도코딩",
+    "duration_seconds": 83,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=o1sTax907Dc"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-o1sTax907Dc"
+    }
+  ],
+  "sidebar_title": "with 영상",
+  "display_order": 1,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "with와 write로 메모를 적어 봐요",
+    "chapterTitle": "파일·예외 처리",
+    "sidebar_title": "파일 저장",
+    "display_chapter": 6,
+    "display_order": 603,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  }
+}

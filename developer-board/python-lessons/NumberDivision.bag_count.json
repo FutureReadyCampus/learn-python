@@ -1,0 +1,87 @@
+{
+  "id": "NumberDivision.bag_count",
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumberDivision",
+  "lesson": {
+    "title": "나눗셈·나머지",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "나눗셈·나머지",
+    "display_chapter": 1,
+    "display_order": 102,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "path": "/python/ch01-02-04",
+  "template": "exercise",
+  "title": "가득 채울 수 있는 봉지는 몇 개일까요?",
+  "text": "<p>사탕이 <strong>23개</strong> 있어요. 봉지마다 <strong>5개씩</strong> 담을 때, <strong>가득 채울 수 있는 봉지 수</strong>만 구해 봐요.</p><p>남은 사탕 수는 다음 문제에서 구해요.</p>",
+  "reading": false,
+  "starter": "print()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "23을 5로 나눈 정수 몫을 보여 줘요.",
+    "instructions": [
+      "//를 사용해 가득 채울 수 있는 봉지 수를 print()로 보여 주세요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "print-expression",
+    "expression": "23 // 5",
+    "output": "4\n",
+    "feedback": "이번에는 남은 사탕이 아니라 봉지 수를 구해요. 23과 5 사이에 //를 써 보세요."
+  },
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "2",
+      "3",
+      " ",
+      "/",
+      "/",
+      " ",
+      "5",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "lines": null
+  },
+  "sidebar_title": "봉지 수 계산"
+}

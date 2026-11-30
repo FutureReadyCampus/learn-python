@@ -1,0 +1,39 @@
+{
+  "id": "Bridge15_01WriteFile.video_2JQ24B3OVZU",
+  "lesson_id": "Bridge15_01WriteFile",
+  "path": "/python/ch15-01-04",
+  "template": "explanation",
+  "title": "영상 · 파일입출력",
+  "text": "<p>파일을 여는 모드와 글자를 저장하는 모습을 봐요. 이번 lesson에서는 쓰기 모드와 저장된 내용에 집중해요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-sv04-2JQ24B3OVZU",
+    "video_id": "2JQ24B3OVZU",
+    "title": "1분 파이썬 - (46) 파일입출력",
+    "creator": "나도코딩",
+    "duration_seconds": 126,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=2JQ24B3OVZU"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-2JQ24B3OVZU"
+    }
+  ],
+  "sidebar_title": "파일입출력 영상",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "with와 write로 메모를 적어 봐요",
+    "chapterTitle": "파일·예외 처리",
+    "sidebar_title": "파일 저장",
+    "display_chapter": 6,
+    "display_order": 603,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  }
+}

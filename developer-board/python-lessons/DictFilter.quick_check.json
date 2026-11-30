@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictFilter",
+  "lesson": {
+    "title": "조건에 맞는 항목만 모으기",
+    "sidebar_title": "조건에 맞는 항목만 모으기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 707
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictFilter.quick_check",
+  "path": "/python/ch07-27-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictFilter.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기준 이상에는 기준과 같은 값도 포함되나요?",
+      "choices": [
+        "네",
+        "아니요",
+        "키에 따라 달라요"
+      ],
+      "answer": 0,
+      "explanation": ">=는 같은 값도 포함해요."
+    },
+    {
+      "id": "q2",
+      "question": "결과 딕셔너리는 어디서 만드나요?",
+      "choices": [
+        "반복 앞",
+        "매번 if 안",
+        "출력 뒤"
+      ],
+      "answer": 0,
+      "explanation": "하나의 결과에 항목들을 모아요."
+    },
+    {
+      "id": "q3",
+      "question": "선별에 맞는 항목이 없다면?",
+      "choices": [
+        "{}",
+        "[]",
+        "항상 오류"
+      ],
+      "answer": 0,
+      "explanation": "빈 결과 딕셔너리가 남아요."
+    }
+  ]
+}

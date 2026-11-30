@@ -1,0 +1,35 @@
+{
+  "id": "FunctionArguments.video_GCMrf7wThT4",
+  "lesson_id": "FunctionArguments",
+  "path": "/python/ch09-22-03",
+  "template": "explanation",
+  "title": "영상 · 전달값",
+  "sidebar_title": "전달값 영상",
+  "text": "<p>함수를 부를 때 넘긴 값이 어느 이름에 들어가는지 살펴봐요. 같은 함수에 다른 값을 넣었을 때를 예상해요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-GCMrf7wThT4",
+    "video_id": "GCMrf7wThT4",
+    "title": "1분 파이썬 - (38) 전달값",
+    "creator": "나도코딩",
+    "duration_seconds": 98,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=GCMrf7wThT4"
+    }
+  ],
+  "lesson": {
+    "title": "함수에 값을 넘겨주기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "함수에 값을 넘겨주기",
+    "display_chapter": 9,
+    "display_order": 902,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

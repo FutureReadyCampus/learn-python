@@ -1,0 +1,35 @@
+{
+  "id": "ConditionBranches.concept",
+  "lesson_id": "ConditionBranches",
+  "lesson": {
+    "title": "여러 if와 elif 구별하기",
+    "sidebar_title": "여러 if와 elif 구별하기",
+    "display_chapter": 3,
+    "display_order": 306,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-16-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "각각 검사할까요, 한 갈래만 고를까요?",
+  "sidebar_title": "개념 공부",
+  "text": "<p>비가 오고 바람도 불면 안내를 두 개 모두 보여 줘야 해요. 서로 떨어진 if는 각각 검사해요.</p><pre><code>raining = True\nwindy = True\nif raining:\n    print(&quot;우산&quot;)\nif windy:\n    print(&quot;겉옷&quot;)</code></pre><p>이 파일은 우산과 겉옷을 두 줄로 출력해요. 둘째 if를 elif로 바꾸면 첫 조건이 참일 때 둘째 조건을 검사하지 않아 우산만 나와요.</p><table><thead><tr><th>하려는 일</th><th>알맞은 구조</th></tr></thead><tbody><tr><td>해당하는 안내를 모두 출력</td><td>각각의 if</td></tr><tr><td>여러 등급 중 하나 선택</td><td>if/elif/else</td></tr></tbody></table><p>raining과 windy의 참·거짓을 각각 바꾸어 네 조합을 살펴봐요. 여러 조건이 있다고 무조건 elif를 쓰는 것은 아니에요.</p><p><a href=\"/python/ch03-16-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

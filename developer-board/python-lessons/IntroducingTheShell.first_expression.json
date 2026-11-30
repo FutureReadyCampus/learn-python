@@ -1,0 +1,123 @@
+{
+  "index": 0,
+  "text": "<p><strong>컴퓨터는 계산기다.</strong> 우선 우리가 아는 계산부터 시켜 봅시다. 더하기와 빼기, 곱하기를 할 수 있어요. 어떤 수를 어떻게 계산할지는 우리가 적어 줍니다.</p><p>퍼즐에서는 한 줄을 실행한 뒤 캐릭터가 어디에 있을지 짐작하고, 실제로 멈춘 칸과 비교했어요. 여기서는 화면에 나올 숫자를 먼저 정해 보고, 실행 결과로 내 생각을 확인해요.</p><p>이 수업에서는 <strong>Python(파이썬)</strong>이라는 언어로 계산을 적고, 컴퓨터가 내놓은 결과를 확인해 봐요.</p><h3>첫 계산을 적어 봅시다</h3><p>1과 2를 더하면 얼마일까요? <code>+</code>는 더하기 기호입니다. <code>print</code>는 괄호 안의 값을 화면에 보여 주는 명령입니다.</p><figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"직접 입력할 코드 예시\"><img src=\"/git-code/c5f81a702b3f5be3e4bb.png\" alt=\"직접 입력할 명령·코드: print(1 + 2)\" width=\"138\" height=\"44\" loading=\"lazy\"></figure><p>이미지를 보며 오른쪽 코드 창에 직접 입력해 봐요. <code>print</code>의 철자와 괄호도 함께 적습니다. 어떤 숫자가 나올지 먼저 말한 뒤 실행 버튼을 눌러 보세요. 예상과 다르면 입력한 두 숫자와 그 사이의 기호를 확인해요.</p><p><strong>무엇을 확인했나요?</strong> 우리가 적은 것은 계산식이고, 컴퓨터가 보여 준 것은 그 식을 계산한 결과입니다.</p>",
+  "name": "first_expression",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "1",
+      "+",
+      "2",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "IntroducingTheShell.first_expression",
+  "mode": "editor",
+  "starter": "# 아래에 첫 계산을 적어 보세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c01_the_shell.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "title": "컴퓨터는 계산기다",
+  "origin": "futurecoder",
+  "original_page": 1,
+  "original_stage": 1,
+  "original_en": "<p>On the right is the <em>shell</em>. This is a place for running small bits of Python code. Just type in some code, press enter, and it'll run! Try it now:</p>\n<ol>\n<li>Click anywhere on the shell (the black area).</li>\n<li>Type <code>1+2</code></li>\n<li>Press the Enter key on your keyboard.</li>\n</ol>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "1+2",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(1+2)",
+    "starter": "# 아래에 첫 계산을 적어 보세요.\n",
+    "expected_error": null,
+    "expected_output": "3\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "file_expectation": {
+    "output": "3\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch01-01-01",
+  "lesson_id": "IntroducingTheShell",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingTheShell.first_expression"
+  },
+  "lesson": {
+    "title": "첫 계산과 출력",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "첫 계산과 출력",
+    "display_chapter": 1,
+    "display_order": 101,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "1과 2를 더하는 코드를 직접 입력하고 결과를 확인합니다.",
+    "instructions": [
+      "이미지를 보며 코드 한 줄을 직접 입력해요.",
+      "실행하기 전에 나올 값을 예상하고, 실행 결과와 비교해요."
+    ],
+    "blocks": []
+  },
+  "sidebar_title": "첫 계산",
+  "display_order": 10,
+  "code_images": true
+}

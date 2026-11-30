@@ -1,0 +1,56 @@
+{
+  "lesson_id": "Bridge17_01Modules",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/29"
+    },
+    {
+      "label": "도구 확인: Python 3.12 math.ceil",
+      "url": "https://docs.python.org/3.12/library/math.html#math.ceil"
+    }
+  ],
+  "lesson": {
+    "title": "선택 · math 모듈로 올림 계산하기",
+    "sidebar_title": "선택 · math 모듈로 올림 계산하기",
+    "chapterTitle": "함수·입력·반환",
+    "chapter_sidebar_title": "함수·입력·반환",
+    "display_chapter_title": "함수·입력·반환",
+    "display_chapter": 9,
+    "display_order": 938,
+    "withdrawn": true
+  },
+  "template": "quiz",
+  "id": "Bridge17_01Modules.bridge_module_quiz",
+  "path": "/python/ch17-01-03",
+  "title": "필요한 도구를 불러와 써 볼까요?",
+  "text": "<p>선택 응용: 필수 과정의 딕셔너리·중첩 자료를 익힌 뒤 풀어요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "import math는 무엇을 할까요?",
+      "choices": [
+        "숫자를 전부 지워요",
+        "상자 파일을 저장해요",
+        "math의 도구들을 쓸 준비를 해요"
+      ],
+      "answer": 2,
+      "explanation": "모듈을 불러온 뒤 math.이름으로 도구를 찾아요.",
+      "id": "module-1"
+    },
+    {
+      "question": "양수 2.75에 math.ceil()을 쓰면 무엇이 나올까요?",
+      "choices": [
+        "2.75",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "2.75 이상인 가장 작은 정수는 3이에요.",
+      "id": "module-2"
+    }
+  ],
+  "sidebar_title": "모듈 확인",
+  "source_lesson_id": "Bridge17_01Modules",
+  "display_order": 120,
+  "embedded_in": "Bridge17_01Modules.bridge_module_explanation"
+}

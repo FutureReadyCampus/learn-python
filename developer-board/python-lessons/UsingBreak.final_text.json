@@ -1,0 +1,55 @@
+{
+  "index": 1,
+  "text": "<aside class=\"file-edition-note\"><p><strong>직접 시험해 보고 싶다면</strong></p><p>이 화면은 마무리 설명이라 파일 코드 창이 없어요. <a href=\"#UsingBreak.list_contains_exercise\">값을 찾는 반복문의 실행 화면</a>으로 돌아가 현재 파일에서 코드를 고쳐 실행할 수 있어요.</p></aside><p>좋아요!</p>\n<p>보통 답은 이런 모양일 거예요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">False</span>\n<span class=\"k\">for</span> <span class=\"n\">thing</span> <span class=\"ow\">in</span> <span class=\"n\">things</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">thing</span> <span class=\"o\">==</span> <span class=\"n\">thing_to_find</span><span class=\"p\">:</span>\n        <span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">found</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>여러분의 답도 아마 비슷할 거예요. 틀린 건 아니지만 조금 비효율적이에요(하지 않아도 될 일을 더 해요).\n원소(리스트 안의 값)가 맨 앞에 있어도 리스트 전체를 끝까지 반복하기 때문이에요.\n반복을 중간에 멈추려면 <code>break</code> 문장을 쓸 수 있어요. 예를 들면 이렇게요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">for</span> <span class=\"n\">thing</span> <span class=\"ow\">in</span> <span class=\"n\">things</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">thing</span> <span class=\"o\">==</span> <span class=\"n\">thing_to_find</span><span class=\"p\">:</span>\n        <span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n        <span class=\"k\">break</span>\n</span></code></pre>\n<p>이것도 맞는 답이지만, 원소를 찾은 뒤에는 필요 없는 반복과 검사를 건너뛰어요.\n<code>snoop</code>를 써서 차이를 확인해 볼 수 있어요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "UsingBreak.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "Learn에서는 찾는 순간 반복을 멈췄고, Exercise에서는 목록에 찾는 값이 한 번이라도 있는지 기록했어요.",
+    "question": "책장에 꽂힌 책 한 권을 찾았다면 남은 책도 계속 살펴야 할까요? 찾는 값이 나오는 곳을 모두 알아야 할 때도 처음 찾자마자 break로 멈춰도 될까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">Learn에서는 찾는 순간 반복을 멈췄고, Exercise에서는 목록에 찾는 값이 한 번이라도 있는지 기록했어요.</p><h3>핵심 개념 다시 보기</h3><p>한 번 찾았다는 사실은 뒤의 다른 항목 때문에 사라지지 않아요. 첫 일치만 필요하다면 break로 그 반복을 멈출 수도 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>목표를 이미 찾았어도 끝까지 살피면 불필요한 검사가 이어지고 뒤의 값이 답을 덮어쓸 수도 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>알고리즘 설계</h3><p>아직 못 찾은 상태에서 시작해 찾았을 때만 기록을 바꾸는 순서를 정했어요. 이런 작업 순서를 정하는 일을 알고리즘 설계라고 해요.</p></li><li><h3>테스트와 디버깅</h3><p>찾는 값이 앞에 있을 때, 뒤에 있을 때, 아예 없을 때를 비교했어요. 다른 예에서도 예상대로인지 확인하는 테스트와 디버깅의 연습이에요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">책장에 꽂힌 책 한 권을 찾았다면 남은 책도 계속 살펴야 할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>찾는 값이 나오는 곳을 모두 알아야 할 때도 처음 찾자마자 break로 멈춰도 될까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 24,
+  "original_stage": 2,
+  "original_en": "<p>Nice!</p>\n<p>A typical solution looks something like this:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">False</span>\n<span class=\"k\">for</span> <span class=\"n\">thing</span> <span class=\"ow\">in</span> <span class=\"n\">things</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">thing</span> <span class=\"o\">==</span> <span class=\"n\">thing_to_find</span><span class=\"p\">:</span>\n        <span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">found</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>Your solution is probably similar. It's fine, but it's a bit inefficient.\nThat's because it'll loop over the entire list even if it finds the element at the beginning.\nYou can stop any loop using a <code>break</code> statement, like so:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">for</span> <span class=\"n\">thing</span> <span class=\"ow\">in</span> <span class=\"n\">things</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">thing</span> <span class=\"o\">==</span> <span class=\"n\">thing_to_find</span><span class=\"p\">:</span>\n        <span class=\"n\">found</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n        <span class=\"k\">break</span>\n</span></code></pre>\n<p>This is just as correct but skips unnecessary iterations and checks once it finds the element.\nYou can use <code>snoop</code> to see the difference.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-03-02",
+  "lesson_id": "UsingBreak",
+  "sidebar_title": "break 정리",
+  "lesson": {
+    "title": "`break`로 반복을 일찍 끝내 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  }
+}

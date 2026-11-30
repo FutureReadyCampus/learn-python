@@ -1,0 +1,38 @@
+{
+  "lesson_id": "LoopRange",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/22"
+    }
+  ],
+  "template": "exercise",
+  "id": "BasicTerminology.bridge_range_exercise",
+  "path": "/python/ch04-06-03",
+  "title": "4번부터 6번까지 차례로 불러 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>4\n5\n6</code></pre>",
+  "goal": "4번부터 6번까지 차례로 불러 봐요.",
+  "instructions": [
+    "range()와 for문으로 4부터 6까지 차례로 꺼내 보세요. 끝에 적는 수는 포함되지 않아요.",
+    "각 수를 number에 담고 print()로 보여 주세요. 반복할 줄은 네 칸 들여 써 주세요."
+  ],
+  "starter": "# 4, 5, 6을 차례로 보여 주세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "4\n5\n6\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "for number in range(4, 7):\n    print(number)"
+  },
+  "sidebar_title": "번호 순서 출력",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "source_lesson_id": "BasicTerminology",
+  "display_order": 180
+}

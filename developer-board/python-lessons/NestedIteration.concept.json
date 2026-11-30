@@ -1,0 +1,31 @@
+{
+  "lesson_id": "NestedIteration",
+  "lesson": {
+    "title": "안쪽 목록까지 차례로 처리하기",
+    "sidebar_title": "안쪽 목록까지 차례로 처리하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 802
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedIteration.concept",
+  "path": "/python/ch08-22-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "안쪽 목록까지 차례로 처리하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>반마다 있는 준비물 수량을 하나도 빠뜨리지 않고 읽어 봐요. 자료가 두 겹이므로 반복도 두 겹으로 나눠요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>바깥 for</td><td>안쪽 목록 하나를 선택</td></tr><tr><td>안쪽 for</td><td>선택한 목록의 값을 하나씩 처리</td></tr><tr><td>빈 안쪽 목록</td><td>안쪽 본문은 0번 실행</td></tr></tbody></table><p>바깥 반복 변수에는 숫자 하나가 아니라 목록 하나가 들어가요. 안쪽 반복은 그 목록을 순회해요. 모든 조합을 만드는 반복과 달리, 여기서는 실제로 각 행에 들어 있는 값만 읽어요.</p><pre><code>groups = [[1, 2], [], [3]]\nfor group in groups:\n    for number in group:\n        print(number)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

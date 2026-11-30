@@ -1,0 +1,39 @@
+{
+  "id": "GichanIfElse.video_J9srd8Mfoyc",
+  "lesson_id": "GichanIfElse",
+  "path": "/python/ch03-14-05",
+  "template": "explanation",
+  "title": "영상 · 두 갈래 조건문",
+  "sidebar_title": "두 갈래 조건문 영상",
+  "text": "<p>앞의 조건문에 else를 붙여 두 갈래로 나누는 모습을 봐요. elif가 나오는 부분은 다음 lesson에서 이어 배워요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-J9srd8Mfoyc",
+    "video_id": "J9srd8Mfoyc",
+    "title": "1분 파이썬 - (27) if 조건문 2",
+    "creator": "나도코딩",
+    "duration_seconds": 109,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=J9srd8Mfoyc"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-J9srd8Mfoyc"
+    }
+  ],
+  "lesson": {
+    "title": "두 갈래 중 하나 고르기",
+    "chapterTitle": "조건문·논리 연산",
+    "sidebar_title": "두 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 304,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산"
+  }
+}

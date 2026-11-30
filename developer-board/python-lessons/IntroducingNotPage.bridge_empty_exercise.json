@@ -1,0 +1,38 @@
+{
+  "lesson_id": "NotFunctionPractice",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/17"
+    }
+  ],
+  "template": "exercise",
+  "id": "IntroducingNotPage.bridge_empty_exercise",
+  "path": "/python/ch10-05-07",
+  "title": "빈 준비물 목록이면 안내를 보여 줘요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>add an item</code></pre>",
+  "goal": "빈 준비물 목록이면 안내를 보여 줘요.",
+  "instructions": [
+    "items = []는 그대로 두세요.",
+    "not을 쓴 if문으로 items가 비었는지 확인해 보세요. 비었을 때 'add an item'을 출력해요."
+  ],
+  "starter": "items = []\n# 목록이 비었을 때 안내해 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "add an item\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "items = []\nif not items:\n    print('add an item')"
+  },
+  "sidebar_title": "빈 목록 안내",
+  "lesson": {
+    "title": "not·빈 값·파일명에 활용하기",
+    "sidebar_title": "not·빈 값·파일명에 활용하기",
+    "display_chapter": 11,
+    "display_order": 1123,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "chapterTitle": "선택 학습 · 더 알아보기"
+  },
+  "source_lesson_id": "IntroducingNotPage",
+  "display_order": 60
+}

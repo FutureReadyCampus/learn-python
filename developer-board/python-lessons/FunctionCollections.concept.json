@@ -1,0 +1,39 @@
+{
+  "id": "FunctionCollections.concept",
+  "lesson_id": "FunctionCollections",
+  "lesson": {
+    "title": "리스트와 딕셔너리를 함수에 전달하기",
+    "sidebar_title": "리스트와 딕셔너리를 함수에 전달하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1002,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-22-01",
+  "template": "explanation",
+  "title": "리스트와 딕셔너리를 함수에 전달하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>준비물 목록에 물을 추가하려 해요. 원래 목록을 바꾸는 함수와, 새 목록을 돌려주는 함수는 결과가 달라요.</p><pre data-example=\"mutate-list\"><code>def add_water(items):\n    items.append(&#x27;물&#x27;)\n\nbag = [&#x27;모자&#x27;]\nresult = add_water(bag)\nprint(bag)\nprint(result)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>[&#x27;모자&#x27;, &#x27;물&#x27;]\nNone\n</code></pre></details><p>items와 bag은 이 호출에서 같은 리스트를 가리켜요. items.append()로 항목을 추가하면 bag으로 봐도 바뀌어 있어요. 지역 이름으로 받은 뒤 대입하는 것과, 그 이름이 가리키는 리스트의 내용을 바꾸는 것은 구별해야 해요. 이 함수는 반환문이 없어 결과가 None이에요.</p><pre data-example=\"new-list\"><code>def with_water(items):\n    return items + [&#x27;물&#x27;]\n\nbag = [&#x27;모자&#x27;]\npacked = with_water(bag)\nprint(bag)\nprint(packed)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>[&#x27;모자&#x27;]\n[&#x27;모자&#x27;, &#x27;물&#x27;]\n</code></pre></details><table><thead><tr><th>함수</th><th>원래 bag</th><th>반환값</th></tr></thead><tbody><tr><td>add_water</td><td>내용이 바뀜</td><td>None</td></tr><tr><td>with_water</td><td>내용 유지</td><td>새 리스트</td></tr></tbody></table><h3>딕셔너리도 값으로 전달해요</h3><pre data-example=\"dictionary-argument\"><code>def remaining(stock, used):\n    return {&#x27;연필&#x27;: stock[&#x27;연필&#x27;] - used}\n\nstock = {&#x27;연필&#x27;: 5}\nresult = remaining(stock, 2)\nprint(stock)\nprint(result)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>{&#x27;연필&#x27;: 5}\n{&#x27;연필&#x27;: 3}\n</code></pre></details><p>딕셔너리의 값을 읽어 새 딕셔너리를 만들어 반환했어요. 반대로 함수 안에서 <code>stock['연필'] = 3</code>처럼 항목을 대입하면 원본도 바뀌어요. with_water에 빈 리스트를 주면 원본은 빈 상태로 남고 새 결과에는 물 하나가 담겨요. 함수를 읽을 때 반환값과 원본 변경 여부를 함께 확인해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

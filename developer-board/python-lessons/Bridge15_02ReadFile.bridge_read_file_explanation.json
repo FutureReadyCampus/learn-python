@@ -1,0 +1,25 @@
+{
+  "lesson_id": "Bridge15_02ReadFile",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/26"
+    }
+  ],
+  "lesson": {
+    "title": "read로 메모를 꺼내 봐요",
+    "chapterTitle": "파일에서 글을 읽고 써요",
+    "sidebar_title": "파일 읽기",
+    "chapter_sidebar_title": "파일·예외 처리",
+    "display_chapter": 6,
+    "display_order": 604,
+    "display_chapter_title": "파일·예외 처리"
+  },
+  "template": "explanation",
+  "id": "Bridge15_02ReadFile.bridge_read_file_explanation",
+  "path": "/python/ch15-02-01",
+  "title": "파일에 적힌 글을 읽어 봐요",
+  "text": "<p>이번에는 파일에서 메모를 꺼내 화면에 보여 줘요. <code>'r'</code>은 읽기 모드예요. <code>note.read()</code>는 파일의 글을 문자열로 돌려줘요.</p><p>이 단계는 앞 단계 파일에 기대지 않아요. 준비된 코드가 이번 실행에서 파일을 먼저 만들어요. 그 뒤에 읽기용으로 열고 글을 꺼내면 돼요. print()에 꺼낸 글을 넣어야 화면에도 보여요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>with open(&#x27;note.txt&#x27;, &#x27;w&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    note.write(&#x27;bring a hat&#x27;)\nwith open(&#x27;note.txt&#x27;, &#x27;r&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    print(note.read())</code></pre><p><strong>실행 결과</strong></p><pre><code>bring a hat</code></pre>",
+  "sidebar_title": "파일 읽기",
+  "display_order": 5
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1030Pm.local",
+  "lesson_id": "GichanPractice1030Pm",
+  "lesson": {
+    "title": "Assignment 12 · 실행 방법과 학습 과정 정리하기",
+    "chapterTitle": "Assignment 12 · 실행 방법과 학습 과정 정리하기",
+    "display_chapter": 10,
+    "display_order": 1001,
+    "display_chapter_title": "파일 분석·README 완성",
+    "chapter_sidebar_title": "파일 분석·README 완성",
+    "sidebar_title": "A12 · README·최종 정리"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-13-01",
+  "title": "Assignment 12 · 실행 방법과 학습 과정 정리하기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A12 · README·최종 정리"
+}

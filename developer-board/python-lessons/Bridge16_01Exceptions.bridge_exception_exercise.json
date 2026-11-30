@@ -1,0 +1,36 @@
+{
+  "lesson_id": "Bridge16_01Exceptions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/30"
+    }
+  ],
+  "lesson": {
+    "title": "try와 except로 오류를 처리해 봐요",
+    "chapterTitle": "오류가 났을 때 안내해요",
+    "display_chapter": 6,
+    "display_order": 601,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  },
+  "template": "exercise",
+  "id": "Bridge16_01Exceptions.bridge_exception_exercise",
+  "path": "/python/ch16-01-02",
+  "title": "잘못 적은 개수에 안내를 보여 줘요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>enter a number</code></pre>",
+  "goal": "잘못 적은 개수에 안내를 보여 줘요.",
+  "instructions": [
+    "text = 'many'는 그대로 두세요.",
+    "try 안에서 int(text)를 출력해 보세요.",
+    "ValueError가 나면 'enter a number'를 출력해 보세요."
+  ],
+  "starter": "text = 'many'\n# 변환을 시도하고 ValueError일 때 안내해 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "enter a number\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "text = 'many'\ntry:\n    print(int(text))\nexcept ValueError:\n    print('enter a number')"
+  },
+  "sidebar_title": "잘못된 개수 처리"
+}

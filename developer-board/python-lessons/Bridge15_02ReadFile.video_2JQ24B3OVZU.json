@@ -1,0 +1,39 @@
+{
+  "id": "Bridge15_02ReadFile.video_2JQ24B3OVZU",
+  "lesson_id": "Bridge15_02ReadFile",
+  "path": "/python/ch15-02-04",
+  "template": "explanation",
+  "title": "영상 · 복습 · 파일 읽기",
+  "sidebar_title": "복습 · 파일 읽기 영상",
+  "text": "<p>앞에서 본 파일입출력 영상을 복습해요. 이번에는 읽기 모드와 read로 꺼낸 글자에 집중해요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-2JQ24B3OVZU",
+    "video_id": "2JQ24B3OVZU",
+    "title": "1분 파이썬 - (46) 파일입출력",
+    "creator": "나도코딩",
+    "duration_seconds": 126,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=2JQ24B3OVZU"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-2JQ24B3OVZU"
+    }
+  ],
+  "lesson": {
+    "title": "read로 메모를 꺼내 봐요",
+    "chapterTitle": "파일·예외 처리",
+    "sidebar_title": "파일 읽기",
+    "display_chapter": 6,
+    "display_order": 604,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  }
+}

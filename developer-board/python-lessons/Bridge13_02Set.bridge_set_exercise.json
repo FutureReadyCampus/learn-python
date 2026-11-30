@@ -1,0 +1,36 @@
+{
+  "lesson_id": "Bridge13_02Set",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/1015"
+    }
+  ],
+  "lesson": {
+    "title": "중복을 빼고 종류를 세어 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  },
+  "template": "exercise",
+  "id": "Bridge13_02Set.bridge_set_exercise",
+  "path": "/python/ch13-02-02",
+  "title": "서로 다른 과일이 몇 종류인지 세어 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>2</code></pre>",
+  "goal": "서로 다른 과일이 몇 종류인지 세어 봐요.",
+  "instructions": [
+    "준비된 fruits는 ['pear', 'plum', 'pear']예요.",
+    "집합으로 바꿔 같은 과일을 하나씩만 남겨 보세요. 그 항목 수를 len()으로 세어 출력해 보세요."
+  ],
+  "starter": "fruits = ['pear', 'plum', 'pear']\nprint()",
+  "grading": {
+    "kind": "program",
+    "output": "2\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "fruits = ['pear', 'plum', 'pear']\nprint(len(set(fruits)))"
+  },
+  "sidebar_title": "과일 종류 수"
+}

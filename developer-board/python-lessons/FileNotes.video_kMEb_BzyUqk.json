@@ -1,0 +1,40 @@
+{
+  "id": "FileNotes.video_kMEb_BzyUqk",
+  "lesson_id": "GitReadme",
+  "path": "/python/ch15-03-01",
+  "template": "explanation",
+  "title": "영상 · Markdown",
+  "text": "<p>README에 쓸 제목·목록·강조의 작성법을 봐요. 다음 설명에서 내 학습 기록에 쓸 기호를 골라 봐요.</p>",
+  "video": {
+    "id": "ros-1007-am-report-summary-s06v-kMEb_BzyUqk",
+    "video_id": "kMEb_BzyUqk",
+    "title": "마크다운(Markdown) 6분 순삭 정리 + 깃허브 리드미(ReadMe) 파일 작성 팁 ⭐️",
+    "creator": "드림코딩",
+    "duration_seconds": 429,
+    "start": 0,
+    "end": 315
+  },
+  "sources": [
+    {
+      "label": "드림코딩",
+      "url": "https://www.youtube.com/watch?v=kMEb_BzyUqk"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-kMEb_BzyUqk"
+    }
+  ],
+  "sidebar_title": "Markdown 영상",
+  "display_order": 0,
+  "source_lesson_id": "FileNotes",
+  "file_edition_active": true,
+  "lesson": {
+    "title": "README·학습 기록",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "README·학습 기록",
+    "display_chapter": 2,
+    "display_order": 207,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  }
+}

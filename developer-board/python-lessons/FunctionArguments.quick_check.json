@@ -1,0 +1,59 @@
+{
+  "id": "FunctionArguments.quick_check",
+  "lesson_id": "FunctionArguments",
+  "lesson": {
+    "title": "함수에 값을 넘겨주기",
+    "sidebar_title": "함수에 값을 넘겨주기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 902,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-22-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "FunctionArguments.concept",
+  "questions": [
+    {
+      "question": "show_item('모자')에서 실제로 건네는 인수는?",
+      "choices": [
+        "item",
+        "'모자'",
+        "show_item"
+      ],
+      "answer": 1,
+      "explanation": "인수는 호출할 때 전달하는 값이에요.",
+      "id": "q1"
+    },
+    {
+      "question": "show_stock('연필', 3)에서 count가 받는 값은?",
+      "choices": [
+        "3",
+        "'연필'",
+        "두 값 모두"
+      ],
+      "answer": 0,
+      "explanation": "정의의 두 번째 매개변수에 두 번째 인수를 전달해요.",
+      "id": "q2"
+    },
+    {
+      "question": "함수 안에 이름을 고정하는 대신 인수를 받으면 무엇을 바꿔 사용할 수 있나요?",
+      "choices": [
+        "def의 뜻",
+        "Python 버전",
+        "같은 처리 방법에 건넬 값"
+      ],
+      "answer": 2,
+      "explanation": "처리 방법은 두고 호출할 때 값을 바꿔요.",
+      "id": "q3"
+    }
+  ]
+}

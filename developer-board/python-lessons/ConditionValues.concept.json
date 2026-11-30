@@ -1,0 +1,35 @@
+{
+  "id": "ConditionValues.concept",
+  "lesson_id": "ConditionValues",
+  "lesson": {
+    "title": "참·거짓과 값 비교",
+    "sidebar_title": "참·거짓과 값 비교",
+    "display_chapter": 3,
+    "display_order": 301,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-11-01",
+  "display_order": 5,
+  "template": "explanation",
+  "title": "같은 수량인지 확인해 봐요",
+  "sidebar_title": "개념 공부",
+  "text": "<p>두 상자에 물건이 각각 3개씩 있어요. 두 수량이 같은지 컴퓨터에 물어보려면 <code>==</code>를 써요. 답은 수량 3이 아니라 참을 뜻하는 <code>True</code>예요. 서로 다르면 <code>False</code>예요. 이런 두 값을 불리언(Boolean)이라고 해요.</p><table><thead><tr><th>코드</th><th>뜻</th><th>결과</th></tr></thead><tbody><tr><td>3 == 3</td><td>같나요?</td><td>True</td></tr><tr><td>3 != 3</td><td>다른가요?</td><td>False</td></tr><tr><td>3 != 4</td><td>다른가요?</td><td>True</td></tr></tbody></table><p><code>=</code>는 저장, <code>==</code>는 비교예요. <code>same = left == right</code>는 두 값을 비교한 결과를 same에 저장해요. True와 False의 첫 글자는 대문자로 써요.</p><pre><code>left = 3\nright = 3\nsame = left == right\nprint(same)</code></pre><p>right만 4로 바꾸면 무엇이 나올까요? 비교식 자체도 값이므로 출력하거나 이름에 저장할 수 있어요.</p><p><a href=\"/python/ch03-11-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

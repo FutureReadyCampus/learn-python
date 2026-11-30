@@ -1,0 +1,22 @@
+{
+  "lesson_id": "Bridge18_01Class",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/28"
+    }
+  ],
+  "lesson": {
+    "title": "class로 이름표를 만들어 봐요",
+    "chapterTitle": "클래스로 값을 나누어 보관해요",
+    "sidebar_title": "클래스",
+    "chapter_sidebar_title": "클래스",
+    "active": false
+  },
+  "template": "explanation",
+  "id": "Bridge18_01Class.bridge_class_explanation",
+  "path": "/python/ch18-01-01",
+  "title": "이름표를 같은 방법으로 만들어 봐요",
+  "text": "<p>여러 사람의 이름표를 같은 방법으로 만들고, 이름은 각각 보관하려 해요. <code>class Tag:</code> 안에 이름표를 만드는 규칙을 모을 수 있어요. 이 규칙 묶음이 클래스(class), 만들어진 이름표 하나가 객체(object)예요.</p><p><code>Tag('Mina')</code>로 만들면 <code>__init__</code> 안의 준비 코드가 실행돼요. <code>self</code>는 지금 만드는 이름표를 가리켜요. <code>self.label = label</code>은 받은 글을 그 이름표에 담아요. <code>badge.label</code>로 담긴 글을 꺼내요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>class Tag:\n    def __init__(self, label):\n        self.label = label\nbadge = Tag(&#x27;Mina&#x27;)\nprint(badge.label)</code></pre><p><strong>실행 결과</strong></p><pre><code>Mina</code></pre>",
+  "sidebar_title": "클래스와 객체"
+}

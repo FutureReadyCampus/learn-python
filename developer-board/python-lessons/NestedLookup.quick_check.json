@@ -1,0 +1,66 @@
+{
+  "lesson_id": "NestedLookup",
+  "lesson": {
+    "title": "목록 안의 목록과 두 번의 조회",
+    "sidebar_title": "목록 안의 목록과 두 번의 조회",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 801
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "NestedLookup.quick_check",
+  "path": "/python/ch08-21-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "NestedLookup.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "groups[1][0]의 조회 순서는?",
+      "choices": [
+        "두 번째 목록의 첫 값",
+        "첫 목록의 두 번째 값",
+        "마지막 값"
+      ],
+      "answer": 0,
+      "explanation": "바깥 인덱스를 먼저 적용해요."
+    },
+    {
+      "id": "q2",
+      "question": "안쪽 목록 길이는 모두 같아야 하나요?",
+      "choices": [
+        "아니요",
+        "네",
+        "항상 2개예요"
+      ],
+      "answer": 0,
+      "explanation": "길이가 달라도 리스트에 담을 수 있어요."
+    },
+    {
+      "id": "q3",
+      "question": "빈 안쪽 목록에서 [0]을 조회하면?",
+      "choices": [
+        "0",
+        "[]",
+        "IndexError"
+      ],
+      "answer": 2,
+      "explanation": "그 안에는 첫 항목이 없어요."
+    }
+  ]
+}

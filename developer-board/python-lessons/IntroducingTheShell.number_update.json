@@ -1,0 +1,63 @@
+{
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumericVariables",
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "code_images": true,
+  "mode": "editor",
+  "starter": "# 설명을 읽고 아래에 직접 입력하십시오.\n",
+  "hints": [
+    "바꿀 곳은 첫 줄에서 x에 대입하는 숫자입니다.",
+    "계산식은 x + 2를 유지하고 print로 결과를 보여 줍니다."
+  ],
+  "solution": {
+    "tokens": [
+      "x = 8\nprint(x + 2)\n"
+    ],
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingTheShell.number_update",
+  "path": "/python/ch01-01-09",
+  "display_order": 30,
+  "title": "같은 계산에 다른 값을 넣어 봅시다",
+  "sidebar_title": "같은 계산에 다른 값을 넣어 봅시다",
+  "text": "<p>이번에는 실행 중에 값을 바꾸는 대신, <strong>파일의 첫 줄을 고친 뒤 처음부터 다시 실행</strong>해 봐요. 먼저 x에 3을 대입한 파일을 살펴봐요.</p><p>이번에는 x에 2를 더한 결과를 보여 줍니다. 아래 예를 직접 입력하고 결과를 먼저 확인하십시오.</p><figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"직접 입력할 코드 예시\"><img src=\"/git-code/f7f624f717d1324610f8.png\" alt=\"직접 입력할 명령·코드: x = 3\nprint(x + 2)\" width=\"138\" height=\"68\" loading=\"lazy\"></figure><p>결과는 5입니다. 계산에 3을 사용했지만, x에 다시 대입한 것은 없으므로 <strong>x의 값은 여전히 3</strong>입니다.</p><h3>첫 줄의 값만 바꾸어 봅시다</h3><p>첫 줄의 3을 <strong>8</strong>로 고치십시오. 둘째 줄의 계산식은 그대로 둡니다. 실행 전에 결과를 예상하고 파일 전체를 다시 실행합니다. 이번 단계는 값을 바꾼 파일에서 <strong>10</strong>이 나오는지 확인합니다.</p><p>고친 뒤 현재 x 값과 계산 결과는 각각 무엇인가요? <code>x + 2</code>를 계산하는 것만으로 x의 값이 바뀌지는 않습니다.</p>",
+  "template": "exercise",
+  "reading": false,
+  "grading": {
+    "kind": "program",
+    "program": "x = 8\nprint(x + 2)\n",
+    "output": "10\n",
+    "feedback": "3을 대입한 예를 확인했다면 첫 줄을 x = 8로 고치십시오. 둘째 줄은 x에 2를 더해 출력합니다. 두 줄을 완성해 10이 나오면 통과합니다."
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "x의 값만 바꾸고 같은 계산의 결과가 달라지는 것을 확인합니다.",
+    "instructions": [
+      "이미지의 두 줄을 직접 입력해 5가 나오는지 확인합니다.",
+      "첫 줄의 3을 8로 바꿉니다. 둘째 줄은 유지합니다.",
+      "결과를 예상하고 다시 실행한 뒤, 현재 x 값과 계산 결과를 구분해 설명합니다."
+    ],
+    "blocks": []
+  },
+  "source_lesson_id": "IntroducingTheShell"
+}

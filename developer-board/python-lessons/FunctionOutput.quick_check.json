@@ -1,0 +1,59 @@
+{
+  "id": "FunctionOutput.quick_check",
+  "lesson_id": "FunctionOutput",
+  "lesson": {
+    "title": "화면 출력과 반환값 구별하기",
+    "sidebar_title": "화면 출력과 반환값 구별하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 904,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-24-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "FunctionOutput.concept",
+  "questions": [
+    {
+      "question": "함수가 print(6)만 실행하고 끝나면 호출 결과는?",
+      "choices": [
+        "6",
+        "문자열 6",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "출력한 값과 반환값은 달라요. 반환하지 않고 끝나면 None이에요.",
+      "id": "q1"
+    },
+    {
+      "question": "함수가 반환한 값을 다음 계산에 쓰려면?",
+      "choices": [
+        "호출 결과를 변수에 저장해요",
+        "화면의 글자를 다시 입력해야 해요",
+        "print를 두 번 써요"
+      ],
+      "answer": 0,
+      "explanation": "반환값을 변수에 담아 이어서 사용할 수 있어요.",
+      "id": "q2"
+    },
+    {
+      "question": "return 6만 실행한 함수는 그 줄에서 화면에 6을 출력하나요?",
+      "choices": [
+        "네",
+        "아니요",
+        "두 번 출력해요"
+      ],
+      "answer": 1,
+      "explanation": "return은 값을 돌려줘요. 화면 출력은 print가 맡아요.",
+      "id": "q3"
+    }
+  ]
+}

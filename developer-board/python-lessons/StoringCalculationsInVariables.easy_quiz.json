@@ -1,0 +1,48 @@
+{
+  "id": "StoringCalculationsInVariables.easy_quiz",
+  "lesson_id": "StoringCalculationsInVariables",
+  "origin": "authored",
+  "file_edition_active": true,
+  "path": "/python/ch03-04-07",
+  "display_order": 1000,
+  "template": "quiz",
+  "title": "계산 결과 저장 · 쉬운 퀴즈",
+  "sidebar_title": "쉬운 퀴즈",
+  "text": "<p>이 레슨에서 배운 내용을 세 문제로 확인해 봐요. 문제마다 답을 하나씩 고르세요. 답을 확인하면 해설을 읽고 다시 풀 수 있어요.</p>",
+  "questions": [
+    {
+      "id": "easy-store-sum",
+      "question": "a = 2, b = 3을 준비하고 total = a + b를 실행했어요. total에 저장된 값은 무엇일까요?",
+      "choices": [
+        "5",
+        "a + b라는 글자",
+        "23"
+      ],
+      "answer": 0,
+      "explanation": "오른쪽 a + b를 먼저 계산해요. 2 + 3의 결과 5를 total에 저장해요."
+    },
+    {
+      "id": "easy-stored-greeting",
+      "question": "word = '안녕 ', name = '민수' 다음에 sentence = word + name을 실행했어요. print(sentence)의 결과는 무엇일까요?",
+      "choices": [
+        "word + name",
+        "안녕 민수",
+        "sentence"
+      ],
+      "answer": 1,
+      "explanation": "두 문자열을 연결한 결과 안녕 민수를 sentence에 저장해 두었어요."
+    },
+    {
+      "id": "easy-snapshot",
+      "question": "a = 2 다음에 total = a + 3을 실행했어요. 그 뒤 a = 10으로 바꾸면 total은 얼마일까요?",
+      "choices": [
+        "13",
+        "10",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "total에는 계산할 당시의 결과 5가 저장돼요. a만 바꿔도 total을 자동으로 다시 계산하지는 않아요."
+    }
+  ],
+  "embedded_in": "StoringCalculationsInVariables.sentence_equals_word_plus_name"
+}

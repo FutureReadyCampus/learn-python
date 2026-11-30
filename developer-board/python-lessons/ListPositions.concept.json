@@ -1,0 +1,31 @@
+{
+  "lesson_id": "ListPositions",
+  "lesson": {
+    "title": "개수와 자리 구별하기",
+    "sidebar_title": "개수와 자리 구별하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 402,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListPositions.concept",
+  "path": "/python/ch04-22-01",
+  "display_order": 5,
+  "template": "explanation",
+  "title": "개수와 자리 구별하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>세 칸짜리 준비물 목록에서 두 번째 물건을 꺼내 봐요. 개수와 자리 번호는 다른 수예요.</p><table><thead><tr><th>자리 번호</th><th>값</th></tr></thead><tbody><tr><td>0</td><td>물</td></tr><tr><td>1</td><td>모자</td></tr><tr><td>2</td><td>우산</td></tr></tbody></table><p><code>len(items)</code>는 항목의 개수예요. <code>items[0]</code>은 첫 항목이에요. 인덱스(index)는 0부터 시작하므로 마지막 자리는 <code>len(items) - 1</code>이에요. 세 항목의 목록에서 <code>items[3]</code>은 없는 자리라 IndexError가 나요. 문자열도 같은 방식으로 글자 하나를 꺼낼 수 있어요.</p><pre><code>items = [&#x27;물&#x27;, &#x27;모자&#x27;, &#x27;우산&#x27;]\nprint(len(items))\nprint(items[1])</code></pre><p>목록에 항목을 하나 더 넣으면 마지막 자리 번호는 어떻게 달라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ListPositions.video_LC5gZ9O7-YU",
+  "lesson_id": "ListPositions",
+  "path": "/python/ch04-22-05",
+  "template": "explanation",
+  "title": "영상 · 인덱스",
+  "sidebar_title": "인덱스 영상",
+  "text": "<p>문자열의 첫 자리 번호가 0인 이유와 위치로 값을 꺼내는 모양을 살펴봐요. 다음 단계에서는 글자 대신 리스트 항목에 같은 위치 규칙을 적용해요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-LC5gZ9O7-YU",
+    "video_id": "LC5gZ9O7-YU",
+    "title": "1분 파이썬 - (10) 인덱스와 슬라이싱",
+    "creator": "나도코딩",
+    "duration_seconds": 129,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=LC5gZ9O7-YU"
+    }
+  ],
+  "lesson": {
+    "title": "개수와 자리 구별하기",
+    "chapterTitle": "리스트 기초",
+    "sidebar_title": "개수와 자리 구별하기",
+    "display_chapter": 4,
+    "display_order": 402,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  }
+}

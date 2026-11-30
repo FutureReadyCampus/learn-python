@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1023Am.local",
+  "lesson_id": "GichanPractice1023Am",
+  "lesson": {
+    "title": "Assignment 03 · 여러 값을 하나씩 처리하기",
+    "chapterTitle": "Assignment 03 · 여러 값을 하나씩 처리하기",
+    "display_chapter": 4,
+    "display_order": 406,
+    "display_chapter_title": "리스트·반복·집계 · 10/23",
+    "chapter_sidebar_title": "리스트·반복·집계 · 10/23",
+    "sidebar_title": "A03 · 값 반복"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-04-01",
+  "title": "Assignment 03 · 여러 값을 하나씩 처리하기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A03 · 값 반복"
+}

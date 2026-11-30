@@ -1,0 +1,40 @@
+{
+  "id": "IntroducingDictionaries.video_LV4IQnllYBA",
+  "lesson_id": "DictIteration",
+  "path": "/python/ch12-01-08",
+  "template": "explanation",
+  "title": "영상 · 딕셔너리 순회",
+  "text": "<p>키와 값을 꺼내는 여러 방법을 봐요. 다음 단계에서 현재 키로 어떤 값을 찾는지 따라가 봐요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv14-LV4IQnllYBA",
+    "video_id": "LV4IQnllYBA",
+    "title": "1분 파이썬 - (23) 딕셔너리 2",
+    "creator": "나도코딩",
+    "duration_seconds": 88,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=LV4IQnllYBA"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-LV4IQnllYBA"
+    }
+  ],
+  "sidebar_title": "딕셔너리 순회 영상",
+  "source_lesson_id": "IntroducingDictionaries",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "키를 하나씩 읽고 값 처리하기",
+    "chapterTitle": "딕셔너리 기초",
+    "sidebar_title": "키를 하나씩 읽고 값 처리하기",
+    "display_chapter": 7,
+    "display_order": 705,
+    "display_chapter_title": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초"
+  }
+}

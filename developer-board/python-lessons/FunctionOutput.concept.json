@@ -1,0 +1,39 @@
+{
+  "id": "FunctionOutput.concept",
+  "lesson_id": "FunctionOutput",
+  "lesson": {
+    "title": "화면 출력과 반환값 구별하기",
+    "sidebar_title": "화면 출력과 반환값 구별하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 904,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-24-01",
+  "template": "explanation",
+  "title": "화면 출력과 반환값 구별하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>화면에 숫자가 보였다고 해서 호출한 코드가 그 숫자를 돌려받은 것은 아니에요. 두 함수를 비교해 봐요.</p><pre data-example=\"print-versus-return\"><code>def show_count(bags):\n    print(bags * 3)\n\ndef get_count(bags):\n    return bags * 3\n\nshown = show_count(2)\nsaved = get_count(2)\nprint(shown)\nprint(saved)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>6\nNone\n6\n</code></pre></details><table><thead><tr><th>호출</th><th>함수 안의 화면 출력</th><th>호출 결과</th></tr></thead><tbody><tr><td>show_count(2)</td><td>6</td><td>None</td></tr><tr><td>get_count(2)</td><td>없음</td><td>6</td></tr></tbody></table><p><code>print()</code>는 화면에 보여 주는 일이고 <code>return</code>은 호출한 코드에 결과를 주는 일이에요. 값을 반환하지 않고 끝난 함수의 결과는 <code>None</code>이에요. <code>None</code>은 문자열 'None'이나 숫자 0과는 다른 값이에요. <code>return</code>만 적고 값을 생략해도 None을 돌려줘요.</p><h3>출력하는 줄을 없애면요?</h3><p><code>print(saved)</code>를 지우면 마지막 6은 화면에 나오지 않지만 saved에는 6이 있어요. 다음 계산에 숫자가 필요하다면 그 숫자를 반환하는 함수를 사용해야 해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1026Am.local",
+  "lesson_id": "GichanPractice1026Am",
+  "lesson": {
+    "title": "Assignment 05 · 잘못된 입력을 처리하기",
+    "chapterTitle": "Assignment 05 · 잘못된 입력을 처리하기",
+    "display_chapter": 6,
+    "display_order": 602,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리",
+    "sidebar_title": "A05 · 예외 처리"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-06-01",
+  "title": "Assignment 05 · 잘못된 입력을 처리하기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A05 · 예외 처리"
+}

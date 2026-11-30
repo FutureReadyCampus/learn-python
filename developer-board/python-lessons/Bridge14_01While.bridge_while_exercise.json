@@ -1,0 +1,37 @@
+{
+  "lesson_id": "Bridge14_01While",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/21"
+    }
+  ],
+  "lesson": {
+    "title": "while로 남은 수를 확인해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  },
+  "template": "exercise",
+  "id": "Bridge14_01While.bridge_while_exercise",
+  "path": "/python/ch14-01-02",
+  "title": "네 개에서 시작해 남은 수를 차례로 보여 줘요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>4\n3\n2\n1</code></pre>",
+  "goal": "네 개에서 시작해 남은 수를 차례로 보여 줘요.",
+  "instructions": [
+    "left = 4에서 시작해 보세요.",
+    "left > 0인 동안 left를 출력하고 1을 빼서 다시 left에 담아 보세요.",
+    "반복할 두 줄은 모두 네 칸 들여 써 주세요."
+  ],
+  "starter": "left = 4\n# 조건과 반복할 두 줄을 완성해 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "4\n3\n2\n1\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "left = 4\nwhile left > 0:\n    print(left)\n    left = left - 1"
+  },
+  "sidebar_title": "남은 수 출력"
+}

@@ -1,0 +1,66 @@
+{
+  "lesson_id": "DictDefaults",
+  "lesson": {
+    "title": "없는 키와 기본값 다루기",
+    "sidebar_title": "없는 키와 기본값 다루기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 704
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictDefaults.quick_check",
+  "path": "/python/ch07-24-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "DictDefaults.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "값이 0인 키도 in으로 찾을 수 있나요?",
+      "choices": [
+        "네",
+        "아니요",
+        "숫자 키만 가능해요"
+      ],
+      "answer": 0,
+      "explanation": "키의 존재와 값의 크기는 달라요."
+    },
+    {
+      "id": "q2",
+      "question": "없는 키에 get(key, 0)을 사용하면?",
+      "choices": [
+        "KeyError",
+        "0",
+        "키 자체"
+      ],
+      "answer": 1,
+      "explanation": "지정한 기본값을 돌려줘요."
+    },
+    {
+      "id": "q3",
+      "question": "딕셔너리에서 in이 검사하는 것은?",
+      "choices": [
+        "키",
+        "값만",
+        "항목 수"
+      ],
+      "answer": 0,
+      "explanation": "키가 있는지 검사해요."
+    }
+  ]
+}

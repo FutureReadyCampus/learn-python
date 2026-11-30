@@ -1,0 +1,44 @@
+{
+  "id": "m1-day3.final_text",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [],
+  "mode": "editor",
+  "starter": "",
+  "reading": true,
+  "text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">user/username과 status/result를 같은 키로 맞추고 상태를 대문자로 적었어요.</p><h3>핵심 개념 다시 보기</h3><p>뜻이 같은 정보를 같은 이름과 표기로 맞추는 일을 정규화(Normalization)라고 해요. 다음 단계는 user와 status만 보고 처리할 수 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>기록마다 키가 다르면 이름을 읽을 때마다 두 키를 확인해야 해요. 소문자 fail도 그대로 두면 대문자 FAIL과 비교할 때 놓칠 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>다른 키가 가리키는 같은 이름과 상태를 찾아 공통 키에 옮겼어요. 다른 모양에서 필요한 뜻을 골라내는 추상화예요.</p></li><li><h3>일반화</h3><p>들어오는 형식은 달라도 결과 형식을 같게 만들었어요. 다음 처리 방법을 여러 입력에 그대로 쓰게 하는 일반화예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">새 기록 형식이 들어오면 이름을 맞추는 단계와 보고서 단계 중 어디부터 바꾸면 좋을까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>새 결과를 만들면서 원본의 소문자와 원래 키도 그대로 남기려면 같은 딕셔너리를 고쳐도 될까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "recap": true,
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "user/username과 status/result를 같은 키로 맞추고 상태를 대문자로 적었어요.",
+    "question": "새 기록 형식이 들어오면 이름을 맞추는 단계와 보고서 단계 중 어디부터 바꾸면 좋을까요? 새 결과를 만들면서 원본의 소문자와 원래 키도 그대로 남기려면 같은 딕셔너리를 고쳐도 될까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "origin": "authored",
+  "template": "explanation",
+  "path": "/python/archive/m1-day3.final_text",
+  "lesson_id": "m1-day3",
+  "lesson": {
+    "title": "같은 뜻이면 같은 이름을 써요",
+    "active": false
+  }
+}

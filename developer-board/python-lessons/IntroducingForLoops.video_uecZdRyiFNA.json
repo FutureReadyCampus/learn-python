@@ -1,0 +1,39 @@
+{
+  "id": "IntroducingForLoops.video_uecZdRyiFNA",
+  "lesson_id": "IntroducingForLoops",
+  "path": "/python/ch04-01-03",
+  "template": "explanation",
+  "title": "영상 · for 반복문",
+  "text": "<p>목록의 값을 하나씩 꺼내 같은 코드를 실행하는 모습을 봐요. 다음 단계에서는 현재 값과 출력 순서를 확인해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv05-uecZdRyiFNA",
+    "video_id": "uecZdRyiFNA",
+    "title": "1분 파이썬 - (29) for 반복문",
+    "creator": "나도코딩",
+    "duration_seconds": 104,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=uecZdRyiFNA"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-uecZdRyiFNA"
+    }
+  ],
+  "sidebar_title": "for 반복문 영상",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "목록의 값을 하나씩 처리하기",
+    "chapterTitle": "반복·선별·집계",
+    "sidebar_title": "목록의 값을 하나씩 처리하기",
+    "display_chapter": 5,
+    "display_order": 501,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  }
+}

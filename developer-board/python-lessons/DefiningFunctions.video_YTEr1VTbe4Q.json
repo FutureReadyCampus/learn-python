@@ -1,0 +1,40 @@
+{
+  "id": "DefiningFunctions.video_YTEr1VTbe4Q",
+  "lesson_id": "DefiningFunctions",
+  "path": "/python/ch09-01-09",
+  "template": "explanation",
+  "title": "영상 · 함수 정의",
+  "text": "<p>여러 줄의 일을 이름으로 묶고, 이름을 불러 실행하는 모습을 봐요. 인자와 반환값은 이어지는 lesson에서 나누어 배워요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-sv01-YTEr1VTbe4Q",
+    "video_id": "YTEr1VTbe4Q",
+    "title": "1분 파이썬 - (37) 함수",
+    "creator": "나도코딩",
+    "duration_seconds": 153,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=YTEr1VTbe4Q"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-YTEr1VTbe4Q"
+    }
+  ],
+  "sidebar_title": "함수 정의 영상",
+  "display_order": 0,
+  "file_edition_active": true,
+  "source_lesson_id": "DefiningFunctions",
+  "lesson": {
+    "title": "여러 줄의 일에 이름 붙이기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "여러 줄의 일에 이름 붙이기",
+    "display_chapter": 9,
+    "display_order": 901,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

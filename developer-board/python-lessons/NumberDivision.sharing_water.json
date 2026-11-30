@@ -1,0 +1,21 @@
+{
+  "id": "NumberDivision.sharing_water",
+  "origin": "authored",
+  "file_edition_active": true,
+  "lesson_id": "NumberDivision",
+  "lesson": {
+    "title": "나눗셈·나머지",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "나눗셈·나머지",
+    "display_chapter": 1,
+    "display_order": 102,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "path": "/python/ch01-02-01",
+  "template": "explanation",
+  "title": "물을 똑같이 나누어 봐요",
+  "text": "<p>물 <strong>10리터</strong>를 통 <strong>4개</strong>에 같은 양으로 나누어 담아요. 한 통에는 몇 리터씩 들어갈까요?</p><figure class=\"number-model\"><svg viewBox=\"0 0 440 130\" role=\"img\" aria-label=\"물 10리터를 네 통에 같은 양으로 나누면 한 통에 2.5리터\"><g transform=\"translate(12,5)\"><rect x=\"0\" y=\"0\" width=\"86\" height=\"85\" rx=\"6\" class=\"number-container\"/><rect x=\"3\" y=\"25\" width=\"80\" height=\"57\" class=\"number-water\"/><text x=\"43\" y=\"115\" text-anchor=\"middle\">2.5 L</text></g><g transform=\"translate(120,5)\"><rect x=\"0\" y=\"0\" width=\"86\" height=\"85\" rx=\"6\" class=\"number-container\"/><rect x=\"3\" y=\"25\" width=\"80\" height=\"57\" class=\"number-water\"/><text x=\"43\" y=\"115\" text-anchor=\"middle\">2.5 L</text></g><g transform=\"translate(228,5)\"><rect x=\"0\" y=\"0\" width=\"86\" height=\"85\" rx=\"6\" class=\"number-container\"/><rect x=\"3\" y=\"25\" width=\"80\" height=\"57\" class=\"number-water\"/><text x=\"43\" y=\"115\" text-anchor=\"middle\">2.5 L</text></g><g transform=\"translate(336,5)\"><rect x=\"0\" y=\"0\" width=\"86\" height=\"85\" rx=\"6\" class=\"number-container\"/><rect x=\"3\" y=\"25\" width=\"80\" height=\"57\" class=\"number-water\"/><text x=\"43\" y=\"115\" text-anchor=\"middle\">2.5 L</text></g></svg><figcaption>물 10 L ÷ 4통 → 한 통에 2.5 L</figcaption></figure><p><code>/</code>는 나누기 기호예요. <code>print(10 / 4)</code>를 실행하면 <code>2.5</code>가 나와요. 한 통에 <strong>2.5리터</strong>씩 담을 수 있다는 뜻이에요. 2.5리터는 2리터와 반 리터예요.</p><p>다음 문제에서는 다른 양의 물을 나누어 봐요.</p>",
+  "reading": true,
+  "sidebar_title": "같은 양으로 나누기"
+}

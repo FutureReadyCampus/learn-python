@@ -1,0 +1,90 @@
+{
+  "id": "ConditionBranches.practice",
+  "lesson_id": "ConditionBranches",
+  "lesson": {
+    "title": "여러 if와 elif 구별하기",
+    "sidebar_title": "여러 if와 elif 구별하기",
+    "display_chapter": 3,
+    "display_order": 306,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-16-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "배고프면 간식, 목마르면 물을 안내하고 둘 다 맞으면 두 줄 모두 출력해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>배고프면 간식, 목마르면 물을 안내하고 둘 다 맞으면 두 줄 모두 출력해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "hungry = True\nthirsty = True\nif False:  # 배고픈지 확인해요.\n    print(\"간식\")\nif False:  # 목마른지 확인해요.\n    print(\"물\")\n",
+  "brief": {
+    "kind": "write",
+    "goal": "배고프면 간식, 목마르면 물을 안내하고 둘 다 맞으면 두 줄 모두 출력해요.",
+    "instructions": [
+      "hungry와 thirsty는 그대로 둬요.",
+      "간식 안내를 먼저, 물 안내를 다음에 적어요. 아무 조건도 맞지 않으면 출력하지 않아요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "hungry": true,
+      "thirsty": true
+    },
+    "cases": [
+      {
+        "values": {
+          "hungry": true,
+          "thirsty": true
+        },
+        "output": "간식\n물\n"
+      },
+      {
+        "values": {
+          "hungry": true,
+          "thirsty": false
+        },
+        "output": "간식\n"
+      },
+      {
+        "values": {
+          "hungry": false,
+          "thirsty": true
+        },
+        "output": "물\n"
+      },
+      {
+        "values": {
+          "hungry": false,
+          "thirsty": false
+        },
+        "output": ""
+      }
+    ],
+    "output": "간식\n물\n",
+    "program": "hungry = True\nthirsty = True\nif hungry:\n    print(\"간식\")\nif thirsty:\n    print(\"물\")\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

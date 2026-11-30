@@ -1,0 +1,33 @@
+{
+  "id": "Bridge13_02Set.video_poqZPwrBAec",
+  "lesson_id": "Bridge13_02Set",
+  "lesson": {
+    "title": "중복을 빼고 종류를 세어 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "path": "/python/ch13-02-04",
+  "template": "explanation",
+  "title": "영상 · 같은 값을 한 번만 남기려면 어떻게 할까요?",
+  "text": "<p>같은 값을 여러 번 넣어도 한 번만 남는 모습을 살펴봐요. 다음 영상에서는 두 집합의 값을 함께 다루어요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv08-poqZPwrBAec",
+    "video_id": "poqZPwrBAec",
+    "title": "1분 파이썬 - (20) 세트 1",
+    "start": 0,
+    "end": null,
+    "creator": "나도코딩",
+    "duration_seconds": 104
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=poqZPwrBAec"
+    }
+  ],
+  "sidebar_title": "집합 기초 영상",
+  "display_order": 0
+}

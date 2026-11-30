@@ -1,0 +1,162 @@
+{
+  "index": 1,
+  "text": "<p><code>len(things)</code>이나 <code>print(things)</code> 같은 식은 함수 <strong><em>호출</em></strong>이에요. 호출은 함수를 불러서 일을 시키는 거예요. 이렇게 쓰면 함수 <code>len</code>나 <code>print</code>를 <strong><em>호출</em></strong>하는 거예요. 이렇게 호출할 수 있다는 것을, 함수가 <strong><em>호출 가능</em></strong>하다고 말해요:</p>\n<pre data-file-role=\"task\" data-file-source=\"CallingFunctionsTerminology.introducing_callable\"><code>print(callable(len))</code></pre>",
+  "name": "introducing_callable",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "c",
+      "a",
+      "l",
+      "l",
+      "a",
+      "b",
+      "l",
+      "e",
+      "(",
+      "l",
+      "e",
+      "n",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "CallingFunctionsTerminology.introducing_callable",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "건넨 값과 받은 값을 봐요",
+    "why": "함수에 건넨 값과 함수가 돌려준 값을 구별해요. 화면에 보인 글과 돌려받은 값도 따로 살펴봐요.",
+    "question": "함수에 어떤 값을 건넸나요? 무엇을 돌려받았나요? 화면에 나온 내용과 같은가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "CallingFunctionsTerminology.print_functions",
+  "title": "일을 시킬 수 있는지 물어볼까요?",
+  "origin": "futurecoder",
+  "original_page": 27,
+  "original_stage": 2,
+  "original_en": "<p>An expression like <code>len(things)</code> or <code>print(things)</code> is a function <strong><em>call</em></strong> - when you write that, you are <strong><em>calling</em></strong> the function <code>len</code> or <code>print</code>. The fact that this is possible means that functions are <strong><em>callable</em></strong>:</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"nb\">callable</span><span class=\"p\">(</span><span class=\"nb\">len</span><span class=\"p\">))</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "print(callable(len))",
+    "form": "printed",
+    "prepared": "",
+    "example": "print(callable(len))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "True\n",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "len을 호출할 수 있는지 callable로 확인해 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "True\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-06-02",
+  "lesson_id": "CallingFunctionsTerminology",
+  "grading": {
+    "kind": "native",
+    "step_id": "CallingFunctionsTerminology.introducing_callable"
+  },
+  "sidebar_title": "호출 가능 여부",
+  "lesson": {
+    "title": "함수와 메서드를 호출한다는 뜻을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

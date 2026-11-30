@@ -1,0 +1,28 @@
+{
+  "id": "GichanIfElse.scalar",
+  "lesson_id": "GichanIfElse",
+  "lesson": {
+    "title": "두 갈래 중 하나 고르기",
+    "sidebar_title": "두 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 304,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "template": "explanation",
+  "path": "/python/ch21-02-01",
+  "title": "비교와 if/else를 실행해요",
+  "text": "<p>실패 횟수가 기준에 닿았는지 확인하려고 해요. <code>&gt;=</code>는 이상인지 비교하고, <code>==</code>는 같은지 비교해요. <code>=</code>는 값을 넣을 때 써요.</p><pre><code>count = 2\nif count &gt;= 3:\n    print(\"추가 확인\")\nelse:\n    print(\"기록 유지\")</code></pre><p>기록 유지가 나와요. count를 3으로 바꾸면 추가 확인이 나와요. 콜론 다음의 할 일은 네 칸 들여써요. if의 조건이 참이면 위쪽, 거짓이면 else 아래쪽을 실행해요.</p><p>이번에는 값 하나만 판단해요. 여러 값을 반복해서 판단하는 활동은 for를 배운 뒤 해요. 다음 VS Code 실습에서 같은 구조를 다른 값으로 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "정민판 실습을 기찬 일정에 맞춰 재배치",
+      "url": "https://github.com/physical-spark/SKT-Newdeal-26/blob/97c1edda9db25dd2384074c95db7d28af105b2d6/README.md",
+      "revision": "97c1edda9db25dd2384074c95db7d28af105b2d6"
+    }
+  ],
+  "sidebar_title": "비교와 if/else",
+  "display_order": 40
+}

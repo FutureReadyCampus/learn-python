@@ -1,0 +1,175 @@
+{
+  "index": 3,
+  "text": "<p><code>name</code>의 마지막 글자는 반복이 끝나기 직전에 <code>line</code>에 붙어요. 그런데 그때는 마지막 <code>print(line)</code>이 이미 실행된 뒤예요. 그래서 맨 아래에 마지막 글자와 전체 <code>name</code>가 나오지 않아요. 헷갈리면 <code>print(line)</code>를 <code>line = line + char</code> 앞과 뒤에 놓고 결과를 비교해 봐요.</p>\n<p>이제 출력에서 <code>-</code> 글자를 없애 볼까요?</p>\n<p><em>빈 문자열</em>은 글자가 하나도 없는 문자열이에요. 따옴표 사이를 비워 두면 돼요: <code>''</code>.\n문자열에서 숫자 0과 비슷한 역할을 해요. 다른 문자열에 붙여도 그 문자열은 그대로예요. <code>0 + 5</code>가 <code>5</code>인 것처럼요.</p>\n<p>파일 코드 창에서 다음 코드를 실행해 봐요.</p>\n<pre data-file-role=\"task\" data-file-source=\"BuildingUpStrings.empty_string\"><code>print(&#x27;&#x27; + &#x27;&#x27; + &#x27;&#x27;)</code></pre>",
+  "name": "empty_string",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "'",
+      "'",
+      " ",
+      "+",
+      " ",
+      "'",
+      "'",
+      " ",
+      "+",
+      " ",
+      "'",
+      "'",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "BuildingUpStrings.empty_string",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c04_for_loops.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "지금까지 모은 값을 봐요",
+    "why": "처음 값을 정하고 글자를 덧붙여 봐요. 반복할 때마다 값이 어떻게 늘어나는지 따라가요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 처음에는 무엇을 넣었나요? 한 번 덧붙인 뒤 값은 어떻게 달라졌나요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "BuildingUpStrings.name_triangle_missing_last_line",
+  "title": "아무 글자도 없으면 어떨까요?",
+  "origin": "futurecoder",
+  "original_page": 12,
+  "original_stage": 4,
+  "original_en": "<p>The last character in <code>name</code> only gets added to <code>line</code> at the end of the loop, after <code>print(line)</code> has already run for the last time. So that character and the full <code>name</code> never get printed at the bottom of the triangle. If you're confused, try putting <code>print(line)</code> both before and after <code>line = line + char</code>.</p>\n<p>Let's get rid of those <code>-</code> characters in the output. You might already be able to guess how.</p>\n<p>An <em>empty string</em> is a string containing no characters at all.\nIt's written as just a pair of quotes surrounding nothing: <code>''</code>.\nIt's like the zero of strings.\nAdding it to another string just gives you the other string unchanged,\nin the same way that <code>0 + 5</code> is just <code>5</code>.</p>\n<p>Try this in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"s1\">''</span> <span class=\"o\">+</span> <span class=\"s1\">''</span> <span class=\"o\">+</span> <span class=\"s1\">''</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "'' + '' + ''",
+    "form": "expression",
+    "prepared": "",
+    "example": "print('' + '' + '')",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "''",
+      "' '",
+      "'  '",
+      "'   '",
+      "'' + '' + ''",
+      "''''''",
+      "'' '' ''",
+      "' '' '' '",
+      "++",
+      "오류"
+    ],
+    "answer": "''"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "빈 문자열 여러 개를 연결한 결과를 print로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch04-04-04",
+  "lesson_id": "BuildingUpStrings",
+  "grading": {
+    "kind": "native",
+    "step_id": "BuildingUpStrings.empty_string"
+  },
+  "sidebar_title": "빈 문자열",
+  "lesson": {
+    "title": "문자열을 조금씩 만들어 봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  }
+}

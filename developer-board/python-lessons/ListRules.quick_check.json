@@ -1,0 +1,66 @@
+{
+  "lesson_id": "ListRules",
+  "lesson": {
+    "title": "목록 변경을 예상하고 검증하기",
+    "sidebar_title": "목록 변경을 예상하고 검증하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 407,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListRules.quick_check",
+  "path": "/python/ch04-27-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ListRules.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "한 줄씩 목록 상태를 적는 이유는?",
+      "choices": [
+        "코드를 길게 쓰려고",
+        "변경 순서를 확인하려고",
+        "값을 정렬하려고"
+      ],
+      "answer": 1,
+      "explanation": "어느 줄에서 값이 달라졌는지 확인할 수 있어요."
+    },
+    {
+      "id": "q2",
+      "question": "append 직후 pop()을 하면 무엇을 빼나요?",
+      "choices": [
+        "방금 추가한 항목",
+        "첫 항목",
+        "모든 항목"
+      ],
+      "answer": 0,
+      "explanation": "append와 pop() 모두 맨 뒤에서 동작해요."
+    },
+    {
+      "id": "q3",
+      "question": "수정·추가·삭제의 순서를 바꾸면?",
+      "choices": [
+        "항상 같아요",
+        "달라질 수 있어요",
+        "반드시 오류예요"
+      ],
+      "answer": 1,
+      "explanation": "각 줄이 바뀐 목록을 대상으로 실행돼요."
+    }
+  ]
+}

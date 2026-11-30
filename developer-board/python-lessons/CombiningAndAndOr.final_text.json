@@ -1,0 +1,55 @@
+{
+  "index": 2,
+  "text": "<p>잘했어요! 어려운 문제였어요. 아래에 풀이 방법 몇 가지를 보여 줄게요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">def</span> <span class=\"nf\">diagonal_winner</span><span class=\"p\">(</span><span class=\"n\">board</span><span class=\"p\">):</span>\n    <span class=\"n\">middle</span> <span class=\"o\">=</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">][</span><span class=\"mi\">1</span><span class=\"p\">]</span>\n    <span class=\"k\">return</span> <span class=\"p\">(</span>\n            <span class=\"p\">(</span><span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">]</span> <span class=\"ow\">and</span> <span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">])</span> <span class=\"ow\">or</span>\n            <span class=\"p\">(</span><span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">]</span> <span class=\"ow\">and</span> <span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">])</span>\n    <span class=\"p\">)</span>\n</span></code></pre>\n<p>또는:</p>\n<pre><code class=\"codehilite\"><span>    <span class=\"n\">diagonal1</span> <span class=\"o\">=</span> <span class=\"n\">all_equal</span><span class=\"p\">([</span><span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">][</span><span class=\"mi\">1</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">]])</span>\n    <span class=\"n\">diagonal2</span> <span class=\"o\">=</span> <span class=\"n\">all_equal</span><span class=\"p\">([</span><span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">][</span><span class=\"mi\">1</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">]])</span>\n    <span class=\"k\">return</span> <span class=\"n\">diagonal1</span> <span class=\"ow\">or</span> <span class=\"n\">diagonal2</span>\n</span></code></pre>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "CombiningAndAndOr.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "같은 손님의 세 사실을 두 가지 괄호 묶음에 넣어 할인 여부를 비교했어요.",
+    "question": "예약자이면서 성인인 사람 또는 초대권이 있는 사람이 들어갈 수 있어요. 초대권을 가진 미예약자는 들어갈 수 있을까요? 한 값만 바꿔 두 식의 답이 같게 만들려면 회원 여부를 어떻게 바꿔 볼까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">같은 손님의 세 사실을 두 가지 괄호 묶음에 넣어 할인 여부를 비교했어요.</p><h3>핵심 개념 다시 보기</h3><p>괄호가 없으면 and를 or보다 먼저 묶어요. 원하는 할인 규칙을 괄호로 적으면 어느 조건이 반드시 필요한지 드러나요.</p><h3>이 방법을 쓰기 전에는</h3><p>회원이거나 쿠폰이 있다는 말만 대충 읽으면, 회원이어야 하는 규칙과 쿠폰만 있어도 되는 규칙을 섞을 수 있어요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>할인이라는 말에서 회원·시간·쿠폰 조건을 골라 참·거짓 값과 묶음으로 나타냈어요. 필요한 관계만 남겨 표현하는 추상화예요.</p></li><li><h3>테스트와 디버깅</h3><p>입력은 그대로 두고 괄호만 다른 두 식을 실행했어요. 답이 달라지는 경우로 규칙의 차이를 확인하는 테스트예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">예약자이면서 성인인 사람 또는 초대권이 있는 사람이 들어갈 수 있어요. 초대권을 가진 미예약자는 들어갈 수 있을까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>한 값만 바꿔 두 식의 답이 같게 만들려면 회원 여부를 어떻게 바꿔 볼까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 49,
+  "original_stage": 3,
+  "original_en": "<p>Well done! This was a hard one. Here are some possible solutions:</p>\n<pre><code class=\"codehilite\"><span><span class=\"k\">def</span> <span class=\"nf\">diagonal_winner</span><span class=\"p\">(</span><span class=\"n\">board</span><span class=\"p\">):</span>\n    <span class=\"n\">middle</span> <span class=\"o\">=</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">][</span><span class=\"mi\">1</span><span class=\"p\">]</span>\n    <span class=\"k\">return</span> <span class=\"p\">(</span>\n            <span class=\"p\">(</span><span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">]</span> <span class=\"ow\">and</span> <span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">])</span> <span class=\"ow\">or</span>\n            <span class=\"p\">(</span><span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">]</span> <span class=\"ow\">and</span> <span class=\"n\">middle</span> <span class=\"o\">==</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">])</span>\n    <span class=\"p\">)</span>\n</span></code></pre>\n<p>or:</p>\n<pre><code class=\"codehilite\"><span>    <span class=\"n\">diagonal1</span> <span class=\"o\">=</span> <span class=\"n\">all_equal</span><span class=\"p\">([</span><span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">][</span><span class=\"mi\">1</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">]])</span>\n    <span class=\"n\">diagonal2</span> <span class=\"o\">=</span> <span class=\"n\">all_equal</span><span class=\"p\">([</span><span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">2</span><span class=\"p\">][</span><span class=\"mi\">0</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">1</span><span class=\"p\">][</span><span class=\"mi\">1</span><span class=\"p\">],</span> <span class=\"n\">board</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">][</span><span class=\"mi\">2</span><span class=\"p\">]])</span>\n    <span class=\"k\">return</span> <span class=\"n\">diagonal1</span> <span class=\"ow\">or</span> <span class=\"n\">diagonal2</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch10-04-03",
+  "lesson_id": "CombiningAndAndOr",
+  "sidebar_title": "논리식 조합 정리",
+  "lesson": {
+    "title": "논리식으로 게임판 판단하기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "sidebar_title": "논리식으로 게임판 판단하기"
+  }
+}

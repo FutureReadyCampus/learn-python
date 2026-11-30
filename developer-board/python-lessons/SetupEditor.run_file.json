@@ -1,0 +1,27 @@
+{
+  "id": "SetupEditor.run_file",
+  "lesson_id": "LocalPython",
+  "lesson": {
+    "title": "Python 파일 실행",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "Python 파일 실행",
+    "display_chapter": 2,
+    "display_order": 203,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "path": "/python/ch00-01-02",
+  "template": "explanation",
+  "title": "main.py 저장·실행",
+  "text": "<p>Chapter 1에서 배운 숫자 변수를 내 PC의 파일에 적어 봐요. <strong>새 Python 문법을 배우는 단계가 아니라 실행할 장소를 옮기는 연습</strong>이에요.</p>\n<h3>VS Code · 파일 만들기</h3>\n<ol>\n<li>왼쪽 탐색기 맨 위가 <strong>security-agent-toolkit</strong>인지 확인해요.</li>\n<li>그 안의 <strong>agent_core</strong> 폴더를 오른쪽 클릭해 <strong>New File</strong>을 누르고 <code>main.py</code>를 만들어요. 이미 있다면 내용을 먼저 확인하고, 다른 실습 파일을 임의로 덮어쓰지 않아요. 이번 두 줄을 사용할 수 있는 상태인지 강사와 확인해 봐요.</li>\n<li>아래 두 줄을 입력하고 <strong>Ctrl+S</strong>로 저장해요. macOS는 <strong>⌘+S</strong>예요. 파일 이름이 <code>main.py.txt</code>가 아닌지 확인해요.</li>\n</ol>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/f7f624f717d1324610f8.png\" alt=\"직접 입력할 코드·명령: x = 3\nprint(x + 2)\" width=\"138\" height=\"68\" loading=\"lazy\"></figure><h3>VS Code · 실행 프로그램 선택</h3>\n<p>명령 팔레트를 열어 <strong>Python: Select Interpreter</strong>를 검색하고, 앞에서 설치한 Python 3을 선택해 봐요. 명령 팔레트는 Windows에서 <strong>Ctrl+Shift+P</strong>, macOS에서 <strong>⌘+Shift+P</strong>로 열어요. 여기서는 가상환경을 새로 만들 필요가 없어요.</p>\n<p><code>main.py</code>를 열어 둔 채 오른쪽 위 <strong>Run Python File</strong> 재생 버튼을 눌러요. 아래 터미널에 <strong>5</strong>가 보이면 돼요. 파일을 저장한 것과 실행한 것은 서로 다른 행동이에요.</p>\n<h3>터미널에서도 같은 파일 실행</h3>\n<p>이제 프로젝트의 맨 위 폴더에서 명령으로 같은 파일을 실행해 봐요. VS Code 탐색기에서 <strong>security-agent-toolkit의 빈 곳을 오른쪽 클릭 → Open in Integrated Terminal</strong>로 열고 Windows는 Git Bash를 골라요. <code>pwd</code>가 <code>security-agent-toolkit</code>으로 끝나는지 확인해요.</p>\n<p><strong>Windows</strong>에서는 다음 명령을 사용해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/1170c7c31d47da20248d.png\" alt=\"직접 입력할 코드·명령: py -3 agent_core/main.py\" width=\"252\" height=\"44\" loading=\"lazy\"></figure><p><strong>macOS</strong>에서는 다음 명령을 사용해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/2696ac7a7c2603e782d3.png\" alt=\"직접 입력할 코드·명령: python3 agent_core/main.py\" width=\"271\" height=\"44\" loading=\"lazy\"></figure><p>두 방법 모두 <strong>5</strong>가 나와야 해요. 명령에서 <code>agent_core/main.py</code>는 지금 있는 폴더를 기준으로 실행할 파일의 위치예요. <code>main.py</code> 파일 내용에 이 실행 명령을 적지는 않아요.</p>\n<p>다른 결과가 나오면 열어 둔 파일, 저장 여부, 선택한 Python, 터미널의 현재 위치를 차례로 확인해 봐요. <strong>첫 Git 기록을 남길 때까지 x는 3으로 두어요.</strong> 뒤에서 8로 고친 차이를 비교할 거예요.</p>\n",
+  "sources": [
+    {
+      "label": "VS Code 공식 Python 파일 실행 안내",
+      "url": "https://code.visualstudio.com/docs/python/python-tutorial"
+    }
+  ],
+  "sidebar_title": "main.py 저장·실행",
+  "code_images": true,
+  "source_lesson_id": "SetupEditor",
+  "display_order": 10
+}

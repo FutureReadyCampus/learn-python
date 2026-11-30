@@ -1,0 +1,93 @@
+{
+  "lesson_id": "IntroducingForLoops",
+  "lesson": {
+    "title": "목록의 값을 하나씩 처리하기",
+    "sidebar_title": "목록의 값을 하나씩 처리하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 501,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "IntroducingForLoops.practice",
+  "path": "/python/ch05-21-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 목록의 값을 하나씩 처리하기",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>labels의 각 값 앞에 안내: 를 붙여 한 줄씩 출력해요. labels는 빈 리스트일 수도 있어요.</p><p>맨 위의 입력 자료는 그대로 두고 아래의 핵심 코드를 완성해요. 실행 결과는 현재 자료로 보여 주고, 채점에서는 길이와 값이 다른 자료도 확인해요.</p>",
+  "starter": "labels = ['입구', '출구']\n# 항목마다 한 줄씩 출력해요.\nfor label in labels:\n    print()\n",
+  "brief": {
+    "kind": "write",
+    "goal": "labels의 각 값 앞에 안내: 를 붙여 한 줄씩 출력해요. labels는 빈 리스트일 수도 있어요.",
+    "instructions": [
+      "입력 변수 이름은 유지해요. 주석 아래의 핵심 부분을 완성해요.",
+      "문제에서 요청한 결과만 출력해요. 현재 예제의 결과를 그대로 적지 않아요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "표에 입력 자료와 처리 뒤의 값을 나란히 적어 보세요.",
+    "처리 순서와 마지막 출력 위치를 확인해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "sequence",
+    "inputs": {
+      "labels": [
+        "입구",
+        "출구"
+      ]
+    },
+    "cases": [
+      {
+        "values": {
+          "labels": [
+            "입구",
+            "출구"
+          ]
+        },
+        "output": "안내: 입구\n안내: 출구\n"
+      },
+      {
+        "values": {
+          "labels": []
+        },
+        "output": ""
+      },
+      {
+        "values": {
+          "labels": [
+            "교실"
+          ]
+        },
+        "output": "안내: 교실\n"
+      },
+      {
+        "values": {
+          "labels": [
+            "a",
+            "a",
+            "b"
+          ]
+        },
+        "output": "안내: a\n안내: a\n안내: b\n"
+      }
+    ],
+    "output": "안내: 입구\n안내: 출구\n",
+    "program": "labels = ['입구', '출구']\nfor label in labels:\n    print('안내: ' + label)\n",
+    "feedback": "목록의 길이와 값이 달라도 규칙에 맞게 동작하는지 확인해요. 초기화·조건의 경계·출력 위치를 살펴보세요."
+  }
+}

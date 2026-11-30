@@ -1,0 +1,39 @@
+{
+  "id": "IntroducingIfStatements.video_N92M3WaLbH0",
+  "lesson_id": "IntroducingIfStatements",
+  "path": "/python/ch05-01-07",
+  "template": "explanation",
+  "title": "영상 · if 조건문",
+  "text": "<p>조건이 참일 때 들여쓴 코드가 실행되는 모습을 봐요. 다음 단계에서는 조건을 바꾸며 실행 결과를 예상해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv02-N92M3WaLbH0",
+    "video_id": "N92M3WaLbH0",
+    "title": "1분 파이썬 - (26) if 조건문 1",
+    "creator": "나도코딩",
+    "duration_seconds": 136,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=N92M3WaLbH0"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-N92M3WaLbH0"
+    }
+  ],
+  "sidebar_title": "if 조건문 영상",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "조건이 맞을 때 실행하기",
+    "chapterTitle": "조건문·논리 연산",
+    "sidebar_title": "조건이 맞을 때 실행하기",
+    "display_chapter": 3,
+    "display_order": 303,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산"
+  }
+}

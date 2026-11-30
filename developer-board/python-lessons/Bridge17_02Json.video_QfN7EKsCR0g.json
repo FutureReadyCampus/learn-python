@@ -1,0 +1,40 @@
+{
+  "id": "Bridge17_02Json.video_QfN7EKsCR0g",
+  "lesson_id": "JsonWrite",
+  "path": "/python/ch17-02-05",
+  "template": "explanation",
+  "title": "영상 · JSON 표현",
+  "text": "<p>JSON 문자열과 프로그램 안의 값이 어떻게 오가는지 살펴봐요. 다음 단계에서는 처리한 값을 JSON 문자열로 표현해요.</p>",
+  "video": {
+    "id": "ros-1006-am-llm-prompt-s33v-QfN7EKsCR0g",
+    "video_id": "QfN7EKsCR0g",
+    "title": "JSON의 탄생 | 파싱 vs 시리얼라이징 | JSON vs XML | 100초 설명",
+    "creator": "권앤컴퍼니",
+    "duration_seconds": 175,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "권앤컴퍼니",
+      "url": "https://www.youtube.com/watch?v=QfN7EKsCR0g"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-QfN7EKsCR0g"
+    }
+  ],
+  "sidebar_title": "JSON 표현 영상",
+  "source_lesson_id": "Bridge17_02Json",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "처리한 자료를 JSON으로 표현하기",
+    "chapterTitle": "중첩 자료·JSON",
+    "sidebar_title": "처리한 자료를 JSON으로 표현하기",
+    "display_chapter": 8,
+    "display_order": 808,
+    "display_chapter_title": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON"
+  }
+}

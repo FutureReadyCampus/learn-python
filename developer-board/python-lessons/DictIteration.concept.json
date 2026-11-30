@@ -1,0 +1,31 @@
+{
+  "lesson_id": "DictIteration",
+  "lesson": {
+    "title": "키를 하나씩 읽고 값 처리하기",
+    "sidebar_title": "키를 하나씩 읽고 값 처리하기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 705
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictIteration.concept",
+  "path": "/python/ch07-25-01",
+  "display_order": 10,
+  "template": "explanation",
+  "title": "키를 하나씩 읽고 값 처리하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>가격표의 모든 상품을 차례로 읽어 가격의 합계를 구해 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>for item in prices</td><td>각 키가 item에 들어감</td></tr><tr><td>prices[item]</td><td>현재 키에 연결된 값</td></tr><tr><td>prices.keys()</td><td>키를 살펴보는 별도의 방법</td></tr></tbody></table><p>딕셔너리를 바로 반복하면 키를 하나씩 꺼내요. 현재 값을 사용하려면 딕셔너리에 현재 키를 넣어 조회해요. 값을 하나씩 더하는 누적 방식은 Ch5에서 배운 것과 같아요. 빈 딕셔너리의 합계는 초기값 0이에요.</p><pre><code>prices = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}\ntotal = 0\nfor item in prices:\n    total += prices[item]\nprint(total)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

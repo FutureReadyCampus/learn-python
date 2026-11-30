@@ -1,0 +1,142 @@
+{
+  "id": "IntroducingTheShell.type_check",
+  "name": "type_check",
+  "index": 2,
+  "origin": "authored",
+  "file_edition_active": true,
+  "file_edition": "ko-file-v1",
+  "mode": "editor",
+  "reading": false,
+  "title": "계산한 값의 종류를 확인해 봐요",
+  "text": "<p><code>type()</code> 안에는 값뿐 아니라 계산식도 넣을 수 있어요. 먼저 식을 계산한 뒤, 그 값의 종류를 알려줘요.</p><p>이번에는 <strong>8 + 4</strong>를 계산한 값의 종류를 확인해 봐요. 결과에 <code>int</code>가 나타나는지 살펴보세요.</p>",
+  "starter": "print(type( ))\n",
+  "hints": [
+    "<p>계산식은 <code>type()</code> 안에, 종류를 알아낸 결과는 <code>print()</code> 안에 넣어요.</p>"
+  ],
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "type()으로 8 + 4를 계산한 값의 종류를 확인해요."
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "t",
+      "y",
+      "p",
+      "e",
+      "(",
+      "8",
+      " ",
+      "+",
+      " ",
+      "4",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "lines": null
+  },
+  "file": {
+    "grader": "integer_type",
+    "original_mode": "editor",
+    "original_program": "print(type(8 + 4))",
+    "form": "program",
+    "prepared": "",
+    "example": "print(type(8 + 4))",
+    "starter": "print(type( ))\n",
+    "expected_error": null,
+    "expected_output": "<class 'int'>\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "file_expectation": {
+    "output": "<class 'int'>\n",
+    "error": null,
+    "stdin": ""
+  },
+  "sources": [
+    {
+      "label": "추가 연습: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/file_edition.py"
+    }
+  ],
+  "template": "exercise",
+  "path": "/python/ch01-04-04",
+  "lesson_id": "NumberTypes",
+  "grading": {
+    "kind": "program",
+    "program": "print(type(8 + 4))",
+    "output": "<class 'int'>\n",
+    "feedback": "8 + 4를 type() 안에 넣고 그 결과를 print()로 보여 주세요."
+  },
+  "lesson": {
+    "title": "자료형 구별",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 구별",
+    "display_chapter": 1,
+    "display_order": 106,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "IntroducingTheShell",
+  "brief": {
+    "kind": "write",
+    "goal": "type()으로 8 + 4를 계산한 값의 종류를 보여 줘요.",
+    "instructions": [
+      "코드 창에서 type()의 빈 괄호 안에 8 + 4를 적어 보세요.",
+      "실행 결과에서 종류의 이름을 찾아보세요."
+    ],
+    "blocks": []
+  },
+  "sidebar_title": "계산 결과의 자료형"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "GettingElementsAtPosition.video_sJrv25QnRFk",
+  "lesson_id": "LoopRange",
+  "path": "/python/ch06-04-16",
+  "template": "explanation",
+  "title": "영상 · range",
+  "text": "<p>range가 만드는 수와 마지막에 포함되지 않는 수를 확인해요. 다음 실습에서 시작·끝·간격을 바꿔 봐요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv06-sJrv25QnRFk",
+    "video_id": "sJrv25QnRFk",
+    "title": "1분 파이썬 - (30) range",
+    "creator": "나도코딩",
+    "duration_seconds": 90,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=sJrv25QnRFk"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-sJrv25QnRFk"
+    }
+  ],
+  "sidebar_title": "range 영상",
+  "display_order": 0,
+  "source_lesson_id": "GettingElementsAtPosition",
+  "file_edition_active": true,
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  }
+}

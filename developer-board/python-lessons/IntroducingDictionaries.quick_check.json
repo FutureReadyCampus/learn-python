@@ -1,0 +1,66 @@
+{
+  "lesson_id": "IntroducingDictionaries",
+  "lesson": {
+    "title": "이름과 값을 짝지어 담기",
+    "sidebar_title": "이름과 값을 짝지어 담기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 701
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "IntroducingDictionaries.quick_check",
+  "path": "/python/ch07-21-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "IntroducingDictionaries.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "딕셔너리가 연결하는 것은?",
+      "choices": [
+        "키와 값",
+        "자리와 자리",
+        "함수와 함수"
+      ],
+      "answer": 0,
+      "explanation": "키로 그 키에 연결된 값을 찾아요."
+    },
+    {
+      "id": "q2",
+      "question": "빈 딕셔너리는?",
+      "choices": [
+        "[]",
+        "{}",
+        "''"
+      ],
+      "answer": 1,
+      "explanation": "빈 중괄호로 만들어요."
+    },
+    {
+      "id": "q3",
+      "question": "다른 두 키의 값이 같아도 되나요?",
+      "choices": [
+        "안 돼요",
+        "돼요",
+        "숫자는 안 돼요"
+      ],
+      "answer": 1,
+      "explanation": "키가 다르면 같은 값도 담을 수 있어요."
+    }
+  ]
+}

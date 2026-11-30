@@ -1,0 +1,37 @@
+{
+  "id": "GichanGit.publish",
+  "lesson_id": "GitChanges",
+  "lesson": {
+    "title": "변경 비교·재기록",
+    "chapterTitle": "개발환경·Git",
+    "sidebar_title": "변경 비교·재기록",
+    "display_chapter": 2,
+    "display_order": 206,
+    "display_chapter_title": "개발환경·Git",
+    "chapter_sidebar_title": "개발환경·Git"
+  },
+  "template": "explanation",
+  "path": "/python/ch21-01-02",
+  "title": "수정·차이·다시 기록",
+  "text": "<p>앞에서 커밋하고 GitHub에 보낸 <code>main.py</code>를 고쳐 봐요. <strong>파일 저장 → 실행 결과 확인 → 바뀐 줄 비교 → 다시 기록</strong>을 한 번 이어서 해 보는 연습이에요.</p>\n<h3>VS Code · 숫자 하나 수정</h3>\n<p><code>agent_core/main.py</code> 첫 줄의 <strong>3만 8로 고치고 저장</strong>해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/299ebb3ff743029319f4.png\" alt=\"직접 입력할 코드·명령: x = 8\nprint(x + 2)\" width=\"138\" height=\"68\" loading=\"lazy\"></figure><p>어떤 결과가 나올지 먼저 예상해 봐요. <strong>Run Python File</strong>로 실행해 <strong>10</strong>이 나오는지 확인해요. 파일의 초기 숫자를 고쳐 다시 실행한 것이며, Chapter 1에서 배운 계산식은 그대로예요.</p>\n<h3>터미널 · 저장한 차이 보기</h3>\n<p>프로젝트 맨 위 터미널에서 실행해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/eb081a9e86b1dd115fde.png\" alt=\"직접 입력할 코드·명령: git status\ngit diff\" width=\"119\" height=\"68\" loading=\"lazy\"></figure><p><code>status</code>의 <code>modified</code>는 이전에 기록한 파일을 고쳤다는 뜻이에요. <code>diff</code>는 아직 다음 커밋 대상으로 고르지 않은 수정 내용을 비교해요. <code>-x = 3</code>은 이전 줄, <code>+x = 8</code>은 새 줄이라는 표시예요. 이 <code>-</code>와 <code>+</code>는 Python 코드에 적는 기호가 아니에요. 변경 비교 화면에서 나오려면 <code>q</code>를 눌러요.</p>\n<p><strong>새 파일은 다르게 보여요.</strong> 아직 Git이 추적하지 않는 파일은 <code>Untracked files</code>에 나와요. 일반 <code>git diff</code>에는 그 파일 내용이 나오지 않을 수 있으므로 VS Code에서 직접 열어 확인해요. diff가 비어 있다고 새 파일까지 없는 것은 아니에요.</p>\n<h3>터미널 · 고른 내용도 확인하고 커밋</h3>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/078447786cff85b85d82.png\" alt=\"직접 입력할 코드·명령: git add .\ngit status\ngit diff --cached\" width=\"185\" height=\"92\" loading=\"lazy\"></figure><p><code>Changes to be committed</code>와 <code>diff --cached</code>에서 <strong>이번 커밋에 넣기로 고른 변경</strong>을 확인해요. 고른 뒤 파일을 또 수정했다면 그 수정은 별도로 남을 수 있어요. 파일을 저장하고 상태를 확인한 다음 필요한 변경을 다시 <code>add</code>해요.</p>\n<figure class=\"typed-code-frame\" tabindex=\"0\" role=\"group\" aria-label=\"보고 직접 입력할 코드·명령\"><img src=\"/git-code/8677b037695558bbc976.png\" alt=\"직접 입력할 코드·명령: git commit -m &quot;입력값을 8로 바꾸고 결과 확인&quot;\ngit push\ngit status\ngit log --oneline -5\" width=\"451\" height=\"116\" loading=\"lazy\"></figure><p>앞 Lesson에서 보낼 곳을 정했으므로 이번에는 <code>git push</code>로 보내요. <code>Everything up-to-date</code>는 보낼 새 커밋이 없다는 뜻이에요. 분명 고쳤는데 이 말이 나오면 <strong>저장 → add → commit</strong>까지 했는지 확인해 봐요. <code>nothing to commit</code>도 그 자체로 오류는 아니며 현재 상태를 읽는 안내예요.</p>\n<h3>웹브라우저 · 결과 대조</h3>\n<p>내 GitHub 저장소를 새로고침해 새 커밋 메시지와 <code>main.py</code>의 <strong>x = 8</strong>을 확인해요. PC의 실행 결과 10과 GitHub의 파일 내용은 다른 확인 대상이에요.</p>\n<p>AI에게는 “명령을 한 번에 하나씩 알려 주고 내가 붙여 준 결과를 설명해 줘. 현재 폴더·origin·기록할 변경부터 확인해 줘”라고 요청해 볼 수 있어요. AI가 내 PC를 볼 수 있다고 가정하지 않고 명령과 필요한 결과를 직접 대조해요.</p>\n<p><strong>여기까지 확인:</strong> 같은 계산 파일의 숫자를 바꾸고, 실행 결과와 변경된 줄을 확인한 뒤 새 커밋을 GitHub에 보냈어요. 위의 선택 영상으로 변경 비교를 더 살펴볼 수 있어요.</p>\n",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "정민판 원문 · 1_agent_core/1008_thu/1008_morning30.md",
+      "url": "https://github.com/physical-spark/SKT-Newdeal-26/blob/97c1edda9db25dd2384074c95db7d28af105b2d6/1_agent_core/1008_thu/1008_morning30.md",
+      "revision": "97c1edda9db25dd2384074c95db7d28af105b2d6"
+    }
+  ],
+  "sidebar_title": "수정·차이·다시 기록",
+  "markdown_source": {
+    "repository": "physical-spark/SKT-Newdeal-26",
+    "revision": "97c1edda9db25dd2384074c95db7d28af105b2d6",
+    "path": "1_agent_core/1008_thu/1008_morning30.md",
+    "sha256": "62e4fe432f36ea4ec59d3714316223aec473479f21c2b242863e5c31fa63159a"
+  },
+  "name": "publish",
+  "code_images": true,
+  "source_lesson_id": "GichanGit",
+  "display_order": 10
+}

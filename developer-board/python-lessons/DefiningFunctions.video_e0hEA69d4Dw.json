@@ -1,0 +1,40 @@
+{
+  "id": "DefiningFunctions.video_e0hEA69d4Dw",
+  "lesson_id": "FunctionArguments",
+  "path": "/python/ch09-01-11",
+  "template": "explanation",
+  "title": "영상 · 함수 입력의 다른 예시",
+  "text": "<p>다른 예시로 함수의 입력과 전달값을 확인해요. 화면에 나오는 코드를 모두 따라 만들 필요는 없어요.</p>",
+  "video": {
+    "id": "ros-0923-pm-functions-files-s15-e0hEA69d4Dw",
+    "video_id": "e0hEA69d4Dw",
+    "title": "파이썬 함수 def 문법 개쉽게 10분만에 총정리",
+    "creator": "코딩애플",
+    "duration_seconds": 591,
+    "start": 180,
+    "end": 382
+  },
+  "sources": [
+    {
+      "label": "코딩애플",
+      "url": "https://www.youtube.com/watch?v=e0hEA69d4Dw"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-e0hEA69d4Dw"
+    }
+  ],
+  "sidebar_title": "함수 입력의 다른 예시 영상",
+  "source_lesson_id": "DefiningFunctions",
+  "display_order": 1,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "함수에 값을 넘겨주기",
+    "chapterTitle": "함수 기초",
+    "sidebar_title": "함수에 값을 넘겨주기",
+    "display_chapter": 9,
+    "display_order": 902,
+    "display_chapter_title": "함수 기초",
+    "chapter_sidebar_title": "함수 기초"
+  }
+}

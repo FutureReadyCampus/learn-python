@@ -1,0 +1,35 @@
+{
+  "id": "NumberTypes.video_kr-uIzwVcv8",
+  "lesson_id": "NumberTypes",
+  "path": "/python/ch01-04-07",
+  "template": "explanation",
+  "title": "영상 · 자료형 비교",
+  "sidebar_title": "자료형 비교 영상",
+  "text": "<p>정수·실수·문자열처럼 값의 종류를 비교해 봐요. 앞에서 배운 <code>int</code>, <code>float</code>, <code>str</code>이 어떻게 다른지 살펴봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-y7HC83jj76o",
+    "video_id": "y7HC83jj76o",
+    "title": "1분 파이썬 - (24) 자료형 비교",
+    "creator": "나도코딩",
+    "duration_seconds": 114,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=y7HC83jj76o"
+    }
+  ],
+  "lesson": {
+    "title": "자료형 구별",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 구별",
+    "display_chapter": 1,
+    "display_order": 106,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

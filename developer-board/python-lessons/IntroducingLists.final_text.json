@@ -1,0 +1,56 @@
+{
+  "index": 5,
+  "text": "<p>리스트는 여러 값을 순서대로 담고 중복된 값도 보관해요. 다음 레슨에서 개수와 자리 번호를 구별해 봐요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingLists.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "여러 값을 순서 있는 목록 하나로 묶었어요.",
+    "question": "장보기 물건마다 변수를 따로 만드는 것보다 리스트가 편한 때는 언제일까요? 같은 물건이 두 번 적힌 장보기 목록에서 두 항목은 그대로 남을까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "origin": "futurecoder",
+  "original_page": 22,
+  "original_stage": 6,
+  "original_en": "<p>Congratulations! That was very tricky! One solution looks like this:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">words</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"s1\">'This'</span><span class=\"p\">,</span> <span class=\"s1\">'is'</span><span class=\"p\">,</span> <span class=\"s1\">'a'</span><span class=\"p\">,</span> <span class=\"s1\">'list'</span><span class=\"p\">]</span>\n<span class=\"n\">separator</span> <span class=\"o\">=</span> <span class=\"s1\">' - '</span>\n<span class=\"n\">total</span> <span class=\"o\">=</span> <span class=\"s1\">''</span>\n<span class=\"n\">not_first</span> <span class=\"o\">=</span> <span class=\"kc\">False</span>\n\n<span class=\"k\">for</span> <span class=\"n\">word</span> <span class=\"ow\">in</span> <span class=\"n\">words</span><span class=\"p\">:</span>\n    <span class=\"k\">if</span> <span class=\"n\">not_first</span><span class=\"p\">:</span>\n        <span class=\"n\">total</span> <span class=\"o\">+=</span> <span class=\"n\">separator</span>\n    <span class=\"n\">total</span> <span class=\"o\">+=</span> <span class=\"n\">word</span>\n    <span class=\"n\">not_first</span> <span class=\"o\">=</span> <span class=\"kc\">True</span>\n\n<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">total</span><span class=\"p\">)</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch06-01-06",
+  "lesson_id": "IntroducingLists",
+  "sidebar_title": "리스트 정리",
+  "lesson": {
+    "title": "여러 값을 리스트에 담기",
+    "sidebar_title": "여러 값을 리스트에 담기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 401,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "source_lesson_id": "IntroducingLists",
+  "display_order": 850
+}

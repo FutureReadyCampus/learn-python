@@ -1,0 +1,35 @@
+{
+  "id": "NumericVariables.video_9pMq-EjIalo",
+  "lesson_id": "NumericVariables",
+  "path": "/python/ch01-01-13",
+  "template": "explanation",
+  "title": "영상 · 변수",
+  "sidebar_title": "변수 영상",
+  "text": "<p>숫자에 이름을 붙이고 이름으로 값을 꺼내는 모습을 봐요. 다음 단계에서는 같은 계산에 다른 수를 넣어 봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-9pMq-EjIalo",
+    "video_id": "9pMq-EjIalo",
+    "title": "1분 파이썬 - (4) 변수",
+    "creator": "나도코딩",
+    "duration_seconds": 70,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=9pMq-EjIalo"
+    }
+  ],
+  "lesson": {
+    "title": "숫자 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "숫자 변수",
+    "display_chapter": 1,
+    "display_order": 104,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

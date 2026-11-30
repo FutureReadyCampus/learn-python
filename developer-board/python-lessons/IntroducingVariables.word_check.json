@@ -1,0 +1,192 @@
+{
+  "index": 1,
+  "text": "<aside class=\"file-edition-context\"><h3>이번 파일의 준비 코드</h3><pre data-file-role=\"context\" data-file-source=\"IntroducingVariables.word_check\"><code>word = &#x27;Hello&#x27;\n</code></pre><p>이번 실행은 새로 시작해요. 앞 단계에서 만든 변수나 함수는 자동으로 남지 않아요.</p></aside><p><code>word = 'Hello'</code>는 <code>word</code>라는 이름으로 문자열 <code>'Hello'</code>를 찾을 수 있게 해요. 이름이 가리킬 값을 정하는 일을 대입(Assignment)이라고 해요.</p><p>이번 파일에도 먼저 이 대입을 적어 두었어요. 그 아래에서 <code>print(word)</code>를 실행해 봐요. <code>word</code>를 따옴표로 감싸지 않으면 이름이 가리키는 값을 찾아요. 결과에는 <code>Hello</code>가 나와요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingVariables.word_check\"><code>word = &#x27;Hello&#x27;\nprint(word)</code></pre>",
+  "name": "word_check",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "w",
+      "o",
+      "r",
+      "d",
+      " ",
+      "=",
+      " ",
+      "'",
+      "H",
+      "e",
+      "l",
+      "l",
+      "o",
+      "'",
+      "\n",
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "w",
+      "o",
+      "r",
+      "d",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "IntroducingVariables.word_check",
+  "mode": "editor",
+  "starter": "word = 'Hello'\n# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c03_variables.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    },
+    {
+      "label": "시작 코드·채점 보완: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "thinking": {
+    "focus": "이름과 값을 구별해요",
+    "why": "pencils는 기억할 이름이고 7은 연필의 개수예요. 이름과 그 이름으로 찾는 현재 값을 따로 짚어 보는 연습이에요.",
+    "question": "변수 이름은 무엇이고, 지금 가리키는 값은 무엇인가요? 따옴표 안의 글자와 어떻게 다른가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "IntroducingVariables.word_assign",
+  "title": "기억한 인사말을 찾아봐요",
+  "origin": "futurecoder",
+  "original_page": 5,
+  "original_stage": 2,
+  "original_en": "<p>This creates a variable with the name <code>word</code> that refers to the string value <code>'Hello'</code>.</p>\n<p>Now see what happens when you run <code>word</code> in the shell by itself.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "word",
+    "form": "expression",
+    "prepared": "word = 'Hello'\n",
+    "example": "word = 'Hello'\nprint(word)",
+    "starter": "word = 'Hello'\n# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "Hello\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "준비된 word의 값을 print(word)로 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "Hello\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch03-01-02",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.word_check"
+  },
+  "sidebar_title": "저장한 값 조회",
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

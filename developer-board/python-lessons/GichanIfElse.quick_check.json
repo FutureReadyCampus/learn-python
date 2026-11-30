@@ -1,0 +1,71 @@
+{
+  "id": "GichanIfElse.quick_check",
+  "lesson_id": "GichanIfElse",
+  "lesson": {
+    "title": "두 갈래 중 하나 고르기",
+    "sidebar_title": "두 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 304,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-14-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "GichanIfElse.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-4-false",
+      "question": "if 조건이 False이면 어느 본문을 실행할까요?",
+      "choices": [
+        "if",
+        "else",
+        "둘 다"
+      ],
+      "answer": 1,
+      "explanation": "if 조건이 거짓이면 else 본문으로 가요."
+    },
+    {
+      "id": "condition-4-one",
+      "question": "if/else에서 두 본문이 동시에 실행될까요?",
+      "choices": [
+        "네",
+        "입력과 관계없이 항상",
+        "아니요"
+      ],
+      "answer": 2,
+      "explanation": "한 번 판단할 때 둘 중 한 본문만 실행해요."
+    },
+    {
+      "id": "condition-4-else",
+      "question": "else 뒤에 조건식을 다시 적어야 할까요?",
+      "choices": [
+        "아니요",
+        "항상 적어요",
+        "숫자만 적어요"
+      ],
+      "answer": 0,
+      "explanation": "앞의 조건이 거짓인 나머지 경우를 else가 받아요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "WebApi.video_ckSdPNKM2pY",
+  "lesson_id": "WebApi",
+  "lesson": {
+    "title": "API와 HTTP를 알아봐요",
+    "chapterTitle": "Python 활용을 살펴봐요",
+    "sidebar_title": "API·HTTP",
+    "chapter_sidebar_title": "API·AI·자동화",
+    "active": false
+  },
+  "path": "/python/ch20-01-01",
+  "template": "explanation",
+  "title": "영상 · API 가 무엇인가",
+  "text": "<p>API는 다른 프로그램의 기능이나 자료를 정해진 방식으로 요청하는 통로예요. JSON으로 받은 자료가 어디에서 오는지 연결해 봐요.</p>",
+  "video": {
+    "id": "ros-0929-pm-rules-api-s10c-ckSdPNKM2pY",
+    "video_id": "ckSdPNKM2pY",
+    "title": "API 가 무엇인가",
+    "start": 0,
+    "end": null,
+    "creator": "코딩애플",
+    "duration_seconds": 460
+  },
+  "sources": [
+    {
+      "label": "코딩애플",
+      "url": "https://www.youtube.com/watch?v=ckSdPNKM2pY"
+    }
+  ],
+  "sidebar_title": "API 영상"
+}

@@ -1,0 +1,31 @@
+{
+  "lesson_id": "IntroducingLists",
+  "lesson": {
+    "title": "여러 값을 리스트에 담기",
+    "sidebar_title": "여러 값을 리스트에 담기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 401,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "IntroducingLists.concept",
+  "path": "/python/ch04-21-01",
+  "display_order": 5,
+  "template": "explanation",
+  "title": "여러 값을 리스트에 담기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>소풍 준비물을 한 이름으로 묶어 두고 싶어요. 리스트(list)는 여러 값을 순서대로 담아요. 대괄호 안의 값을 쉼표로 나누어요.</p><table><thead><tr><th>코드</th><th>담긴 값</th></tr></thead><tbody><tr><td>[&#x27;물&#x27;, &#x27;모자&#x27;]</td><td>물, 모자 두 항목</td></tr><tr><td>[]</td><td>항목이 없는 빈 리스트</td></tr></tbody></table><p>항목 하나를 요소(element)라고도 해요. 같은 값이 여러 번 들어 있어도 되고 순서도 보존돼요. 따옴표 안의 쉼표는 문자열의 일부이고, 따옴표 밖의 쉼표는 항목을 나눠요.</p><pre><code>supplies = [&#x27;물&#x27;, &#x27;모자&#x27;]\nprint(supplies)\nprint([])</code></pre><p>목록 끝에 우산을 추가해서 항목 수와 출력 순서를 비교해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

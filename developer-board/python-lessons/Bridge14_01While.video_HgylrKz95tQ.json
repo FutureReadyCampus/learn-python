@@ -1,0 +1,33 @@
+{
+  "id": "Bridge14_01While.video_HgylrKz95tQ",
+  "lesson_id": "Bridge14_01While",
+  "lesson": {
+    "title": "while로 남은 수를 확인해 봐요",
+    "chapterTitle": "조건을 확인하며 반복해요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "path": "/python/ch14-01-04",
+  "template": "explanation",
+  "title": "영상 · 조건이 맞는 동안 어떻게 반복할까요?",
+  "text": "<p>반복할 때마다 조건에 쓰는 값이 어떻게 바뀌는지 살펴봐요. 다음 단계에서는 반복이 끝나는 조건을 예상하고 실행해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv07-HgylrKz95tQ",
+    "video_id": "HgylrKz95tQ",
+    "title": "1분 파이썬 - (32) while",
+    "start": 0,
+    "end": null,
+    "creator": "나도코딩",
+    "duration_seconds": 103
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=HgylrKz95tQ"
+    }
+  ],
+  "sidebar_title": "while 영상",
+  "display_order": 0
+}

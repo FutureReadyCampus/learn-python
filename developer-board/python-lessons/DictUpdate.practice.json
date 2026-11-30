@@ -1,0 +1,91 @@
+{
+  "lesson_id": "DictUpdate",
+  "lesson": {
+    "title": "새 키 추가와 값 변경",
+    "sidebar_title": "새 키 추가와 값 변경",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 703
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictUpdate.practice",
+  "path": "/python/ch07-23-02",
+  "display_order": 800,
+  "template": "exercise",
+  "title": "직접 풀기: 새 키 추가와 값 변경",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>scores에서 name의 점수를 score로 저장하고 전체 딕셔너리를 출력해요. 새 이름일 수도, 이미 있는 이름일 수도 있어요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "scores = {'민수': 2}\nname = '지수'\nscore = 3\n# name의 점수를 저장해요.\nprint(scores)\n",
+  "brief": {
+    "kind": "write",
+    "goal": "scores에서 name의 점수를 score로 저장하고 전체 딕셔너리를 출력해요. 새 이름일 수도, 이미 있는 이름일 수도 있어요.",
+    "instructions": [
+      "주석 아래의 핵심 부분을 완성해요.",
+      "입력값 하나에 맞춘 결과를 직접 적지 말고 변수로 규칙을 표현해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "scores": {
+        "민수": 2
+      },
+      "name": "지수",
+      "score": 3
+    },
+    "cases": [
+      {
+        "values": {
+          "scores": {
+            "민수": 2
+          },
+          "name": "지수",
+          "score": 3
+        },
+        "output": "{'민수': 2, '지수': 3}\n"
+      },
+      {
+        "values": {
+          "scores": {},
+          "name": "가",
+          "score": 0
+        },
+        "output": "{'가': 0}\n"
+      },
+      {
+        "values": {
+          "scores": {
+            "민수": 8,
+            "지수": 4
+          },
+          "name": "민수",
+          "score": 1
+        },
+        "output": "{'민수': 1, '지수': 4}\n"
+      }
+    ],
+    "result_format": "python",
+    "output": "{'민수': 2, '지수': 3}\n",
+    "program": "scores = {'민수': 2}\nname = '지수'\nscore = 3\nscores[name] = score\nprint(scores)\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요."
+  }
+}

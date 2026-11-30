@@ -1,0 +1,155 @@
+{
+  "index": 6,
+  "text": "<p><code>range(4)</code>는 <code>[0, 1, 2, 3]</code>와 비슷하지만 똑같지는 않아요. 파일 코드 창에 <code>print(range(4))</code>를 적고 실행해 봐요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"GettingElementsAtPosition.range_almost_the_same_as_list\"><code>print(range(4))</code></pre>",
+  "name": "range_almost_the_same_as_list",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "r",
+      "a",
+      "n",
+      "g",
+      "e",
+      "(",
+      "4",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "GettingElementsAtPosition.range_almost_the_same_as_list",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "값과 자리를 구별해요",
+    "why": "값과 자리 번호를 구별해요. len()으로 개수를 알고 range()로 번호를 살펴볼 수 있어요.",
+    "question": "찾는 값의 자리 번호는 무엇인가요? 마지막 자리 번호와 전체 개수는 어떻게 다른가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "GettingElementsAtPosition.indices_out_of_bounds",
+  "title": "번호 묶음을 그대로 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 25,
+  "original_stage": 7,
+  "original_en": "<p><code>range(4)</code> is the same thing as <code>[0, 1, 2, 3]</code> ... almost. Try <code>range(4)</code> in the shell.</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "range(4)",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(range(4))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "range(0, 4)\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "range(4)를 출력해 리스트와 다른 표현을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "range(0, 4)\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-04-07",
+  "lesson_id": "LoopRange",
+  "grading": {
+    "kind": "native",
+    "step_id": "GettingElementsAtPosition.range_almost_the_same_as_list"
+  },
+  "sidebar_title": "range 확인",
+  "lesson": {
+    "title": "정해진 횟수와 번호로 반복하기",
+    "sidebar_title": "정해진 횟수와 번호로 반복하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 503,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "display_order": 140,
+  "source_lesson_id": "GettingElementsAtPosition"
+}

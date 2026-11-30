@@ -1,0 +1,38 @@
+{
+  "lesson_id": "GichanIfElse",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/20"
+    }
+  ],
+  "template": "exercise",
+  "id": "OtherComparisonOperators.bridge_boundary_exercise",
+  "path": "/python/ch05-07-09",
+  "title": "스티커가 다섯 개이면 선물을 받을 수 있게 해 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>gift</code></pre>",
+  "goal": "스티커가 다섯 개이면 선물을 받을 수 있게 해 봐요.",
+  "instructions": [
+    "준비된 stickers = 5는 그대로 두세요.",
+    "5개 이상이면 'gift', 아니면 'wait'를 출력하도록 if와 else를 완성해 보세요."
+  ],
+  "starter": "stickers = 5\n# 5개 이상인지 확인하고 안내를 보여 주세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "gift\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "stickers = 5\nif stickers >= 5:\n    print('gift')\nelse:\n    print('wait')"
+  },
+  "sidebar_title": "경계값 포함",
+  "lesson": {
+    "title": "두 갈래 중 하나 고르기",
+    "sidebar_title": "두 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 304,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "source_lesson_id": "OtherComparisonOperators",
+  "display_order": 60
+}

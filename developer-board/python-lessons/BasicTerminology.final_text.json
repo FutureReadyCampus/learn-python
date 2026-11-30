@@ -1,0 +1,57 @@
+{
+  "index": 0,
+  "text": "<p>아래 한 줄은 두 가지 일을 해요. 글자 조각을 이어 붙이고, 완성한 글에 이름을 붙여요. 이 두 일을 부르는 말을 알아봐요:</p>\n<p><strong><em>표현식</em></strong>은 값을 가지는 코드 조각이에요. 예를 들어, 이 코드 줄을 봐요:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">sentence</span> <span class=\"o\">=</span> <span class=\"s1\">'Hello '</span> <span class=\"o\">+</span> <span class=\"n\">name</span>\n</span></code></pre>\n<p>여기에는 표현식이 모두 3개 있어요:</p>\n<ol>\n<li><code>'Hello '</code></li>\n<li><code>name</code></li>\n<li><code>'Hello ' + name</code></li>\n</ol>\n<p>반면에 줄 전체인 <code>sentence = ...</code>은 <strong><em>명령문</em></strong>이에요. 명령문은 컴퓨터에게 어떤 일을 하라고 시키는 명령이에요. 명령문은 그 자체로 값을 가지지 않아요. 예를 들어, 명령문끼리 더할 수는 없어요. 다음 코드는 올바르지 않아요:</p>\n<pre><code>(word = 'Hello') + (name = 'Bob')\n</code></pre>\n<p>특히 <code>sentence = ...</code>처럼 변수에 값을 넣는 명령문은 <strong><em>할당</em></strong>이라고 해요. 변수라는 이름에 값을 붙이는 거예요. 이것을 값이 <em>변수에 할당</em>된다고 말해요.</p>\n<p>프로그램은 명령문을 차례로 실행해요. <code>for</code> 반복문 안에도 여러 명령문을 넣을 수 있어요. 이렇게 안쪽에 다른 명령문이 들어가는 것을 <em>복합 명령문</em>이라고 해요.</p>\n<p>명령문 안에는 계산할 부분인 표현식이 들어갈 수 있어요. 큰 표현식 안에 더 작은 표현식도 넣을 수 있어요. 하지만 표현식 안에 명령문을 넣을 수는 없어요.</p>\n<p>컴퓨터가 <code>1 + 2</code>를 계산하면 <code>3</code>을 얻어요. 이렇게 표현식의 값을 구하는 일을 <strong><em>평가</em></strong>라고 해요.</p>\n<p>루프를 실행하는 과정을 <strong><em>반복</em></strong>이라고 해요. <code>for char in 'Hello':</code> 같은 코드는 <code>'Hello'</code> 문자열을 <em>반복</em>해요. 이렇게 할 수 있다는 건 문자열이 <em>반복 가능</em>하다는 뜻이에요. 반면에 숫자는 반복할 수 없어요. <code>for char in 3:</code>를 해 보면 Python이 정확히 그렇게 알려 줄 거예요. 루프가 한 번 돌 때마다 <em>반복 한 번</em>이 일어나요. 그래서 이 예에서는 반복이 5번 일어나요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "BasicTerminology.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "표현식·문장·반복문처럼 코드의 역할에 이름을 붙였어요.",
+    "question": "내 코드를 설명할 때 값이 나오는 부분과 일을 시키는 부분을 어떻게 구별할까요? total = 2 + 3에서 계산해 얻는 답은 무엇이고, 그 답을 기억할 이름은 무엇일까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">표현식·문장·반복문처럼 코드의 역할에 이름을 붙였어요.</p><h3>핵심 개념 다시 보기</h3><p>표현식(Expression)과 문장(Statement)처럼 역할에 이름을 붙이면 코드를 작은 부분으로 설명할 수 있어요.</p><h3>이 방법을 쓰기 전에는</h3><p>코드의 모든 부분을 그냥 한 줄이라고 부르면 어디를 고쳐야 하는지 서로 설명하기 어려워요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>추상화</h3><p>2 + 3과 total * 2를 모두 값을 구하는 부분인 표현식으로 불렀어요. 다른 코드의 공통 역할을 골라 묶는 추상화예요.</p></li><li><h3>문제 분해</h3><p>한 줄에서 계산할 부분, 기억할 이름, 전체 명령을 각각 짚었어요. 코드를 역할에 따라 나누는 문제 분해예요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">내 코드를 설명할 때 값이 나오는 부분과 일을 시키는 부분을 어떻게 구별할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>total = 2 + 3에서 계산해 얻는 답은 무엇이고, 그 답을 기억할 이름은 무엇일까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 14,
+  "original_stage": 1,
+  "original_en": "<p>Here's some words you need to know:</p>\n<p>An <strong><em>expression</em></strong> is a piece of code that has a value. For example, in this line of code:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">sentence</span> <span class=\"o\">=</span> <span class=\"s1\">'Hello '</span> <span class=\"o\">+</span> <span class=\"n\">name</span>\n</span></code></pre>\n<p>there are three expressions:</p>\n<ol>\n<li><code>'Hello '</code></li>\n<li><code>name</code></li>\n<li><code>'Hello ' + name</code></li>\n</ol>\n<p>By contrast, the full line <code>sentence = ...</code> is a <strong><em>statement</em></strong>. It's a command that tells the computer to perform an action. It has no value of its own. This means, for example, that you can't add statements together. This code is invalid:</p>\n<pre><code>(word = 'Hello') + (name = 'Bob')\n</code></pre>\n<p>Specifically, a statement like <code>sentence = ...</code> where a variable is given a value is called <strong><em>assignment</em></strong> - the value is <em>assigned to</em> the the variable.</p>\n<p>A program is a list of statements which are executed in order. A <code>for</code> loop is a <em>compound statement</em>, meaning it has a body of its own which contains other statements. Most statements will also contain expressions, and expressions can contain other smaller expressions, but expressions cannot contain statements.</p>\n<p>The process of calculating the value of an expression is called <strong><em>evaluation</em></strong> - note how it almost contains the word 'value'. The computer <em>evaluates</em> <code>1 + 2</code> to get the value <code>3</code>.</p>\n<p>The process of executing a loop is called <strong><em>iteration</em></strong>. Code like <code>for char in 'Hello':</code> is <em>iterating over</em> the string <code>'Hello'</code>. The fact that it's possible means that strings are <em>iterable</em>. By contrast, numbers are not iterable, which is exactly what Python will tell you if you try <code>for char in 3:</code>. Each run through the loop is <em>one iteration</em>, so in this example there will be 5 iterations.</p>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch04-06-01",
+  "lesson_id": "BasicTerminology",
+  "sidebar_title": "기본 용어",
+  "lesson": {
+    "title": "코드를 설명하는 기본 용어를 알아봐요",
+    "chapterTitle": "for 반복문",
+    "sidebar_title": "기본 용어·range",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  }
+}

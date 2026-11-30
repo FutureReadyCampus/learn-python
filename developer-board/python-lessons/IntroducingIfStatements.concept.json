@@ -1,0 +1,35 @@
+{
+  "id": "IntroducingIfStatements.concept",
+  "lesson_id": "IntroducingIfStatements",
+  "lesson": {
+    "title": "조건이 맞을 때 실행하기",
+    "sidebar_title": "조건이 맞을 때 실행하기",
+    "display_chapter": 3,
+    "display_order": 303,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-13-01",
+  "display_order": 1,
+  "template": "explanation",
+  "title": "조건이 맞는 줄만 실행해 봐요",
+  "sidebar_title": "개념 공부",
+  "text": "<p>비가 올 때만 우산 안내를 보여 주려고 해요. 매번 실행하는 print와 달리, if 아래의 줄은 조건이 참일 때만 실행해요.</p><pre><code>raining = True\nif raining:\n    print(&quot;우산 챙기기&quot;)\nprint(&quot;출발&quot;)</code></pre><p><code>if</code> 뒤에 조건을 적고 콜론 <code>:</code>으로 끝내요. 조건에 묶인 줄 앞은 네 칸 띄워요. 이것을 들여쓰기라고 해요. 마지막 print는 들여쓰지 않았으므로 비가 오든 안 오든 실행돼요.</p><table><thead><tr><th>raining</th><th>실행 결과</th></tr></thead><tbody><tr><td>True</td><td>우산 챙기기 → 출발</td></tr><tr><td>False</td><td>출발</td></tr></tbody></table><p>raining만 False로 바꿔 어떤 줄을 건너뛰는지 확인해 봐요. 조건 아래에서 여러 줄을 실행하려면 같은 깊이로 들여써요.</p><p><a href=\"/python/ch03-13-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

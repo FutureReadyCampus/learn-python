@@ -1,0 +1,33 @@
+{
+  "lesson_id": "Bridge18_02Methods",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/28"
+    }
+  ],
+  "lesson": {
+    "title": "메서드로 각자의 값을 바꿔 봐요",
+    "chapterTitle": "클래스로 값을 나누어 보관해요",
+    "active": false
+  },
+  "template": "exercise",
+  "id": "Bridge18_02Methods.bridge_method_exercise",
+  "path": "/python/ch18-02-02",
+  "title": "빨간 카드에는 두 개, 파란 카드에는 한 개를 모아 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>2\n1</code></pre>",
+  "goal": "빨간 카드에는 두 개, 파란 카드에는 한 개를 모아 봐요.",
+  "instructions": [
+    "StampCard 클래스는 그대로 두세요. 새 카드 두 개를 만들어 red와 blue에 각각 담아 보세요.",
+    "add 메서드로 빨간 카드에는 도장을 두 번, 파란 카드에는 한 번 더해 보세요.",
+    "각 카드의 stamps 값을 빨간 카드, 파란 카드 순서로 출력해 보세요."
+  ],
+  "starter": "class StampCard:\n    def __init__(self):\n        self.stamps = 0\n    def add(self):\n        self.stamps = self.stamps + 1\n# red와 blue 카드를 만들고 도장을 모아 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "2\n1\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "class StampCard:\n    def __init__(self):\n        self.stamps = 0\n    def add(self):\n        self.stamps = self.stamps + 1\nred = StampCard()\nblue = StampCard()\nred.add()\nred.add()\nblue.add()\nprint(red.stamps)\nprint(blue.stamps)"
+  },
+  "sidebar_title": "도장 수 변경"
+}

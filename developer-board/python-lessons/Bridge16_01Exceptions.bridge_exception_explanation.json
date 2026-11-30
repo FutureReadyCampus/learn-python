@@ -1,0 +1,25 @@
+{
+  "lesson_id": "Bridge16_01Exceptions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/30"
+    }
+  ],
+  "lesson": {
+    "title": "try와 except로 오류를 처리해 봐요",
+    "chapterTitle": "오류가 났을 때 안내해요",
+    "sidebar_title": "예외처리",
+    "chapter_sidebar_title": "파일·예외 처리",
+    "display_chapter": 6,
+    "display_order": 601,
+    "display_chapter_title": "파일·예외 처리"
+  },
+  "template": "explanation",
+  "id": "Bridge16_01Exceptions.bridge_exception_explanation",
+  "path": "/python/ch16-01-01",
+  "title": "바꿀 수 없는 글에는 안내를 보여 줘요",
+  "text": "<p>개수를 적는 칸에 pear라는 글자가 들어올 수도 있어요. <code>int('pear')</code>는 정수로 바꿀 수 없어서 <code>ValueError</code>가 나요. 예상한 오류에는 이해할 수 있는 안내를 보여 주면 좋아요.</p><p><code>try:</code> 안에 시도할 코드를 쓰고, <code>except ValueError:</code> 아래에 이 오류가 났을 때 할 일을 써요. 오류가 없으면 except 아래 줄은 건너뛰어요. 모든 오류를 한꺼번에 숨기지 않고, 처리할 종류를 골라요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>text = &#x27;pear&#x27;\ntry:\n    print(int(text))\nexcept ValueError:\n    print(&#x27;use a number&#x27;)</code></pre><p><strong>실행 결과</strong></p><pre><code>use a number</code></pre>",
+  "sidebar_title": "오류 처리",
+  "display_order": 1
+}

@@ -1,0 +1,39 @@
+{
+  "id": "KeyboardInput.concept",
+  "lesson_id": "KeyboardInput",
+  "lesson": {
+    "title": "키보드 입력을 값으로 바꾸기",
+    "sidebar_title": "키보드 입력을 값으로 바꾸기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1003,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-23-01",
+  "template": "explanation",
+  "title": "키보드 입력을 값으로 바꾸기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>사려는 연필 개수를 실행할 때 직접 입력하려 해요. <code>input()</code>은 입력을 기다렸다가 입력한 글자를 문자열로 돌려줘요.</p><p>다음 코드를 실행하면 <code>개수: </code>가 보여요. <strong>3을 입력하고 Enter</strong>를 눌렀다고 생각해 결과를 예상해 봐요.</p><pre data-example=\"keyboard-number\"><code>text = input(&#x27;개수: &#x27;)\ncount = int(text)\nprint(count + 1)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>개수: 3\n4\n</code></pre></details><p>터미널에는 직접 입력한 3이 보이고, 다음 줄에 계산한 결과 4가 나와요.</p><table><thead><tr><th>값</th><th>자료형·역할</th></tr></thead><tbody><tr><td>text의 &#x27;3&#x27;</td><td>input이 돌려준 문자열</td></tr><tr><td>count의 3</td><td>int로 바꾼 정수</td></tr><tr><td>count + 1</td><td>숫자 계산 결과 4</td></tr></tbody></table><p><code>text + '1'</code>은 문자열을 이어 '31'이 돼요. 개수를 계산하려면 먼저 숫자로 변환해요. 함수의 인수는 코드가 값을 건네는 것이고, input은 실행 중 사람의 키보드 입력을 받는 것이에요. 함수의 매개변수마다 input을 넣을 필요는 없어요.</p><h3>숫자가 아닌 글자를 입력하면요?</h3><pre data-example=\"keyboard-invalid\"><code>text = input(&#x27;개수: &#x27;)\ntry:\n    count = int(text)\n    print(count + 1)\nexcept ValueError:\n    print(&#x27;정수로 입력해 주세요&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>개수: many\n정수로 입력해 주세요\n</code></pre></details><p>Ch6에서 배운 try·except를 적용한 예예요. 입력을 5로 바꾸면 6을 출력해요. many처럼 정수로 바꿀 수 없는 글자는 ValueError 처리로 이어져요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

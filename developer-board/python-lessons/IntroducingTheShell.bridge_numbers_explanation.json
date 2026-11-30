@@ -1,0 +1,27 @@
+{
+  "lesson_id": "NumberTypes",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/12"
+    }
+  ],
+  "template": "explanation",
+  "id": "IntroducingTheShell.bridge_numbers_explanation",
+  "path": "/python/ch01-04-01",
+  "title": "소수점이 있는 수도 계산해 봐요",
+  "text": "<p>물 <strong>1.5리터</strong>가 든 병이 <strong>2개</strong> 있어요. 모두 몇 리터일까요?</p><pre><code>print(1.5 * 2)</code></pre><p>결과는 <code>3.0</code>이에요. Python에서는 소수점이 있는 수를 곱하면, 이렇게 계산 결과에도 소수점이 나타날 수 있어요.</p><p>양으로는 3리터와 같아요. 다음 문제에서는 2.5리터짜리 병 세 개를 계산해 봐요.</p>",
+  "lesson": {
+    "title": "자료형 구별",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 구별",
+    "display_chapter": 1,
+    "display_order": 106,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "IntroducingTheShell",
+  "reading": true,
+  "sidebar_title": "소수 계산",
+  "display_order": 5
+}

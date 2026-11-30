@@ -1,0 +1,35 @@
+{
+  "id": "KeyboardInput.video_ZJYrhYqwMAg",
+  "lesson_id": "KeyboardInput",
+  "path": "/python/ch10-23-03",
+  "template": "explanation",
+  "title": "영상 · 사용자입력",
+  "sidebar_title": "사용자입력 영상",
+  "text": "<p>input으로 받은 값이 문자열이라는 점에 집중해요. 계산에 쓰려면 언제 숫자로 바꿔야 할지 생각해 봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-ZJYrhYqwMAg",
+    "video_id": "ZJYrhYqwMAg",
+    "title": "1분 파이썬 - (45) 사용자입력",
+    "creator": "나도코딩",
+    "duration_seconds": 108,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=ZJYrhYqwMAg"
+    }
+  ],
+  "lesson": {
+    "title": "키보드 입력을 값으로 바꾸기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "sidebar_title": "키보드 입력을 값으로 바꾸기",
+    "display_chapter": 10,
+    "display_order": 1003,
+    "display_chapter_title": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증"
+  }
+}

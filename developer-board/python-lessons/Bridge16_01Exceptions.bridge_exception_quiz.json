@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge16_01Exceptions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/30"
+    }
+  ],
+  "lesson": {
+    "title": "try와 except로 오류를 처리해 봐요",
+    "chapterTitle": "오류가 났을 때 안내해요",
+    "display_chapter": 6,
+    "display_order": 601,
+    "display_chapter_title": "파일·예외 처리",
+    "chapter_sidebar_title": "파일·예외 처리"
+  },
+  "template": "quiz",
+  "id": "Bridge16_01Exceptions.bridge_exception_quiz",
+  "path": "/python/ch16-01-03",
+  "title": "바꿀 수 없는 글에는 안내를 보여 줄까요?",
+  "text": "<p>text를 int()로 바꿔 출력하는 코드는 try 안에 있어요. except ValueError 안에는 &#x27;use a number&#x27;를 출력하는 코드가 있어요.</p><p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "int('pear')에서 관찰할 오류는 무엇일까요?",
+      "choices": [
+        "ValueError",
+        "NameError",
+        "오류가 없어요"
+      ],
+      "answer": 0,
+      "explanation": "정수로 바꿀 수 없는 글이라서 ValueError가 나요.",
+      "id": "exception-1"
+    },
+    {
+      "question": "text를 '8'로 바꾸면 except 안의 안내도 나올까요?",
+      "choices": [
+        "아니요, 변환에 성공해서 8만 나와요",
+        "아무것도 나오지 않아요",
+        "네, 항상 나와요"
+      ],
+      "answer": 0,
+      "explanation": "예상한 오류가 났을 때만 except 쪽으로 가요.",
+      "id": "exception-2"
+    }
+  ],
+  "sidebar_title": "예외처리 확인"
+}

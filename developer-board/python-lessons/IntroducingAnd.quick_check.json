@@ -1,0 +1,71 @@
+{
+  "id": "IntroducingAnd.quick_check",
+  "lesson_id": "IntroducingAnd",
+  "lesson": {
+    "title": "모두 맞아야: and",
+    "sidebar_title": "모두 맞아야: and",
+    "display_chapter": 3,
+    "display_order": 308,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-18-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "IntroducingAnd.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-8-both",
+      "question": "True and False의 값은 무엇일까요?",
+      "choices": [
+        "True",
+        "False",
+        "오류"
+      ],
+      "answer": 1,
+      "explanation": "둘 다 참이어야 하므로 하나가 거짓이면 False예요."
+    },
+    {
+      "id": "condition-8-range",
+      "question": "10 이상 13 이하의 범위에 포함되는 값은 무엇일까요?",
+      "choices": [
+        "9",
+        "14",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "13은 위쪽 경계와 같으므로 포함돼요."
+    },
+    {
+      "id": "condition-8-wrong",
+      "question": "범위의 두 비교를 or로 연결하면 어떤 문제가 생길까요?",
+      "choices": [
+        "범위 밖의 값도 통과할 수 있어요.",
+        "항상 올바르게 돼요.",
+        "항상 문법 오류가 나요."
+      ],
+      "answer": 0,
+      "explanation": "한쪽 비교만 맞아도 통과하므로 범위 밖을 잘못 허용할 수 있어요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

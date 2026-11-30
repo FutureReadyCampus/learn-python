@@ -1,0 +1,54 @@
+{
+  "index": 2,
+  "text": "<p>for 루프 옆에 화살표 한 쌍이 있어요. 이 화살표를 클릭하면 시간 순서대로 루프를 따라가며, 반복할 때마다 무슨 일이 있었는지 볼 수 있어요.<br />\n코드 일부는 <code>if</code> 때문에 그 반복에서 실행되지 않아서 회색으로 보여요. 이 코드 안의 표현식은 계산되지 않았기 때문에 값이 없어요.<br />\n표현식 <code>vowels</code>와 <code>consonants</code>에 적힌 값은 어느 상자를 보느냐에 따라 달라요. 루프 뒤의 줄에서는 모든 글자가 들어 있지만, 루프 안에서는 일부만 들어 있어요. 몇 글자가 들어 있는지는 지금 몇 번째 반복인지에 따라 달라져요.<br />\n<code>vowels.append(letter)</code>에서는 그 순간 변수들의 값이 무엇인지 볼 수 있어요. <code>letter</code>가 <code>vowels</code>에 더해질 준비는 됐지만 아직 더해지지 않았어요. 그래서 <code>vowels</code>에는 <code>letter</code>가 들어 있지 않아요.</p>",
+  "name": "final_text",
+  "hints": [],
+  "solution": null,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": null,
+  "id": "IntroducingBirdseye.final_text",
+  "mode": "shell",
+  "starter": "",
+  "reading": true,
+  "sources": [
+    {
+      "label": "Review 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/content/unit-recaps.json"
+    },
+    {
+      "label": "사고 틀 참고: Shute · Sun · Asbell-Clarke (2017), Demystifying computational thinking",
+      "url": "https://doi.org/10.1016/j.edurev.2017.09.003"
+    },
+    {
+      "label": "사고 실천 참고: Brennan · Resnick (2012), New frameworks for studying and assessing the development of computational thinking",
+      "url": "https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/"
+    }
+  ],
+  "thinking": {
+    "focus": "이번 Chapter의 생각을 돌아봐요",
+    "why": "한 줄의 두 곱셈 답과 그 답들을 더한 값을 나눠 확인했어요.",
+    "question": "물건값과 추가 비용을 더한 뒤 세 개 값을 구한다면, 중간 가격과 마지막 합계 중 어느 것을 먼저 확인할까요? 예상과 다른 답이 나온 작은 식을 찾았다면, 그 식에 들어온 값도 하나씩 확인해 볼까요?",
+    "activity": "다른 상황에 연결해요"
+  },
+  "recap": true,
+  "reflection_text": "<p class=\"recap-eyebrow\">Review · Computational Thinking</p><h2>이번 Chapter에서 생각하는 방법이 어떻게 달라졌을까요?</h2><p class=\"recap-did\">한 줄의 두 곱셈 답과 그 답들을 더한 값을 나눠 확인했어요.</p><h3>핵심 개념 다시 보기</h3><p>한 줄 안에서 값을 구하는 작은 코드 조각도 따로 살펴볼 수 있어요. 이런 작은 식의 답을 보면 어느 계산에서 예상과 달라졌는지 찾기 쉬워요.</p><h3>이 방법을 쓰기 전에는</h3><p>긴 식의 마지막 답만 보면 어느 곱셈이 틀렸는지, 어떤 값을 잘못 골랐는지, 함수가 다른 답을 줬는지 찾기 어려워요.</p><h3>이제는 이렇게 생각해요</h3><ol class=\"recap-skills\"><li><h3>문제 분해</h3><p>a * b + c * d를 두 곱셈과 그 결과를 더하기로 나눴어요. 큰 계산을 살필 조각으로 나누는 문제 분해예요.</p></li><li><h3>테스트와 디버깅</h3><p>마지막 합계만 보지 않고 각 곱셈 답을 먼저 예상과 비교했어요. 처음 달라진 조각을 찾는 테스트와 디버깅이에요.</p></li></ol><h3>다른 상황에도 써 볼까요?</h3><p class=\"recap-transfer\">물건값과 추가 비용을 더한 뒤 세 개 값을 구한다면, 중간 가격과 마지막 합계 중 어느 것을 먼저 확인할까요?</p><h3>이런 의문도 떠올릴 수 있어요</h3><p>예상과 다른 답이 나온 작은 식을 찾았다면, 그 식에 들어온 값도 하나씩 확인해 볼까요?</p><p class=\"recap-research-note\">이번 Chapter에서 해 본 일을 아래 연구의 사고 틀과 연결했어요.</p><h3>더 알아보고 싶다면 · 연구 자료</h3><ul class=\"recap-papers\"><li><a href=\"https://myweb.fsu.edu/vshute/pdf/CT.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Shute 외 (2017) · Demystifying computational thinking · 저자 공개 PDF</a><p>문제 분해·추상화·알고리즘·디버깅·반복 개선·일반화를 설명한 문헌 검토예요. 4절과 표 4에서 사고의 종류를 자세히 볼 수 있어요.</p></li><li><a href=\"https://www.media.mit.edu/publications/new-frameworks-for-studying-and-assessing-the-development-of-computational-thinking/\" target=\"_blank\" rel=\"noopener noreferrer\">Brennan · Resnick (2012) · Computational Thinking 연구 틀 · MIT 원문</a><p>Scratch 활동을 바탕으로 개념뿐 아니라 시험하기·고치기·재사용하기 같은 실천과 학습자의 관점을 함께 살펴본 연구예요.</p></li></ul>",
+  "origin": "futurecoder",
+  "original_page": 38,
+  "original_stage": 3,
+  "original_en": "<p>Note that:</p>\n<ol>\n<li>There's a pair of arrows next to the for loop. Click on them to navigate through the loop in time and see what happened in different iterations.</li>\n<li>Code that doesn't run in an iteration because of the <code>if</code> is greyed out. The expressions within have no values because they weren't evaluated.</li>\n<li>The values recorded for the expressions <code>vowels</code> and <code>consonants</code> depend on which box you look at. In the lines after the loop, they contain all the letters, but inside the loop they only contain some, and exactly how many depends on which iteration you're on.</li>\n<li>In <code>vowels.append(letter)</code>, you see what the values of those variables were <em>at that moment</em>. That means that <code>letter</code> is about to be appended to <code>vowels</code> but this hasn't happened yet, so <code>vowels</code> doesn't contain <code>letter</code>.</li>\n</ol>",
+  "file_edition": "ko-file-v1",
+  "template": "explanation",
+  "path": "/python/ch08-02-03",
+  "lesson_id": "IntroducingBirdseye",
+  "sidebar_title": "birdseye 정리",
+  "lesson": {
+    "title": "`birdseye`로 프로그램의 실행을 살펴봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

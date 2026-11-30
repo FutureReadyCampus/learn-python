@@ -1,0 +1,35 @@
+{
+  "id": "FormattedOutput.video_QqOgNyZ16R0",
+  "lesson_id": "FormattedOutput",
+  "path": "/python/ch10-24-03",
+  "template": "explanation",
+  "title": "영상 · 문자열 포맷",
+  "sidebar_title": "문자열 포맷 영상",
+  "text": "<p>문장 안에 값을 넣는 여러 모양을 봐요. 다음 단계에서는 f 문자열 한 가지 방식으로 출력 문장을 만들어요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-QqOgNyZ16R0",
+    "video_id": "QqOgNyZ16R0",
+    "title": "1분 파이썬 - (14) 문자열 포맷",
+    "creator": "나도코딩",
+    "duration_seconds": 104,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=QqOgNyZ16R0"
+    }
+  ],
+  "lesson": {
+    "title": "값을 넣어 출력 문장 만들기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "sidebar_title": "값을 넣어 출력 문장 만들기",
+    "display_chapter": 10,
+    "display_order": 1004,
+    "display_chapter_title": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증"
+  }
+}

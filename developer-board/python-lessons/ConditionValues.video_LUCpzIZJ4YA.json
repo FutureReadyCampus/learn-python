@@ -1,0 +1,35 @@
+{
+  "id": "ConditionValues.video_LUCpzIZJ4YA",
+  "lesson_id": "ConditionValues",
+  "path": "/python/ch03-11-05",
+  "template": "explanation",
+  "title": "영상 · 불리안",
+  "sidebar_title": "불리안 영상",
+  "text": "<p>True와 False를 다시 확인해요. 영상의 bool은 값을 참·거짓으로 바꾸는 함수예요. 지금은 True·False가 대문자로 시작한다는 점과 비교 결과에 집중해요. 빈 값과 None의 자세한 판정은 참고로 봐요.</p>",
+  "display_order": 0,
+  "file_edition_active": true,
+  "video": {
+    "id": "python-video-LUCpzIZJ4YA",
+    "video_id": "LUCpzIZJ4YA",
+    "title": "1분 파이썬 - (8) 불리안",
+    "creator": "나도코딩",
+    "duration_seconds": 77,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=LUCpzIZJ4YA"
+    }
+  ],
+  "lesson": {
+    "title": "참·거짓과 값 비교",
+    "chapterTitle": "조건문·논리 연산",
+    "sidebar_title": "참·거짓과 값 비교",
+    "display_chapter": 3,
+    "display_order": 301,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산"
+  }
+}

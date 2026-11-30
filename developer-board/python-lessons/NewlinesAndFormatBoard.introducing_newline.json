@@ -1,0 +1,157 @@
+{
+  "index": 4,
+  "text": "<p>비밀은 바로 이거예요!</p>\n<p><code>\\n</code>는 <strong><em>줄바꿈</em></strong> 문자예요. 알파벳이나 공백(<code>' '</code>)처럼 그냥 글자 하나예요.\n키보드에서 엔터를 눌러 두 줄을 쓸 때, 그 두 줄 사이에 들어가는 글자예요.</p>\n<p>그리고 <code>\\n</code>는 파이썬 문자열 리터럴(코드에 직접 적은 문자열) 안에서 줄바꿈 문자를 나타내요.\n문자열에 <code>\\</code>와 <code>n</code>가 따로 들어 있는 게 아니에요. 줄을 바꾸는 글자 하나예요. 파일 코드 창에서 다음 코드를 실행해 확인해 봐요:</p>\n<pre data-file-role=\"task\" data-file-source=\"NewlinesAndFormatBoard.introducing_newline\"><code>print(len(&#x27;\\n&#x27;))</code></pre>",
+  "name": "introducing_newline",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "l",
+      "e",
+      "n",
+      "(",
+      "'",
+      "\\",
+      "n",
+      "'",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "NewlinesAndFormatBoard.introducing_newline",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c11_tic_tac_toe_project.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "값과 화면을 나눠요",
+    "why": "게임판 값과 화면에 보일 글을 따로 만들어요. 줄마다 글자를 만든 뒤 줄바꿈으로 이어 봐요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 게임판을 어떤 순서로 글로 바꿨나요? 코드에 담긴 값과 화면 모양은 어떻게 다른가요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "NewlinesAndFormatBoard.discovering_newline",
+  "title": "줄바꿈을 넣어 출력해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 52,
+  "original_stage": 5,
+  "original_en": "<p>There's the secret!</p>\n<p><code>\\n</code> represents a <strong><em>newline</em></strong> character. This is just another character, like a letter or a space (<code>' '</code>).\nIt's the character between two separate lines that you type in by pressing Enter on your keyboard.</p>\n<p>Again, <code>\\n</code> <em>represents</em> the newline character within a Python string literal.\nThe string doesn't actually contain <code>\\</code> and <code>n</code>, it just contains one character. Check this in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">len</span><span class=\"p\">(</span><span class=\"s1\">'</span><span class=\"se\">\\n</span><span class=\"s1\">'</span><span class=\"p\">)</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "len('\\n')",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(len('\\n'))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "1\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "1",
+      "2",
+      "오류"
+    ],
+    "answer": "1"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "줄바꿈 문자의 길이를 print(len(...))로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "1\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch11-02-05",
+  "lesson_id": "NewlinesAndFormatBoard",
+  "grading": {
+    "kind": "native",
+    "step_id": "NewlinesAndFormatBoard.introducing_newline"
+  },
+  "lesson": {
+    "title": "줄바꿈 문자와 `format_board`를 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

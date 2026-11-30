@@ -1,0 +1,168 @@
+{
+  "index": 1,
+  "text": "<p>파이썬은 먼저 <code>type('Hello World')</code>가 <code>&lt;class 'str'&gt;</code>라고 알려 줘요. <code>class</code>는 지금은 신경 쓰지 않아도 돼요.\n<code>str</code>는 <em>string</em>(문자열)의 줄임말이에요.</p>\n<p>그다음 <code>True</code>는 <code>bool</code>(<em>boolean</em>, 불리언의 줄임말)예요. 그리고 <code>[1, 2, 3]</code>의 타입(값의 종류)은 <code>list</code>예요.</p>\n<p>여기서는 숫자의 두 종류를 살펴봐요:</p>\n<ul>\n<li><code>int</code>('integer'의 줄임말)는 정수, 즉 소수점이 없는 수예요.</li>\n<li><code>float</code>('floating point number'의 줄임말)는 소수점이 있는 모양으로 나타내는 수예요. 소수 부분이 없어도 float일 수 있어요.</li>\n</ul>\n<p>보통은 숫자가 어떤 타입인지 신경 쓰지 않아도 돼요. 계산할 때 두 타입을 섞어 써도 되기 때문이에요.</p>\n<p>타입도 다른 값들처럼 여러 방법으로 쓸 수 있는 값이에요.\n파일 코드 창에 다음 코드를 적고 실행해 봐요:</p>\n<pre data-file-role=\"task\" data-file-source=\"Types.check_type_manually\"><code>print(type(3) == int)</code></pre>",
+  "name": "check_type_manually",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "t",
+      "y",
+      "p",
+      "e",
+      "(",
+      "3",
+      ")",
+      " ",
+      "=",
+      "=",
+      " ",
+      "i",
+      "n",
+      "t",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "Types.check_type_manually",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c11_tic_tac_toe_project.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "값의 종류를 확인해요",
+    "why": "값의 종류에 따라 같은 +도 다른 일을 해요. 계산 전에 글자를 숫자로 바꿔야 하는지 살펴봐요.",
+    "question": "지금 값은 숫자인가요, 글자인가요? 원하는 계산을 하려면 무엇을 바꿔야 하나요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "previous_exercise": "Types.five_different_types",
+  "title": "종류의 이름을 비교해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 53,
+  "original_stage": 2,
+  "original_en": "<p>Python reports first that <code>type('Hello World')</code> is <code>&lt;class 'str'&gt;</code>. Don't worry about <code>class</code> for now.\n<code>str</code> is short for <em>string</em>.</p>\n<p>Then <code>True</code> is a <code>bool</code> (short for <em>boolean</em>) and <code>[1, 2, 3]</code> has type <code>list</code>.</p>\n<p>Note that there are two types for numbers:</p>\n<ul>\n<li><code>int</code>, short for 'integer', is for whole numbers, meaning no fractions or decimal points.</li>\n<li><code>float</code>, short for 'floating point number', is for numbers with a decimal point and maybe a fractional part</li>\n</ul>\n<p>In most cases you don't have to worry about the different types of number, as you can mix the two when doing maths.</p>\n<p>Types are values which can be used in various ways, just like other values.\nFor example, try this in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">type</span><span class=\"p\">(</span><span class=\"mi\">3</span><span class=\"p\">)</span> <span class=\"o\">==</span> <span class=\"nb\">int</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "type(3) == int",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(type(3) == int)",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "True\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "type(3)이 int인지 비교한 값을 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "True\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch11-03-02",
+  "lesson_id": "Types",
+  "grading": {
+    "kind": "native",
+    "step_id": "Types.check_type_manually"
+  },
+  "lesson": {
+    "title": "자료형을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

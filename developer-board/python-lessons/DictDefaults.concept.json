@@ -1,0 +1,31 @@
+{
+  "lesson_id": "DictDefaults",
+  "lesson": {
+    "title": "없는 키와 기본값 다루기",
+    "sidebar_title": "없는 키와 기본값 다루기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 704
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictDefaults.concept",
+  "path": "/python/ch07-24-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "없는 키와 기본값 다루기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>재고가 0개인 상품과 아직 등록하지 않은 상품을 구별해 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>&#x27;물&#x27; in stock</td><td>물이라는 키가 있나요?</td></tr><tr><td>stock.get(&#x27;물&#x27;, 0)</td><td>키가 있으면 그 값, 없으면 0</td></tr><tr><td>stock[&#x27;우산&#x27;]</td><td>없는 키라면 KeyError</td></tr></tbody></table><p><code>in</code>은 포함 여부를 검사해 True 또는 False를 만들어요. 딕셔너리에서는 값을 찾는 것이 아니라 키를 검사해요. get은 없는 키에 기본값을 사용해요. 기본값은 저장되는 새 항목이 아니에요. 수량이 0이어도 키가 있다면 in의 결과는 True예요.</p><pre><code>stock = {&#x27;물&#x27;: 0}\nitem = &#x27;모자&#x27;\nprint(item in stock)\nprint(stock.get(item, 0))\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

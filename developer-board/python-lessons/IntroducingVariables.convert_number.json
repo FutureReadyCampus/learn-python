@@ -1,0 +1,64 @@
+{
+  "id": "IntroducingVariables.convert_number",
+  "name": "convert_number",
+  "text": "<p>따옴표 안의 <code>'7'</code>은 글자이므로 그대로 숫자 2와 더할 수 없어요. 적힌 개수를 계산에 쓰기 위해 <code>int(...)</code>로 정수로 바꿔요. 다만 사물함 이름 <code>'007'</code>을 이 방법으로 바꾸면 앞의 0은 남지 않아요. 계산할 개수인지 먼저 확인해요.</p><h2>글자로 적힌 개수를 수로 바꿔요</h2><p>준비된 text_count = &#x27;7&#x27;은 일곱 자루라는 개수를 글자로 옮긴 기록이에요. 두 자루를 더한 수를 계산하려면 먼저 정수로 바꿔야 해요. int(이름)는 숫자로 읽을 수 있는 글자를 정수로 바꿔요. 빈 줄에 count = int(text_count)를 쓰고 실행해요. 마지막 줄은 count에 2를 더해 보여 줘요. &#x27;일곱&#x27;처럼 Python이 숫자로 읽지 못하는 글자는 int로 바꿀 수 없어요.</p>",
+  "hints": [
+    "int의 괄호 안에는 바꿀 값이 든 text_count를 넣어요. 그 결과를 count라는 새 이름으로 기억해요."
+  ],
+  "mode": "editor",
+  "starter": "text_count = '7'\n# 글자로 적힌 개수를 정수로 바꾸어 count에 기억해요\nprint(count + 2)",
+  "reading": false,
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p>준비된 줄은 유지하고, 설명에 나온 이름과 도구로 이번 동작을 써요.</p>"
+    }
+  ],
+  "solution": {
+    "tokens": [
+      "text_count = '7'\ncount = int(text_count)\nprint(count + 2)"
+    ],
+    "lines": null,
+    "mask": [
+      true
+    ],
+    "maskedIndices": [
+      0
+    ]
+  },
+  "thinking": {
+    "focus": "계산하기 전에 필요한 형태로 바꾸어요",
+    "why": "글자로 받은 개수를 계산에 쓸 수 있게 준비해요. 하려는 일에 맞게 자료를 바꾸는 연습이에요.",
+    "question": "앞의 번호표 '007'도 무조건 int로 바꾸면 될까요? 앞의 0이 중요한 경우를 떠올려 봐요.",
+    "activity": "물건에서 코드로 한 걸음씩"
+  },
+  "sources": [
+    {
+      "label": "Exercise 자체 작성: Computational Thinking",
+      "url": "https://github.com/physical-spark/computationalthinking/blob/main/runtime/variable_intro.py"
+    }
+  ],
+  "previous_exercise": "IntroducingVariables.type_text",
+  "title": "적힌 개수로 계산해 볼까요?",
+  "origin": "supplement",
+  "template": "exercise",
+  "path": "/python/archive/IntroducingVariables.convert_number",
+  "lesson_id": "IntroducingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingVariables.convert_number"
+  },
+  "lesson": {
+    "title": "문자열 변수",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열 변수",
+    "display_chapter": 1,
+    "display_order": 109,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

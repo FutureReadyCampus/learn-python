@@ -1,0 +1,31 @@
+{
+  "lesson_id": "ListAppend",
+  "lesson": {
+    "title": "항목 추가와 목록 연결",
+    "sidebar_title": "항목 추가와 목록 연결",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 405,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListAppend.concept",
+  "path": "/python/ch04-25-01",
+  "display_order": 5,
+  "template": "explanation",
+  "title": "항목 추가와 목록 연결",
+  "sidebar_title": "개념 공부",
+  "text": "<p>장바구니에 물건 하나를 더 담는 일과, 두 장바구니의 내용을 새 목록으로 합치는 일을 구별해 봐요.</p><table><thead><tr><th>코드</th><th>변화</th></tr></thead><tbody><tr><td>items.append(extra)</td><td>items 끝에 한 항목 추가</td></tr><tr><td>combined = items + other</td><td>연결한 새 리스트를 combined에 저장</td></tr></tbody></table><p><code>append</code>는 리스트가 가진 메서드(method)예요. 점 앞의 목록에 괄호 안의 값 하나를 추가해요. <code>items = items.append(extra)</code>처럼 쓰지 않아요. append의 호출 결과는 새 목록이 아니라 None이에요. <code>+</code>는 원래 두 목록을 바꾸지 않고 새 목록을 만들어요.</p><pre><code>items = [&#x27;물&#x27;]\nextra = &#x27;모자&#x27;\nother = [&#x27;우산&#x27;]\nitems.append(extra)\ncombined = items + other\nprint(items)\nprint(combined)</code></pre><p>other의 내용을 바꾸고 items 출력도 함께 달라지는지 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

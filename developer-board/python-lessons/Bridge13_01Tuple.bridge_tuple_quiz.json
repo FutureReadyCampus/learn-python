@@ -1,0 +1,47 @@
+{
+  "lesson_id": "Bridge13_01Tuple",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/15"
+    }
+  ],
+  "lesson": {
+    "title": "한 묶음의 값을 튜플로 다뤄 봐요",
+    "chapterTitle": "튜플과 집합을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  },
+  "template": "quiz",
+  "id": "Bridge13_01Tuple.bridge_tuple_quiz",
+  "path": "/python/ch13-01-03",
+  "title": "한 묶음의 값을 그대로 보관해 볼까요?",
+  "text": "<p>두 질문의 답을 골라 보세요. 답을 확인하면 이유도 함께 볼 수 있어요.</p>",
+  "questions": [
+    {
+      "question": "튜플의 한 자리에 다른 값을 대입할 수 있을까요?",
+      "choices": [
+        "네, 리스트처럼 바꿀 수 있어요",
+        "아니요, 자리의 값을 바꿀 수 없어요",
+        "숫자만 바꿀 수 있어요"
+      ],
+      "answer": 1,
+      "explanation": "튜플은 만들어진 뒤 각 자리에 다른 값을 대입할 수 없어요.",
+      "id": "tuple-1"
+    },
+    {
+      "question": "항목이 하나인 튜플은 어떻게 적을까요?",
+      "choices": [
+        "('front',)",
+        "['front']",
+        "('front')"
+      ],
+      "answer": 0,
+      "explanation": "괄호만으로는 튜플이 되지 않아요. 항목 하나 뒤에도 쉼표가 필요해요.",
+      "id": "tuple-2"
+    }
+  ],
+  "sidebar_title": "튜플 확인"
+}

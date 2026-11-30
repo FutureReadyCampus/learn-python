@@ -1,0 +1,71 @@
+{
+  "id": "ConditionElif.quick_check",
+  "lesson_id": "ConditionElif",
+  "lesson": {
+    "title": "여러 갈래 중 하나 고르기",
+    "sidebar_title": "여러 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 305,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-15-03",
+  "display_order": 100,
+  "template": "quiz",
+  "title": "배운 개념을 확인해 봐요",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "ConditionElif.concept",
+  "text": "<p>배운 내용을 세 문제로 확인해 봐요. 답을 하나씩 고르고 해설을 읽어 보세요.</p>",
+  "questions": [
+    {
+      "id": "condition-5-first",
+      "question": "score가 95이면 위 예제는 무엇을 출력할까요?",
+      "choices": [
+        "A와 B",
+        "B",
+        "A"
+      ],
+      "answer": 2,
+      "explanation": "처음 맞은 A 갈래만 실행해요."
+    },
+    {
+      "id": "condition-5-middle",
+      "question": "score가 70이면 어느 등급일까요?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": 1,
+      "explanation": "90 이상은 아니지만 70 이상이므로 B예요."
+    },
+    {
+      "id": "condition-5-rest",
+      "question": "else는 언제 실행할까요?",
+      "choices": [
+        "앞의 조건이 모두 거짓일 때",
+        "매번",
+        "첫 조건이 참일 때"
+      ],
+      "answer": 0,
+      "explanation": "else는 앞의 if와 elif가 모두 맞지 않은 경우예요."
+    }
+  ],
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

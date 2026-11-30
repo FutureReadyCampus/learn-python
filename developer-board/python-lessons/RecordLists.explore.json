@@ -1,0 +1,103 @@
+{
+  "lesson_id": "RecordLists",
+  "lesson": {
+    "title": "여러 기록을 목록으로 다루기",
+    "sidebar_title": "여러 기록을 목록으로 다루기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 805
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "RecordLists.explore",
+  "path": "/python/ch08-25-04",
+  "display_order": 10,
+  "template": "exercise",
+  "title": "자료를 바꾸어 결과 확인하기",
+  "sidebar_title": "바꾸어 실행",
+  "text": "<p>표의 규칙과 실제 실행 결과를 비교해요.</p><p>맨 위의 입력 자료 이름을 유지해요. 실행 결과는 현재 자료로 보여 주며, 채점에서는 다른 자료도 넣어 확인해요. 필요한 결과만 출력해요.</p>",
+  "starter": "records = [{'name': '민수', 'failures': 2}, {'name': '지수', 'failures': 3}]\nlimit = 3\nselected = []\nfor record in records:\n    if record['failures'] >= limit:\n        selected.append(record['name'])\nprint(selected)\n",
+  "brief": {
+    "kind": "run",
+    "goal": "표의 규칙과 실제 실행 결과를 비교해요.",
+    "instructions": [
+      "실행 전에 결과를 예상해요.",
+      "준비된 코드를 실행한 뒤 값이나 개수를 하나씩 바꿔 확인해요."
+    ],
+    "blocks": []
+  },
+  "hints": [
+    "키를 먼저 찾는지, 목록의 자리부터 고르는지 표에 적어 보세요.",
+    "초기화·조회·갱신·출력의 위치를 구별해요."
+  ],
+  "solution": null,
+  "grading": {
+    "kind": "structured",
+    "inputs": {
+      "records": [
+        {
+          "name": "민수",
+          "failures": 2
+        },
+        {
+          "name": "지수",
+          "failures": 3
+        }
+      ],
+      "limit": 3
+    },
+    "cases": [
+      {
+        "values": {
+          "records": [
+            {
+              "name": "민수",
+              "failures": 2
+            },
+            {
+              "name": "지수",
+              "failures": 3
+            }
+          ],
+          "limit": 3
+        },
+        "output": "['지수']\n"
+      },
+      {
+        "values": {
+          "records": [],
+          "limit": 3
+        },
+        "output": "[]\n"
+      },
+      {
+        "values": {
+          "records": [
+            {
+              "name": "A",
+              "failures": 4
+            }
+          ],
+          "limit": 3
+        },
+        "output": "['A']\n"
+      }
+    ],
+    "result_format": "python",
+    "output": "['지수']\n",
+    "program": "records = [{'name': '민수', 'failures': 2}, {'name': '지수', 'failures': 3}]\nlimit = 3\nselected = []\nfor record in records:\n    if record['failures'] >= limit:\n        selected.append(record['name'])\nprint(selected)\n",
+    "feedback": "자료 모양과 키·자리 번호를 다시 확인해요. 빈 자료, 없는 키, 반복마다 초기화하는 위치와 조건의 경계도 살펴보세요."
+  }
+}

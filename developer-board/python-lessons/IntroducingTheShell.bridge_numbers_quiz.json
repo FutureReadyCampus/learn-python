@@ -1,0 +1,50 @@
+{
+  "lesson_id": "NumberTypes",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/12"
+    }
+  ],
+  "template": "quiz",
+  "id": "IntroducingTheShell.bridge_numbers_quiz",
+  "path": "/python/ch01-04-06",
+  "title": "계산과 수의 종류를 되짚어 봐요",
+  "text": "<p>이번 단원에서 살펴본 계산과 종류를 떠올려 봐요.</p>",
+  "questions": [
+    {
+      "id": "decimal-product",
+      "question": "print(1.5 * 2)를 실행하면 무엇이 나올까요?",
+      "choices": [
+        "3.0",
+        "1.51.5",
+        "1.5 * 2"
+      ],
+      "answer": 0,
+      "explanation": "*는 곱하기예요. 1.5와 2를 곱하면 3.0이 나와요."
+    },
+    {
+      "id": "number-kind-3-point-0",
+      "question": "print(type(3.0))의 결과에서 볼 수 있는 종류의 이름은 무엇일까요?",
+      "choices": [
+        "float",
+        "int"
+      ],
+      "answer": 0,
+      "explanation": "3.0은 소수점이 있는 수를 다루는 float 종류예요. 양이 같은 3은 int예요."
+    }
+  ],
+  "lesson": {
+    "title": "자료형 구별",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "자료형 구별",
+    "display_chapter": 1,
+    "display_order": 106,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "source_lesson_id": "IntroducingTheShell",
+  "reading": true,
+  "sidebar_title": "확인 문제",
+  "embedded_in": "IntroducingTheShell.bridge_numbers_explanation"
+}

@@ -1,0 +1,33 @@
+{
+  "lesson_id": "Bridge18_01Class",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/28"
+    }
+  ],
+  "lesson": {
+    "title": "class로 이름표를 만들어 봐요",
+    "chapterTitle": "클래스로 값을 나누어 보관해요",
+    "active": false
+  },
+  "template": "exercise",
+  "id": "Bridge18_01Class.bridge_class_exercise",
+  "path": "/python/ch18-01-02",
+  "title": "Jin의 이름표를 만들고 이름을 보여 줘요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>Jin</code></pre>",
+  "goal": "Jin의 이름표를 만들고 이름을 보여 줘요.",
+  "instructions": [
+    "준비된 Tag 클래스는 그대로 두세요.",
+    "Tag로 'Jin'의 이름표 객체를 만들어 badge에 담아 보세요.",
+    "badge에 저장된 label 값을 출력해 보세요."
+  ],
+  "starter": "class Tag:\n    def __init__(self, label):\n        self.label = label\n# Jin의 이름표를 만들고 글을 꺼내 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "Jin\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "class Tag:\n    def __init__(self, label):\n        self.label = label\nbadge = Tag('Jin')\nprint(badge.label)"
+  },
+  "sidebar_title": "이름표 객체"
+}

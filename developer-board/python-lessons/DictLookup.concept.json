@@ -1,0 +1,31 @@
+{
+  "lesson_id": "DictLookup",
+  "lesson": {
+    "title": "자리 대신 키로 값 찾기",
+    "sidebar_title": "자리 대신 키로 값 찾기",
+    "chapterTitle": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초",
+    "display_chapter_title": "딕셔너리 기초",
+    "display_chapter": 7,
+    "display_order": 702
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "DictLookup.concept",
+  "path": "/python/ch07-22-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "자리 대신 키로 값 찾기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>사과가 표의 몇 번째인지 세지 않고 이름으로 가격을 찾아봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>prices[&#x27;사과&#x27;]</td><td>사과라는 키의 값</td></tr><tr><td>prices[0]</td><td>0이라는 키의 값이지 첫 항목이 아님</td></tr><tr><td>키 → 값</td><td>값으로 키를 거꾸로 찾는 규칙이 아님</td></tr></tbody></table><p>대괄호 안에는 찾을 키를 써요. 변수에 담긴 키도 사용할 수 있어요. 키가 없으면 KeyError가 나요. 가격이 같은 상품이 여럿일 수 있으므로 값 하나가 키 하나를 정해 주지는 않아요.</p><pre><code>prices = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}\nitem = &#x27;배&#x27;\nprint(prices[item])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+}

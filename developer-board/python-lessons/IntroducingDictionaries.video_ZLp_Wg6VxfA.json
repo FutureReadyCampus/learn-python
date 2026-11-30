@@ -1,0 +1,40 @@
+{
+  "id": "IntroducingDictionaries.video_ZLp_Wg6VxfA",
+  "lesson_id": "IntroducingDictionaries",
+  "path": "/python/ch12-01-07",
+  "template": "explanation",
+  "title": "영상 · 딕셔너리",
+  "text": "<p>이름인 키와 실제 값을 짝지어 담는 모습을 봐요. 자리 번호로 꺼내는 리스트와 비교해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv13-ZLp_Wg6VxfA",
+    "video_id": "ZLp_Wg6VxfA",
+    "title": "1분 파이썬 - (22) 딕셔너리 1",
+    "creator": "나도코딩",
+    "duration_seconds": 89,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=ZLp_Wg6VxfA"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-ZLp_Wg6VxfA"
+    }
+  ],
+  "sidebar_title": "딕셔너리 영상",
+  "source_lesson_id": "IntroducingDictionaries",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "이름과 값을 짝지어 담기",
+    "chapterTitle": "딕셔너리 기초",
+    "sidebar_title": "이름과 값을 짝지어 담기",
+    "display_chapter": 7,
+    "display_order": 701,
+    "display_chapter_title": "딕셔너리 기초",
+    "chapter_sidebar_title": "딕셔너리 기초"
+  }
+}

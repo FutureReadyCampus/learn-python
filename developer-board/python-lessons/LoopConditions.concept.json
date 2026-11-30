@@ -1,0 +1,31 @@
+{
+  "lesson_id": "LoopConditions",
+  "lesson": {
+    "title": "각 값에 조건 적용하기",
+    "sidebar_title": "각 값에 조건 적용하기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 505,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "LoopConditions.concept",
+  "path": "/python/ch05-25-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "각 값에 조건 적용하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>여러 사람의 점수를 하나씩 읽고 각 점수에 맞는 안내를 출력해 봐요. Ch3에서 배운 분기를 반복마다 적용해요.</p><table><thead><tr><th>점수</th><th>안내</th></tr></thead><tbody><tr><td>80 이상</td><td>통과</td></tr><tr><td>60 이상 80 미만</td><td>보충</td></tr><tr><td>60 미만</td><td>재도전</td></tr></tbody></table><p>if/elif/else를 for의 본문 안에 두면 현재 항목의 점수를 매번 검사해요. 각 점수에는 한 안내만 선택돼요. 반대로 if 안에 for 전체를 두면 목록 처리를 시작할지 한 번 결정해요. 이번 목표는 각 항목을 검사하는 것이에요.</p><pre><code>scores = [85, 60, 40]\nfor score in scores:\n    if score &gt;= 80:\n        print(&#x27;통과&#x27;)\n    elif score &gt;= 60:\n        print(&#x27;보충&#x27;)\n    else:\n        print(&#x27;재도전&#x27;)</code></pre><p>점수를 59, 60, 79, 80으로 바꿔 경계마다 안내가 맞는지 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

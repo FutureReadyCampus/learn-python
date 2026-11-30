@@ -1,0 +1,66 @@
+{
+  "lesson_id": "BuildingNewLists",
+  "lesson": {
+    "title": "각 값을 바꿔 새 리스트 만들기",
+    "sidebar_title": "각 값을 바꿔 새 리스트 만들기",
+    "chapterTitle": "반복·선별·집계",
+    "display_chapter": 5,
+    "display_order": 507,
+    "display_chapter_title": "반복·선별·집계",
+    "chapter_sidebar_title": "반복·선별·집계"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "BuildingNewLists.quick_check",
+  "path": "/python/ch05-27-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "BuildingNewLists.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "결과 리스트 []는 어디서 만드나요?",
+      "choices": [
+        "반복 앞",
+        "반복 안 매번",
+        "출력 뒤"
+      ],
+      "answer": 0,
+      "explanation": "한 목록에 결과를 차례로 쌓아요."
+    },
+    {
+      "id": "q2",
+      "question": "항목 세 개를 각각 바꾸면 결과 항목 수는?",
+      "choices": [
+        "1개",
+        "3개",
+        "6개"
+      ],
+      "answer": 1,
+      "explanation": "각 입력 항목에 결과 항목 하나가 대응해요."
+    },
+    {
+      "id": "q3",
+      "question": "result.append(value) 뒤 result를 다시 대입해야 하나요?",
+      "choices": [
+        "아니요",
+        "항상 해야 해요",
+        "두 번 호출해야 해요"
+      ],
+      "answer": 0,
+      "explanation": "append는 목록을 직접 바꿔요."
+    }
+  ]
+}

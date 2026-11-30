@@ -1,0 +1,40 @@
+{
+  "id": "IntroducingElif.video_J9srd8Mfoyc",
+  "lesson_id": "ConditionElif",
+  "path": "/python/ch05-06-05",
+  "template": "explanation",
+  "title": "영상 · 복습 · elif",
+  "text": "<p>앞에서 본 조건문 영상을 복습해요. 여러 조건 중 처음 참이 된 갈래를 고르는 elif에 집중해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv11-J9srd8Mfoyc",
+    "video_id": "J9srd8Mfoyc",
+    "title": "1분 파이썬 - (27) if 조건문 2",
+    "creator": "나도코딩",
+    "duration_seconds": 109,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "나도코딩",
+      "url": "https://www.youtube.com/watch?v=J9srd8Mfoyc"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-J9srd8Mfoyc"
+    }
+  ],
+  "sidebar_title": "복습 · elif 영상",
+  "source_lesson_id": "IntroducingElif",
+  "display_order": 0,
+  "file_edition_active": true,
+  "lesson": {
+    "title": "여러 갈래 중 하나 고르기",
+    "chapterTitle": "조건문·논리 연산",
+    "sidebar_title": "여러 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 305,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산"
+  }
+}

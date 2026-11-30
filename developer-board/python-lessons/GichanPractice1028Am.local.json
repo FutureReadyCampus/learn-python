@@ -1,0 +1,20 @@
+{
+  "id": "GichanPractice1028Am.local",
+  "lesson_id": "GichanPractice1028Am",
+  "lesson": {
+    "title": "Assignment 09 · 입력과 결과가 있는 함수 만들기",
+    "chapterTitle": "Assignment 09 · 입력과 결과가 있는 함수 만들기",
+    "display_chapter": 9,
+    "display_order": 902,
+    "display_chapter_title": "함수·입력·반환",
+    "chapter_sidebar_title": "함수·입력·반환",
+    "sidebar_title": "A09 · 함수 입력·반환"
+  },
+  "template": "assignment",
+  "path": "/python/ch21-10-01",
+  "title": "Assignment 09 · 입력과 결과가 있는 함수 만들기",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "sidebar_title": "A09 · 함수 입력·반환"
+}

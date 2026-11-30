@@ -1,0 +1,66 @@
+{
+  "lesson_id": "JsonRead",
+  "lesson": {
+    "title": "모듈을 불러와 JSON 읽기",
+    "sidebar_title": "모듈을 불러와 JSON 읽기",
+    "chapterTitle": "중첩 자료·JSON",
+    "chapter_sidebar_title": "중첩 자료·JSON",
+    "display_chapter_title": "중첩 자료·JSON",
+    "display_chapter": 8,
+    "display_order": 806
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 3.12 · 딕셔너리",
+      "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+    },
+    {
+      "label": "문법 참고: Python 3.12 · JSON",
+      "url": "https://docs.python.org/3.12/library/json.html"
+    }
+  ],
+  "id": "JsonRead.quick_check",
+  "path": "/python/ch08-26-03",
+  "display_order": 900,
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "embedded_in": "JsonRead.concept",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "json.loads(text)의 방향은?",
+      "choices": [
+        "문자열 → Python 값",
+        "Python 값 → 파일",
+        "목록 → 자리 번호"
+      ],
+      "answer": 0,
+      "explanation": "문자열을 해석해 자료로 읽어요."
+    },
+    {
+      "id": "q2",
+      "question": "import json이 하는 일은?",
+      "choices": [
+        "도구 묶음을 불러와요",
+        "함수를 직접 정의해요",
+        "인터넷에서 주문을 받아요"
+      ],
+      "answer": 0,
+      "explanation": "표준 모듈을 사용하도록 불러와요."
+    },
+    {
+      "id": "q3",
+      "question": "JSON 객체의 키와 문자열 값은 어떤 따옴표를 쓰나요?",
+      "choices": [
+        "작은따옴표만",
+        "큰따옴표",
+        "따옴표 없이"
+      ],
+      "answer": 1,
+      "explanation": "JSON 형식의 문자열에는 큰따옴표를 써요."
+    }
+  ]
+}

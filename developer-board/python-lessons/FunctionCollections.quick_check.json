@@ -1,0 +1,59 @@
+{
+  "id": "FunctionCollections.quick_check",
+  "lesson_id": "FunctionCollections",
+  "lesson": {
+    "title": "리스트와 딕셔너리를 함수에 전달하기",
+    "sidebar_title": "리스트와 딕셔너리를 함수에 전달하기",
+    "chapterTitle": "프로그램 구성과 검증",
+    "chapter_sidebar_title": "프로그램 구성과 검증",
+    "display_chapter_title": "프로그램 구성과 검증",
+    "display_chapter": 10,
+    "display_order": 1002,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch10-22-02",
+  "template": "quiz",
+  "title": "개념 확인",
+  "sidebar_title": "개념 확인",
+  "text": "",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 900,
+  "embedded_in": "FunctionCollections.concept",
+  "questions": [
+    {
+      "question": "add_water(bag)를 호출한 뒤 bag은?",
+      "choices": [
+        "['모자']",
+        "['모자', '물']",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "같은 리스트에 append를 적용했어요.",
+      "id": "q1"
+    },
+    {
+      "question": "with_water가 돌려주는 것은?",
+      "choices": [
+        "새 리스트",
+        "항상 None",
+        "원래 함수 이름"
+      ],
+      "answer": 0,
+      "explanation": "리스트 + 연산으로 새 목록을 만들어요.",
+      "id": "q2"
+    },
+    {
+      "question": "함수가 원본을 변경했는지 확인하려면?",
+      "choices": [
+        "함수 이름만 봐요",
+        "출력이 없으면 변경도 없어요",
+        "호출 뒤 원본의 내용도 확인해요"
+      ],
+      "answer": 2,
+      "explanation": "return 여부와 원본 변경 여부는 별개예요.",
+      "id": "q3"
+    }
+  ]
+}

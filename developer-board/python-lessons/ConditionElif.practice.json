@@ -1,0 +1,97 @@
+{
+  "id": "ConditionElif.practice",
+  "lesson_id": "ConditionElif",
+  "lesson": {
+    "title": "여러 갈래 중 하나 고르기",
+    "sidebar_title": "여러 갈래 중 하나 고르기",
+    "display_chapter": 3,
+    "display_order": 305,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산",
+    "chapterTitle": "조건문·논리 연산"
+  },
+  "path": "/python/ch03-15-02",
+  "display_order": 70,
+  "template": "exercise",
+  "title": "10점 이상은 금, 5점 이상 10점 미만은 은, 나머지는 동을 출력해요.",
+  "sidebar_title": "직접 풀기",
+  "text": "<p>10점 이상은 금, 5점 이상 10점 미만은 은, 나머지는 동을 출력해요.</p><p>앞의 입력 값은 검사에 사용할 자료예요. 이 부분은 그대로 두고 아래에 코드를 작성해요. 실행 결과는 현재 입력으로 보여 주고, 채점에서는 다른 값도 바꿔 확인해요.</p>",
+  "starter": "points = 8\nif False:  # 금 등급 조건\n    print(\"금\")\nelif False:  # 은 등급 조건\n    print(\"은\")\nelse:\n    print(\"동\")\n",
+  "brief": {
+    "kind": "write",
+    "goal": "10점 이상은 금, 5점 이상 10점 미만은 은, 나머지는 동을 출력해요.",
+    "instructions": [
+      "points는 그대로 두고 높은 기준부터 if/elif/else로 판단해요.",
+      "어떤 점수에서도 등급 하나만 출력해요."
+    ],
+    "blocks": []
+  },
+  "grading": {
+    "kind": "conditional",
+    "inputs": {
+      "points": 8
+    },
+    "cases": [
+      {
+        "values": {
+          "points": 0
+        },
+        "output": "동\n"
+      },
+      {
+        "values": {
+          "points": 4
+        },
+        "output": "동\n"
+      },
+      {
+        "values": {
+          "points": 5
+        },
+        "output": "은\n"
+      },
+      {
+        "values": {
+          "points": 9
+        },
+        "output": "은\n"
+      },
+      {
+        "values": {
+          "points": 10
+        },
+        "output": "금\n"
+      },
+      {
+        "values": {
+          "points": 11
+        },
+        "output": "금\n"
+      }
+    ],
+    "output": "은\n",
+    "program": "points = 8\nif points >= 10:\n    print(\"금\")\nelif points >= 5:\n    print(\"은\")\nelse:\n    print(\"동\")\n",
+    "feedback": "규칙을 다시 확인해요. 앞의 입력 값을 그대로 두고, 경계와 다른 입력에서도 맞는 조건식·출력 순서를 작성해 보세요."
+  },
+  "hints": [
+    "먼저 입력 값과 비교할 기준을 구별해 보세요.",
+    "한 입력에서만 맞는 결과를 직접 출력하기보다, 변수와 조건식으로 규칙을 표현해요."
+  ],
+  "solution": null,
+  "sources": [
+    {
+      "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
+      "url": "https://github.com/physical-spark/computationalthinking/tree/main/content/python-lessons"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 조건문",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · 논리 연산",
+      "url": "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not"
+    }
+  ],
+  "origin": "authored",
+  "file_edition_active": true
+}

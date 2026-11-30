@@ -1,0 +1,179 @@
+{
+  "index": 2,
+  "text": "<p><strong><code>sum</code></strong>: 숫자가 든 이터러블(리스트처럼 값을 하나씩 꺼낼 수 있는 것)을 모두 더해요. 쓰는 법은 이래요:</p>\n<pre data-file-role=\"reference\" data-file-source=\"MoreListFunctionsAndMethods.sum_predict_exercise\"><code>sum(some_list)</code></pre>\n<p>파일 코드 창에 다음 줄을 적고 실행해 봐요:</p>\n<pre data-file-role=\"task\" data-file-source=\"MoreListFunctionsAndMethods.sum_predict_exercise\"><code>print(sum([5, 3, 4]))</code></pre>",
+  "name": "sum_predict_exercise",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "s",
+      "u",
+      "m",
+      "(",
+      "[",
+      "5",
+      ",",
+      " ",
+      "3",
+      ",",
+      " ",
+      "4",
+      "]",
+      ")",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    },
+    {
+      "type": "custom",
+      "message": "<p><code>&gt;&gt;&gt;</code></p>\n<p>이 단계에서는 짧은 코드를 시험해 봐요. 파일 코드 창에 적고 실행 버튼을 눌러 보세요. 계산한 값이 결과 칸에 바로 나와요.</p>"
+    }
+  ],
+  "id": "MoreListFunctionsAndMethods.sum_predict_exercise",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c06_lists.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "필요한 일을 골라요",
+    "why": "정렬, 합계, 개수 중 필요한 일을 골라요. 빈 목록이나 같은 값이 여러 번 나오는 경우도 확인해요.",
+    "question": "생각한 답과 실행한 답이 같았나요? 어떤 답이 필요해서 이 명령을 골랐나요? 빈 리스트에 써도 괜찮을까요?",
+    "activity": "답을 먼저 생각해요"
+  },
+  "previous_exercise": "MoreListFunctionsAndMethods.in_predict_exercise",
+  "title": "목록의 수를 모두 더해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 29,
+  "original_stage": 3,
+  "original_en": "<p><strong><code>sum</code></strong>: Add up an iterable of numbers using the syntax</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"n\">some_list</span><span class=\"p\">)</span>\n</span></code></pre>\n<p>For example run this line in the shell:</p>\n<pre><code class=\"codehilite\"><span><span class=\"nb\">sum</span><span class=\"p\">([</span><span class=\"mi\">5</span><span class=\"p\">,</span> <span class=\"mi\">3</span><span class=\"p\">,</span> <span class=\"mi\">4</span><span class=\"p\">])</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "sum([5, 3, 4])",
+    "form": "expression",
+    "prepared": "",
+    "example": "print(sum([5, 3, 4]))",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "12\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": [
+      "10",
+      "12",
+      "7",
+      "오류"
+    ],
+    "answer": "12"
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "sum이 구한 리스트의 합계를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "12\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch06-08-03",
+  "lesson_id": "MoreListFunctionsAndMethods",
+  "grading": {
+    "kind": "native",
+    "step_id": "MoreListFunctionsAndMethods.sum_predict_exercise"
+  },
+  "sidebar_title": "합계",
+  "lesson": {
+    "title": "리스트 함수와 메서드를 더 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기"
+  }
+}

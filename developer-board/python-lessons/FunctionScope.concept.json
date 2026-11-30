@@ -1,0 +1,39 @@
+{
+  "id": "FunctionScope.concept",
+  "lesson_id": "FunctionScope",
+  "lesson": {
+    "title": "함수 안과 밖의 변수 구별하기",
+    "sidebar_title": "함수 안과 밖의 변수 구별하기",
+    "chapterTitle": "함수 기초",
+    "chapter_sidebar_title": "함수 기초",
+    "display_chapter_title": "함수 기초",
+    "display_chapter": 9,
+    "display_order": 906,
+    "active": true,
+    "withdrawn": false
+  },
+  "path": "/python/ch09-26-01",
+  "template": "explanation",
+  "title": "함수 안과 밖의 변수 구별하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>바깥에서 세는 연필 개수와 함수가 계산하는 개수는 서로 다른 이름표로 다룰 수 있어요. 같은 이름이 보인다고 같은 값을 바꾼다고 생각하지 않도록 실행 순서를 따라가 봐요.</p><pre data-example=\"local-scope\"><code>count = 10\n\ndef add_one(count):\n    result = count + 1\n    return result\n\nprint(add_one(2))\nprint(add_one(5))\nprint(count)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>3\n6\n10\n</code></pre></details><table><thead><tr><th>위치·호출</th><th>count</th><th>result</th></tr></thead><tbody><tr><td>함수 밖</td><td>10</td><td>함수 밖에서는 이 지역 이름을 사용할 수 없어요.</td></tr><tr><td>add_one(2)</td><td>2</td><td>3</td></tr><tr><td>add_one(5)</td><td>5</td><td>6</td></tr></tbody></table><p>매개변수와 함수 안에서 대입한 이름은 그 함수 호출에서 쓰는 <strong>지역 변수</strong>예요. 함수 밖의 count와 매개변수 count는 별개의 이름이에요. 다음 호출은 새로 받은 값으로 시작해요. 밖에서 결과가 필요하면 return으로 전달해요. 위 코드를 실행한 뒤 함수 밖에서 <code>print(result)</code>를 쓰면 <code>NameError</code>가 나요.</p><h3>함수 밖의 값에 기대면 결과가 달라질 수 있어요</h3><pre data-example=\"outside-dependency\"><code>fee = 1\n\ndef with_fee(price):\n    return price + fee\n\nprint(with_fee(4))\nfee = 3\nprint(with_fee(4))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>5\n7\n</code></pre></details><p>함수는 밖에 있는 fee를 읽을 수도 있어요. 다만 같은 4를 전달해도 바깥 값이 바뀌면 결과가 달라져요. 필요한 값을 매개변수로 받으면 함수가 무엇에 의존하는지 호출에서 볼 수 있어요.</p><pre data-example=\"explicit-dependency\"><code>def with_fee(price, fee):\n    return price + fee\n\nprint(with_fee(4, 1))\nprint(with_fee(4, 3))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>5\n7\n</code></pre></details><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "origin": "authored",
+  "file_edition_active": true,
+  "display_order": 10,
+  "starter": "",
+  "mode": "editor",
+  "sources": [
+    {
+      "label": "Python 공식 문서 · 함수",
+      "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "label": "Python 공식 문서 · 모듈",
+      "url": "https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+      "label": "Python 공식 문서 · 오류와 예외",
+      "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ]
+}

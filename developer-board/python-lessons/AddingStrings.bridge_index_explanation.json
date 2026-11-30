@@ -1,0 +1,26 @@
+{
+  "lesson_id": "ListPositions",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "explanation",
+  "id": "AddingStrings.bridge_index_explanation",
+  "path": "/python/ch02-02-04",
+  "title": "글자의 자리를 찾아봐요",
+  "text": "<p>예약 코드에서 첫 글자만 확인하고 싶어요. 문자열 뒤에 <code>[0]</code>을 붙이면 맨 앞 글자를 꺼내요. 이 위치 번호를 인덱스(index)라고 해요.</p><table><thead><tr><th>글자</th><th>B</th><th>U</th><th>S</th></tr></thead><tbody><tr><td>앞에서 센 번호</td><td>0</td><td>1</td><td>2</td></tr><tr><td>뒤에서 센 번호</td><td>-3</td><td>-2</td><td>-1</td></tr></tbody></table><p>번호는 0부터 세어요. <code>[-1]</code>은 맨 뒤 글자예요. 글자가 세 개인데 <code>[3]</code>을 찾으면 그 자리가 없어서 <code>IndexError</code>가 나요. 없는 위치를 요청했다는 뜻이에요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>print(&#x27;BUS&#x27;[0])</code></pre><p><strong>실행 결과</strong></p><pre><code>B</code></pre>",
+  "sidebar_title": "글자의 위치",
+  "lesson": {
+    "title": "개수와 자리 구별하기",
+    "sidebar_title": "개수와 자리 구별하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 402,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "source_lesson_id": "AddingStrings",
+  "display_order": 100
+}

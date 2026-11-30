@@ -1,0 +1,146 @@
+{
+  "index": 0,
+  "text": "<p>이제 숫자 대신 글을 다뤄 봐요. 이런 글자 조각을 문자열(String)이라고 해요. <code>'hello'</code>처럼 따옴표로 시작과 끝을 표시해요.</p><p>따옴표가 있으면 같은 기호도 다르게 다뤄요. 두 코드를 비교해 봐요.</p><table><thead><tr><th>코드</th><th>실행 결과</th></tr></thead><tbody><tr><td><code>print(1+2)</code></td><td><code>3</code></td></tr><tr><td><code>print('1+2')</code></td><td><code>1+2</code></td></tr></tbody></table><p>따옴표가 없으면 <code>1+2</code>를 계산해요. 따옴표로 감싸면 <code>1+2</code> 전체가 글자예요. 이때 <code>+</code>도 글자라서 덧셈하지 않아요. 바깥 따옴표는 출력되지 않아요.</p><p>이제 문자열을 <code>print(...)</code> 안에 넣고 파일을 실행해 봐요. 따옴표도 코드에 함께 적어요. 실행 결과에는 따옴표 안의 내용인 <code>hello</code>가 나와요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingStrings.hello_string\"><code>print(&#x27;hello&#x27;)</code></pre><h3>다른 글자도 예상해 봐요</h3><p><code>print('3+4')</code>를 실행하면 <code>7</code>, <code>3+4</code>, <code>'3+4'</code> 중 무엇이 나올까요? 따옴표 안의 내용과 바깥의 표시를 나누어 생각해 보세요. 뒤의 예측 퀴즈에서 답과 이유를 확인해요.</p>",
+  "name": "hello_string",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "p",
+      "r",
+      "i",
+      "n",
+      "t",
+      "(",
+      "'",
+      "h",
+      "e",
+      "l",
+      "l",
+      "o",
+      "'",
+      ")"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "verbatim"
+    },
+    {
+      "type": "program_in_text"
+    }
+  ],
+  "id": "IntroducingStrings.hello_string",
+  "mode": "editor",
+  "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c02_string_basics.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "글자와 명령을 구별해요",
+    "why": "따옴표는 글자 조각의 양 끝을 표시해요. 컴퓨터가 할 일과 그 일에 쓸 글자를 따로 보는 연습이에요.",
+    "question": "따옴표 사이에는 어떤 글자가 있나요? 양 끝의 따옴표를 빼면 컴퓨터가 같은 뜻으로 읽을까요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "title": "글자로 인사해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 3,
+  "original_stage": 1,
+  "original_en": "<p>Python lets you do much more than calculate. In fact, we're not going to touch numbers or maths for a while. Instead, we're going to look at <em>strings</em>. Strings are essentially snippets of text. For example, enter the following into the shell, quotes (<code>'</code>) included:</p>\n<pre><code class=\"codehilite\"><span><span class=\"s1\">'hello'</span>\n</span></code></pre>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "'hello'",
+    "form": "expression",
+    "prepared": "",
+    "example": "print('hello')",
+    "starter": "# 아래에 이번 단계의 코드를 써 주세요.\n",
+    "expected_error": null,
+    "expected_output": "hello\n",
+    "observation": "print",
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "run",
+    "goal": "문자열 hello를 print로 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "file_expectation": {
+    "output": "hello\n",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch02-01-01",
+  "lesson_id": "IntroducingStrings",
+  "grading": {
+    "kind": "native",
+    "step_id": "IntroducingStrings.hello_string"
+  },
+  "sidebar_title": "문자열 출력",
+  "lesson": {
+    "title": "문자열",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "문자열",
+    "display_chapter": 1,
+    "display_order": 105,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  },
+  "display_order": 1
+}

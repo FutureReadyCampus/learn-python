@@ -1,0 +1,40 @@
+{
+  "id": "IntroducingIfStatements.video_HpiyWggNgyU",
+  "lesson_id": "ConditionRules",
+  "path": "/python/ch05-01-08",
+  "template": "explanation",
+  "title": "영상 · 조건 검사와 보안",
+  "text": "<p>조건 검사를 빠뜨리면 어떤 일이 생기는지 사례로 살펴봐요. 다음 실습에서는 허용할 때와 거절할 때의 규칙을 코드로 확인해요.</p>",
+  "video": {
+    "id": "ros-0923-am-conditions-loops-counting-sv03-HpiyWggNgyU",
+    "video_id": "HpiyWggNgyU",
+    "title": "if문 하나 까먹었다고 개인정보 90만개 털린 사건",
+    "creator": "코딩애플",
+    "duration_seconds": 261,
+    "start": 0,
+    "end": null
+  },
+  "sources": [
+    {
+      "label": "코딩애플",
+      "url": "https://www.youtube.com/watch?v=HpiyWggNgyU"
+    },
+    {
+      "label": "홍정민 수업 YouTube Library",
+      "url": "https://studio.futurereadycampus.com/course-network/wiki/youtube-library/#video-HpiyWggNgyU"
+    }
+  ],
+  "sidebar_title": "조건 검사와 보안 영상",
+  "display_order": 0,
+  "source_lesson_id": "IntroducingIfStatements",
+  "file_edition_active": true,
+  "lesson": {
+    "title": "규칙을 코드로 만들고 검증하기",
+    "chapterTitle": "조건문·논리 연산",
+    "sidebar_title": "규칙을 코드로 만들고 검증하기",
+    "display_chapter": 3,
+    "display_order": 310,
+    "display_chapter_title": "조건문·논리 연산",
+    "chapter_sidebar_title": "조건문·논리 연산"
+  }
+}

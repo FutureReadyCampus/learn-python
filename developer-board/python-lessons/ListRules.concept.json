@@ -1,0 +1,31 @@
+{
+  "lesson_id": "ListRules",
+  "lesson": {
+    "title": "목록 변경을 예상하고 검증하기",
+    "sidebar_title": "목록 변경을 예상하고 검증하기",
+    "chapterTitle": "리스트 기초",
+    "display_chapter": 4,
+    "display_order": 407,
+    "display_chapter_title": "리스트 기초",
+    "chapter_sidebar_title": "리스트 기초"
+  },
+  "origin": "authored",
+  "file_edition_active": true,
+  "sources": [
+    {
+      "label": "문법 참고: Python 공식 문서 · 리스트와 반복",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+    },
+    {
+      "label": "문법 참고: Python 공식 문서 · for와 range",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+    }
+  ],
+  "id": "ListRules.concept",
+  "path": "/python/ch04-27-01",
+  "display_order": 0,
+  "template": "explanation",
+  "title": "목록 변경을 예상하고 검증하기",
+  "sidebar_title": "개념 공부",
+  "text": "<p>행사 준비물 목록을 수정하고 마지막 항목을 취소해 봐요. 한 줄을 실행할 때마다 목록이 어떻게 바뀌는지 적어 보아요.</p><table><thead><tr><th>순서</th><th>할 일</th></tr></thead><tbody><tr><td>1</td><td>첫 항목 바꾸기</td></tr><tr><td>2</td><td>끝에 새 항목 추가</td></tr><tr><td>3</td><td>마지막 항목 취소</td></tr></tbody></table><p>처음 목록과 각 줄을 실행한 뒤의 목록을 나란히 적으면 수정 순서를 검증할 수 있어요. 추가 뒤에 마지막 항목을 빼면 방금 추가한 값이 없어져요. 다른 순서로 실행하면 결과가 달라질 수 있어요.</p><pre><code>items = [&#x27;물&#x27;, &#x27;모자&#x27;]\nreplacement = &#x27;차&#x27;\nextra = &#x27;우산&#x27;\nitems[0] = replacement\nitems.append(extra)\nitems.pop()\nprint(items)</code></pre><p>append와 pop의 순서를 바꿨을 때 결과가 달라지는 이유를 설명해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+}

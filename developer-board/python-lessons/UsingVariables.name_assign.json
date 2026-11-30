@@ -1,0 +1,149 @@
+{
+  "index": 0,
+  "text": "<p>앞에서는 <code>word = 'Hello'</code>로 <code>word</code>라는 이름에 문자열을 대입했어요. 이번에는 <code>your_name</code>이라는 이름에 다른 문자열을 대입해 봐요.</p><p>이름에 들어 있는 <code>_</code>는 밑줄(underscore)이에요. 여러 단어로 이름을 만들 때 단어 사이에 넣어요. 보통 Shift 키와 빼기 기호 <code>-</code> 키를 함께 눌러 입력할 수 있어요.</p><p>문자열을 대입하는 줄만 실행해요. 출력이 없는 것이 정상이에요. 다음 단계에서 이 이름의 값을 사용해 볼 거예요.</p>",
+  "name": "name_assign",
+  "hints": [],
+  "solution": {
+    "tokens": [
+      "y",
+      "o",
+      "u",
+      "r",
+      "_",
+      "n",
+      "a",
+      "m",
+      "e",
+      " ",
+      "=",
+      " ",
+      "'",
+      "A",
+      "l",
+      "e",
+      "x",
+      "'"
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "maskedIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "lines": null
+  },
+  "prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "requirements": [
+    {
+      "type": "custom",
+      "message": "<p><code>word = 'Hello'</code>에서 <code>word</code>를 <code>your_name</code>로 바꾸고 실행해 봐요.</p>"
+    }
+  ],
+  "id": "UsingVariables.name_assign",
+  "mode": "editor",
+  "starter": "# 이름에 값을 대입해 주세요.\n",
+  "reading": false,
+  "sources": [
+    {
+      "label": "문제 원전: futurecoder · Alex Hall · MIT",
+      "url": "https://github.com/alexmojaki/futurecoder/blob/def491c2a348371f56249d05c64e0cf70f33ac2b/core/chapters/c03_variables.py",
+      "revision": "def491c2a348371f56249d05c64e0cf70f33ac2b"
+    }
+  ],
+  "thinking": {
+    "focus": "바뀌는 부분을 찾아요",
+    "why": "문장에서 늘 같은 부분과 달라지는 값을 찾아봐요. 같은 코드를 다른 값에도 쓰는 연습이에요.",
+    "question": "값이 달라져도 그대로 둘 부분은 어디인가요? 바꿀 부분은 무엇인가요?",
+    "activity": "바꿔 보고 이야기해요"
+  },
+  "title": "내 이름을 기억해 볼까요?",
+  "origin": "futurecoder",
+  "original_page": 6,
+  "original_stage": 1,
+  "original_en": "<p>Previously we made a variable called <code>word</code> with the value <code>'Hello'</code> with this code:</p>\n<pre><code class=\"codehilite\"><span><span class=\"n\">word</span> <span class=\"o\">=</span> <span class=\"s1\">'Hello'</span>\n</span></code></pre>\n<p>Now make a variable called <code>your_name</code> whose value is another string.</p>\n<p>(The character <code>_</code> in <code>your_name</code> is called an <em>underscore</em>. Use it to separate words when you want a variable name containing multiple words. You can type it on most keyboards by pressing Shift and hyphen/dash/minus (<code>-</code>).)</p>",
+  "file_edition": "ko-file-v1",
+  "file": {
+    "original_mode": "shell",
+    "original_program": "your_name = 'Alex'",
+    "form": "assignment",
+    "prepared": "",
+    "example": "your_name = 'Alex'",
+    "starter": "# 이름에 값을 대입해 주세요.\n",
+    "expected_error": null,
+    "expected_output": "",
+    "observation": null,
+    "stdin": ""
+  },
+  "original_prediction": {
+    "choices": null,
+    "answer": null
+  },
+  "brief": {
+    "kind": "write",
+    "goal": "your_name이라는 이름에 문자열을 대입해요.",
+    "instructions": [
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "file_expectation": {
+    "output": "",
+    "error": null,
+    "stdin": ""
+  },
+  "template": "exercise",
+  "path": "/python/ch03-02-01",
+  "lesson_id": "UsingVariables",
+  "grading": {
+    "kind": "native",
+    "step_id": "UsingVariables.name_assign"
+  },
+  "sidebar_title": "이름 저장",
+  "lesson": {
+    "title": "변수 활용과 재대입",
+    "chapterTitle": "계산·변수·문자열·자료형",
+    "sidebar_title": "변수 활용과 재대입",
+    "display_chapter": 1,
+    "display_order": 110,
+    "display_chapter_title": "계산·변수·문자열·자료형",
+    "chapter_sidebar_title": "계산·변수·문자열·자료형"
+  }
+}

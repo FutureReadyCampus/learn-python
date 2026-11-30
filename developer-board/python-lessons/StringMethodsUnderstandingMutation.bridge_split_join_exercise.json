@@ -1,0 +1,36 @@
+{
+  "lesson_id": "StringMethodsUnderstandingMutation",
+  "sources": [
+    {
+      "label": "개념 참고: 점프 투 파이썬 · 박응용 (설명과 문제는 별도 작성)",
+      "url": "https://wikidocs.net/13"
+    }
+  ],
+  "template": "exercise",
+  "id": "StringMethodsUnderstandingMutation.bridge_split_join_exercise",
+  "path": "/python/ch06-09-07",
+  "title": "쉼표로 온 과일 목록을 보기 좋게 이어 봐요.",
+  "text": "<p>이번에는 다른 값으로 직접 바꿔 봐요.</p><p><strong>화면에 나올 결과</strong></p><pre><code>pear + plum</code></pre>",
+  "goal": "쉼표로 온 과일 목록을 보기 좋게 이어 봐요.",
+  "instructions": [
+    "line = 'pear,plum'은 그대로 두세요.",
+    "split()으로 쉼표에서 나눈 문자열 목록을 items에 담아 보세요.",
+    "join()으로 항목 사이에 ' + '를 넣어 하나의 문자열로 이어 출력해 보세요. + 양쪽의 빈칸도 넣어요."
+  ],
+  "starter": "line = 'pear,plum'\n# 나눈 목록을 items에 담고 다시 이어 보세요.\n",
+  "grading": {
+    "kind": "program",
+    "output": "pear + plum\n",
+    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
+    "program": "line = 'pear,plum'\nitems = line.split(',')\nprint(' + '.join(items))"
+  },
+  "sidebar_title": "과일 목록 연결",
+  "lesson": {
+    "title": "문자열 메서드와 불변성을 알아봐요",
+    "display_chapter": 11,
+    "display_order": 1100,
+    "display_chapter_title": "선택 학습 · 더 알아보기",
+    "chapter_sidebar_title": "선택 학습 · 더 알아보기",
+    "withdrawn": true
+  }
+}

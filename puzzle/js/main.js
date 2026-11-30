@@ -325,9 +325,9 @@ async function win(){
   const last=li===LEVELS.length-1;
   const end=li===lv.course.to;
   const courseDone=end&&LEVELS.slice(lv.course.from,lv.course.to+1).every(level=>solved.has(level.id));
-  $('#w-t').textContent=complete?'파이썬 퍼즐 완주!':courseDone?`${lv.course.name} 완료!`:'성공!';
+  $('#w-t').textContent=complete?'Python Quest 완주!':courseDone?`${lv.course.name} 완료!`:'성공!';
   const message=[tx(lv.concept)];
-  if(complete)message.push('모든 퍼즐을 풀었어요. 이제 Python 개발자 보드에서 출력값을 예상하고 직접 코드를 실행해 봐요.');
+  if(complete)message.push('모든 퍼즐을 풀었어요. 다음 단계에서는 문제를 작은 단계로 나누고, 코드로 결과를 확인해요.');
   else if(last)message.push('아직 풀지 않은 퍼즐을 이어서 풀어 봐요.');
   else if(courseDone)message.push(lv.course.done);
   $('#w-c').textContent=message.join('\n\n');

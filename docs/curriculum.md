@@ -1,4 +1,4 @@
-# 파이썬 퍼즐 목차 초안 (v0.1)
+# Python Quest 목차 초안 (v0.1)
 
 Course → Unit → Lesson 3단계 구조입니다.
 Swift Playgrounds 세 권의 **주제 순서만 참고**하고, 레슨 제목, 설명 문장, 퍼즐 맵은 모두 새로 씁니다.

@@ -1,0 +1,5032 @@
+{
+  "IntroducingTheShell.first_expression": {
+    "kind": "run",
+    "goal": "print(1+2)를 파일로 실행해 계산한 값 3을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingTheShell.more_calculation": {
+    "kind": "write",
+    "goal": "다른 계산식을 print 안에 넣어 실행하고 결과를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "NavigatingShellHistory.remainder": {
+    "kind": "write",
+    "goal": "사탕 17개를 5개씩 담고 남는 개수를 구해요.",
+    "instructions": [
+      "17과 5, 나머지 연산자 %를 사용한 계산식 한 개를 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "NavigatingShellHistory.square": {
+    "kind": "write",
+    "goal": "한 변에 6개씩 놓는 정사각형 바닥의 타일 수를 구해요.",
+    "instructions": [
+      "가로도 세로도 타일 6개씩이에요.",
+      "6과 2, 제곱 연산자 **를 사용한 계산식 한 개를 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "IntroducingStrings.hello_string": {
+    "kind": "run",
+    "goal": "문자열 hello를 print로 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "AddingStrings.hello_world_concat": {
+    "kind": "run",
+    "goal": "두 문자열을 이어 붙인 값을 print로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "AddingStrings.hello_world_space": {
+    "kind": "write",
+    "goal": "문자열 두 조각 이상을 이어 hello world를 출력해요.",
+    "instructions": [
+      "준비된 print 코드를 살펴봐요. 지금은 두 단어 사이에 공백이 없어요.",
+      "따옴표 안에 공백 한 칸을 넣어 문자열을 연결하고 파일을 실행해요.",
+      "출력 내용이 hello world인지 확인해요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.number_assign": {
+    "kind": "run",
+    "goal": "연필 수 7을 pencils라는 이름으로 기억해요.",
+    "instructions": [
+      "준비된 줄 아래에 pencils = 7을 쓰고 실행해 보세요.",
+      "화면에 글자가 나오지 않아도 괜찮아요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.number_read": {
+    "kind": "run",
+    "goal": "pencils로 기억한 연필 수를 화면에 보여 줘요.",
+    "instructions": [
+      "준비된 pencils = 7은 그대로 두어요.",
+      "마지막 줄에 print(pencils)를 적고 실행해 보세요. pencils에는 따옴표를 붙이지 않아요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.number_change": {
+    "kind": "write",
+    "goal": "pencils의 현재 값을 7에서 9로 바꿔 보여 줘요.",
+    "instructions": [
+      "첫 줄의 pencils = 7과 마지막 print(pencils)는 그대로 두어요.",
+      "가운데 빈자리에 pencils가 새 값 9를 기억하도록 한 줄을 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.word_assign": {
+    "kind": "run",
+    "goal": "word에 문자열 Hello를 대입해요. 이 단계는 출력이 없어요.",
+    "instructions": [
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingVariables.word_check": {
+    "kind": "run",
+    "goal": "준비된 word의 값을 print(word)로 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingVariables.word_string_check": {
+    "kind": "run",
+    "goal": "print(word)와 print('word')의 차이를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingVariables.sunshine_undefined_check": {
+    "kind": "run",
+    "goal": "정의하지 않은 sunshine 이름을 읽을 때의 NameError를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 NameError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingVariables.type_number": {
+    "kind": "run",
+    "goal": "pencils에 든 값의 종류를 화면에 보여 줘요.",
+    "instructions": [
+      "준비된 pencils = 7은 그대로 두어요.",
+      "마지막 줄에 print(type(pencils))를 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.type_text": {
+    "kind": "run",
+    "goal": "tag에 든 글자 값의 종류를 화면에 보여 줘요.",
+    "instructions": [
+      "준비된 tag = '7'은 그대로 두어요.",
+      "마지막 줄에 print(type(tag))를 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.convert_number": {
+    "kind": "run",
+    "goal": "글자로 적힌 개수를 정수로 바꿔 두 자루를 더해요.",
+    "instructions": [
+      "준비된 첫 줄과 마지막 줄은 그대로 두어요.",
+      "가운데 빈자리에 count = int(text_count)를 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "IntroducingVariables.convert_text": {
+    "kind": "run",
+    "goal": "연필 수를 글자로 바꿔 7자루라는 안내문을 만들어요.",
+    "instructions": [
+      "준비된 첫 줄과 마지막 줄은 그대로 두어요.",
+      "가운데 빈자리에 label = str(count)를 적고 실행해 보세요."
+    ],
+    "blocks": []
+  },
+  "UsingVariables.name_assign": {
+    "kind": "write",
+    "goal": "your_name이라는 이름에 문자열을 대입해요.",
+    "instructions": [
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "UsingVariables.hello_plus_name": {
+    "kind": "run",
+    "goal": "고정 인사말과 your_name의 값을 이어 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingVariables.word_plus_name": {
+    "kind": "run",
+    "goal": "word와 your_name이 가리키는 문자열을 이어 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingVariables.word_plus_name_with_space": {
+    "kind": "write",
+    "goal": "준비된 두 이름과 공백 문자열을 이어 Hello Alex를 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "UsingVariables.word_assign_goodbye": {
+    "kind": "run",
+    "goal": "word에 새 문자열 Goodbye를 대입해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingVariables.goodbye_plus_name": {
+    "kind": "run",
+    "goal": "바뀐 word 값을 사용해 Goodbye Alex를 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingVariables.first_print": {
+    "kind": "run",
+    "goal": "문자열을 계산하는 일과 print로 내용을 보여 주는 일을 구분해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "WritingPrograms.editor_hello_world": {
+    "kind": "run",
+    "goal": "여러 줄의 파일을 실행해 Hello World와 Goodbye World를 차례로 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "StoringCalculationsInVariables.sentence_equals_word_plus_name": {
+    "kind": "run",
+    "goal": "완성한 인사를 기억해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "StoringCalculationsInVariables.sentence_doesnt_change": {
+    "kind": "write",
+    "goal": "재료를 바꾸면 인사도 바뀔까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingForLoops.first_for_loop": {
+    "kind": "run",
+    "goal": "for 반복문을 파일로 실행해 같은 코드가 반복되는 모습을 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Indentation.missing_indentation": {
+    "kind": "run",
+    "goal": "반복문 본문에 들여쓰기가 없을 때의 오류를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 IndentationError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Indentation.two_indented_lines": {
+    "kind": "run",
+    "goal": "같이 들여쓴 두 줄이 반복문 안에서 함께 실행되는지 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Indentation.one_indented_line": {
+    "kind": "run",
+    "goal": "구분선을 한 번만 그려 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Indentation.mismatched_indentations": {
+    "kind": "run",
+    "goal": "본문의 들여쓰기 칸 수가 서로 다를 때의 오류를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 IndentationError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "BasicForLoopExercises.loop_exercise_1": {
+    "kind": "write",
+    "goal": "글자 앞에 줄무늬를 붙여 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BasicForLoopExercises.loop_exercise_2": {
+    "kind": "write",
+    "goal": "이름 길이만큼 되풀이해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStrings.hello_plus_equals": {
+    "kind": "run",
+    "goal": "인사에 느낌표를 붙여 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "BuildingUpStrings.name_triangle": {
+    "kind": "run",
+    "goal": "이름을 한 글자씩 모아 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "BuildingUpStrings.name_triangle_missing_last_line": {
+    "kind": "run",
+    "goal": "붙이기 전에 보면 어떨까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "BuildingUpStrings.empty_string": {
+    "kind": "run",
+    "goal": "빈 문자열 여러 개를 연결한 결과를 print로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "BuildingUpStrings.name_triangle_empty_string": {
+    "kind": "write",
+    "goal": "줄무늬 없는 삼각형을 만들어 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStringsExercises.name_triangle_spaced": {
+    "kind": "write",
+    "goal": "띄어 쓴 삼각형을 만들어 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStringsExercises.name_triangle_backwards": {
+    "kind": "write",
+    "goal": "글자를 거꾸로 모아 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStringsExercises.name_underlined": {
+    "kind": "write",
+    "goal": "이름 아래 밑줄을 그어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStringsExercises.name_box": {
+    "kind": "write",
+    "goal": "이름 둘레에 테두리를 그려 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStringsExercises.name_box_2": {
+    "kind": "write",
+    "goal": "이름으로 테두리를 만들어 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingUpStringsExercises.diagonal_name_bonus_challenge": {
+    "kind": "write",
+    "goal": "이름을 대각선으로 놓아 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingIfStatements.introducing_booleans": {
+    "kind": "run",
+    "goal": "True와 False라는 두 불리언 값을 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingIfStatements.first_if_statements": {
+    "kind": "run",
+    "goal": "맞을 때만 글을 보여 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingIfStatements.excited_example": {
+    "kind": "run",
+    "goal": "신날 때 느낌표를 붙여 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingIfStatements.excited_false_example": {
+    "kind": "write",
+    "goal": "느낌표를 안 붙이면 어떨까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingIfStatements.excited_confused_exercise": {
+    "kind": "write",
+    "goal": "느낌표와 물음표를 골라 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "CombiningCompoundStatements.for_inside_if": {
+    "kind": "run",
+    "goal": "if 안에 for 반복문을 넣었을 때 실행되는 순서를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UnderstandingProgramsWithSnoop.print_tail": {
+    "kind": "run",
+    "goal": "문자열의 첫 글자를 건너뛰고 나머지를 모으는 프로그램을 실행해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UnderstandingProgramsWithSnoop.print_tail_snoop": {
+    "kind": "write",
+    "goal": "파일을 실행하고 변수 변화 자료에서 반복 과정을 살펴봐요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "UnderstandingProgramsWithSnoop.print_first_character": {
+    "kind": "write",
+    "goal": "첫 글자만 남겨 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IfAndElse.first_if_else": {
+    "kind": "run",
+    "goal": "두 답 중 하나를 골라 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IfAndElse.first_if_else_false": {
+    "kind": "write",
+    "goal": "다른 답을 고르게 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IfAndElse.if_upper_else_lower": {
+    "kind": "run",
+    "goal": "if와 else 중 조건에 맞는 한쪽만 실행되는 모습을 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IfAndElse.if_upper_else_lower_false": {
+    "kind": "write",
+    "goal": "차분할 때 소문자로 바꿔 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IfAndElse.undefined_char": {
+    "kind": "run",
+    "goal": "준비 안 된 글자를 찾아볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 NameError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IfAndElse.else_full_stop": {
+    "kind": "write",
+    "goal": "신나지 않으면 마침표를 붙여 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "IfAndElse.capitalise": {
+    "kind": "write",
+    "goal": "sentence의 첫 글자만 대문자로, 나머지는 소문자로 바꿔 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "IfAndElse.spongebob": {
+    "kind": "write",
+    "goal": "대소문자를 번갈아 써 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "TheEqualityOperator.introducing_equality": {
+    "kind": "run",
+    "goal": "==로 두 값이 같은지 비교하는 프로그램을 실행해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "TheEqualityOperator.equality_vs_assignment": {
+    "kind": "run",
+    "goal": "비교 기호 ==를 대입 기호 =로 바꾸면 생기는 문법 오류를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 SyntaxError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "TheEqualityOperator.if_equals_replacing_characters": {
+    "kind": "run",
+    "goal": "이름 속 한 글자를 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "TheEqualityOperator.if_equals_replacing_characters_exercise": {
+    "kind": "write",
+    "goal": "이름 속 다른 글자도 바꿔 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "IntroducingElif.dna_example": {
+    "kind": "run",
+    "goal": "DNA 짝 바꾸기를 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingElif.dna_example_with_else": {
+    "kind": "write",
+    "goal": "바꾼 글자가 되돌아가지 않게 해 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingElif.dna_example_with_elif": {
+    "kind": "write",
+    "goal": "DNA 짝을 한 번만 골라 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "OtherComparisonOperators.try_not_equals": {
+    "kind": "run",
+    "goal": "두 수가 다른지 비교한 True 또는 False를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "OtherComparisonOperators.brokn_kyboard": {
+    "kind": "run",
+    "goal": "고장 난 글자를 빼 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "OtherComparisonOperators.introducing_less_than": {
+    "kind": "write",
+    "goal": "두 수를 < 또는 >로 비교한 값을 print로 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "OtherComparisonOperators.comparing_strings": {
+    "kind": "write",
+    "goal": "두 문자열의 순서를 비교한 값을 print로 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "OtherComparisonOperators.grades_example": {
+    "kind": "run",
+    "goal": "점수에 맞는 등급을 골라 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "OtherComparisonOperators.min_three_exercise": {
+    "kind": "write",
+    "goal": "x1, x2, x3 중 가장 작은 값을 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingLists.first_list": {
+    "kind": "run",
+    "goal": "단어 목록을 하나씩 읽어 봐요",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingLists.can_contain_anything": {
+    "kind": "run",
+    "goal": "여러 종류의 값을 묶어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingLists.numbers_sum": {
+    "kind": "run",
+    "goal": "목록의 수를 모두 더해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingLists.strings_sum": {
+    "kind": "write",
+    "goal": "words의 문자열들을 순서대로 이어 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingLists.strings_sum_bonus": {
+    "kind": "write",
+    "goal": "words의 단어 사이에 separator를 넣어 이어 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingNewLists.double_numbers": {
+    "kind": "write",
+    "goal": "각 숫자를 두 배로 만든 새 리스트를 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "BuildingNewLists.filter_numbers": {
+    "kind": "write",
+    "goal": "append를 사용해 5보다 큰 숫자만 담은 새 리스트를 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "UsingBreak.list_contains_exercise": {
+    "kind": "write",
+    "goal": "리스트에 찾는 값이 있는지 확인해 True 또는 False를 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.introducing_subscripting": {
+    "kind": "run",
+    "goal": "번호로 낱말을 꺼내 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.index_error": {
+    "kind": "run",
+    "goal": "네 항목짜리 words에서 4번 항목을 읽을 때의 IndexError를 확인해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 IndexError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.introducing_len_and_range": {
+    "kind": "run",
+    "goal": "번호와 낱말을 함께 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.range_len": {
+    "kind": "write",
+    "goal": "직접 적은 인덱스 목록을 range(4)로 바꿔 실행해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.printing_the_range": {
+    "kind": "run",
+    "goal": "만든 번호를 읽어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.indices_out_of_bounds": {
+    "kind": "run",
+    "goal": "range(4)에서 4번 항목을 읽을 때의 IndexError를 확인해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 IndexError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.range_almost_the_same_as_list": {
+    "kind": "run",
+    "goal": "range(4)를 출력해 리스트와 다른 표현을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.range_versus_list": {
+    "kind": "run",
+    "goal": "range(4)를 list로 바꾼 값을 print로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.using_len_first_time": {
+    "kind": "run",
+    "goal": "낱말이 몇 개인지 세어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.print_last_element": {
+    "kind": "write",
+    "goal": "마지막 낱말을 꺼내 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "GettingElementsAtPosition.print_indices_and_words": {
+    "kind": "write",
+    "goal": "목록에 맞춰 번호를 붙여 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "GettingElementsAtPositionExercises.index_exercise": {
+    "kind": "write",
+    "goal": "things에서 to_find가 처음 나오는 인덱스를 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "GettingElementsAtPositionExercises.zip_exercise": {
+    "kind": "write",
+    "goal": "두 단어를 나란히 세워 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "GettingElementsAtPositionExercises.zip_longest_exercise": {
+    "kind": "write",
+    "goal": "길이가 다른 두 문자열을 나란히 출력하고 모자란 글자는 공백으로 채워요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.print_functions": {
+    "kind": "run",
+    "goal": "함수 자체를 출력해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.introducing_callable": {
+    "kind": "run",
+    "goal": "len을 호출할 수 있는지 callable로 확인해 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.not_callable": {
+    "kind": "run",
+    "goal": "문자열에 일을 시켜 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 TypeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.print_returns_none": {
+    "kind": "run",
+    "goal": "출력한 뒤의 값을 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.len_of_none": {
+    "kind": "run",
+    "goal": "None을 len에 건넸을 때의 오류를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 TypeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.methods_of_str": {
+    "kind": "run",
+    "goal": "문자열의 upper와 lower 메서드를 호출해 결과를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsTerminology.no_append_for_str": {
+    "kind": "run",
+    "goal": "문자열에 추가 도구를 써 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 AttributeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.append_vs_concatenate": {
+    "kind": "run",
+    "goal": "append가 원본을 바꾸는 일과 +가 새 리스트를 만드는 일을 비교해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.subscript_assignment_predict": {
+    "kind": "run",
+    "goal": "한 자리의 값을 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.index_predict_exercise": {
+    "kind": "run",
+    "goal": "리스트에서 8이 처음 나오는 인덱스를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.pop_predict_exercise": {
+    "kind": "run",
+    "goal": "pop으로 꺼낸 값과 리스트에 남은 값을 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.remove_predict_exercise": {
+    "kind": "run",
+    "goal": "값을 지우면 무엇이 남을까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.pop_remove_index_subscript_assignment": {
+    "kind": "write",
+    "goal": "맨 앞 항목을 뒤로 옮겨 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.subscript_assignment_exercise": {
+    "kind": "write",
+    "goal": "목록에서 한 줄을 골라 x의 마지막 값을 첫 번째 값으로 바꿔요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.negative_index_concatenation_exercise": {
+    "kind": "write",
+    "goal": "첫 값을 새 목록에 붙여 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "FunctionsAndMethodsForLists.remove_exercise": {
+    "kind": "write",
+    "goal": "같은 값을 지우는 줄을 골라볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.sorted_predict_exercise": {
+    "kind": "run",
+    "goal": "sorted가 돌려주는 오름차순 리스트를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.in_predict_exercise": {
+    "kind": "run",
+    "goal": "목록에 든 수인지 물어볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.sum_predict_exercise": {
+    "kind": "run",
+    "goal": "sum이 구한 리스트의 합계를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.count_predict_exercise": {
+    "kind": "run",
+    "goal": "리스트에서 값 2가 나오는 횟수를 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.count_in_sorted_sum": {
+    "kind": "write",
+    "goal": "같은 답을 주는 줄을 골라볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.average_exercise": {
+    "kind": "write",
+    "goal": "숫자들의 평균을 구해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.sum_range_exercise": {
+    "kind": "write",
+    "goal": "끝의 수까지 모두 더해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "MoreListFunctionsAndMethods.second_smallest_in_list_exercise": {
+    "kind": "write",
+    "goal": "두 번째로 작은 수를 골라볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "StringMethodsUnderstandingMutation.string_in_step": {
+    "kind": "run",
+    "goal": "문자열 안에 the가 있는지 확인해 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "StringMethodsUnderstandingMutation.string_count_index": {
+    "kind": "run",
+    "goal": "문자열의 count와 index가 구하는 값을 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "StringMethodsUnderstandingMutation.mutation_string_append": {
+    "kind": "run",
+    "goal": "문자열에 append를 사용할 때의 AttributeError를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 AttributeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "StringMethodsUnderstandingMutation.string_lower_upper": {
+    "kind": "run",
+    "goal": "lower가 돌려준 새 문자열을 word에 대입해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "HowToFindInformationWithGoogleAndMore.sum_list": {
+    "kind": "write",
+    "goal": "리스트의 최댓값을 구하는 함수를 찾아 결과 91을 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "HowToFindInformationWithGoogleAndMore.list_insert": {
+    "kind": "write",
+    "goal": "숫자를 중간에 끼워 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "HowToFindInformationWithGoogleAndMore.dir_list": {
+    "kind": "run",
+    "goal": "dir([])를 출력해 리스트의 속성과 메서드 이름을 살펴봐요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UnderstandingProgramsWithPythonTutor.run_with_python_tutor": {
+    "kind": "run",
+    "goal": "파일을 실행하고 한 줄씩 실행 자료에서 변수 값을 따라가요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "EqualsVsIs.two_separate_lists": {
+    "kind": "run",
+    "goal": "따로 만든 목록을 비교해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "EqualsVsIs.same_list": {
+    "kind": "write",
+    "goal": "한 목록에 이름을 더 붙여 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "ModifyingWhileIterating.run_broken_with_python_tutor": {
+    "kind": "run",
+    "goal": "지우다 놓친 숫자를 찾아볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 IndexError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "ModifyingWhileIterating.remove_instead_of_pop": {
+    "kind": "run",
+    "goal": "값으로 지우면 달라질까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "ModifyingWhileIterating.make_copy": {
+    "kind": "write",
+    "goal": "복사본을 읽고 원본을 고쳐 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "ModifyingWhileIterating.make_copy2": {
+    "kind": "run",
+    "goal": "원본을 읽고 복사본을 고쳐 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "ModifyingWhileIterating.make_new_list": {
+    "kind": "run",
+    "goal": "남길 숫자를 새로 모아 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "SingleAndDoubleQuotesInStrings.single_quotes_apostrophe": {
+    "kind": "run",
+    "goal": "작은따옴표로 감싼 내용에 아포스트로피가 있을 때의 문법 오류를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 SyntaxError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "SingleAndDoubleQuotesInStrings.double_quotes": {
+    "kind": "run",
+    "goal": "큰따옴표로 아포스트로피를 포함한 문자열을 만들어 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "SingleAndDoubleQuotesInStrings.single_double_quotes_equal": {
+    "kind": "run",
+    "goal": "작은따옴표와 큰따옴표로 만든 같은 문자열을 비교해 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "SingleAndDoubleQuotesInStrings.double_quote_exercise": {
+    "kind": "write",
+    "goal": "아포스트로피가 들어 있는 문장을 한 줄의 print로 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "SingleAndDoubleQuotesInStrings.single_quote_exercise": {
+    "kind": "write",
+    "goal": "큰따옴표가 포함된 인용문을 한 줄의 print로 출력해요.",
+    "instructions": [
+      "준비 코드 다음에 문제 설명에서 요청한 출력 코드를 적고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingFstrings.introduce_f_strings": {
+    "kind": "write",
+    "goal": "점심 문장을 틀로 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingFstrings.concatenate_string_number": {
+    "kind": "run",
+    "goal": "글자와 숫자를 이어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 TypeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingFstrings.basic_f_string_exercise": {
+    "kind": "write",
+    "goal": "나이를 넣은 인사말을 고쳐 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingFstrings.eval_expr_inside_f_string": {
+    "kind": "run",
+    "goal": "f-string의 중괄호 안 계산이 들어간 문자열을 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingFstrings.fix_broken_program": {
+    "kind": "write",
+    "goal": "대기 안내문을 고쳐 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLoops.first_nested_loop": {
+    "kind": "run",
+    "goal": "반복 안의 반복을 따라가 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNestedLoops.times_table_exercise": {
+    "kind": "write",
+    "goal": "1단부터 12단까지 만들어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLoops.player_vs_player_exercise": {
+    "kind": "write",
+    "goal": "각 선수가 다른 모든 선수와 양쪽 순서로 경기하는 짝을 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLoops.crack_password_exercise": {
+    "kind": "write",
+    "goal": "네 글자 암호를 모두 만들어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLoops.upside_down_triangle_exercise": {
+    "kind": "write",
+    "goal": "줄마다 짧아지게 그려 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLoops.player_vs_player_bonus": {
+    "kind": "write",
+    "goal": "선수 목록의 순서를 지키며 각 선수 쌍을 한 번씩만 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingBirdseye.first_birdseye_example": {
+    "kind": "run",
+    "goal": "계산의 중간 답을 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingBirdseye.birdseye_loop_example": {
+    "kind": "run",
+    "goal": "반복되는 코드의 작은 표현식들이 만드는 값을 살펴봐요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNestedLists.string_list_exercise": {
+    "kind": "write",
+    "goal": "문자열 리스트에서 두 번째 문자열의 첫 글자를 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLists.double_subscripting": {
+    "kind": "write",
+    "goal": "인덱싱을 두 번 이어 쓰는 프로그램의 실행 과정을 살펴봐요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingNestedLists.double_subscripting_exercise": {
+    "kind": "write",
+    "goal": "뒤쪽 낱말의 끝 글자를 골라볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "IntroducingNestedLists.first_nested_list_example": {
+    "kind": "run",
+    "goal": "리스트 안의 리스트를 두 번 인덱싱해 값을 꺼내요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNestedLists.triple_subscripting": {
+    "kind": "write",
+    "goal": "세 번 골라 글자를 꺼내 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": []
+  },
+  "LoopingOverNestedLists.nested_list_nested_loop_example": {
+    "kind": "write",
+    "goal": "줄마다 숫자를 읽어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "LoopingOverNestedLists.nested_list_loop_python_tutor": {
+    "kind": "write",
+    "goal": "안쪽 목록의 변화를 따라가 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "LoopingOverNestedLists.string_contains_word_exercise": {
+    "kind": "write",
+    "goal": "찾는 낱말이 든 문장을 골라볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "LoopingOverNestedLists.sublist_contains_word_exercise": {
+    "kind": "write",
+    "goal": "묶음마다 찾았는지 알려 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "LoopingOverNestedLists.list_contains_word_exercise": {
+    "kind": "write",
+    "goal": "전체에서 찾았는지 알려 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "LoopingOverNestedLists.zip_strings_list_exercise": {
+    "kind": "write",
+    "goal": "같은 자리 글자를 모아 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "LoopingOverNestedLists.zip_longest_strings_exercise": {
+    "kind": "write",
+    "goal": "다른 길이의 글도 맞춰 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DefiningFunctions.define_greet": {
+    "kind": "run",
+    "goal": "greet 함수를 정의하고 두 번 호출해 출력 결과를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "DefiningFunctions.how_are_you": {
+    "kind": "write",
+    "goal": "인사에 안부를 더해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DefiningFunctions.change_function_name": {
+    "kind": "write",
+    "goal": "인사 함수 이름을 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DefiningFunctions.change_parameter_name": {
+    "kind": "write",
+    "goal": "받은 값의 이름을 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DefiningFunctions.print_twice_exercise": {
+    "kind": "write",
+    "goal": "같은 글을 두 번 출력해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DefiningFunctions.print_many": {
+    "kind": "run",
+    "goal": "받은 횟수만큼 출력해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "DefiningFunctions.swap_parameters": {
+    "kind": "write",
+    "goal": "받을 값의 순서를 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "CallingFunctionsWithinFunctions.print_twice_call_print_many": {
+    "kind": "run",
+    "goal": "다른 함수에 출력을 맡겨 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CallingFunctionsWithinFunctions.see_stack_in_snoop": {
+    "kind": "write",
+    "goal": "변수 기록으로 호출을 따라가 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "CallingFunctionsWithinFunctions.see_stack_in_pythontutor": {
+    "kind": "write",
+    "goal": "호출을 한 줄씩 따라가 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "CallingFunctionsWithinFunctions.see_stack_in_birdseye": {
+    "kind": "write",
+    "goal": "호출 안의 작은 식을 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "ReturningValuesFromFunctions.first_return": {
+    "kind": "run",
+    "goal": "함수의 답을 받아 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "ReturningValuesFromFunctions.losing_return_value": {
+    "kind": "run",
+    "goal": "함수가 돌려준 값을 사용하지 않으면 어떻게 되는지 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "ReturningValuesFromFunctions.quadruple_exercise": {
+    "kind": "write",
+    "goal": "double만 호출해서 x의 네 배를 돌려주는 quadruple 함수를 만들어요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "TestingFunctions.introducing_assert_equal": {
+    "kind": "run",
+    "goal": "현재 파일에 정의된 assert_equal로 실제 값과 예상 값을 비교해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "TestingFunctions.make_tests_fail": {
+    "kind": "write",
+    "goal": "틀린 계산을 검사해 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "TestingFunctions.complete_quadruple_tests": {
+    "kind": "write",
+    "goal": "네 배의 예상 답을 적어 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "TestingFunctions.surround_exercise": {
+    "kind": "write",
+    "goal": "글의 양옆에 표시를 붙여 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "TestingFunctions.alert_exercise": {
+    "kind": "write",
+    "goal": "느낌표로 경고문을 감싸 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 3,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreOnReturn.double_return_in_one_function": {
+    "kind": "run",
+    "goal": "return 뒤의 코드가 실행되는지 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreOnReturn.cannot_return_multiple_values": {
+    "kind": "run",
+    "goal": "반복 안에서 답을 보내 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreOnReturn.return_ends_whole_function": {
+    "kind": "run",
+    "goal": "모은 답을 한 번에 보내 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MoreOnReturn.break_vs_return": {
+    "kind": "write",
+    "goal": "어디까지 끝나는지 비교해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingOr.InputAliceBob": {
+    "kind": "run",
+    "goal": "이름이 Alice 또는 Bob인지 검사하는 함수를 실행해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingOr.TrueOrTrue": {
+    "kind": "run",
+    "goal": "True or True의 값을 출력해 or의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingOr.TrueOrFalse": {
+    "kind": "run",
+    "goal": "True or False의 값을 출력해 or의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingOr.FalseOrFalse": {
+    "kind": "run",
+    "goal": "False or False의 값을 출력해 or의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingOr.ImprovingWithOr": {
+    "kind": "write",
+    "goal": "같은 결과를 반환하는 if와 elif를 or 조건 하나로 합쳐요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingOr.FurtherImprovement": {
+    "kind": "write",
+    "goal": "비교한 답을 바로 돌려줄까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingOr.ACommonMistake": {
+    "kind": "write",
+    "goal": "비교를 덜 쓰면 어떻게 될까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingOr.InspectWithBirdseye": {
+    "kind": "write",
+    "goal": "잘못된 is_friend 함수의 반환값을 표현식 값 자료에서 살펴봐요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingOr.AnExercise": {
+    "kind": "write",
+    "goal": "or를 사용해 0 이상 100 이하인지 판별하는 함수를 만들어요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 5,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingAnd.TrueAndTrue": {
+    "kind": "run",
+    "goal": "True and True의 값을 출력해 and의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingAnd.TrueAndFalse": {
+    "kind": "run",
+    "goal": "True and False의 값을 출력해 and의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingAnd.FalseAndFalse": {
+    "kind": "run",
+    "goal": "False and False의 값을 출력해 and의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingAnd.AndExercise": {
+    "kind": "write",
+    "goal": "점수가 범위 안인지 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingAnd.TicTacToeWinningRow": {
+    "kind": "write",
+    "goal": "세 항목을 비교해 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 5,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 6,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MultiLineExpressions.invalid_multiline": {
+    "kind": "run",
+    "goal": "식을 줄 바꿈만으로 나눴을 때의 문법 오류를 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 SyntaxError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MultiLineExpressions.valid_multiline": {
+    "kind": "run",
+    "goal": "괄호 안에 식을 넣어 여러 줄로 이어 적어요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CombiningAndAndOr.CombiningAndOr": {
+    "kind": "run",
+    "goal": "and와 or를 함께 쓴 식의 값을 출력해 계산 순서를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CombiningAndAndOr.AndHasHigherPriority": {
+    "kind": "write",
+    "goal": "and와 or를 조합해 같은 말로 채운 대각선을 판별해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 5,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNotPage.IntroducingNot": {
+    "kind": "run",
+    "goal": "not True의 값을 출력해 not의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNotPage.NotFalse": {
+    "kind": "run",
+    "goal": "not False의 값을 출력해 not의 규칙을 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNotPage.NotTrueOrTrue": {
+    "kind": "run",
+    "goal": "무엇부터 계산할지 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingNotPage.NotPriority": {
+    "kind": "write",
+    "goal": "if 없이 return 표현식 한 줄로 invalid_image를 다시 써요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 5,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 6,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 7,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 8,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingTicTacToe.intro_row_winner": {
+    "kind": "write",
+    "goal": "빈칸 없이 같은 말로 채운 행이 있는지 판별하는 row_winner를 만들어요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingTicTacToe.column_winner": {
+    "kind": "write",
+    "goal": "세로로 모인 표시를 찾아 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingTicTacToe.diagonal_winner": {
+    "kind": "write",
+    "goal": "비스듬히 모인 표시를 찾아 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingTicTacToe.winner": {
+    "kind": "write",
+    "goal": "준비된 행·열·대각선 검사 함수를 사용해 winner를 완성해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.one_way_to_print_board": {
+    "kind": "run",
+    "goal": "판을 한 줄씩 출력해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.invalid_multi_line_string": {
+    "kind": "run",
+    "goal": "여러 줄의 글을 적어 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 SyntaxError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 3,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.multi_line_strings_triple_quotes": {
+    "kind": "run",
+    "goal": "따옴표 세 개로 감싸 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.discovering_newline": {
+    "kind": "run",
+    "goal": "repr로 문자열의 줄바꿈 표기를 확인해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문자열의 줄바꿈 표시까지 보려고 repr의 결과를 print로 출력해요. 아래 설명을 읽고 파일을 실행해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.introducing_newline": {
+    "kind": "run",
+    "goal": "줄바꿈 문자의 길이를 print(len(...))로 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.format_board_simple": {
+    "kind": "write",
+    "goal": "판 모양의 문자열을 만들어 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NewlinesAndFormatBoard.format_board_bonus_challenge": {
+    "kind": "write",
+    "goal": "선이 있는 판에 도전해 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 5,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.five_different_types": {
+    "kind": "run",
+    "goal": "type 함수로 다섯 가지 값의 자료형을 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.check_type_manually": {
+    "kind": "run",
+    "goal": "type(3)이 int인지 비교한 값을 출력해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.different_types_look_same": {
+    "kind": "run",
+    "goal": "같아 보이는 값을 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.plus_has_two_meanings": {
+    "kind": "run",
+    "goal": "더하기 기호를 비교해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.less_than_has_two_meanings": {
+    "kind": "run",
+    "goal": "정수 비교와 문자열 비교에서 <의 의미가 어떻게 다른지 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.less_than_sorting_strings": {
+    "kind": "run",
+    "goal": "수와 글자를 정렬해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.common_type_errors": {
+    "kind": "run",
+    "goal": "정수와 문자열을 더할 때의 TypeError를 확인해요.",
+    "instructions": [
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 TypeError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "Types.fixing_type_errors_with_conversion": {
+    "kind": "write",
+    "goal": "필요한 종류로 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "Types.format_board_with_numbers": {
+    "kind": "write",
+    "goal": "판에 줄과 칸 번호를 붙여 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "InteractiveProgramsWithInput.first_input": {
+    "kind": "run",
+    "goal": "이름을 입력해 보내 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "InteractiveProgramsWithInput.convert_input_to_int": {
+    "kind": "write",
+    "goal": "입력받은 글자를 정수로 바꿔 비밀 숫자와 비교해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "NestedListAssignment.modify_list_in_function": {
+    "kind": "run",
+    "goal": "함수로 리스트를 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NestedListAssignment.nested_assignment_two_lines": {
+    "kind": "run",
+    "goal": "줄을 고른 뒤 칸을 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "NestedListAssignment.nested_assignment_input": {
+    "kind": "write",
+    "goal": "입력받은 행과 열에 player를 적도록 play_move를 완성해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "MakingTheBoard.naive_make_board": {
+    "kind": "run",
+    "goal": "만든 판의 한 칸을 바꿔 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "MakingTheBoard.fix_make_board": {
+    "kind": "write",
+    "goal": "줄마다 따로 바뀌게 고쳐 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 4,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "TheFullTicTacToeGame.the_full_game": {
+    "kind": "write",
+    "goal": "어떤 크기의 보드에서도 승리나 무승부까지 진행하는 play_game를 완성해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingDictionaries.first_dict": {
+    "kind": "run",
+    "goal": "키와 값의 쌍 두 개를 담은 french 딕셔너리를 만들어요.",
+    "instructions": [
+      "이름에 값을 대입하는 줄을 쓰고 파일을 실행해요. 대입만 하면 출력이 없는 것이 정상이에요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingDictionaries.dict_access": {
+    "kind": "run",
+    "goal": "딕셔너리에 없는 숫자 키 0을 읽을 때의 KeyError를 확인해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 KeyError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingDictionaries.dict_access2": {
+    "kind": "run",
+    "goal": "french에서 apple 키에 연결된 프랑스어를 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingDictionaries.dict_access3": {
+    "kind": "write",
+    "goal": "french에서 box 키에 연결된 프랑스어를 출력해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "IntroducingDictionaries.dict_access4": {
+    "kind": "run",
+    "goal": "값을 키처럼 찾아 읽을 때의 KeyError를 확인해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "계산하거나 확인할 식을 print(...) 안에 넣고 파일을 실행해요. 식만 적으면 파일에서는 값이 자동으로 출력되지 않아요.",
+      "이번 단계에서는 KeyError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingDictionaries.shopping_cart1": {
+    "kind": "write",
+    "goal": "장바구니 가격을 더해 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 2,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 3,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingDictionaries.shopping_cart4": {
+    "kind": "write",
+    "goal": "물건 개수도 함께 계산해 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingDictionaries.dna_part1": {
+    "kind": "run",
+    "goal": "각 DNA 염기를 짝이 맞는 염기로 바꾸는 함수를 실행해요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "UsingDictionaries.dna_part2": {
+    "kind": "write",
+    "goal": "대응 딕셔너리 d를 받아 글자를 바꾸도록 substitute를 고쳐요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.introducing_keys": {
+    "kind": "write",
+    "goal": "표에 있는 키를 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.keys_are_iterable": {
+    "kind": "run",
+    "goal": "키를 하나씩 꺼내 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.keys_are_iterable2": {
+    "kind": "write",
+    "goal": "keys() 없이 딕셔너리 자체를 반복해 키를 읽어요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.cleanup_shopping_cart": {
+    "kind": "write",
+    "goal": "수량표로 전체 값을 구해 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.english_to_french": {
+    "kind": "write",
+    "goal": "영어와 프랑스어를 출력해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.english_to_german": {
+    "kind": "write",
+    "goal": "같은 키로 두 사전을 읽어 영어·프랑스어·독일어를 출력해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      }
+    ]
+  },
+  "DictionaryKeysAndValues.nested_dictionaries": {
+    "kind": "run",
+    "goal": "번역표 안의 표를 살펴볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.list_append_reminder": {
+    "kind": "run",
+    "goal": "딕셔너리에 쌍을 추가하기 전에 리스트에 값을 추가하는 방법을 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.list_assign_reminder": {
+    "kind": "run",
+    "goal": "리스트의 한 자리를 바꿔 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.list_assign_invalid": {
+    "kind": "run",
+    "goal": "없는 자리에 넣어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "이번 단계에서는 IndexError 오류가 나는 이유를 확인해요. 오류를 확인하는 것 자체가 이번 활동이에요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.dict_assignment_valid": {
+    "kind": "run",
+    "goal": "표에 새 이름을 넣어 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.buy_quantity_exercise": {
+    "kind": "write",
+    "goal": "새 상품의 개수를 적어 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.buy_quantity_input_test": {
+    "kind": "run",
+    "goal": "상품과 개수를 입력해 볼까요?",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.total_cost_per_item_exercise": {
+    "kind": "write",
+    "goal": "물건별 총 금액을 담은 새 딕셔너리를 돌려주는 함수를 만들어요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.make_english_to_german_exercise": {
+    "kind": "write",
+    "goal": "두 번역표를 이어 만들어 볼까요?",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.swap_keys_values_exercise": {
+    "kind": "write",
+    "goal": "입력 딕셔너리의 키와 값을 바꾼 새 딕셔너리를 만들어요.",
+    "instructions": [
+      "준비된 파일 앞부분은 이번 실행에 필요한 값과 도구예요. 그대로 두고 그 아래에서 작업해요.",
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "준비 코드·참고 예제",
+        "placement": "reference"
+      },
+      {
+        "index": 1,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "CreatingKeyValuePairs.avocado_or_lawyer": {
+    "kind": "run",
+    "goal": "서로 같은 값을 가진 키들이 역변환에서 어떻게 처리되는지 확인해요.",
+    "instructions": [
+      "문제 설명에서 요청한 코드를 파일에 적거나 준비된 코드를 고친 뒤 실행해요. 이번 파일에 필요한 정의와 값이 모두 들어 있어야 해요.",
+      "실행 결과를 문제 조건과 비교해요. 다시 실행하면 파일의 첫 줄부터 새로 시작해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "이번 파일에서 실행할 코드",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day1.solve": {
+    "kind": "write",
+    "goal": "실패한 기록마다 이름을 순서대로 담은 새 리스트를 반환해요.",
+    "instructions": [
+      "filter_failed(logs)를 완성해 봐요.",
+      "status가 대문자 FAIL인 기록의 user만 입력 순서대로 담아요.",
+      "같은 사람이 여러 번 실패하면 그 이름도 여러 번 남겨요.",
+      "결과를 return하고, 기록이 없으면 빈 리스트를 돌려줘요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day2.solve": {
+    "kind": "write",
+    "goal": "여러 줄의 이름과 결과를 나눠 기록 리스트로 반환해요.",
+    "instructions": [
+      "parse_log(text)를 완성해 봐요.",
+      "각 줄의 user,status를 쉼표로 나누고 두 값의 앞뒤 공백을 지워요.",
+      "빈 줄과 공백뿐인 줄은 건너뛰어요.",
+      "user와 status 키를 가진 기록을 줄 순서대로 모아 return해요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day3.solve": {
+    "kind": "write",
+    "goal": "서로 다른 이름의 키와 상태 표기를 같은 형식의 새 기록으로 맞춰요.",
+    "instructions": [
+      "normalize(records)를 완성해 봐요.",
+      "user 또는 username을 user로, status 또는 result를 status로 맞춰요.",
+      "상태 글자는 대문자로 바꾸고 입력 순서를 지켜 새 기록 리스트를 return해요.",
+      "입력 기록 자체는 바꾸지 않아요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day4.solve": {
+    "kind": "write",
+    "goal": "성공한 모의 답의 항목을 모으고 실패한 답의 수를 반환해요.",
+    "instructions": [
+      "collect_pages(pages)를 완성해 봐요.",
+      "status가 200인 답의 items만 원래 순서대로 합쳐요.",
+      "200이 아닌 답은 각각 errors를 한 건씩 세어요.",
+      "성공한 답의 빈 items는 오류로 세지 않아요.",
+      "items 리스트와 errors 수를 가진 딕셔너리를 return하고 실제 인터넷 요청은 하지 않아요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day5.solve": {
+    "kind": "write",
+    "goal": "시간이 된 소식의 id를 중복 없이 입력 순서대로 반환해요.",
+    "instructions": [
+      "due_events(events, now)를 완성해 봐요.",
+      "at이 now 이하인 소식만 골라 id 리스트를 return해요.",
+      "같은 id는 시간이 된 소식 중 처음 고른 것만 남겨요.",
+      "먼저 나온 미래 소식 때문에 뒤의 시간이 된 소식을 빼지 않아요.",
+      "실제 시계나 서버는 쓰지 않아요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day6.solve": {
+    "kind": "write",
+    "goal": "허용한 도구 이름만 반환하고 나머지는 reject로 돌려줘요.",
+    "instructions": [
+      "route_tool(response)를 완성해 봐요.",
+      "tool이 search 또는 summarize이면 그 이름을 그대로 return해요.",
+      "tool 키가 없거나 다른 값이면 reject를 return해요.",
+      "실제 AI나 도구는 실행하지 않아요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day7.solve": {
+    "kind": "write",
+    "goal": "전체 기록 수와 실패 수와 정렬한 실패 이름 목록을 반환해요.",
+    "instructions": [
+      "make_report(logs)를 완성해 봐요.",
+      "total에는 모든 기록 수, failures에는 대문자 FAIL인 기록 수를 담아요.",
+      "users에는 실패한 user만 중복 없이 이름순으로 정렬해 담아요.",
+      "세 키를 가진 딕셔너리를 return해요.",
+      "빈 입력은 total과 failures가 0이고 users가 빈 리스트예요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "m1-day8.solve": {
+    "kind": "write",
+    "goal": "모의 답의 기록을 모으고 형식을 맞춰 실패 보고서를 반환해요.",
+    "instructions": [
+      "pipeline(pages)를 완성하고, 앞 함수를 쓰면 정의도 현재 코드에 함께 두어요.",
+      "바깥 status가 200인 답의 items만 모으고 나머지 답은 errors를 하나씩 늘려요.",
+      "안쪽 기록의 user/username과 status/result를 user와 status로 맞추고 상태는 대문자로 바꿔요.",
+      "모은 전체 기록 수는 total, FAIL 기록 수는 failures, 실패 이름은 중복 없이 정렬한 users로 담아 errors와 함께 return해요.",
+      "원본은 바꾸지 않아요. 입력이 빈 리스트이면 total, failures, errors는 0이고 users는 빈 리스트예요."
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "label": "함수에 넣을 입력 예",
+        "placement": "task"
+      },
+      {
+        "index": 1,
+        "label": "반환해야 할 값",
+        "placement": "task"
+      }
+    ]
+  },
+  "IntroducingTheShell.movie_cost": {
+    "kind": "write",
+    "goal": "영화 비용을 나누어 한 사람이 낼 돈을 계산식 한 개로 구해요.",
+    "instructions": [
+      "친구 4명이 한 장에 8000원인 영화표를 한 장씩 사고, 12000원인 팝콘 1세트를 함께 먹어요.",
+      "전체 금액에서 쿠폰 4000원을 한 번 빼고, 남은 돈을 4명이 똑같이 나눠요.",
+      "4, 8000, 12000, 4000을 모두 쓴 계산식 한 개를 적어요. 답 숫자만 적지 않아요.",
+      "곱셈은 *, 나눗셈은 /로 쓰고, 먼저 계산할 부분은 괄호로 묶어 실행해 보세요."
+    ],
+    "blocks": []
+  }
+}

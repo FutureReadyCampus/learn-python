@@ -58,6 +58,7 @@ const KW=/\b(for|in|while|if|elif|else|def|class|not|and|or|pass|break|continue|
 function colLine(l){const i=l.indexOf('#'),c=i<0?l:l.slice(0,i),m=i<0?'':l.slice(i);
   return esc(c).replace(KW,'<span class=k>$1</span>').replace(FN,'<span class=f>$1</span>').replace(/\b(\d+)\b/g,'<span class=n>$1</span>')+(m?`<span class=c>${esc(m)}</span>`:'')}
 let codeTimer;
+addEventListener('pagehide',()=>{if(codeTimer)store.set('bp-code',JSON.stringify(codeStore))});
 function edUpdate(){
   const ta=$('#ta'),v=ta.value,ls=v.split('\n'),ed=$('#ed'),lh=parseFloat(getComputedStyle(ta).lineHeight)||21;
   $('#hlp').innerHTML=ls.map((l,i)=>`<div class="cl" data-id="L${i+1}">${colLine(l)||'&#8203;'}</div>`).join('');

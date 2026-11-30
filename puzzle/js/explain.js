@@ -154,7 +154,7 @@ function maybeIntro(L){
 async function initExplain(){
   try{EX=await (await fetch('explain/index.json',{cache:'no-cache'})).json()}catch(e){return}
   await Promise.all(EX.units.map(async u=>{exData[u]=await (await fetch(`explain/${u}.json`,{cache:'no-cache'})).json()}));
-  renderChips(true);maybeIntro(lv);
+  renderChips(true);if(!showLinkedLesson)maybeIntro(lv);
 }
 window.leaveExplain=leaveExplain;window.maybeIntro=maybeIntro;window.introsBefore=introsBefore;window.introsAfter=introsAfter;
 initExplain();

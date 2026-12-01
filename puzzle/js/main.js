@@ -2,6 +2,7 @@
 /* ───────── 상태 ───────── */
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let li=0,lv=LEVELS[0],view,running=false,ctl={abort:false},nid=1,unlocked=0;
+let caseIndex=0,caseResults=[];
 function readSolved(){
   try{return new Set(JSON.parse(store.get('bp-solved','[]')))}catch{return new Set()}
 }
@@ -106,7 +107,7 @@ $('#ta').addEventListener('keydown',e=>{
   if(e.key=='Enter'){e.preventDefault();const ls=v.lastIndexOf('\n',s-1)+1,line=v.slice(ls,s),ind=line.match(/^ */)[0]+(line.trimEnd().endsWith(':')?'    ':'');setTa(v.slice(0,s)+'\n'+ind+v.slice(en),s+1+ind.length);return}
   if(e.key=='Backspace'&&s==en){const ls=v.lastIndexOf('\n',s-1)+1,pre=v.slice(ls,s);if(pre&&!pre.trim()){e.preventDefault();const k=pre.length%4||4;setTa(v.slice(0,s-k)+v.slice(s),s-k)}}
 });
-function codeErr(e){const m=tx(e.msg||e.message),ln=e.line||e.ln;toast(m,'bad');outLine(m,true);if(ln){const el=$(`.cl[data-id="L${ln}"]`);el&&el.classList.add('err')}}
+function codeErr(e,notify=true){const m=tx(e.msg||e.message),ln=e.line||e.ln;if(notify)toast(m,'bad');outLine(m,true);if(ln){const el=$(`.cl[data-id="L${ln}"]`);el&&el.classList.add('err')}}
 function refresh(){edUpdate()}
 /* 왼쪽 목록: 코스별로 묶은 레슨 */
 const KIND_KO={challenge:'도전',bonus:'보너스'};
@@ -183,7 +184,7 @@ function renderGoal(){
   $('#li-steps').innerHTML=(lv.steps||[]).map(s=>`<li>${colLine(tx(s))}</li>`).join('');
 }
 function updHud(){
-  if(!view)return;const w=lv.win||{};
+  if(!view)return;const w=view.spec.win||{};
   const g=w.collect!=null?w.collect:view.gemTotal,s=w.switches!=null?w.switches:view.sws.size,gl=Math.min(view.collected,g),sl=view.on.size;
   $('#g-p').innerHTML=(g?`<span class="pill${gl>=g?' ok':''}"><i></i>${tx('보석')} ${gl}/${g}</span> `:'')+(s?`<span class="pill s${sl>=s?' ok':''}"><i></i>${tx('스위치')} ${sl}/${s}</span>`:'');
 }
@@ -220,7 +221,9 @@ async function boundary(ln){
   if(ctl.abort)throw new Stop();
 }
 function runUI(){ctlUI();document.body.classList.toggle('running',running);const b=$('#run');b.classList.toggle('stop',running);
-  b.innerHTML=running?'<svg width="14" height="14" viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" rx="2" fill="currentColor"/></svg>정지':'<svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>실행'}
+  b.innerHTML=running?'<svg width="14" height="14" viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" rx="2" fill="currentColor"/></svg>정지':'<svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>'+(lv.maps.length>1?'전체 실행':'실행');
+  caseUI();
+}
 
 const closeMore=()=>{$('#moremenu').hidden=true;$('#morebtn').setAttribute('aria-expanded','false')};
 $('#morebtn').onclick=e=>{e.stopPropagation();const o=$('#moremenu').hidden;$('#moremenu').hidden=!o;$('#morebtn').setAttribute('aria-expanded',String(o))};
@@ -229,7 +232,33 @@ $('#moremenu').addEventListener('click',closeMore);
 $('#clr').onclick=()=>{if(running)return;$('#ta').value=starter();edUpdate()};
 
 /* ───────── 실행: 파이썬 실행기가 돌려준 기록(actions)을 3D로 재생해요 ───────── */
-function resetWorld(){view=new View(lv);F('reset',lv);updHud()}
+function caseUI(){
+  const multiple=lv.maps.length>1;
+  $('#case-picker').hidden=$('#run-case').hidden=!multiple;
+  const single=$('#run-case');
+  single.disabled=running;
+  single.textContent=`${caseIndex+1}번만 실행`;
+  $$('#case-options button').forEach((button,i)=>{
+    const result=caseResults[i]||'';
+    const suffix=result==='pass'?' 통과':result==='fail'?' 실패':'';
+    button.setAttribute('aria-label',`${i+1}번 케이스${suffix}`);
+    button.setAttribute('aria-pressed',String(i===caseIndex));
+    button.dataset.result=result;
+    button.disabled=running;
+  });
+}
+function resetWorld(index=caseIndex){
+  caseIndex=index;
+  $('#case-failure').hidden=true;
+  const spec=lv.maps[index];
+  view=new View(spec);F('reset',spec);updHud();caseUI();
+}
+function showCaseFailure(message){
+  if(lv.maps.length<2)return;
+  const status=$('#case-failure');
+  status.textContent=tx(message);
+  status.hidden=false;
+}
 let pyRun=null,pyCount=null;
 async function initPy(){
   try{
@@ -274,33 +303,37 @@ async function replay(res){
 }
 function outClear(){const o=$('#out');o.innerHTML='';o.hidden=true}
 function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6}
-async function run(){
+async function run(selectedCase=null){
   if(running){abortRun();return}
   if(!pyRun){toast('Python을 불러오는 중이에요. 잠시 후 다시 눌러 주세요','warn');return}
   outClear();
-  const res=JSON.parse(pyRun(rawOf(lv),$('#ta').value));
+  const raw=rawOf(lv),code=$('#ta').value;
+  const res=JSON.parse(selectedCase===null?pyRun(raw,code):pyRun(raw,code,selectedCase));
   if(res.static){codeErr(res.static);return}
   if(!res.n){toast('코드를 먼저 입력해 보세요','warn');return}
-  $('#win').hidden=true;ctl={abort:false};ctlReset();running=true;runUI();
+  $('#win').hidden=true;caseResults=[];ctl={abort:false};ctlReset();running=true;runUI();
   let err=null;
   try{
     for(let i=0;i<res.runs.length;i++){
       const r=res.runs[i];
-      if(i==0)resetWorld();else{view=new View(r.spec);await F('build',r.spec);await wait(400/spd)}      // 다음 맵으로 바뀌어요
-      if(lv.maps.length>1)toast(`맵 ${i+1} / ${lv.maps.length}`);
+      resetWorld(selectedCase??i);
+      if(i>0)await wait(400/spd);
+      if(ctl.abort)throw new Stop();
       await replay(r);
+      if(ctl.abort)throw new Stop();
+      caseResults[caseIndex]=r.done?'pass':'fail';
       if(!r.done){
-        if(r.goal_msg){outLine(r.goal_msg,true);toast(r.goal_msg,'warn')}
-        else toast(lv.maps.length>1?`맵 ${i+1}에서는 목표를 다 못 채웠어요`:'아직 목표를 다 못 채웠어요. 다시 해볼까요?','warn');
-        await wait(1600);resetWorld();return;
+        const message=r.goal_msg||'아직 목표를 다 못 채웠어요.';
+        outLine(message,true);
+        if(lv.maps.length>1)showCaseFailure(message);else toast(message,'warn');
+        return;
       }
     }
     if(res.ok)await win();
   }catch(e){
-    if(e instanceof Stop){}
-    else if(e instanceof Fail){const b=$('.cl.now');b&&b.classList.add('err');codeErr(e);await wait(1800)}
-    else{err=e}
-    resetWorld();
+    if(ctl.abort||e instanceof Stop)resetWorld();
+    else if(e instanceof Fail){caseResults[caseIndex]='fail';codeErr(e,lv.maps.length===1);showCaseFailure(e.message)}
+    else{err=e;resetWorld()}
   }finally{
     if(!ctl.abort && res.conditions.length){
       outLine('아직 충족하지 못한 풀이 조건이 있어요.',true);
@@ -345,7 +378,13 @@ async function win(){
 addEventListener('storage',event=>{
   if(event.key==='bp-solved'){solved=readSolved();renderChips()}
 });
-$('#run').onclick=run;
+$('#run').onclick=()=>run();
+$('#run-case').onclick=()=>run(caseIndex);
+$('#case-options').addEventListener('click',e=>{
+  const button=e.target.closest('[data-case-index]');
+  if(!button||running||+button.dataset.caseIndex===caseIndex)return;
+  outClear();resetWorld(+button.dataset.caseIndex);
+});
 $('#again').onclick=()=>{$('#win').hidden=true;resetWorld()};
 $('#next').onclick=()=>{$('#win').hidden=true;
   const o=window.introsAfter?introsAfter(lv.id).find(x=>store.get('bp-seen-'+x.key,'')!='1'):null;
@@ -379,8 +418,10 @@ function load(i){
   if(RND&&started&&i!==li){pickRandom();applyTheme(false);toast(`테마: ${TH.name} · ${CHARS[CH].name}`)}
   if(started)codeStore[lv.id]=$('#ta').value;
   li=i;lv=LEVELS[i];
-  view=new View(lv);$('#win').hidden=true;outClear();
-  if(R)fx.build(lv);
+  caseResults=[];
+  $('#case-options').innerHTML=lv.maps.length>1?lv.maps.map((_,index)=>`<button class="gh" type="button" data-case-index="${index}">${index+1}</button>`).join(''):'';
+  $('#win').hidden=true;outClear();
+  resetWorld(0);runUI();
   setMode();renderChips(true);renderGoal();renderPal();refresh();
   if(embeddedInLearn)parent.postMessage({type:'learn-puzzle-lesson',id:lv.id,initial:!started},location.origin);
 }

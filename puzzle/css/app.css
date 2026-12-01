@@ -321,7 +321,17 @@ body,#editor,#goal,.btn,.gh,.opt,.lv,.ic,.st{transition:background-color .4s,col
 
 /* ── 실행 제어 ── */
 #rc{display:flex;gap:8px}
-#rc[hidden],#rc [hidden]{display:none}
+#rc[hidden],#rc [hidden],#run-case[hidden],#case-picker[hidden]{display:none}
+#case-picker,#case-options{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#case-picker{margin-top:8px;font-size:12px;font-weight:700}
+#case-options .gh{min-width:32px;min-height:32px;padding:3px 8px;border-width:2px}
+#case-options [aria-pressed="true"]{background:var(--btn2);outline:2px solid var(--tx);outline-offset:1px}
+#case-options [data-result="pass"]{border-color:var(--ok)}
+#case-options [data-result="fail"]{border-color:var(--bad)}
+#case-options button:focus-visible{outline:2px solid var(--warn);outline-offset:2px}
+#goal #case-failure{margin-top:8px;padding:5px 8px;border:1px solid var(--bad);border-radius:8px;color:var(--tx)}
+#ctrl:has(#run-case:not([hidden])){max-width:calc(100% - 96px);width:max-content;flex-wrap:wrap;justify-content:center}
+#ctrl:has(#run-case:not([hidden])) #rc{flex-wrap:wrap;justify-content:center}
 #ctrl #pz{border-color:var(--warn)}
 body.paused #pz{background:var(--warn);color:#241a00}
 #stp.on{background:#6c7bff;color:#fff}

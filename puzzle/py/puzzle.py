@@ -691,8 +691,8 @@ def run_one(spec, program, function_names=(), parameterized_function_lines=()):
     return out
 
 
-def run(spec, code):
-    """실행 전 검사 → 맵마다(variants 가 있으면 여러 번) 실행. 처음 실패한 맵에서 멈춘다."""
+def run(spec, code, case_index=None):
+    """선택한 맵 하나를 시험하거나, 전체 맵을 첫 실패까지 실행한다."""
     out = {'static': None, 'conditions': [], 'n': 0, 'runs': [], 'ok': False}
     try:
         tree = ast.parse(code, USER)
@@ -712,14 +712,17 @@ def run(spec, code):
     out['n'] = count_stmts(tree)
     out['conditions'] = unmet_conditions(tree, spec, out['n'])
     base = {k: v for k, v in spec.items() if k != 'variants'}
-    for v in [{}] + list(spec.get('variants') or []):        # 기본 맵부터, 그다음 변형 맵들 (화면도 이 순서로 보여 줘요)
+    cases = [{}] + list(spec.get('variants') or [])
+    if case_index is not None:
+        cases = [cases[case_index]]
+    for v in cases:
         r = run_one({**base, **v}, program,
                     defined if {'call_def', 'call_def_args'} & set(base.get('need', [])) else (),
                     parameterized_functions if 'call_def_args' in base.get('need', []) else ())
         out['runs'].append(r)
         if not r['done']:
             return out
-    out['ok'] = not out['conditions']
+    out['ok'] = case_index is None and not out['conditions']
     return out
 
 
@@ -755,8 +758,8 @@ def parse_lesson(d):
 
 
 # JS에서 부르는 입구 (문자열로 주고받는다). 레슨 JSON 한 개와 코드를 받는다.
-def run_json(lesson_json, code):
-    return json.dumps(run(parse_lesson(json.loads(lesson_json)), code), ensure_ascii=False)
+def run_json(lesson_json, code, case_index=None):
+    return json.dumps(run(parse_lesson(json.loads(lesson_json)), code, case_index), ensure_ascii=False)
 
 
 def count_json(code):

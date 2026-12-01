@@ -15,7 +15,7 @@ const slotsOf=s=>(s||[]).map(a=>[a[0],a[1],'^>v<'.indexOf(a[2]),...a.slice(3)]);
 function mk(d){
   const base={plats:d.plats||[],slots:slotsOf(d.slots),portals_off:d.portals_off||[]};
   const lv={...d,...parseMap(d.H,d.O),...base,solution:joinLines(d.solution),starter:d.starter?joinLines(d.starter):undefined};
-  lv.variants=(d.variants||[]).map(v=>({...parseMap(v.H,v.O),...base,plats:v.plats||base.plats,slots:v.slots?slotsOf(v.slots):base.slots}));
+  lv.variants=(d.variants||[]).map(v=>({...parseMap(v.H,v.O),...base,plats:v.plats||base.plats,slots:v.slots?slotsOf(v.slots):base.slots,win:v.win===undefined?d.win:v.win}));
   lv.maps=[lv,...lv.variants];                             // 실행마다 보여 줄 맵들 (맵이 하나뿐이면 길이 1)
   return lv;
 }

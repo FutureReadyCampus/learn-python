@@ -12,6 +12,7 @@
 import ast
 import io
 import json
+import keyword
 import re
 import sys
 
@@ -767,3 +768,53 @@ def count_json(code):
         return count_stmts(ast.parse(code, USER))
     except SyntaxError:
         return -1
+
+
+def editor_gates_json():
+    """자동완성 후보의 명령 이름을 실행기의 문법 분류에 연결한다."""
+    return json.dumps({**CMDS, **{kind: kind for kind in GATED if keyword.iskeyword(kind)}, 'elif': 'if', 'else': 'if',
+                       'except': 'try', 'finally': 'try'})
+
+
+def editor_info_json(tools_json, code):
+    """명령 수와 편집기에 밑줄을 그릴 제한 명령의 위치를 돌려준다."""
+    tools = set(json.loads(tools_json))
+    source = code
+    count = None
+    while True:
+        try:
+            tree = ast.parse(source, USER)
+            break
+        except SyntaxError as error:
+            if error.lineno is None:
+                return json.dumps({'count': -1, 'restricted': {}})
+            last_line = source.rstrip().split('\n')[-1]
+            if isinstance(error, IndentationError) and last_line.endswith(':'):
+                indent = re.match(r'[ \t]*', last_line)[0]
+                source += '\n' + indent + '    pass'
+                count = -1
+                continue
+            # 입력 중인 줄이 미완성이면 그 앞에서 이미 입력한 코드의 밑줄을 유지해요.
+            prefix = '\n'.join(source.split('\n')[:max(0, error.lineno - 1)])
+            if prefix == source:
+                return json.dumps({'count': -1, 'restricted': {}})
+            source = prefix
+            count = -1
+    if count is None:
+        count = count_stmts(tree)
+    lines = source.split('\n')
+    defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
+    restricted = {}
+    for node in ast.walk(tree):
+        kinds, _ = kinds_of(node, defined)
+        if not any(kind in GATED and kind not in tools for kind in kinds):
+            continue
+        token = node.func if isinstance(node, ast.Call) else node
+        line = lines[token.lineno - 1].encode('utf-8')
+        prefix = line[:token.col_offset].decode('utf-8')
+        match = re.match(r'[^\W\d]\w*', line[token.col_offset:].decode('utf-8'))
+        if match:
+            column = len(prefix.encode('utf-16-le')) // 2
+            width = len(match[0].encode('utf-16-le')) // 2
+            restricted.setdefault(token.lineno, []).append([column, column + width])
+    return json.dumps({'count': count, 'restricted': restricted})

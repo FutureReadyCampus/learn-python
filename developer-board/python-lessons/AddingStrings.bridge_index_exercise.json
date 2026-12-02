@@ -18,10 +18,10 @@
   ],
   "starter": "# TRAIN의 맨 뒤 글자를 꺼내 보세요.\nprint()",
   "grading": {
-    "kind": "print-expression",
+    "kind": "last-character",
     "output": "N\n",
-    "feedback": "준비된 이름과 코드는 유지하고, 직접 할 일에 나온 식이나 명령을 써 보세요. 결과만 적는 대신 배운 방법으로 구해 봐요.",
-    "expression": "'TRAIN'[-1]"
+    "feedback": "TRAIN에서 위치 번호로 글자 하나를 꺼내고, 그 값을 print()로 보여 주세요.",
+    "text": "TRAIN"
   },
   "sidebar_title": "마지막 글자",
   "lesson": {

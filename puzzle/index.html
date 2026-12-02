@@ -3,7 +3,7 @@
 <title>파이썬 퍼즐</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Batang:wght@700&family=Gaegu:wght@700&family=Song+Myung&family=Black+Han+Sans&family=Do+Hyeon&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/app.css?v=3">
+<link rel="stylesheet" href="css/app.css?v=4">
 
 <div id="app">
   <aside id="side" aria-label="레슨 목록"><div class="sh"><b>파이썬 퍼즐</b><small>살펴보기 → 입문편 → 활용편</small><p id="progress"></p><a class="board-link" target="_top" hidden>Python 개발자 보드 시작하기</a></div><nav id="sl"></nav></aside>
@@ -13,7 +13,12 @@
       <div class="ctl">
         <button class="ic sm" id="adm" aria-label="관리자 모드"><svg width="14" height="14" viewBox="0 0 16 16"><circle cx="5.5" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 8H14M12 8v2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
         <button class="ic" id="skin" aria-label="테마와 캐릭터 바꾸기">꾸미기</button>
-        <button class="ic" id="spd" aria-label="재생 속도">1x</button>
+        <select class="ic" id="spd" aria-label="재생 속도">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="2">2×</option>
+          <option value="4">4×</option>
+        </select>
         <button class="ic" id="rst" aria-label="처음 위치로"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </div>

@@ -9,7 +9,19 @@ const yawOf=d=>Math.atan2(DIRS[d][0],DIRS[d][1]);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tween(d,f){return new Promise(r=>tw.push({t:0,d:d,f,r}))}
 let paused=false;                                   // 일시정지: 트윈과 wait 가 멈춰요
-function wait(ms){return new Promise(r=>{let t=ms,l=performance.now();const f=()=>{const n=performance.now();if(!paused)t-=n-l;l=n;t<=0?r():setTimeout(f,Math.min(t,50))};f()})}
+function wait(ms){
+  return new Promise(resolve=>{
+    let remaining=ms, last=performance.now();
+    const tick=()=>{
+      const now=performance.now();
+      if(!paused)remaining-=(now-last)*spd;
+      last=now;
+      if(remaining<=0)resolve();
+      else setTimeout(tick,paused?50:Math.min(remaining/spd,50));
+    };
+    tick();
+  });
+}
 
 try{
   if(!window.THREE)throw 0;
@@ -339,14 +351,14 @@ if(R){
       await tween(.3,k=>q.rb.scale.setScalar(Math.max(.001,1-k)));
       const pb=P(b[0],b[1]);q.rb.position.set(pb.x,Yt(Hh(b)),pb.z);burst(q.rb.position.clone().setY(q.rb.position.y+.4),0x39c8ff,22,2.2,.7);
       await tween(.3,k=>q.rb.scale.setScalar(Math.max(.001,k)));q.rb.scale.setScalar(1)},
-    async spawn(r){const a=spawnActor(r.a,r.kind,r.at,r.d);burst(a.rb.position.clone().setY(a.rb.position.y+.5),r.kind=='expert'?0xffd34d:0x7ad0ff,26,2.4,.8);await wait(450/spd)},
-    async portal(k,on){const g=cur.portals.get(k);if(!g)return;burst(g.position.clone().setY(g.position.y+.4),on?0x7dffb0:0xff5d7a,20,1.8,.7);setPortalOn(g,on);await wait(300/spd)},
-    async lock(plats){plats.forEach(p=>{setTile(p.at[0],p.at[1],p.h);const q=P(p.at[0],p.at[1]);burst(new THREE.Vector3(q.x,Yt(p.h),q.z),0xffd34d,18,1.6,.7)});await wait(500/spd)},
+    async spawn(r){const a=spawnActor(r.a,r.kind,r.at,r.d);burst(a.rb.position.clone().setY(a.rb.position.y+.5),r.kind=='expert'?0xffd34d:0x7ad0ff,26,2.4,.8);await wait(450)},
+    async portal(k,on){const g=cur.portals.get(k);if(!g)return;burst(g.position.clone().setY(g.position.y+.4),on?0x7dffb0:0xff5d7a,20,1.8,.7);setPortalOn(g,on);await wait(300)},
+    async lock(plats){plats.forEach(p=>{setTile(p.at[0],p.at[1],p.h);const q=P(p.at[0],p.at[1]);burst(new THREE.Vector3(q.x,Yt(p.h),q.z),0xffd34d,18,1.6,.7)});await wait(500)},
     async place(r){const[x,z]=r.at;
       if(r.kind=='block'||r.kind=='stair'){if(r.kind=='stair'&&r.facing!=null)cur.marks.set(x+','+z,r.facing);setTile(x,z,r.h)}
       else if(r.kind=='gem')addGem(x,z,0);else if(r.kind=='switch')addSwitch(x,z,0);
       else if(r.kind=='portal')addPortal(r.k,r.at,r.color,false,0);
-      const q=P(x,z);burst(new THREE.Vector3(q.x,Yt(r.h)+.2,q.z),0xffffff,14,1.4,.6);await wait(260/spd)},
+      const q=P(x,z);burst(new THREE.Vector3(q.x,Yt(r.h)+.2,q.z),0xffffff,14,1.4,.6);await wait(260)},
     async win(){const cs=[0xff5fa8,0x39c8ff,0xffd34d,0x7df9ff,0xc88bff];let i=0;
       await tween(1.5,k=>{inner.position.y=Math.abs(Math.sin(k*Math.PI*3))*.4;inner.rotation.y=k*Math.PI*4;
         if(k>i/7&&i<7){const p=robot.position;burst(new THREE.Vector3(p.x+(Math.random()-.5)*2,p.y+1.2,p.z+(Math.random()-.5)*2),cs[i%5],40,4,1.4);i++}});

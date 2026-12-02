@@ -18,7 +18,7 @@ const embeddedInLearn=window.parent!==window&&location.pathname==='/neo-python-a
 let showLinkedLesson=false;
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
-const F=(n,...a)=>fx[n]?fx[n](...a):wait(90/spd);   // WebGL이 없으면 연출 없이 잠깐 쉬어요
+const F=(n,...a)=>fx[n]?fx[n](...a):wait(90);   // WebGL이 없으면 연출 없이 잠깐 쉬어요
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const starter=()=>lv.starter||`# ${lv.name}\n# 아래에 파이썬 코드를 써 보세요\n\n`;
 
@@ -317,7 +317,7 @@ async function run(selectedCase=null){
     for(let i=0;i<res.runs.length;i++){
       const r=res.runs[i];
       resetWorld(selectedCase??i);
-      if(i>0)await wait(400/spd);
+      if(i>0)await wait(400);
       if(ctl.abort)throw new Stop();
       await replay(r);
       if(ctl.abort)throw new Stop();
@@ -401,9 +401,11 @@ $('#stp').onclick=()=>{stepMode=!stepMode;if(!stepMode)nextLine();ctlUI()};
 $('#nx').onclick=nextLine;$('#auto').onclick=()=>{stepMode=false;nextLine();ctlUI()};
 addEventListener('keydown',e=>{
   if(!gate)return;
-  if(e.key=='F10'||(!/^(TEXTAREA|INPUT|BUTTON)$/.test(e.target.tagName)&&(e.key==' '||e.key=='ArrowRight'))){e.preventDefault();nextLine()}
+  if(e.key=='F10'||(!/^(TEXTAREA|INPUT|BUTTON|SELECT)$/.test(e.target.tagName)&&(e.key==' '||e.key=='ArrowRight'))){e.preventDefault();nextLine()}
 });
-$('#spd').onclick=()=>{spd=spd==1?2.2:1;$('#spd').textContent=spd==1?'1x':'2x'};
+const speedSelect=$('#spd');
+spd=Number(speedSelect.value);
+speedSelect.onchange=()=>{spd=Number(speedSelect.value)};
 $('#hintb').onclick=()=>{const h=$('#hint');h.hidden=!h.hidden};
 $('#sl').addEventListener('click',e=>{
   if(running)return;

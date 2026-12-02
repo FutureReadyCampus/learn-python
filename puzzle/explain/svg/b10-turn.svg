@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="b10t-t b10t-d">
   <title id="b10t-t">막혀서 오류가 나면 오른쪽으로 도는 Byte</title>
-  <desc id="b10t-d">Byte가 꺾인 길을 오른쪽으로 걸어요. strict=True로 걷다가 길 끝에서 막히면 쿵 하고 오류가 나요. 그 오류를 받아 오른쪽으로 돌고, 아래 칸으로 걸어가 보석을 주워요.</desc>
+  <desc id="b10t-d">Byte가 꺾인 길을 오른쪽으로 걸어요. 길 끝에서 앞으로 가려다 막혀 쿵 하고 오류가 나요. 그 오류를 받아 오른쪽으로 돌고, 아래 칸으로 걸어가 보석을 주워요.</desc>
   <style>
     .b10t-tile{fill:var(--panel);stroke:var(--line);stroke-width:3}
     .b10t-wall{fill:none;stroke:var(--dim);stroke-width:3;stroke-dasharray:8 8}

@@ -1,5 +1,5 @@
 """python3 puzzle/py/test_puzzle.py 로 돌리는 실행기 자체 점검."""
-from puzzle import MAX_ACTIONS, run
+from puzzle import MAX_FAILS, run
 
 LINE = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'portals': {},
         'tools': ['move', 'gem', 'for', 'var', 'def', 'if', 'while', 'left', 'right', 'sw'], 'max': 0, 'need': []}
@@ -28,8 +28,13 @@ a = first(r)['actions']
 assert a[1]['ok'] is False and a[2]['ok'] is False and a[5]['from'] == [0, 0], a
 
 for command, event in [('move_forward', 'bump'), ('collect_gem', 'gem'), ('toggle_switch', 'sw')]:
-    r = run(MISSES, f'{command}(strict=True)\nturn_left()\n')
-    assert first(r)['error']['line'] == 1 and acts(r) == [event], r
+    # try: 안에서는 실패가 예외가 되어 except 로 넘어가요 (함수 안에서 불러도 마찬가지)
+    r = run(MISSES, f'try:\n    {command}()\nexcept:\n    turn_left()\n')
+    assert not first(r)['error'] and acts(r) == [event, 'turn'], r
+    r = run(MISSES, f'def go():\n    {command}()\ntry:\n    go()\nexcept:\n    turn_left()\n')
+    assert not first(r)['error'] and acts(r) == [event, 'turn'], r
+r = run(MISSES, 'try:\n    move_forward()\nexcept:\n    pass\nmove_forward()\nturn_left()\n')
+assert acts(r) == ['bump', 'bump', 'turn'], r
 
 for kind in ('Character', 'Expert'):
     r = run({**MISSES, 'slots': [[0, 0, 3]]},
@@ -43,8 +48,8 @@ r = run(LINE, 'for _ in range(3)\n    move_forward()\n')
 assert r['static'] and r['static']['line'] == 1, r
 
 r = run({**LINE, 'tools': ['move', 'gem']}, 'while True:\n    move_forward()\n')
-assert acts(r) == ['move'] * 3 + ['bump'] * (MAX_ACTIONS - 3), first(r)['error']
-assert '동작이 너무 많아요' in first(r)['error']['msg'] and '반복문' in r['conditions'][0] and not r['ok']
+assert acts(r) == ['move'] * 3 + ['bump'] * (MAX_FAILS + 0), first(r)['error']
+assert '같은 실패' in first(r)['error']['msg'] and '반복문' in r['conditions'][0] and not r['ok']
 
 r = run(LINE, 'x = 1\nwhile True:\n    x += 1\n')
 assert '무한 반복' in first(r)['error']['msg'], r

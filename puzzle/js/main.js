@@ -269,13 +269,15 @@ async function initPy(){
   }catch(e){console.error(e);toast('Python 실행기를 불러오지 못했어요. 인터넷 연결을 확인해 주세요','bad')}
 }
 /* 기록 하나를 재생한다. 화면은 규칙을 모르고 기록대로만 움직여요 */
-async function playRec(r){
+async function playRec(r,quick){
   hlLine(r.ln);
   if(r.t=='print'){outLine(r.s);return}
   const a=r.a||0;
   if(r.t=='bump'||((r.t=='gem'||r.t=='sw')&&!r.ok)){
-    if(r.t=='bump')await F('bump',r.d,a);
-    else await F('miss',a);
+    if(!quick){
+      if(r.t=='bump')await F('bump',r.d,a);
+      else await F('miss',a);
+    }
     return;
   }
   if(r.t=='move'){await F('move',r.from,r.to,a);if(r.tele)await F('tele',r.to,r.tele,a)}
@@ -293,14 +295,17 @@ async function playRec(r){
 async function replay(res){
   // 같은 줄의 기록을 한 묶음으로 보고, 같은 종류가 또 나오면 반복의 다음 차례로 봐요
   // ponytail: 한 줄에 같은 동작이 여러 번 나오는 경우(예: move(); move())는 따로 나뉘어요
-  let g=null;
+  let g=null,fails=0;
   for(const r of res.actions){
     if(ctl.abort)throw new Stop();
     if(r.t!='state'){
       if(g&&(r.ln!=g.ln||g.ts.has(r.t))){await boundary(g.ln);g=null}
       if(!g)g={ln:r.ln,ts:new Set};g.ts.add(r.t);
     }
-    await playRec(r);
+    // 같은 실패가 3번째부터는 연출 없이 빠르게 넘겨서 오류를 일찍 보여 줘요
+    const bad=r.t=='bump'||((r.t=='gem'||r.t=='sw')&&r.ok===false);
+    fails=bad?fails+1:0;
+    await playRec(r,fails>2);
   }
   if(g)await boundary(g.ln);
   if(res.error)throw Object.assign(new Fail(res.error.msg),{ln:res.error.line});

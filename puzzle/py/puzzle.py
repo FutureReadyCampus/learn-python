@@ -38,12 +38,26 @@ GATED = {'move', 'left', 'right', 'gem', 'sw', 'for', 'while', 'if', 'def', 'var
 OBJ_NAMES = {'Expert', 'Character', 'Portal', 'Block', 'Stair', 'Gem', 'Switch', 'Coordinate'}
 PORTAL_COLORS = ['orange', 'blue', 'green']          # 포털 쌍 (a b) (c d) (e f)
 MAX_ACTIONS = 1500
+MAX_FAILS = 30                                      # 연달아 실패할 수 있는 횟수
 MAX_LINES = 300_000
 USER = '<user>'
 
 
 class PuzzleError(Exception):
     pass
+
+
+TRY_LINES = set()      # 사용자 코드에서 try: 본문이 차지하는 줄 (run 이 채워요)
+
+
+def in_try():
+    """실패한 동작을 부른 줄이 (함수 안이라도) 사용자의 try: 본문 안이면 True."""
+    f = sys._getframe()
+    while f:
+        if f.f_code.co_filename == USER and f.f_lineno in TRY_LINES:
+            return True
+        f = f.f_back
+    return False
 
 
 def user_line():
@@ -151,10 +165,15 @@ class World:
             self.portals.append(p)
         self.hero_hint = None
 
+    fails = 0      # 연달아 실패한 횟수
+
     # ── 기록 ──
     def record(self, t, **kw):
         if len(self.actions) >= MAX_ACTIONS:
             raise PuzzleError('동작이 너무 많아요. 무한 반복인지 확인해 보세요')
+        self.fails = self.fails + 1 if t == 'bump' or kw.get('ok') is False else 0
+        if self.fails > MAX_FAILS:
+            raise PuzzleError('같은 실패가 계속돼요. 무한 반복인지 확인해 보세요')
         self.actions.append({'t': t, 'ln': user_line(), **kw})
 
     # ── 지형 ──
@@ -167,10 +186,10 @@ class World:
         return not h or abs(h - self.h(a.x, a.z)) > 1
 
     # ── 캐릭터 동작 ──
-    def move(self, a, *, strict=False):
+    def move(self, a):
         if self.blocked(a):
             self.record('bump', a=a.id, d=a.d)
-            if strict:
+            if in_try():
                 raise PuzzleError('앞이 막혀 있어요')
             return
         dx, dz = DIRS[a.d]
@@ -192,10 +211,10 @@ class World:
         self.turns += 1
         self.record('turn', a=a.id, s=1 if s > 0 else -1, d=a.d)
 
-    def collect(self, a, *, strict=False):
+    def collect(self, a):
         if (a.x, a.z) not in self.gems:
             self.record('gem', a=a.id, at=[a.x, a.z], ok=False)
-            if strict:
+            if in_try():
                 raise PuzzleError('여기엔 보석이 없어요')
             return
         self.gems.remove((a.x, a.z))
@@ -203,11 +222,11 @@ class World:
         self.collected_at.add((a.x, a.z))
         self.record('gem', a=a.id, at=[a.x, a.z], ok=True)
 
-    def toggle(self, a, *, strict=False):
+    def toggle(self, a):
         k = (a.x, a.z)
         if k not in self.sws:
             self.record('sw', a=a.id, at=[a.x, a.z], on=False, ok=False)
-            if strict:
+            if in_try():
                 raise PuzzleError('여기엔 스위치가 없어요')
             return
         self.on ^= {k}
@@ -292,13 +311,13 @@ class World:
 
 
 class ActorAPI:
-    """주인공과 도우미의 명령. strict=True로 동작 실패를 예외로 받을 수 있다."""
+    """주인공과 도우미의 명령. 실패는 try: 안에서만 예외가 된다."""
     def __init__(self, w, a):
         object.__setattr__(self, '_w', w)
         object.__setattr__(self, '_a', a)
 
-    def move_forward(self, *, strict=False):
-        self._w.move(self._a, strict=strict)
+    def move_forward(self):
+        self._w.move(self._a)
 
     def turn_left(self):
         self._w.turn(self._a, -1)
@@ -306,11 +325,11 @@ class ActorAPI:
     def turn_right(self):
         self._w.turn(self._a, 1)
 
-    def collect_gem(self, *, strict=False):
-        self._w.collect(self._a, strict=strict)
+    def collect_gem(self):
+        self._w.collect(self._a)
 
-    def toggle_switch(self, *, strict=False):
-        self._w.toggle(self._a, strict=strict)
+    def toggle_switch(self):
+        self._w.toggle(self._a)
 
     def is_on_gem(self):
         return (self._a.x, self._a.z) in self._w.gems
@@ -508,6 +527,10 @@ def kinds_of(n, defined):
 def unmet_conditions(tree, spec, count):
     messages = []
     tools, used = set(spec['tools']), set()
+    TRY_LINES.clear()
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Try):
+            TRY_LINES.update(l for st in n.body for l in range(st.lineno, st.end_lineno + 1))
     defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
     for n in ast.walk(tree):
         gated, extra = kinds_of(n, defined)

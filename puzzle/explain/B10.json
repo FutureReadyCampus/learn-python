@@ -345,11 +345,11 @@
       "bubble": "예외(exception) · 실행하다 생긴 오류",
       "code": [
         "try:",
-        "    move_forward(strict=True)",
+        "    move_forward()",
         "except:",
         "    turn_right()"
       ],
-      "note": "퍼즐 명령은 실패해도 다음 줄로 가요. strict=True를 붙이면 오류가 나요."
+      "note": "오류가 안 나면 except 안의 줄은 실행되지 않아요."
     },
     {
       "text": "이제 진짜 코드로 Byte가 막힌 길에서 돌아요.",
@@ -359,7 +359,7 @@
         "code": [
           "for _ in range(4):",
           "    try:",
-          "        move_forward(strict=True)",
+          "        move_forward()",
           "    except:",
           "        turn_right()",
           "collect_gem()"
@@ -487,7 +487,7 @@
         "code": [
           "for _ in range(4):",
           "    try:",
-          "        move_forward(strict=True)",
+          "        move_forward()",
           "    except:",
           "        turn_right()",
           "collect_gem()"
@@ -611,7 +611,7 @@
       "text": "오류에 이름표를 붙이면 무슨 오류인지 읽을 수 있어요.",
       "code": [
         "try:",
-        "    move_forward(strict=True)",
+        "    move_forward()",
         "except Exception as e:",
         "    print(e)"
       ],
@@ -636,7 +636,7 @@
           "for _ in range(3):",
           "    move_forward()",
           "    try:",
-          "        collect_gem(strict=True)",
+          "        collect_gem()",
           "    except:",
           "        pass"
         ],
@@ -646,7 +646,7 @@
           "오류로 멈춰요"
         ],
         "answer": 1,
-        "why": "strict=True로 줍기를 시도하고, 보석이 없다는 오류는 pass로 넘어가요. 보석 칸 두 곳에서만 주워요."
+        "why": "보석이 없는 칸에서는 오류가 나지만 pass로 넘어가요. 보석 칸 두 곳에서만 주워요."
       }
     },
     {
@@ -672,7 +672,7 @@
         "bubble": "오류가 나도 멈추지 않고 except의 일을 해요.",
         "code": [
           "try:",
-          "    move_forward(strict=True)",
+          "    move_forward()",
           "except Exception as e:",
           "    print(e)"
         ],
@@ -681,10 +681,10 @@
       {
         "text": "면접 질문: try/except는 언제 쓰나요?",
         "bubble": "오류가 날 수 있는 일을 해 보고 그때의 대처를 정해요.",
-        "note": "퍼즐에서는 strict=True를 붙인 명령이 실패할 때 except로 갈 수 있어요.",
+        "note": "예상할 수 있는 오류(막힌 길 등)를 처리할 때 써요.",
         "code": [
           "try:",
-          "    move_forward(strict=True)",
+          "    move_forward()",
           "except:",
           "    turn_right()"
         ]
@@ -733,12 +733,12 @@
         "quiz": {
           "q": "막힐 수 있는 길에서 if와 try 중 고르면?",
           "choices": [
-            "if로 미리 확인하거나, strict=True로 예외를 받아요",
+            "if로 미리 확인해도, try로 처리해도 돼요",
             "if는 쓸 수 없다",
             "try만 쓸 수 있다"
           ],
           "answer": 0,
-          "why": "if는 앞길을 확인해요. try는 strict=True로 걸어 보고 오류가 나면 처리해요."
+          "why": "미리 확인하면 if, 일단 해 보고 처리하면 try예요."
         }
       },
       {

@@ -47,14 +47,19 @@ class PuzzleError(Exception):
     pass
 
 
-TRY_LINES = set()      # 사용자 코드에서 try: 본문이 차지하는 줄 (run 이 채워요)
+TRY_LINES = {}         # 파일 이름 → 그 코드에서 try: 본문이 차지하는 줄
+
+
+def mark_try_lines(tree, filename=USER):
+    TRY_LINES[filename] = {l for n in ast.walk(tree) if isinstance(n, ast.Try)
+                           for st in n.body for l in range(st.lineno, st.end_lineno + 1)}
 
 
 def in_try():
     """실패한 동작을 부른 줄이 (함수 안이라도) 사용자의 try: 본문 안이면 True."""
     f = sys._getframe()
     while f:
-        if f.f_code.co_filename == USER and f.f_lineno in TRY_LINES:
+        if f.f_lineno in TRY_LINES.get(f.f_code.co_filename, ()):
             return True
         f = f.f_back
     return False
@@ -527,10 +532,6 @@ def kinds_of(n, defined):
 def unmet_conditions(tree, spec, count):
     messages = []
     tools, used = set(spec['tools']), set()
-    TRY_LINES.clear()
-    for n in ast.walk(tree):
-        if isinstance(n, ast.Try):
-            TRY_LINES.update(l for st in n.body for l in range(st.lineno, st.end_lineno + 1))
     defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
     for n in ast.walk(tree):
         gated, extra = kinds_of(n, defined)
@@ -731,6 +732,7 @@ def run(spec, code, case_index=None):
         ko = '들여쓰기가 맞지 않아요' if isinstance(e, IndentationError) else '문법이 맞지 않아요'
         out['static'] = {'msg': f'{ko} ({type(e).__name__}: {e.msg})', 'line': e.lineno or 0}
         return out
+    mark_try_lines(tree)
     defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
     parameterized_functions = set()
     for node in ast.walk(tree):

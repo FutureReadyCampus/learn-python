@@ -781,7 +781,12 @@ def editor_info_json(tools_json, code):
     tools = set(json.loads(tools_json))
     source = code
     count = None
+    seen = set()
     while True:
+        # 미완성 try:처럼 보정과 잘라내기가 같은 코드로 되돌아오면 검사를 멈춘다.
+        if source in seen:
+            return json.dumps({'count': -1, 'restricted': {}})
+        seen.add(source)
         try:
             tree = ast.parse(source, USER)
             break

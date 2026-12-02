@@ -64,7 +64,7 @@ function completionReplacement(code,item){
   }else if(call&&inside){
     offset--;
   }else if(header){
-    end+=tail.match(/^(?:\([ \t]*\):?|:)/)?.[0].length||0;
+    end+=tail.match(/^(?:\([ \t]*\)?:?|:)/)?.[0].length||0;
   }
   return {code:code.slice(0,start)+value+code.slice(end),caret:start+offset};
 }
@@ -212,7 +212,7 @@ function bindCompletion(){
   ta.addEventListener('blur',hideCompletion);
   ta.addEventListener('click',showCompletion);
   ta.addEventListener('keyup',event=>{
-    if(['ArrowLeft','ArrowRight','Home','End','PageUp','PageDown'].includes(event.key))showCompletion();
+    if(['ArrowLeft','ArrowRight','Home','End','PageUp','PageDown'].includes(event.key)||ta.selectionStart!==ta.selectionEnd)showCompletion();
   });
   ta.addEventListener('compositionend',showCompletion);
   editor.addEventListener('pointermove',showRestrictionTooltip);

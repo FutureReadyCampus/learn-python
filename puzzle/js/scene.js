@@ -326,9 +326,13 @@ if(R){
       await tween(.4,k=>{const e=eio(k);q.rb.position.lerpVectors(pa,pb,e);q.rb.position.y=ha+(hb-ha)*e+Math.sin(k*Math.PI)*.15;q.inn.scale.set(1,1+Math.sin(k*Math.PI)*.07,1)});
       q.inn.scale.set(1,1,1);burst(new THREE.Vector3(pb.x,hb+.05,pb.z),0xffffff,5,.8,.45)},
     async turn(s,i=0){const q=A(i),y0=q.yaw;q.yaw+=s*Math.PI/2;await tween(.3,k=>{q.rb.rotation.y=y0+(q.yaw-y0)*eio(k)})},
-    async bump(d,i=0){const q=A(i),f=DIRS[d],b=q.rb.position.clone();
-      await tween(.34,k=>{const s=Math.sin(k*Math.PI);q.rb.position.x=b.x+f[0]*s*.18;q.rb.position.z=b.z+f[1]*s*.18;q.inn.rotation.z=Math.sin(k*Math.PI*4)*.16*(1-k)});
-      q.inn.rotation.z=0;burst(b.clone().setY(b.y+.5),0xff5d7a,16,1.6,.6)},
+    async bump(d,i=0,brief=false){const q=A(i),f=DIRS[d],b=q.rb.position.clone();
+      await tween(brief ? .10 : .34,k=>{const s=Math.sin(k*Math.PI);q.rb.position.x=b.x+f[0]*s*.18;q.rb.position.z=b.z+f[1]*s*.18;q.inn.rotation.z=Math.sin(k*Math.PI*4)*.16*(1-k)});
+      q.rb.position.copy(b);q.inn.rotation.z=0;burst(b.clone().setY(b.y+.5),0xff5d7a,16,1.6,.6)},
+    async miss(i=0,brief=false){const q=A(i),y=q.inn.position.y,b=q.rb.position;
+      burst(b.clone().setY(b.y+.25),0xffb86b,10,1.1,.45);
+      await tween(brief ? .10 : .30,k=>{q.inn.position.y=y-Math.sin(k*Math.PI)*.12});
+      q.inn.position.y=y},
     async collect(p,i=0){const q=A(i),g=cur.gems.get(p[0]+','+p[1]);if(!g)return;burst(g.position,TH.ic,32,2.8,.9);burst(g.position,0xffffff,10,1.6,.6);
       await tween(.4,k=>{g.scale.setScalar(k<.3?1+k*1.6:Math.max(.001,(1-k)/.7*1.5));g.position.y+=.05;q.inn.position.y=Math.sin(k*Math.PI)*.12});
       q.inn.position.y=0;dyn.remove(g);cur.gems.delete(p[0]+','+p[1])},

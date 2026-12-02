@@ -5,7 +5,7 @@
 
 기록 형식 (모두 'ln' = 사용자 코드 줄 번호, 'a' = 캐릭터 번호, 0이 주인공):
   move  {a, from, to, tele?}    turn  {a, s(+1 오른쪽/-1 왼쪽), d}   bump {a, d}
-  gem   {a, at}                 sw    {a, at, on}
+  gem   {a, at, ok}             sw    {a, at, on, ok}
   portal{k, on}                 lock  {up, plats:[{at,h}]}
   place {kind, at, h, facing?, color?, k?}    spawn {a, kind, at, d}   print {s}
 """
@@ -167,10 +167,12 @@ class World:
         return not h or abs(h - self.h(a.x, a.z)) > 1
 
     # ── 캐릭터 동작 ──
-    def move(self, a):
+    def move(self, a, *, strict=False):
         if self.blocked(a):
             self.record('bump', a=a.id, d=a.d)
-            raise PuzzleError('앞이 막혀 있어요')
+            if strict:
+                raise PuzzleError('앞이 막혀 있어요')
+            return
         dx, dz = DIRS[a.d]
         frm = [a.x, a.z]
         a.x, a.z = a.x + dx, a.z + dz
@@ -190,20 +192,24 @@ class World:
         self.turns += 1
         self.record('turn', a=a.id, s=1 if s > 0 else -1, d=a.d)
 
-    def collect(self, a):
+    def collect(self, a, *, strict=False):
         if (a.x, a.z) not in self.gems:
             self.record('gem', a=a.id, at=[a.x, a.z], ok=False)
-            raise PuzzleError('여기엔 보석이 없어요')
+            if strict:
+                raise PuzzleError('여기엔 보석이 없어요')
+            return
         self.gems.remove((a.x, a.z))
         self.collected += 1
         self.collected_at.add((a.x, a.z))
         self.record('gem', a=a.id, at=[a.x, a.z], ok=True)
 
-    def toggle(self, a):
+    def toggle(self, a, *, strict=False):
         k = (a.x, a.z)
         if k not in self.sws:
             self.record('sw', a=a.id, at=[a.x, a.z], on=False, ok=False)
-            raise PuzzleError('여기엔 스위치가 없어요')
+            if strict:
+                raise PuzzleError('여기엔 스위치가 없어요')
+            return
         self.on ^= {k}
         self.record('sw', a=a.id, at=list(k), on=k in self.on, ok=True)
 
@@ -286,13 +292,13 @@ class World:
 
 
 class ActorAPI:
-    """Expert() / Character() 가 돌려주는 도우미. 주인공은 같은 이름의 함수로 직접 부른다."""
+    """주인공과 도우미의 명령. strict=True로 동작 실패를 예외로 받을 수 있다."""
     def __init__(self, w, a):
         object.__setattr__(self, '_w', w)
         object.__setattr__(self, '_a', a)
 
-    def move_forward(self):
-        self._w.move(self._a)
+    def move_forward(self, *, strict=False):
+        self._w.move(self._a, strict=strict)
 
     def turn_left(self):
         self._w.turn(self._a, -1)
@@ -300,11 +306,11 @@ class ActorAPI:
     def turn_right(self):
         self._w.turn(self._a, 1)
 
-    def collect_gem(self):
-        self._w.collect(self._a)
+    def collect_gem(self, *, strict=False):
+        self._w.collect(self._a, strict=strict)
 
-    def toggle_switch(self):
-        self._w.toggle(self._a)
+    def toggle_switch(self, *, strict=False):
+        self._w.toggle(self._a, strict=strict)
 
     def is_on_gem(self):
         return (self._a.x, self._a.z) in self._w.gems
@@ -605,7 +611,8 @@ def run_one(spec, program, function_names=(), parameterized_function_lines=()):
             for index in range(len(active_functions) - 1, -1, -1):
                 active, start, has_parameters = active_functions[index]
                 if active is frame:
-                    acted = any(a.get('t') in ('move', 'turn', 'gem', 'sw', 'place', 'spawn', 'lock', 'portal') for a in w.actions[start:])
+                    acted = any(a['t'] in ('move', 'turn', 'gem', 'sw', 'place', 'spawn', 'lock', 'portal')
+                                and a.get('ok', True) for a in w.actions[start:])
                     function_action[0] |= acted
                     parameterized_function_action[0] |= has_parameters and acted
                     active_functions.pop(index)

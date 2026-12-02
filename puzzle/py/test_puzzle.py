@@ -1,5 +1,5 @@
 """python3 puzzle/py/test_puzzle.py 로 돌리는 실행기 자체 점검."""
-from puzzle import run
+from puzzle import MAX_ACTIONS, run
 
 LINE = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'portals': {},
         'tools': ['move', 'gem', 'for', 'var', 'def', 'if', 'while', 'left', 'right', 'sw'], 'max': 0, 'need': []}
@@ -18,15 +18,33 @@ assert r['ok'] and not first(r)['error'] and acts(r) == ['move'] * 3 + ['gem'], 
 assert [a['ln'] for a in first(r)['actions']] == [2, 2, 2, 3]
 assert first(r)['actions'][0]['from'] == [0, 0] and first(r)['actions'][0]['to'] == [1, 0]
 
-r = run(LINE, 'move_forward()\nmove_forward()\nmove_forward()\nmove_forward()\n')
-assert first(r)['error']['msg'] == '앞이 막혀 있어요' and first(r)['error']['line'] == 4, r
-assert acts(r)[-1] == 'bump'
+# 실패한 명령을 지나도 정상 동작을 실행해 목표를 채울 수 있어요.
+MISSES = {**LINE, 'start': [0, 0, 3], 'sws': ['2,0']}
+r = run(MISSES, 'move_forward()\ncollect_gem()\ntoggle_switch()\nturn_left()\nturn_left()\n'
+        'move_forward()\nmove_forward()\ntoggle_switch()\nmove_forward()\ncollect_gem()\n')
+assert r['ok'] and not first(r)['error'], r
+assert acts(r) == ['bump', 'gem', 'sw', 'turn', 'turn', 'move', 'move', 'sw', 'move', 'gem'], r
+a = first(r)['actions']
+assert a[1]['ok'] is False and a[2]['ok'] is False and a[5]['from'] == [0, 0], a
+
+for command, event in [('move_forward', 'bump'), ('collect_gem', 'gem'), ('toggle_switch', 'sw')]:
+    r = run(MISSES, f'{command}(strict=True)\nturn_left()\n')
+    assert first(r)['error']['line'] == 1 and acts(r) == [event], r
+
+for kind in ('Character', 'Expert'):
+    r = run({**MISSES, 'slots': [[0, 0, 3]]},
+            f'helper = {kind}()\nhelper.move_forward()\nhelper.collect_gem()\n'
+            'helper.toggle_switch()\nhelper.turn_left()\n')
+    assert not r['ok'] and not first(r)['error'], r
+    assert acts(r) == ['spawn', 'bump', 'gem', 'sw', 'turn'], r
+    assert all(a['a'] == 1 for a in first(r)['actions']), r
 
 r = run(LINE, 'for _ in range(3)\n    move_forward()\n')
 assert r['static'] and r['static']['line'] == 1, r
 
 r = run({**LINE, 'tools': ['move', 'gem']}, 'while True:\n    move_forward()\n')
-assert acts(r) == ['move'] * 3 + ['bump'] and '반복문' in r['conditions'][0] and not r['ok'], r
+assert acts(r) == ['move'] * 3 + ['bump'] * (MAX_ACTIONS - 3), first(r)['error']
+assert '동작이 너무 많아요' in first(r)['error']['msg'] and '반복문' in r['conditions'][0] and not r['ok']
 
 r = run(LINE, 'x = 1\nwhile True:\n    x += 1\n')
 assert '무한 반복' in first(r)['error']['msg'], r
@@ -62,6 +80,11 @@ assert not r['ok'] and '매개변수를 사용하는 함수' in first(r)['goal_m
 r = run({**LINE, 'need': ['def_args', 'call_def', 'call_def_args']},
         'def go(distance):\n    for _ in range(distance):\n        move_forward()\ngo(3)\ncollect_gem()\n')
 assert r['ok'] and first(r)['done'], r
+r = run({**LINE, 'need': ['call_def', 'call_def_args']},
+        'def miss(n):\n    for _ in range(n):\n        collect_gem()\n        toggle_switch()\n'
+        'miss(1)\nfor _ in range(3):\n    move_forward()\ncollect_gem()\n')
+assert not r['ok'] and not first(r)['error'], r
+assert not first(r)['function_action'] and not first(r)['parameterized_function_action'], r
 
 # 같은 금지 명령이 반복돼도 한 번 안내하고, 모든 맵의 보석을 모아도 조건 위반이면 미완료
 r = run({**LINE, 'tools': ['gem'], 'need': ['for'], 'max': 3, 'variants': [{}]},
@@ -103,7 +126,7 @@ L = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'port
      'plats': [{'at': [2, 0], 'hi': 2}], 'tools': ['move', 'gem', 'var'], 'max': 0, 'need': []}
 L['H'] = [[1, 1, 0, 1]]
 r = run(L, 'move_forward()\nmove_forward()\n')
-assert first(r)['error'] and not r['ok']
+assert not first(r)['error'] and not r['ok'] and acts(r) == ['move', 'bump'], r
 r = run(L, 'helper = Expert()\nhelper.turn_lock_up()\n')
 assert not r['ok'] and first(r)['actions'][0]['t'] == 'spawn' and first(r)['actions'][1]['t'] == 'lock'
 

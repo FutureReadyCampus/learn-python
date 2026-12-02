@@ -171,6 +171,13 @@ class World:
         self.hero_hint = None
 
     fails = 0      # 연달아 실패한 횟수
+    first_fail = None   # 처음으로 실패한 동작 {'msg', 'line'}. 풀지 못하면 마지막에 오류로 알려요
+
+    def fail(self, msg):
+        """try: 안이면 예외로 던지고, 아니면 처음 실패만 적어 두고 계속 가요."""
+        if in_try():
+            raise PuzzleError(msg)
+        self.first_fail = self.first_fail or {'msg': msg, 'line': user_line()}
 
     # ── 기록 ──
     def record(self, t, **kw):
@@ -178,7 +185,8 @@ class World:
             raise PuzzleError('동작이 너무 많아요. 무한 반복인지 확인해 보세요')
         self.fails = self.fails + 1 if t == 'bump' or kw.get('ok') is False else 0
         if self.fails > MAX_FAILS:
-            raise PuzzleError('같은 실패가 계속돼요. 무한 반복인지 확인해 보세요')
+            why = self.first_fail['msg'] + '. ' if self.first_fail else ''
+            raise PuzzleError(why + '같은 실패가 계속돼요. 무한 반복인지 확인해 보세요')
         self.actions.append({'t': t, 'ln': user_line(), **kw})
 
     # ── 지형 ──
@@ -194,8 +202,7 @@ class World:
     def move(self, a):
         if self.blocked(a):
             self.record('bump', a=a.id, d=a.d)
-            if in_try():
-                raise PuzzleError('앞이 막혀 있어요')
+            self.fail('앞이 막혀 있어요')
             return
         dx, dz = DIRS[a.d]
         frm = [a.x, a.z]
@@ -219,8 +226,7 @@ class World:
     def collect(self, a):
         if (a.x, a.z) not in self.gems:
             self.record('gem', a=a.id, at=[a.x, a.z], ok=False)
-            if in_try():
-                raise PuzzleError('여기엔 보석이 없어요')
+            self.fail('여기엔 보석이 없어요')
             return
         self.gems.remove((a.x, a.z))
         self.collected += 1
@@ -231,8 +237,7 @@ class World:
         k = (a.x, a.z)
         if k not in self.sws:
             self.record('sw', a=a.id, at=[a.x, a.z], on=False, ok=False)
-            if in_try():
-                raise PuzzleError('여기엔 스위치가 없어요')
+            self.fail('여기엔 스위치가 없어요')
             return
         self.on ^= {k}
         self.record('sw', a=a.id, at=list(k), on=k in self.on, ok=True)
@@ -719,6 +724,8 @@ def run_one(spec, program, function_names=(), parameterized_function_lines=()):
                 out['goal_msg'] = ('도우미에게 발판을 올리게 해요.' if missing.get('up')
                                    else 'Byte가 끝 발판에 닿은 뒤 도우미에게 발판을 내리게 해요.')
                 out['done'] = False
+    if w.first_fail and not out['error'] and not out['done'] and not out['goal_msg']:
+        out['error'] = w.first_fail     # 계속 실행했지만 풀지 못했다면 처음 실패한 줄을 알려 줘요 (다른 안내가 있으면 그쪽이 먼저)
     return out
 
 

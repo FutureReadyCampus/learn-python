@@ -27,8 +27,12 @@ assert acts(r) == ['bump', 'gem', 'sw', 'turn', 'turn', 'move', 'move', 'sw', 'm
 a = first(r)['actions']
 assert a[1]['ok'] is False and a[2]['ok'] is False and a[5]['from'] == [0, 0], a
 
+# 계속 실행했지만 풀지 못하면 처음 실패한 줄을 오류로 알려요 (풀었다면 오류가 없어요).
+r = run(MISSES, 'collect_gem()\nmove_forward()\nmove_forward()\n')
+assert not r['ok'] and first(r)['error'] == {'msg': '여기엔 보석이 없어요', 'line': 1} and len(acts(r)) == 3, r
+
+# try: 안에서는 실패가 예외가 되어 except 로 넘어가요 (함수 안에서 불러도 마찬가지)
 for command, event in [('move_forward', 'bump'), ('collect_gem', 'gem'), ('toggle_switch', 'sw')]:
-    # try: 안에서는 실패가 예외가 되어 except 로 넘어가요 (함수 안에서 불러도 마찬가지)
     r = run(MISSES, f'try:\n    {command}()\nexcept:\n    turn_left()\n')
     assert not first(r)['error'] and acts(r) == [event, 'turn'], r
     r = run(MISSES, f'def go():\n    {command}()\ntry:\n    go()\nexcept:\n    turn_left()\n')
@@ -40,7 +44,7 @@ for kind in ('Character', 'Expert'):
     r = run({**MISSES, 'slots': [[0, 0, 3]]},
             f'helper = {kind}()\nhelper.move_forward()\nhelper.collect_gem()\n'
             'helper.toggle_switch()\nhelper.turn_left()\n')
-    assert not r['ok'] and not first(r)['error'], r
+    assert not r['ok'] and first(r)['error'] == {'msg': '앞이 막혀 있어요', 'line': 2}, r   # 도우미도 처음 실패를 알려요
     assert acts(r) == ['spawn', 'bump', 'gem', 'sw', 'turn'], r
     assert all(a['a'] == 1 for a in first(r)['actions']), r
 
@@ -49,7 +53,7 @@ assert r['static'] and r['static']['line'] == 1, r
 
 r = run({**LINE, 'tools': ['move', 'gem']}, 'while True:\n    move_forward()\n')
 assert acts(r) == ['move'] * 3 + ['bump'] * (MAX_FAILS + 0), first(r)['error']
-assert '같은 실패' in first(r)['error']['msg'] and '반복문' in r['conditions'][0] and not r['ok']
+assert first(r)['error']['msg'].startswith('앞이 막혀 있어요. 같은 실패가 계속돼요') and '반복문' in r['conditions'][0] and not r['ok']
 
 r = run(LINE, 'x = 1\nwhile True:\n    x += 1\n')
 assert '무한 반복' in first(r)['error']['msg'], r
@@ -131,7 +135,7 @@ L = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'port
      'plats': [{'at': [2, 0], 'hi': 2}], 'tools': ['move', 'gem', 'var'], 'max': 0, 'need': []}
 L['H'] = [[1, 1, 0, 1]]
 r = run(L, 'move_forward()\nmove_forward()\n')
-assert not first(r)['error'] and not r['ok'] and acts(r) == ['move', 'bump'], r
+assert first(r)['error']['line'] == 2 and not r['ok'] and acts(r) == ['move', 'bump'], r
 r = run(L, 'helper = Expert()\nhelper.turn_lock_up()\n')
 assert not r['ok'] and first(r)['actions'][0]['t'] == 'spawn' and first(r)['actions'][1]['t'] == 'lock'
 

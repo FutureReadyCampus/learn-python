@@ -4,7 +4,7 @@
 화면(JS)은 이 기록을 받아 3D로 재생만 한다. JS에는 규칙이 없다.
 
 기록 형식 (모두 'ln' = 사용자 코드 줄 번호, 'a' = 캐릭터 번호, 0이 주인공):
-  move  {a, from, to, tele?}    turn  {a, s(+1 오른쪽/-1 왼쪽), d}   bump {a, d}
+  move  {a, from, to, tele?}    turn  {a, s(+1 오른쪽/-1 왼쪽), d}   bump {a, d, at}
   gem   {a, at, ok}             sw    {a, at, on, ok}
   portal{k, on}                 lock  {up, plats:[{at,h}]}
   place {kind, at, h, facing?, color?, k?}    spawn {a, kind, at, d}   print {s}
@@ -38,13 +38,17 @@ GATED = {'move', 'left', 'right', 'gem', 'sw', 'for', 'while', 'if', 'def', 'var
 OBJ_NAMES = {'Expert', 'Character', 'Portal', 'Block', 'Stair', 'Gem', 'Switch', 'Coordinate'}
 PORTAL_COLORS = ['orange', 'blue', 'green']          # 포털 쌍 (a b) (c d) (e f)
 MAX_ACTIONS = 1500
-MAX_FAILS = 30                                      # 연달아 실패할 수 있는 횟수
+MAX_FAILS = 30                                      # try 밖에서 실패할 수 있는 횟수 (넘으면 실행을 끝내요)
 MAX_LINES = 300_000
 USER = '<user>'
 
 
 class PuzzleError(Exception):
     pass
+
+
+class ActionFailure(PuzzleError):
+    """A board action failure that can be replayed in continue mode."""
 
 
 TRY_LINES = {}         # 파일 이름 → 그 코드에서 try: 본문이 차지하는 줄
@@ -169,24 +173,35 @@ class World:
                 object.__setattr__(p, '_active', False)
             self.portals.append(p)
         self.hero_hint = None
+        self.keep_going = bool(spec.get('keep_going'))   # True면 실패해도 끝까지 가며 기록을 쌓고, 아니면 첫 실패에서 멈춰요
+        self.failures = []      # (keep_going일 때) try 밖에서 실패한 동작의 기록 {ln, msg, at}. 하나라도 있으면 정답이 아니에요
 
-    fails = 0      # 연달아 실패한 횟수
-    first_fail = None   # 처음으로 실패한 동작 {'msg', 'line'}. 풀지 못하면 마지막에 오류로 알려요
+    def fail(self, a, msg):
+        """캐릭터의 이동·보석 줍기·스위치 누르기가 실패했을 때만 쓴다.
+        기본은 첫 실패에서 멈춘다(예외). keep_going일 때만 실패 기록에 쌓고 계속 가며, 기록이 하나라도 있으면 정답이 아니다.
+        try: 안의 실패는 어느 쪽이든 예외로 던져 except 로 잡을 수 있다.
 
-    def fail(self, msg):
-        """try: 안이면 예외로 던지고, 아니면 처음 실패만 적어 두고 계속 가요."""
+        일부러 계속 가지 않는(바로 멈추는) 오류와 이유:
+        - world.place() 등 세상을 만드는 쪽의 오류(쌓기 한도, 포털 위치·중복, 빈 칸 위에 올리기, 세상 밖 칸 등):
+          이 PR이 다루는 건 같은 동작을 반복문 안에서 되풀이하다 생기는 이동·줍기·스위치 실패다. 세상 만들기는
+          잘못된 호출이 대부분이고, 계속 가면 뒤의 줄이 어긋난 세상 위에서 연쇄 오류를 내거나(예: 도우미가 None이 됨)
+          원인이 가려진다. 시작 코드·오답 237개 중 걸리는 건 3개뿐이라 이번에는 범위에서 뺐다.
+        - 동작 1,500번 · 실행 30만 줄 · 실패 30번 한도: 무한 반복을 끊는 장치라 계속 가면 의미가 없다.
+        - 파이썬 오류(IndexError, KeyError, NameError 등): 이 PR과 무관하게 원래대로 멈춘다.
+        """
+        if not self.keep_going:
+            raise ActionFailure(msg)
         if in_try():
             raise PuzzleError(msg)
-        self.first_fail = self.first_fail or {'msg': msg, 'line': user_line()}
+        self.failures.append({'ln': user_line(), 'msg': msg, 'at': [a.x, a.z]})
+        self.actions[-1]['failure'] = len(self.failures)
+        if len(self.failures) > MAX_FAILS:
+            raise PuzzleError(self.failures[0]['msg'] + '. 실패가 너무 많아요. 무한 반복인지 확인해 보세요')
 
     # ── 기록 ──
     def record(self, t, **kw):
         if len(self.actions) >= MAX_ACTIONS:
             raise PuzzleError('동작이 너무 많아요. 무한 반복인지 확인해 보세요')
-        self.fails = self.fails + 1 if t == 'bump' or kw.get('ok') is False else 0
-        if self.fails > MAX_FAILS:
-            why = self.first_fail['msg'] + '. ' if self.first_fail else ''
-            raise PuzzleError(why + '같은 실패가 계속돼요. 무한 반복인지 확인해 보세요')
         self.actions.append({'t': t, 'ln': user_line(), **kw})
 
     # ── 지형 ──
@@ -201,8 +216,8 @@ class World:
     # ── 캐릭터 동작 ──
     def move(self, a):
         if self.blocked(a):
-            self.record('bump', a=a.id, d=a.d)
-            self.fail('앞이 막혀 있어요')
+            self.record('bump', a=a.id, d=a.d, at=[a.x, a.z])
+            self.fail(a, '앞이 막혀 있어요')
             return
         dx, dz = DIRS[a.d]
         frm = [a.x, a.z]
@@ -226,7 +241,7 @@ class World:
     def collect(self, a):
         if (a.x, a.z) not in self.gems:
             self.record('gem', a=a.id, at=[a.x, a.z], ok=False)
-            self.fail('여기엔 보석이 없어요')
+            self.fail(a, '여기엔 보석이 없어요')
             return
         self.gems.remove((a.x, a.z))
         self.collected += 1
@@ -237,7 +252,7 @@ class World:
         k = (a.x, a.z)
         if k not in self.sws:
             self.record('sw', a=a.id, at=[a.x, a.z], on=False, ok=False)
-            self.fail('여기엔 스위치가 없어요')
+            self.fail(a, '여기엔 스위치가 없어요')
             return
         self.on ^= {k}
         self.record('sw', a=a.id, at=list(k), on=k in self.on, ok=True)
@@ -612,7 +627,7 @@ def snap(v, depth=0):
 def run_one(spec, program, function_names=(), parameterized_function_lines=()):
     """맵 하나에서 코드를 실행한다."""
     w = World(spec)
-    out = {'actions': w.actions, 'error': None, 'goal_msg': None, 'spec': spec}
+    out = {'actions': w.actions, 'error': None, 'goal_msg': None, 'spec': spec, 'can_continue': False}
     g = {'__name__': '__main__', '__builtins__': __builtins__}
     g.update(build_api(w))
     steps = [0]
@@ -660,6 +675,7 @@ def run_one(spec, program, function_names=(), parameterized_function_lines=()):
         exec(program, g)
     except PuzzleError as e:
         out['error'] = {'msg': str(e), 'line': error_line(e)}
+        out['can_continue'] = isinstance(e, ActionFailure)
     except Exception as e:
         name = type(e).__name__
         out['error'] = {'msg': f'{HINTS.get(name, "코드에서 오류가 났어요")} ({name}: {e})', 'line': error_line(e)}
@@ -724,12 +740,15 @@ def run_one(spec, program, function_names=(), parameterized_function_lines=()):
                 out['goal_msg'] = ('도우미에게 발판을 올리게 해요.' if missing.get('up')
                                    else 'Byte가 끝 발판에 닿은 뒤 도우미에게 발판을 내리게 해요.')
                 out['done'] = False
-    if w.first_fail and not out['error'] and not out['done'] and not out['goal_msg']:
-        out['error'] = w.first_fail     # 계속 실행했지만 풀지 못했다면 처음 실패한 줄을 알려 줘요 (다른 안내가 있으면 그쪽이 먼저)
+    if w.failures:      # 끝까지 보여 주되, 실패 기록이 남아 있으면 정답으로 치지 않아요
+        out['failures'] = w.failures
+        out['done'] = False
+        if not out['goal_msg'] and not out['error']:
+            out['goal_msg'] = '실패한 동작이 있으면 정답이 아니에요. 실패 기록을 확인해 보세요.'
     return out
 
 
-def run(spec, code, case_index=None):
+def run(spec, code, case_index=None, keep_going=False):
     """선택한 맵 하나를 시험하거나, 전체 맵을 첫 실패까지 실행한다."""
     out = {'static': None, 'conditions': [], 'n': 0, 'runs': [], 'ok': False}
     try:
@@ -739,7 +758,8 @@ def run(spec, code, case_index=None):
         ko = '들여쓰기가 맞지 않아요' if isinstance(e, IndentationError) else '문법이 맞지 않아요'
         out['static'] = {'msg': f'{ko} ({type(e).__name__}: {e.msg})', 'line': e.lineno or 0}
         return out
-    mark_try_lines(tree)
+    if keep_going:
+        mark_try_lines(tree)
     defined = {n.name for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
     parameterized_functions = set()
     for node in ast.walk(tree):
@@ -755,7 +775,7 @@ def run(spec, code, case_index=None):
     if case_index is not None:
         cases = [cases[case_index]]
     for v in cases:
-        r = run_one({**base, **v}, program,
+        r = run_one({**base, **v, 'keep_going': keep_going}, program,
                     defined if {'call_def', 'call_def_args'} & set(base.get('need', [])) else (),
                     parameterized_functions if 'call_def_args' in base.get('need', []) else ())
         out['runs'].append(r)
@@ -797,8 +817,12 @@ def parse_lesson(d):
 
 
 # JS에서 부르는 입구 (문자열로 주고받는다). 레슨 JSON 한 개와 코드를 받는다.
-def run_json(lesson_json, code, case_index=None):
-    return json.dumps(run(parse_lesson(json.loads(lesson_json)), code, case_index), ensure_ascii=False)
+def run_json(lesson_json, code, case_index=None, keep_going=False):
+    return json.dumps(run(parse_lesson(json.loads(lesson_json)), code, case_index, keep_going), ensure_ascii=False)
+
+
+def replay_json(lesson_json, code, case_index=None):
+    return run_json(lesson_json, code, case_index, keep_going=True)
 
 
 def count_json(code):

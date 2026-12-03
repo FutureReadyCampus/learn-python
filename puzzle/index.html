@@ -3,7 +3,7 @@
 <title>파이썬 퍼즐</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Batang:wght@700&family=Gaegu:wght@700&family=Song+Myung&family=Black+Han+Sans&family=Do+Hyeon&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/app.css?v=3">
+<link rel="stylesheet" href="css/app.css?v=4">
 
 <div id="app">
   <aside id="side" aria-label="레슨 목록"><div class="sh"><b>파이썬 퍼즐</b><small>살펴보기 → 입문편 → 활용편</small><p id="progress"></p><a class="board-link" target="_top" hidden>Python 개발자 보드 시작하기</a></div><nav id="sl"></nav></aside>
@@ -33,7 +33,7 @@
       <label class="rnd"><input type="checkbox" id="rnd">다음 레슨마다 테마 바꾸기</label><button class="opt" id="shuf">지금 랜덤으로 바꾸기</button></div>
     <div id="admp" hidden><b>관리자 모드</b><div class="row2"><input id="pw" type="password" inputmode="numeric" placeholder="비밀번호" autocomplete="off" aria-label="관리자 비밀번호"><button class="opt" id="pwok">확인</button></div><small id="pwmsg"></small></div>
     <div id="spin">드래그하면 섬이 돌아가요</div>
-    <div id="ctrl"><button class="go" id="run"></button><button class="gh" id="run-case" hidden></button><span id="rc"><button class="gh" id="pz" title="일시정지 / 재생">❚❚ 일시정지</button><button class="gh" id="stp" title="한 줄씩 실행" aria-pressed="false">한 줄씩 ○</button><button class="go" id="nx" hidden title="다음 줄 (Space · → · F10)">다음 줄 ▶|</button><button class="gh" id="auto" hidden>자동으로 계속</button></span></div>
+    <div id="ctrl"><button class="go" id="run"></button><button class="gh" id="run-case" hidden></button><button class="gh" id="run-continue" type="button" hidden>끝까지 계속해 보기</button><span id="rc"><button class="gh" id="pz" title="일시정지 / 재생">❚❚ 일시정지</button><button class="gh" id="stp" title="한 줄씩 실행" aria-pressed="false">한 줄씩 ○</button><button class="go" id="nx" hidden title="다음 줄 (Space · → · F10)">다음 줄 ▶|</button><button class="gh" id="auto" hidden>자동으로 계속</button></span></div>
     <div id="more"><button id="morebtn" aria-label="더보기" aria-haspopup="menu" aria-expanded="false" title="더보기">⋯</button><div id="moremenu" role="menu" hidden><button class="gh" id="clr" role="menuitem">비우기</button><button class="gh" id="sol" role="menuitem">정답 보기</button></div></div>
     <div id="toast" role="status"></div>
     <div id="nogl" hidden>이 환경에서는 WebGL을 쓸 수 없어요. 블록 코딩은 그대로 동작해요.</div>

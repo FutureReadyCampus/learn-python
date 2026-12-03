@@ -18,7 +18,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'puzzle' / 'py'))
-from puzzle import World, build_api, mark_try_lines, parse_lesson, run  # noqa: E402
+from puzzle import World, build_api, parse_lesson, run  # noqa: E402
 
 EX = ROOT / 'puzzle' / 'explain'
 LESSONS = {d['id']: d for f in ('tour', 'basics', 'practice')
@@ -112,7 +112,6 @@ def trace(code, world=None, dotted=()):
     err = None
     sys.settrace(tr)
     try:
-        mark_try_lines(ast.parse(src), FILE)    # 실패한 동작이 try 안에서는 예외가 되도록
         exec(compile(src, FILE, 'exec'), g)
     except Exception as e:                      # noqa: BLE001
         err = f'{type(e).__name__}: {e}'

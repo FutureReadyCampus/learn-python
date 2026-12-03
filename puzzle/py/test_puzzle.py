@@ -18,42 +18,62 @@ assert r['ok'] and not first(r)['error'] and acts(r) == ['move'] * 3 + ['gem'], 
 assert [a['ln'] for a in first(r)['actions']] == [2, 2, 2, 3]
 assert first(r)['actions'][0]['from'] == [0, 0] and first(r)['actions'][0]['to'] == [1, 0]
 
-# 실패한 명령을 지나도 정상 동작을 실행해 목표를 채울 수 있어요.
+# 기본 실행은 이동·줍기·스위치 실패 즉시 멈추고 계속 실행할 수 있어요.
 MISSES = {**LINE, 'start': [0, 0, 3], 'sws': ['2,0']}
+for command, event, msg in [('move_forward', 'bump', '앞이 막혀 있어요'),
+                            ('collect_gem', 'gem', '여기엔 보석이 없어요'),
+                            ('toggle_switch', 'sw', '여기엔 스위치가 없어요')]:
+    r = run(MISSES, f'{command}()\nturn_left()\n')
+    assert not r['ok'] and acts(r) == [event] and first(r)['can_continue'], r
+    assert first(r)['error'] == {'line': 1, 'msg': msg} and 'failures' not in first(r), r
+
+# 계속 실행하더라도 실패 기록이 남으면 목표에 닿아도 정답이 아니에요.
 r = run(MISSES, 'move_forward()\ncollect_gem()\ntoggle_switch()\nturn_left()\nturn_left()\n'
-        'move_forward()\nmove_forward()\ntoggle_switch()\nmove_forward()\ncollect_gem()\n')
-assert r['ok'] and not first(r)['error'], r
+        'move_forward()\nmove_forward()\ntoggle_switch()\nmove_forward()\ncollect_gem()\n', keep_going=True)
+assert not r['ok'] and not first(r)['error'] and not first(r)['done'] and not first(r)['can_continue'], r
+assert first(r)['failures'] == [{'ln': 1, 'msg': '앞이 막혀 있어요', 'at': [0, 0]},
+                                {'ln': 2, 'msg': '여기엔 보석이 없어요', 'at': [0, 0]},
+                                {'ln': 3, 'msg': '여기엔 스위치가 없어요', 'at': [0, 0]}], r
+assert first(r)['actions'][0]['at'] == [0, 0] and '실패' in first(r)['goal_msg'], r
 assert acts(r) == ['bump', 'gem', 'sw', 'turn', 'turn', 'move', 'move', 'sw', 'move', 'gem'], r
 a = first(r)['actions']
+assert [i.get('failure') for i in a] == [1, 2, 3] + [None] * 7, a
 assert a[1]['ok'] is False and a[2]['ok'] is False and a[5]['from'] == [0, 0], a
 
-# 계속 실행했지만 풀지 못하면 처음 실패한 줄을 오류로 알려요 (풀었다면 오류가 없어요).
-r = run(MISSES, 'collect_gem()\nmove_forward()\nmove_forward()\n')
-assert not r['ok'] and first(r)['error'] == {'msg': '여기엔 보석이 없어요', 'line': 1} and len(acts(r)) == 3, r
+# 실패 기록이 없는 정답은 그대로 통과해요.
+r = run(MISSES, 'turn_left()\nturn_left()\nmove_forward()\nmove_forward()\ntoggle_switch()\nmove_forward()\ncollect_gem()\n')
+assert r['ok'] and 'failures' not in first(r), r
 
 # try: 안에서는 실패가 예외가 되어 except 로 넘어가요 (함수 안에서 불러도 마찬가지)
 for command, event in [('move_forward', 'bump'), ('collect_gem', 'gem'), ('toggle_switch', 'sw')]:
-    r = run(MISSES, f'try:\n    {command}()\nexcept:\n    turn_left()\n')
-    assert not first(r)['error'] and acts(r) == [event, 'turn'], r
-    r = run(MISSES, f'def go():\n    {command}()\ntry:\n    go()\nexcept:\n    turn_left()\n')
-    assert not first(r)['error'] and acts(r) == [event, 'turn'], r
-r = run(MISSES, 'try:\n    move_forward()\nexcept:\n    pass\nmove_forward()\nturn_left()\n')
-assert acts(r) == ['bump', 'bump', 'turn'], r
+    for keep_going in (False, True):
+        r = run(MISSES, f'try:\n    {command}()\nexcept:\n    turn_left()\n', keep_going=keep_going)
+        assert not first(r)['error'] and acts(r) == [event, 'turn'] and 'failures' not in first(r), r
+        r = run(MISSES, f'def go():\n    {command}()\ntry:\n    go()\nexcept:\n    turn_left()\n',
+                keep_going=keep_going)
+        assert not first(r)['error'] and acts(r) == [event, 'turn'] and 'failures' not in first(r), r
+r = run(MISSES, 'try:\n    move_forward()\nexcept:\n    pass\nmove_forward()\nturn_left()\n', keep_going=True)
+assert acts(r) == ['bump', 'bump', 'turn'] and [f['ln'] for f in first(r)['failures']] == [5], r
 
 for kind in ('Character', 'Expert'):
     r = run({**MISSES, 'slots': [[0, 0, 3]]},
             f'helper = {kind}()\nhelper.move_forward()\nhelper.collect_gem()\n'
-            'helper.toggle_switch()\nhelper.turn_left()\n')
-    assert not r['ok'] and first(r)['error'] == {'msg': '앞이 막혀 있어요', 'line': 2}, r   # 도우미도 처음 실패를 알려요
+            'helper.toggle_switch()\nhelper.turn_left()\n', keep_going=True)
+    assert not r['ok'] and not first(r)['error'] and [f['ln'] for f in first(r)['failures']] == [2, 3, 4], r   # 도우미의 실패도 기록해요
     assert acts(r) == ['spawn', 'bump', 'gem', 'sw', 'turn'], r
     assert all(a['a'] == 1 for a in first(r)['actions']), r
 
 r = run(LINE, 'for _ in range(3)\n    move_forward()\n')
 assert r['static'] and r['static']['line'] == 1, r
 
-r = run({**LINE, 'tools': ['move', 'gem']}, 'while True:\n    move_forward()\n')
-assert acts(r) == ['move'] * 3 + ['bump'] * (MAX_FAILS + 0), first(r)['error']
-assert first(r)['error']['msg'].startswith('앞이 막혀 있어요. 같은 실패가 계속돼요') and '반복문' in r['conditions'][0] and not r['ok']
+r = run({**LINE, 'tools': ['move', 'gem']}, 'while True:\n    move_forward()\n', keep_going=True)
+assert acts(r) == ['move'] * 3 + ['bump'] * (MAX_FAILS + 1), first(r)['error']
+assert first(r)['error']['msg'].startswith('앞이 막혀 있어요. 실패가 너무 많아요') and '반복문' in r['conditions'][0] and not r['ok']
+
+# 실패와 성공이 번갈아 나오는 무한 반복도 총 실패 횟수 상한으로 끝나요.
+r = run({**LINE, 'tools': ['move', 'gem', 'left', 'while']},
+        'while True:\n    move_forward()\n    turn_left()\n    turn_left()\n    turn_left()\n    turn_left()\n', keep_going=True)
+assert first(r)['error'] and '실패가 너무 많아요' in first(r)['error']['msg'], first(r)['error']
 
 r = run(LINE, 'x = 1\nwhile True:\n    x += 1\n')
 assert '무한 반복' in first(r)['error']['msg'], r
@@ -65,7 +85,7 @@ r = run({**LINE, 'check': {'var': 'gem_count'}}, 'gem_count = 0\nfor _ in range(
 assert not r['ok'] and 'gem_count' in first(r)['goal_msg'], r
 
 r = run(LINE, 'steps = [1, 2]\nprint(steps[5])\n')
-assert first(r)['error']['line'] == 2 and 'IndexError' in first(r)['error']['msg'], r
+assert first(r)['error']['line'] == 2 and 'IndexError' in first(r)['error']['msg'] and not first(r)['can_continue'], r
 
 r = run({**LINE, 'need': ['def_args']}, 'def go():\n    move_forward()\n')
 assert '꼭 써야' in r['conditions'][0], r
@@ -91,7 +111,7 @@ r = run({**LINE, 'need': ['def_args', 'call_def', 'call_def_args']},
 assert r['ok'] and first(r)['done'], r
 r = run({**LINE, 'need': ['call_def', 'call_def_args']},
         'def miss(n):\n    for _ in range(n):\n        collect_gem()\n        toggle_switch()\n'
-        'miss(1)\nfor _ in range(3):\n    move_forward()\ncollect_gem()\n')
+        'miss(1)\nfor _ in range(3):\n    move_forward()\ncollect_gem()\n', keep_going=True)
 assert not r['ok'] and not first(r)['error'], r
 assert not first(r)['function_action'] and not first(r)['parameterized_function_action'], r
 
@@ -134,8 +154,8 @@ assert first(r)['actions'][1]['tele'] is None
 L = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'portals': {}, 'slots': [[0, 0, 1]],
      'plats': [{'at': [2, 0], 'hi': 2}], 'tools': ['move', 'gem', 'var'], 'max': 0, 'need': []}
 L['H'] = [[1, 1, 0, 1]]
-r = run(L, 'move_forward()\nmove_forward()\n')
-assert first(r)['error']['line'] == 2 and not r['ok'] and acts(r) == ['move', 'bump'], r
+r = run(L, 'move_forward()\nmove_forward()\n', keep_going=True)
+assert not r['ok'] and [f['ln'] for f in first(r)['failures']] == [2] and acts(r) == ['move', 'bump'], r
 r = run(L, 'helper = Expert()\nhelper.turn_lock_up()\n')
 assert not r['ok'] and first(r)['actions'][0]['t'] == 'spawn' and first(r)['actions'][1]['t'] == 'lock'
 
@@ -167,7 +187,10 @@ assert r['ok'] and first(r)['done'], r
 # 변형 맵: 모두 통과해야 ok
 V = {**LINE, 'variants': [{'H': [[1, 1, 1, 1, 1]], 'gems': [[4, 0]]}]}   # 기본 맵 + 변형 1개 = 2번 실행
 r = run(V, 'for _ in range(3):\n    move_forward()\ncollect_gem()\n')
-assert not r['ok'] and len(r['runs']) == 2, r
+assert not r['ok'] and len(r['runs']) == 2 and r['runs'][1]['can_continue'], r
+r = run(V, 'for _ in range(3):\n    move_forward()\ncollect_gem()\nmove_forward()\n',
+        case_index=1, keep_going=True)
+assert len(r['runs']) == 1 and acts(r)[-2:] == ['gem', 'move'] and first(r)['failures'][0]['ln'] == 3, r
 r = run(V, 'while not is_on_gem():\n    move_forward()\ncollect_gem()\n')
 assert r['ok'] and len(r['runs']) == 2, r
 

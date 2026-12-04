@@ -41,6 +41,7 @@ COURSES.forEach(c=>{
 const UNIT_NO={};COURSES.forEach(c=>{let n=0;for(let i=c.from;i<=c.to;i++){const u=LEVELS[i].unit;if(!(u in UNIT_NO)){UNIT_NO[u]=++n}}});
 /* 파이썬 실행기에 넘기는 레슨: Tour는 블록 종류를 문법 열쇠로 바꿔요 */
 const gatesOf=tools=>[...new Set(tools.map(k=>BK[k]&&BK[k].gate).filter(Boolean))];
-const rawOf=lv=>JSON.stringify(lv.course.mode=='blocks'?{...lv.raw,tools:gatesOf(lv.tools)}:lv.raw);
+const lessonTools=lv=>lv.course.mode=='blocks'?gatesOf(lv.tools||[]):lv.tools||[];
+const rawOf=lv=>JSON.stringify({...lv.raw,tools:lessonTools(lv)});
 // 실행기는 문자열 지도(H/O)를 읽으니 원본 JSON을 그대로 들고 있어요
 LEVELS.forEach(lv=>{lv.raw=window.LESSONS[lv.course.file].find(d=>d.id==lv.id)});

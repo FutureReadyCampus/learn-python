@@ -1,6 +1,7 @@
 'use strict';
 let R=null,fx={},scene,cam,robot,inner,world,dyn,rocks;
-let T=0,spd=1,yaw=0,userYaw=0,drag3=null,distT=14,distC=14,camR=5,viewH=0;
+let T=0,spd=1,yaw=0,userYaw=0,userPitch=.78,drag3=null,distT=14,distC=14,camR=5,viewH=0;
+const minPitch=Math.PI/12,restPitchLimit=Math.PI/3,maxPitch=Math.PI*89/180;
 const tw=[],pops=[],cur={gems:new Map(),sws:new Map(),portals:new Map(),tiles:new Map(),marks:new Map(),H:null,dirty:false,lv:null,cx:0,cz:0};
 const extra=new Map();                              // 주인공 말고 부른 도우미들 (번호 → {rb,inn,yaw})
 const PCOL={orange:0xff9a3d,blue:0x3dd2ff,green:0x45e07a},PAIR=['orange','blue','green'];
@@ -9,7 +10,19 @@ const yawOf=d=>Math.atan2(DIRS[d][0],DIRS[d][1]);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tween(d,f){return new Promise(r=>tw.push({t:0,d:d,f,r}))}
 let paused=false;                                   // 일시정지: 트윈과 wait 가 멈춰요
-function wait(ms){return new Promise(r=>{let t=ms,l=performance.now();const f=()=>{const n=performance.now();if(!paused)t-=n-l;l=n;t<=0?r():setTimeout(f,Math.min(t,50))};f()})}
+function wait(ms){
+  return new Promise(resolve=>{
+    let remaining=ms, last=performance.now();
+    const tick=()=>{
+      const now=performance.now();
+      if(!paused)remaining-=(now-last)*spd;
+      last=now;
+      if(remaining<=0)resolve();
+      else setTimeout(tick,paused?50:Math.min(remaining/spd,50));
+    };
+    tick();
+  });
+}
 
 try{
   if(!window.THREE)throw 0;
@@ -316,9 +329,28 @@ if(R){
   function size(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;viewH=h;cam.setViewOffset(w,h,0,-h*.04,w,h);cam.updateProjectionMatrix();if(cur.lv)fit()}
   new ResizeObserver(size).observe(stage);size();
 
-  cv.addEventListener('pointerdown',e=>{drag3={x:e.clientX,id:e.pointerId};cv.setPointerCapture(e.pointerId);$('#spin').style.opacity=0});
-  cv.addEventListener('pointermove',e=>{if(drag3&&drag3.id==e.pointerId){userYaw-=(e.clientX-drag3.x)*.008;drag3.x=e.clientX}});
-  const up=()=>{drag3=null};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  let pitchChanged=false;
+  cv.addEventListener('pointerdown',e=>{
+    if(drag3||e.button!==0)return;
+    drag3={x:e.clientX,y:e.clientY,id:e.pointerId};
+    cv.setPointerCapture(e.pointerId);
+    $('#spin').style.opacity=0;
+  });
+  cv.addEventListener('pointermove',e=>{
+    if(drag3?.id!==e.pointerId)return;
+    userYaw-=(e.clientX-drag3.x)*.008;
+    const dy=e.clientY-drag3.y;
+    if(dy){
+      userPitch=Math.max(minPitch,Math.min(maxPitch,userPitch+dy*.008));
+      pitchChanged=true;
+    }
+    drag3.x=e.clientX;
+    drag3.y=e.clientY;
+  });
+  const endDrag=e=>{if(drag3?.id===e.pointerId)drag3=null};
+  cv.addEventListener('pointerup',endDrag);
+  cv.addEventListener('pointercancel',endDrag);
+  cv.addEventListener('lostpointercapture',endDrag);
 
   /* 동작 연출 (i 는 캐릭터 번호, 0이 주인공) */
   fx={
@@ -339,14 +371,14 @@ if(R){
       await tween(.3,k=>q.rb.scale.setScalar(Math.max(.001,1-k)));
       const pb=P(b[0],b[1]);q.rb.position.set(pb.x,Yt(Hh(b)),pb.z);burst(q.rb.position.clone().setY(q.rb.position.y+.4),0x39c8ff,22,2.2,.7);
       await tween(.3,k=>q.rb.scale.setScalar(Math.max(.001,k)));q.rb.scale.setScalar(1)},
-    async spawn(r){const a=spawnActor(r.a,r.kind,r.at,r.d);burst(a.rb.position.clone().setY(a.rb.position.y+.5),r.kind=='expert'?0xffd34d:0x7ad0ff,26,2.4,.8);await wait(450/spd)},
-    async portal(k,on){const g=cur.portals.get(k);if(!g)return;burst(g.position.clone().setY(g.position.y+.4),on?0x7dffb0:0xff5d7a,20,1.8,.7);setPortalOn(g,on);await wait(300/spd)},
-    async lock(plats){plats.forEach(p=>{setTile(p.at[0],p.at[1],p.h);const q=P(p.at[0],p.at[1]);burst(new THREE.Vector3(q.x,Yt(p.h),q.z),0xffd34d,18,1.6,.7)});await wait(500/spd)},
+    async spawn(r){const a=spawnActor(r.a,r.kind,r.at,r.d);burst(a.rb.position.clone().setY(a.rb.position.y+.5),r.kind=='expert'?0xffd34d:0x7ad0ff,26,2.4,.8);await wait(450)},
+    async portal(k,on){const g=cur.portals.get(k);if(!g)return;burst(g.position.clone().setY(g.position.y+.4),on?0x7dffb0:0xff5d7a,20,1.8,.7);setPortalOn(g,on);await wait(300)},
+    async lock(plats){plats.forEach(p=>{setTile(p.at[0],p.at[1],p.h);const q=P(p.at[0],p.at[1]);burst(new THREE.Vector3(q.x,Yt(p.h),q.z),0xffd34d,18,1.6,.7)});await wait(500)},
     async place(r){const[x,z]=r.at;
       if(r.kind=='block'||r.kind=='stair'){if(r.kind=='stair'&&r.facing!=null)cur.marks.set(x+','+z,r.facing);setTile(x,z,r.h)}
       else if(r.kind=='gem')addGem(x,z,0);else if(r.kind=='switch')addSwitch(x,z,0);
       else if(r.kind=='portal')addPortal(r.k,r.at,r.color,false,0);
-      const q=P(x,z);burst(new THREE.Vector3(q.x,Yt(r.h)+.2,q.z),0xffffff,14,1.4,.6);await wait(260/spd)},
+      const q=P(x,z);burst(new THREE.Vector3(q.x,Yt(r.h)+.2,q.z),0xffffff,14,1.4,.6);await wait(260)},
     async win(){const cs=[0xff5fa8,0x39c8ff,0xffd34d,0x7df9ff,0xc88bff];let i=0;
       await tween(1.5,k=>{inner.position.y=Math.abs(Math.sin(k*Math.PI*3))*.4;inner.rotation.y=k*Math.PI*4;
         if(k>i/7&&i<7){const p=robot.position;burst(new THREE.Vector3(p.x+(Math.random()-.5)*2,p.y+1.2,p.z+(Math.random()-.5)*2),cs[i%5],40,4,1.4);i++}});
@@ -370,7 +402,7 @@ if(R){
 
   /* 렌더 루프 */
   let last=performance.now(),px=0;
-  const loop=now=>{requestAnimationFrame(loop);const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;
+  const loop=now=>{requestAnimationFrame(loop);const frameSeconds=(now-last)/1000,dt=Math.min(.05,frameSeconds);last=now;T+=dt;
     for(let i=tw.length-1;!paused&&i>=0;i--){const q=tw[i];q.t+=dt*spd;const k=Math.min(1,q.t/q.d);q.f(k);if(k>=1){tw.splice(i,1);q.r()}}
     for(let i=pops.length-1;i>=0;i--){const q=pops[i];q.t+=dt;const k=Math.max(0,Math.min(1,q.t/.5));if(q.t>=0)q.o.scale.setScalar(Math.max(.001,backo(k)));if(k>=1&&q.t>=0)pops.splice(i,1)}
     dyn.children.forEach((g,i)=>{if(g.userData.by!==undefined){g.position.y=g.userData.by+Math.sin(T*2+i)*.06;g.rotation.y+=dt*1.6}
@@ -390,7 +422,13 @@ if(R){
       if(wkind=='fire')wm.size=ws.s*(.8+.3*Math.sin(T*3));
       wg.attributes.position.needsUpdate=true}
     distC+=(distT-distC)*Math.min(1,dt*3);
-    const a=Math.PI/4+userYaw,pt=.78,ty=.5;
+    // 맨 위의 시점은 잡고 있는 동안 유지하고, 놓은 뒤 평소 상한으로 돌아와요.
+    if(!pitchChanged&&!drag3&&userPitch>restPitchLimit){
+      const excess=userPitch-restPitchLimit;
+      userPitch=excess<.001?restPitchLimit:restPitchLimit+excess*Math.exp(-Math.min(.25,frameSeconds)*3.5);
+    }
+    pitchChanged=false;
+    const a=Math.PI/4+userYaw,pt=userPitch,ty=.5;
     cam.position.set(Math.sin(a)*Math.cos(pt)*distC,ty+Math.sin(pt)*distC,Math.cos(a)*Math.cos(pt)*distC);cam.lookAt(0,ty,0);
     R.render(scene,cam)};
   requestAnimationFrame(loop);

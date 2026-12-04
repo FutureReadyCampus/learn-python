@@ -45,7 +45,7 @@ with sync_playwright() as playwright:
     page.route("**/host", lambda route: route.fulfill(
         content_type="text/html", body='<iframe src="/neo-python-assets/index.html"></iframe>'
     ))
-    page.route("**" + board, lambda route: route.fulfill(content_type="text/html", body="Python 개발자 보드"))
+    page.route("**" + board, lambda route: route.fulfill(content_type="text/html", body="Problem Solving with Python"))
     page.goto(url + "host")
     link = page.frame_locator("iframe").locator(".sh .board-link")
     link.wait_for()
@@ -65,4 +65,4 @@ with sync_playwright() as playwright:
         tab.evaluate("() => window.saved")
         tab.wait_for_function("document.querySelector('#progress').textContent === '전체 2/169문제 완료'")
     browser.close()
-print("퍼즐 완주·재접속·개발자 보드 이동 확인")
+print("퍼즐 완주·재접속·Problem Solving with Python 이동 확인")

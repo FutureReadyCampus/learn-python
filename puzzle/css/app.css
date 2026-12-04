@@ -13,7 +13,7 @@
 html,body{height:100%;margin:0;overflow:hidden}
 body{background:var(--bg);color:var(--tx);font:14px/1.45 var(--font-b);-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
-button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+button:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:2px}
 button:disabled{cursor:default}
 #app{height:100%;display:flex;flex-direction:row}
 
@@ -39,6 +39,8 @@ button:disabled{cursor:default}
 .ic{height:34px;min-width:34px;padding:0 9px;border-radius:17px;display:grid;place-items:center;
   background:rgba(20,16,52,.72);border:1.5px solid var(--line);font:700 12px var(--font-m)}
 .ic:hover{background:rgba(52,47,108,.9)}
+#spd{color:var(--tx);cursor:pointer}
+#spd option{background:var(--panel);color:var(--tx)}
 #goal{position:absolute;left:16px;top:56px;max-width:min(340px,calc(100% - 28px));padding:10px 14px 11px;border-radius:16px;
   background:rgba(16,12,44,.66);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(160,150,255,.24)}
 #goal small{color:var(--dim);font-size:12px;letter-spacing:.04em}

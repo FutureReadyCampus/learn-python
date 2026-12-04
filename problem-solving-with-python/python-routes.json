@@ -1,0 +1,3775 @@
+{
+  "edition": "python-routes-v1",
+  "routes": [
+    {
+      "step_id": "SetupGit.video_SZcjvjrdomE",
+      "path": "/problem-solving-with-python/chapter/0/lesson/2/step/2",
+      "chapter": 0,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingTheShell.video_XlrRQXP9GD0",
+      "path": "/problem-solving-with-python/chapter/1/lesson/1/step/1",
+      "chapter": 1,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingTheShell.first_expression",
+      "path": "/problem-solving-with-python/chapter/1/lesson/1/step/2",
+      "chapter": 1,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingTheShell.change_number",
+      "path": "/problem-solving-with-python/chapter/1/lesson/1/step/3",
+      "chapter": 1,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "NavigatingShellHistory.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/1/step/4",
+      "chapter": 1,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingTheShell.more_calculation",
+      "path": "/problem-solving-with-python/chapter/1/lesson/1/step/5",
+      "chapter": 1,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingTheShell.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/1/step/6",
+      "chapter": 1,
+      "lesson": 1,
+      "step": 6
+    },
+    {
+      "step_id": "NumberDivision.sharing_water",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/1",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "NumberDivision.water_share",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/2",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "NumberDivision.full_bags",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/3",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "NumberDivision.bag_count",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/4",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "NumberDivision.leftover",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/5",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingTheShell.division_remainder",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/6",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 6
+    },
+    {
+      "step_id": "NumberDivision.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/2/step/7",
+      "chapter": 1,
+      "lesson": 2,
+      "step": 7
+    },
+    {
+      "step_id": "NumberPower.square_grid",
+      "path": "/problem-solving-with-python/chapter/1/lesson/3/step/1",
+      "chapter": 1,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingTheShell.power",
+      "path": "/problem-solving-with-python/chapter/1/lesson/3/step/2",
+      "chapter": 1,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "NumberPower.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/3/step/3",
+      "chapter": 1,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "NumericVariables.video_9pMq-EjIalo",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/1",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "NumericVariables.video_th23PxXSYpY",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/2",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingTheShell.unknown_to_name",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/3",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingTheShell.number_value",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/4",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingTheShell.number_update",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/5",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingTheShell.quantity_formula",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/6",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingTheShell.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/7",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingVariables.video_BiaDwCKRyxg",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/8",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 8
+    },
+    {
+      "step_id": "NumericVariables.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/4/step/9",
+      "chapter": 1,
+      "lesson": 4,
+      "step": 9
+    },
+    {
+      "step_id": "IntroducingStrings.video_kr-uIzwVcv8",
+      "path": "/problem-solving-with-python/chapter/1/lesson/5/step/1",
+      "chapter": 1,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingStrings.hello_string",
+      "path": "/problem-solving-with-python/chapter/1/lesson/5/step/2",
+      "chapter": 1,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingStrings.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/5/step/3",
+      "chapter": 1,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingStrings.video_yXWQW552BsI",
+      "path": "/problem-solving-with-python/chapter/1/lesson/5/step/4",
+      "chapter": 1,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingStrings.quick_checks",
+      "path": "/problem-solving-with-python/chapter/1/lesson/5/step/5",
+      "chapter": 1,
+      "lesson": 5,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingStrings.predict_quotes",
+      "path": "/problem-solving-with-python/chapter/1/lesson/5/step/6",
+      "chapter": 1,
+      "lesson": 5,
+      "step": 6
+    },
+    {
+      "step_id": "NumberTypes.video_kr-uIzwVcv8",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/1",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingTheShell.bridge_numbers_explanation",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/2",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingTheShell.bridge_numbers_exercise",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/3",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "NumberTypes.meet_type",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/4",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingTheShell.type_check",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/5",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 5
+    },
+    {
+      "step_id": "NumberTypes.float_type",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/6",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingTheShell.bridge_numbers_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/6/step/7",
+      "chapter": 1,
+      "lesson": 6,
+      "step": 7
+    },
+    {
+      "step_id": "AddingStrings.video_j06b2RdJB-s",
+      "path": "/problem-solving-with-python/chapter/1/lesson/7/step/1",
+      "chapter": 1,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "AddingStrings.hello_world_concat",
+      "path": "/problem-solving-with-python/chapter/1/lesson/7/step/2",
+      "chapter": 1,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "AddingStrings.hello_world_space",
+      "path": "/problem-solving-with-python/chapter/1/lesson/7/step/3",
+      "chapter": 1,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "AddingStrings.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/7/step/4",
+      "chapter": 1,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "AddingStrings.video_at4wND3FW50",
+      "path": "/problem-solving-with-python/chapter/1/lesson/7/step/5",
+      "chapter": 1,
+      "lesson": 7,
+      "step": 5
+    },
+    {
+      "step_id": "AddingStrings.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/7/step/6",
+      "chapter": 1,
+      "lesson": 7,
+      "step": 6
+    },
+    {
+      "step_id": "StringComposition.space_experiment",
+      "path": "/problem-solving-with-python/chapter/1/lesson/8/step/1",
+      "chapter": 1,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "StringComposition.train_phrase",
+      "path": "/problem-solving-with-python/chapter/1/lesson/8/step/2",
+      "chapter": 1,
+      "lesson": 8,
+      "step": 2
+    },
+    {
+      "step_id": "StringComposition.create_message",
+      "path": "/problem-solving-with-python/chapter/1/lesson/8/step/3",
+      "chapter": 1,
+      "lesson": 8,
+      "step": 3
+    },
+    {
+      "step_id": "StringComposition.predict_spaces",
+      "path": "/problem-solving-with-python/chapter/1/lesson/8/step/4",
+      "chapter": 1,
+      "lesson": 8,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingVariables.word_assign",
+      "path": "/problem-solving-with-python/chapter/1/lesson/9/step/1",
+      "chapter": 1,
+      "lesson": 9,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingVariables.word_check",
+      "path": "/problem-solving-with-python/chapter/1/lesson/9/step/2",
+      "chapter": 1,
+      "lesson": 9,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingVariables.word_string_check",
+      "path": "/problem-solving-with-python/chapter/1/lesson/9/step/3",
+      "chapter": 1,
+      "lesson": 9,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingVariables.sunshine_undefined_check",
+      "path": "/problem-solving-with-python/chapter/1/lesson/9/step/4",
+      "chapter": 1,
+      "lesson": 9,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingVariables.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/9/step/5",
+      "chapter": 1,
+      "lesson": 9,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingVariables.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/9/step/6",
+      "chapter": 1,
+      "lesson": 9,
+      "step": 6
+    },
+    {
+      "step_id": "UsingVariables.name_assign",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/1",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 1
+    },
+    {
+      "step_id": "UsingVariables.hello_plus_name",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/2",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 2
+    },
+    {
+      "step_id": "UsingVariables.word_plus_name",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/3",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 3
+    },
+    {
+      "step_id": "UsingVariables.word_plus_name_with_space",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/4",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 4
+    },
+    {
+      "step_id": "UsingVariables.word_assign_goodbye",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/5",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 5
+    },
+    {
+      "step_id": "UsingVariables.goodbye_plus_name",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/6",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 6
+    },
+    {
+      "step_id": "UsingVariables.first_print",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/7",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 7
+    },
+    {
+      "step_id": "UsingVariables.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/8",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 8
+    },
+    {
+      "step_id": "UsingVariables.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/10/step/9",
+      "chapter": 1,
+      "lesson": 10,
+      "step": 9
+    },
+    {
+      "step_id": "WritingPrograms.video_9E84YWmr948",
+      "path": "/problem-solving-with-python/chapter/1/lesson/11/step/1",
+      "chapter": 1,
+      "lesson": 11,
+      "step": 1
+    },
+    {
+      "step_id": "WritingPrograms.editor_hello_world",
+      "path": "/problem-solving-with-python/chapter/1/lesson/11/step/2",
+      "chapter": 1,
+      "lesson": 11,
+      "step": 2
+    },
+    {
+      "step_id": "WritingPrograms.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/11/step/3",
+      "chapter": 1,
+      "lesson": 11,
+      "step": 3
+    },
+    {
+      "step_id": "WritingPrograms.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/11/step/4",
+      "chapter": 1,
+      "lesson": 11,
+      "step": 4
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.sentence_equals_word_plus_name",
+      "path": "/problem-solving-with-python/chapter/1/lesson/12/step/1",
+      "chapter": 1,
+      "lesson": 12,
+      "step": 1
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.sentence_doesnt_change",
+      "path": "/problem-solving-with-python/chapter/1/lesson/12/step/2",
+      "chapter": 1,
+      "lesson": 12,
+      "step": 2
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.final_text",
+      "path": "/problem-solving-with-python/chapter/1/lesson/12/step/3",
+      "chapter": 1,
+      "lesson": 12,
+      "step": 3
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.easy_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/12/step/4",
+      "chapter": 1,
+      "lesson": 12,
+      "step": 4
+    },
+    {
+      "step_id": "ValueConversions.video_9CqIHmzP-Q0",
+      "path": "/problem-solving-with-python/chapter/1/lesson/13/step/1",
+      "chapter": 1,
+      "lesson": 13,
+      "step": 1
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.bridge_conversion_explanation",
+      "path": "/problem-solving-with-python/chapter/1/lesson/13/step/2",
+      "chapter": 1,
+      "lesson": 13,
+      "step": 2
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.bridge_conversion_exercise",
+      "path": "/problem-solving-with-python/chapter/1/lesson/13/step/3",
+      "chapter": 1,
+      "lesson": 13,
+      "step": 3
+    },
+    {
+      "step_id": "ValueConversions.str_explanation",
+      "path": "/problem-solving-with-python/chapter/1/lesson/13/step/4",
+      "chapter": 1,
+      "lesson": 13,
+      "step": 4
+    },
+    {
+      "step_id": "StoringCalculationsInVariables.bridge_conversion_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/13/step/5",
+      "chapter": 1,
+      "lesson": 13,
+      "step": 5
+    },
+    {
+      "step_id": "ValueConversions.str_quiz",
+      "path": "/problem-solving-with-python/chapter/1/lesson/13/step/6",
+      "chapter": 1,
+      "lesson": 13,
+      "step": 6
+    },
+    {
+      "step_id": "SetupEditor.video_2G5BARng9JM",
+      "path": "/problem-solving-with-python/chapter/2/lesson/1/step/1",
+      "chapter": 2,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "SetupEditor.install_python",
+      "path": "/problem-solving-with-python/chapter/2/lesson/1/step/2",
+      "chapter": 2,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "SetupEditor.video_uqiHrVAp2ow",
+      "path": "/problem-solving-with-python/chapter/2/lesson/2/step/1",
+      "chapter": 2,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "SetupGit.install_git_bash",
+      "path": "/problem-solving-with-python/chapter/2/lesson/2/step/2",
+      "chapter": 2,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "GichanGitPaths.paths",
+      "path": "/problem-solving-with-python/chapter/2/lesson/2/step/3",
+      "chapter": 2,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "SetupEditor.run_file",
+      "path": "/problem-solving-with-python/chapter/2/lesson/3/step/1",
+      "chapter": 2,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "GichanGit.readme",
+      "path": "/problem-solving-with-python/chapter/2/lesson/4/step/1",
+      "chapter": 2,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "GichanGit.video_sly2u8BIi9E",
+      "path": "/problem-solving-with-python/chapter/2/lesson/4/step/2",
+      "chapter": 2,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "GitHubConnection.connect",
+      "path": "/problem-solving-with-python/chapter/2/lesson/5/step/1",
+      "chapter": 2,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "GichanGit.publish",
+      "path": "/problem-solving-with-python/chapter/2/lesson/6/step/1",
+      "chapter": 2,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "GitChanges.video_xD9GnHKveRk",
+      "path": "/problem-solving-with-python/chapter/2/lesson/6/step/2",
+      "chapter": 2,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "FileNotes.video_kMEb_BzyUqk",
+      "path": "/problem-solving-with-python/chapter/2/lesson/7/step/1",
+      "chapter": 2,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "GitReadme.basics",
+      "path": "/problem-solving-with-python/chapter/2/lesson/7/step/2",
+      "chapter": 2,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "GitReadme.checks",
+      "path": "/problem-solving-with-python/chapter/2/lesson/7/step/3",
+      "chapter": 2,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "ALEPHTask01.start",
+      "path": "/problem-solving-with-python/chapter/2/lesson/8/step/1",
+      "chapter": 2,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "ConditionValues.video_LUCpzIZJ4YA",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/1",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "ConditionValues.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/2",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "ConditionValues.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/3",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingIfStatements.introducing_booleans",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/4",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "OtherComparisonOperators.try_not_equals",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/5",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "ConditionValues.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/6",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 6
+    },
+    {
+      "step_id": "ConditionValues.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/1/step/7",
+      "chapter": 3,
+      "lesson": 1,
+      "step": 7
+    },
+    {
+      "step_id": "ConditionComparisons.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/2/step/1",
+      "chapter": 3,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "ConditionComparisons.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/2/step/2",
+      "chapter": 3,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "OtherComparisonOperators.introducing_less_than",
+      "path": "/problem-solving-with-python/chapter/3/lesson/2/step/3",
+      "chapter": 3,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "OtherComparisonOperators.bridge_boundary_explanation",
+      "path": "/problem-solving-with-python/chapter/3/lesson/2/step/4",
+      "chapter": 3,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "ConditionComparisons.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/2/step/5",
+      "chapter": 3,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "ConditionComparisons.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/2/step/6",
+      "chapter": 3,
+      "lesson": 2,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingIfStatements.video_N92M3WaLbH0",
+      "path": "/problem-solving-with-python/chapter/3/lesson/3/step/1",
+      "chapter": 3,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingIfStatements.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/3/step/2",
+      "chapter": 3,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingIfStatements.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/3/step/3",
+      "chapter": 3,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingIfStatements.first_if_statements",
+      "path": "/problem-solving-with-python/chapter/3/lesson/3/step/4",
+      "chapter": 3,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingIfStatements.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/3/step/5",
+      "chapter": 3,
+      "lesson": 3,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingIfStatements.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/3/step/6",
+      "chapter": 3,
+      "lesson": 3,
+      "step": 6
+    },
+    {
+      "step_id": "GichanIfElse.video_J9srd8Mfoyc",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/1",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "GichanIfElse.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/2",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "GichanIfElse.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/3",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "IfAndElse.first_if_else",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/4",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "IfAndElse.first_if_else_false",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/5",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 5
+    },
+    {
+      "step_id": "GichanIfElse.scalar",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/6",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 6
+    },
+    {
+      "step_id": "OtherComparisonOperators.bridge_boundary_exercise",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/7",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 7
+    },
+    {
+      "step_id": "GichanIfElse.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/8",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 8
+    },
+    {
+      "step_id": "GichanIfElse.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/4/step/9",
+      "chapter": 3,
+      "lesson": 4,
+      "step": 9
+    },
+    {
+      "step_id": "IntroducingElif.video_J9srd8Mfoyc",
+      "path": "/problem-solving-with-python/chapter/3/lesson/5/step/1",
+      "chapter": 3,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "ConditionElif.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/5/step/2",
+      "chapter": 3,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "ConditionElif.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/5/step/3",
+      "chapter": 3,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "OtherComparisonOperators.grades_example",
+      "path": "/problem-solving-with-python/chapter/3/lesson/5/step/4",
+      "chapter": 3,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "ConditionElif.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/5/step/5",
+      "chapter": 3,
+      "lesson": 5,
+      "step": 5
+    },
+    {
+      "step_id": "ConditionElif.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/5/step/6",
+      "chapter": 3,
+      "lesson": 5,
+      "step": 6
+    },
+    {
+      "step_id": "ConditionBranches.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/6/step/1",
+      "chapter": 3,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "ConditionBranches.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/6/step/2",
+      "chapter": 3,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "ConditionBranches.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/6/step/3",
+      "chapter": 3,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "ConditionBranches.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/6/step/4",
+      "chapter": 3,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingOr.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/1",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingOr.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/2",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingOr.TrueOrTrue",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/3",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingOr.TrueOrFalse",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/4",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingOr.FalseOrFalse",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/5",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingOr.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/6",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingOr.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/7/step/7",
+      "chapter": 3,
+      "lesson": 7,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingAnd.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/1",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingAnd.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/2",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingAnd.TrueAndTrue",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/3",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingAnd.TrueAndFalse",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/4",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingAnd.FalseAndFalse",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/5",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingAnd.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/6",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingAnd.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/8/step/7",
+      "chapter": 3,
+      "lesson": 8,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingNotPage.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/1",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingNotPage.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/2",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingNotPage.IntroducingNot",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/3",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingNotPage.NotFalse",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/4",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 4
+    },
+    {
+      "step_id": "CombiningAndAndOr.CombiningAndOr",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/5",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingNotPage.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/6",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingNotPage.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/9/step/7",
+      "chapter": 3,
+      "lesson": 9,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingIfStatements.video_HpiyWggNgyU",
+      "path": "/problem-solving-with-python/chapter/3/lesson/10/step/1",
+      "chapter": 3,
+      "lesson": 10,
+      "step": 1
+    },
+    {
+      "step_id": "ConditionRules.concept",
+      "path": "/problem-solving-with-python/chapter/3/lesson/10/step/2",
+      "chapter": 3,
+      "lesson": 10,
+      "step": 2
+    },
+    {
+      "step_id": "ConditionRules.explore",
+      "path": "/problem-solving-with-python/chapter/3/lesson/10/step/3",
+      "chapter": 3,
+      "lesson": 10,
+      "step": 3
+    },
+    {
+      "step_id": "ConditionRules.practice",
+      "path": "/problem-solving-with-python/chapter/3/lesson/10/step/4",
+      "chapter": 3,
+      "lesson": 10,
+      "step": 4
+    },
+    {
+      "step_id": "ConditionRules.quick_check",
+      "path": "/problem-solving-with-python/chapter/3/lesson/10/step/5",
+      "chapter": 3,
+      "lesson": 10,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingLists.video_uxf4cTeonY4",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/1",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingLists.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/2",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingLists.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/3",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingLists.can_contain_anything",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/4",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingLists.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/5",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingLists.final_text",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/6",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingLists.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/1/step/7",
+      "chapter": 4,
+      "lesson": 1,
+      "step": 7
+    },
+    {
+      "step_id": "ListPositions.video_LC5gZ9O7-YU",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/1",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "ListPositions.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/2",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "ListPositions.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/3",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "AddingStrings.bridge_index_explanation",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/4",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "AddingStrings.bridge_index_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/5",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "GettingElementsAtPosition.introducing_subscripting",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/6",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 6
+    },
+    {
+      "step_id": "GettingElementsAtPosition.index_error",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/7",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 7
+    },
+    {
+      "step_id": "GettingElementsAtPosition.using_len_first_time",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/8",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 8
+    },
+    {
+      "step_id": "GettingElementsAtPosition.print_last_element",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/9",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 9
+    },
+    {
+      "step_id": "ListPositions.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/10",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 10
+    },
+    {
+      "step_id": "AddingStrings.bridge_index_quiz",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/11",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 11
+    },
+    {
+      "step_id": "ListPositions.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/2/step/12",
+      "chapter": 4,
+      "lesson": 2,
+      "step": 12
+    },
+    {
+      "step_id": "ListSlices.video_LC5gZ9O7-YU",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/1",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "ListSlices.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/2",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "ListSlices.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/3",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "GettingElementsAtPosition.bridge_slice_explanation",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/4",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "GettingElementsAtPosition.bridge_slice_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/5",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 5
+    },
+    {
+      "step_id": "ListSlices.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/6",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 6
+    },
+    {
+      "step_id": "GettingElementsAtPosition.bridge_slice_quiz",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/7",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 7
+    },
+    {
+      "step_id": "ListSlices.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/3/step/8",
+      "chapter": 4,
+      "lesson": 3,
+      "step": 8
+    },
+    {
+      "step_id": "ListUpdates.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/4/step/1",
+      "chapter": 4,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "ListUpdates.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/4/step/2",
+      "chapter": 4,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.subscript_assignment_predict",
+      "path": "/problem-solving-with-python/chapter/4/lesson/4/step/3",
+      "chapter": 4,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.subscript_assignment_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/4/step/4",
+      "chapter": 4,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "ListUpdates.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/4/step/5",
+      "chapter": 4,
+      "lesson": 4,
+      "step": 5
+    },
+    {
+      "step_id": "ListUpdates.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/4/step/6",
+      "chapter": 4,
+      "lesson": 4,
+      "step": 6
+    },
+    {
+      "step_id": "ListAppend.video_KEhPKBpPJvI",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/1",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "ListAppend.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/2",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "ListAppend.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/3",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.append_vs_concatenate",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/4",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.negative_index_concatenation_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/5",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 5
+    },
+    {
+      "step_id": "ListAppend.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/6",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 6
+    },
+    {
+      "step_id": "ListAppend.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/5/step/7",
+      "chapter": 4,
+      "lesson": 5,
+      "step": 7
+    },
+    {
+      "step_id": "ListRemoval.video_KEhPKBpPJvI",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/1",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "ListRemoval.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/2",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "ListRemoval.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/3",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.pop_predict_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/4",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.remove_predict_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/5",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 5
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.remove_exercise",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/6",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 6
+    },
+    {
+      "step_id": "ListRemoval.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/7",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 7
+    },
+    {
+      "step_id": "ListRemoval.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/6/step/8",
+      "chapter": 4,
+      "lesson": 6,
+      "step": 8
+    },
+    {
+      "step_id": "ListRules.concept",
+      "path": "/problem-solving-with-python/chapter/4/lesson/7/step/1",
+      "chapter": 4,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "ListRules.explore",
+      "path": "/problem-solving-with-python/chapter/4/lesson/7/step/2",
+      "chapter": 4,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "FunctionsAndMethodsForLists.pop_remove_index_subscript_assignment",
+      "path": "/problem-solving-with-python/chapter/4/lesson/7/step/3",
+      "chapter": 4,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "ListRules.practice",
+      "path": "/problem-solving-with-python/chapter/4/lesson/7/step/4",
+      "chapter": 4,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "ListRules.quick_check",
+      "path": "/problem-solving-with-python/chapter/4/lesson/7/step/5",
+      "chapter": 4,
+      "lesson": 7,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingForLoops.video_uecZdRyiFNA",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/1",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingForLoops.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/2",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingForLoops.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/3",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingForLoops.first_for_loop",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/4",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingLists.first_list",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/5",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingForLoops.final_text",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/6",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 6
+    },
+    {
+      "step_id": "IntroducingForLoops.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/7",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingForLoops.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/1/step/8",
+      "chapter": 5,
+      "lesson": 1,
+      "step": 8
+    },
+    {
+      "step_id": "Indentation.video_LC0Fe_9bmhs",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/1",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "Indentation.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/2",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "Indentation.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/3",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "Indentation.missing_indentation",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/4",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "Indentation.two_indented_lines",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/5",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "Indentation.one_indented_line",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/6",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 6
+    },
+    {
+      "step_id": "Indentation.mismatched_indentations",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/7",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 7
+    },
+    {
+      "step_id": "Indentation.final_text",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/8",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 8
+    },
+    {
+      "step_id": "Indentation.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/9",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 9
+    },
+    {
+      "step_id": "Indentation.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/2/step/10",
+      "chapter": 5,
+      "lesson": 2,
+      "step": 10
+    },
+    {
+      "step_id": "GettingElementsAtPosition.video_sJrv25QnRFk",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/1",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "LoopRange.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/2",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "LoopRange.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/3",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "GettingElementsAtPosition.introducing_len_and_range",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/4",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "GettingElementsAtPosition.range_len",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/5",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 5
+    },
+    {
+      "step_id": "GettingElementsAtPosition.printing_the_range",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/6",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 6
+    },
+    {
+      "step_id": "GettingElementsAtPosition.indices_out_of_bounds",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/7",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 7
+    },
+    {
+      "step_id": "GettingElementsAtPosition.range_almost_the_same_as_list",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/8",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 8
+    },
+    {
+      "step_id": "GettingElementsAtPosition.range_versus_list",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/9",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 9
+    },
+    {
+      "step_id": "GettingElementsAtPosition.print_indices_and_words",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/10",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 10
+    },
+    {
+      "step_id": "BasicTerminology.bridge_range_explanation",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/11",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 11
+    },
+    {
+      "step_id": "BasicTerminology.bridge_range_exercise",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/12",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 12
+    },
+    {
+      "step_id": "LoopRange.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/13",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 13
+    },
+    {
+      "step_id": "GettingElementsAtPosition.final_text",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/14",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 14
+    },
+    {
+      "step_id": "BasicTerminology.bridge_range_quiz",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/15",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 15
+    },
+    {
+      "step_id": "LoopRange.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/3/step/16",
+      "chapter": 5,
+      "lesson": 3,
+      "step": 16
+    },
+    {
+      "step_id": "LoopAccumulation.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/4/step/1",
+      "chapter": 5,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "LoopAccumulation.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/4/step/2",
+      "chapter": 5,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingLists.numbers_sum",
+      "path": "/problem-solving-with-python/chapter/5/lesson/4/step/3",
+      "chapter": 5,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "LoopAccumulation.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/4/step/4",
+      "chapter": 5,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "LoopAccumulation.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/4/step/5",
+      "chapter": 5,
+      "lesson": 4,
+      "step": 5
+    },
+    {
+      "step_id": "LoopConditions.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/5/step/1",
+      "chapter": 5,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "LoopConditions.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/5/step/2",
+      "chapter": 5,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "LoopConditions.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/5/step/3",
+      "chapter": 5,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "LoopConditions.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/5/step/4",
+      "chapter": 5,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "LoopCounts.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/6/step/1",
+      "chapter": 5,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "LoopCounts.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/6/step/2",
+      "chapter": 5,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "LoopCounts.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/6/step/3",
+      "chapter": 5,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "LoopCounts.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/6/step/4",
+      "chapter": 5,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "BuildingNewLists.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/7/step/1",
+      "chapter": 5,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "BuildingNewLists.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/7/step/2",
+      "chapter": 5,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "BuildingNewLists.double_numbers",
+      "path": "/problem-solving-with-python/chapter/5/lesson/7/step/3",
+      "chapter": 5,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "BuildingNewLists.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/7/step/4",
+      "chapter": 5,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "BuildingNewLists.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/7/step/5",
+      "chapter": 5,
+      "lesson": 7,
+      "step": 5
+    },
+    {
+      "step_id": "ListFiltering.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/8/step/1",
+      "chapter": 5,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "ListFiltering.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/8/step/2",
+      "chapter": 5,
+      "lesson": 8,
+      "step": 2
+    },
+    {
+      "step_id": "BuildingNewLists.filter_numbers",
+      "path": "/problem-solving-with-python/chapter/5/lesson/8/step/3",
+      "chapter": 5,
+      "lesson": 8,
+      "step": 3
+    },
+    {
+      "step_id": "ListFiltering.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/8/step/4",
+      "chapter": 5,
+      "lesson": 8,
+      "step": 4
+    },
+    {
+      "step_id": "BuildingNewLists.final_text",
+      "path": "/problem-solving-with-python/chapter/5/lesson/8/step/5",
+      "chapter": 5,
+      "lesson": 8,
+      "step": 5
+    },
+    {
+      "step_id": "ListFiltering.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/8/step/6",
+      "chapter": 5,
+      "lesson": 8,
+      "step": 6
+    },
+    {
+      "step_id": "LoopRules.concept",
+      "path": "/problem-solving-with-python/chapter/5/lesson/9/step/1",
+      "chapter": 5,
+      "lesson": 9,
+      "step": 1
+    },
+    {
+      "step_id": "LoopRules.explore",
+      "path": "/problem-solving-with-python/chapter/5/lesson/9/step/2",
+      "chapter": 5,
+      "lesson": 9,
+      "step": 2
+    },
+    {
+      "step_id": "LoopRules.practice",
+      "path": "/problem-solving-with-python/chapter/5/lesson/9/step/3",
+      "chapter": 5,
+      "lesson": 9,
+      "step": 3
+    },
+    {
+      "step_id": "LoopRules.quick_check",
+      "path": "/problem-solving-with-python/chapter/5/lesson/9/step/4",
+      "chapter": 5,
+      "lesson": 9,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge16_01Exceptions.video_FFuubo7JXOU",
+      "path": "/problem-solving-with-python/chapter/6/lesson/1/step/1",
+      "chapter": 6,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "Bridge16_01Exceptions.bridge_exception_explanation",
+      "path": "/problem-solving-with-python/chapter/6/lesson/1/step/2",
+      "chapter": 6,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge16_01Exceptions.bridge_exception_exercise",
+      "path": "/problem-solving-with-python/chapter/6/lesson/1/step/3",
+      "chapter": 6,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "Bridge16_01Exceptions.bridge_exception_quiz",
+      "path": "/problem-solving-with-python/chapter/6/lesson/1/step/4",
+      "chapter": 6,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge15_01WriteFile.video_2JQ24B3OVZU",
+      "path": "/problem-solving-with-python/chapter/6/lesson/2/step/1",
+      "chapter": 6,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "Bridge15_01WriteFile.video_o1sTax907Dc",
+      "path": "/problem-solving-with-python/chapter/6/lesson/2/step/2",
+      "chapter": 6,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge15_01WriteFile.bridge_write_file_explanation",
+      "path": "/problem-solving-with-python/chapter/6/lesson/2/step/3",
+      "chapter": 6,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "Bridge15_01WriteFile.bridge_write_file_exercise",
+      "path": "/problem-solving-with-python/chapter/6/lesson/2/step/4",
+      "chapter": 6,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge15_01WriteFile.bridge_write_file_quiz",
+      "path": "/problem-solving-with-python/chapter/6/lesson/2/step/5",
+      "chapter": 6,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "Bridge15_02ReadFile.video_2JQ24B3OVZU",
+      "path": "/problem-solving-with-python/chapter/6/lesson/3/step/1",
+      "chapter": 6,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "Bridge15_02ReadFile.bridge_read_file_explanation",
+      "path": "/problem-solving-with-python/chapter/6/lesson/3/step/2",
+      "chapter": 6,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge15_02ReadFile.bridge_read_file_exercise",
+      "path": "/problem-solving-with-python/chapter/6/lesson/3/step/3",
+      "chapter": 6,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "Bridge15_02ReadFile.bridge_read_file_quiz",
+      "path": "/problem-solving-with-python/chapter/6/lesson/3/step/4",
+      "chapter": 6,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingDictionaries.video_ZLp_Wg6VxfA",
+      "path": "/problem-solving-with-python/chapter/7/lesson/1/step/1",
+      "chapter": 7,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingDictionaries.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/1/step/2",
+      "chapter": 7,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingDictionaries.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/1/step/3",
+      "chapter": 7,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingDictionaries.first_dict",
+      "path": "/problem-solving-with-python/chapter/7/lesson/1/step/4",
+      "chapter": 7,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingDictionaries.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/1/step/5",
+      "chapter": 7,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingDictionaries.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/1/step/6",
+      "chapter": 7,
+      "lesson": 1,
+      "step": 6
+    },
+    {
+      "step_id": "DictLookup.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/1",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "DictLookup.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/2",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingDictionaries.dict_access",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/3",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingDictionaries.dict_access2",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/4",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingDictionaries.dict_access3",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/5",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingDictionaries.dict_access4",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/6",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 6
+    },
+    {
+      "step_id": "DictLookup.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/7",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingDictionaries.final_text",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/8",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 8
+    },
+    {
+      "step_id": "DictLookup.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/2/step/9",
+      "chapter": 7,
+      "lesson": 2,
+      "step": 9
+    },
+    {
+      "step_id": "DictUpdate.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/3/step/1",
+      "chapter": 7,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "DictUpdate.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/3/step/2",
+      "chapter": 7,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "CreatingKeyValuePairs.dict_assignment_valid",
+      "path": "/problem-solving-with-python/chapter/7/lesson/3/step/3",
+      "chapter": 7,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "DictUpdate.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/3/step/4",
+      "chapter": 7,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "DictUpdate.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/3/step/5",
+      "chapter": 7,
+      "lesson": 3,
+      "step": 5
+    },
+    {
+      "step_id": "DictDefaults.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/1",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "DictDefaults.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/2",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "DictionaryKeysAndValues.bridge_get_explanation",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/3",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "DictionaryKeysAndValues.bridge_get_exercise",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/4",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "DictDefaults.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/5",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 5
+    },
+    {
+      "step_id": "DictionaryKeysAndValues.bridge_get_quiz",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/6",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 6
+    },
+    {
+      "step_id": "DictDefaults.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/4/step/7",
+      "chapter": 7,
+      "lesson": 4,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingDictionaries.video_LV4IQnllYBA",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/1",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "DictIteration.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/2",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "DictIteration.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/3",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "DictionaryKeysAndValues.introducing_keys",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/4",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "DictionaryKeysAndValues.keys_are_iterable",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/5",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 5
+    },
+    {
+      "step_id": "DictionaryKeysAndValues.keys_are_iterable2",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/6",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 6
+    },
+    {
+      "step_id": "DictIteration.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/7",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 7
+    },
+    {
+      "step_id": "DictIteration.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/5/step/8",
+      "chapter": 7,
+      "lesson": 5,
+      "step": 8
+    },
+    {
+      "step_id": "DictCounts.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/6/step/1",
+      "chapter": 7,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "DictCounts.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/6/step/2",
+      "chapter": 7,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "DictCounts.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/6/step/3",
+      "chapter": 7,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "DictCounts.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/6/step/4",
+      "chapter": 7,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "DictFilter.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/7/step/1",
+      "chapter": 7,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "DictFilter.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/7/step/2",
+      "chapter": 7,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "DictFilter.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/7/step/3",
+      "chapter": 7,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "DictFilter.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/7/step/4",
+      "chapter": 7,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "DictAmounts.concept",
+      "path": "/problem-solving-with-python/chapter/7/lesson/8/step/1",
+      "chapter": 7,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "DictAmounts.explore",
+      "path": "/problem-solving-with-python/chapter/7/lesson/8/step/2",
+      "chapter": 7,
+      "lesson": 8,
+      "step": 2
+    },
+    {
+      "step_id": "DictAmounts.practice",
+      "path": "/problem-solving-with-python/chapter/7/lesson/8/step/3",
+      "chapter": 7,
+      "lesson": 8,
+      "step": 3
+    },
+    {
+      "step_id": "DictAmounts.quick_check",
+      "path": "/problem-solving-with-python/chapter/7/lesson/8/step/4",
+      "chapter": 7,
+      "lesson": 8,
+      "step": 4
+    },
+    {
+      "step_id": "NestedLookup.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/1",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "NestedLookup.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/2",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingNestedLists.string_list_exercise",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/3",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingNestedLists.double_subscripting",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/4",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingNestedLists.double_subscripting_exercise",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/5",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "IntroducingNestedLists.first_nested_list_example",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/6",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 6
+    },
+    {
+      "step_id": "NestedLookup.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/7",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 7
+    },
+    {
+      "step_id": "IntroducingNestedLists.final_text",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/8",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 8
+    },
+    {
+      "step_id": "NestedLookup.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/1/step/9",
+      "chapter": 8,
+      "lesson": 1,
+      "step": 9
+    },
+    {
+      "step_id": "NestedIteration.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/2/step/1",
+      "chapter": 8,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "NestedIteration.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/2/step/2",
+      "chapter": 8,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "LoopingOverNestedLists.nested_list_nested_loop_example",
+      "path": "/problem-solving-with-python/chapter/8/lesson/2/step/3",
+      "chapter": 8,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "NestedIteration.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/2/step/4",
+      "chapter": 8,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "NestedIteration.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/2/step/5",
+      "chapter": 8,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "NestedTotals.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/3/step/1",
+      "chapter": 8,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "NestedTotals.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/3/step/2",
+      "chapter": 8,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "NestedTotals.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/3/step/3",
+      "chapter": 8,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "LoopingOverNestedLists.final_text",
+      "path": "/problem-solving-with-python/chapter/8/lesson/3/step/4",
+      "chapter": 8,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "NestedTotals.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/3/step/5",
+      "chapter": 8,
+      "lesson": 3,
+      "step": 5
+    },
+    {
+      "step_id": "RecordPaths.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/4/step/1",
+      "chapter": 8,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "RecordPaths.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/4/step/2",
+      "chapter": 8,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "RecordPaths.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/4/step/3",
+      "chapter": 8,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "RecordPaths.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/4/step/4",
+      "chapter": 8,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "RecordLists.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/5/step/1",
+      "chapter": 8,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "RecordLists.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/5/step/2",
+      "chapter": 8,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "RecordLists.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/5/step/3",
+      "chapter": 8,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "RecordLists.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/5/step/4",
+      "chapter": 8,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge17_02Json.video_esDYb0gYOxQ",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/1",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "JsonRead.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/2",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "JsonRead.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/3",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "Bridge17_02Json.bridge_json_explanation",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/4",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge17_02Json.bridge_json_exercise",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/5",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 5
+    },
+    {
+      "step_id": "JsonRead.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/6",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 6
+    },
+    {
+      "step_id": "Bridge17_02Json.bridge_json_quiz",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/7",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 7
+    },
+    {
+      "step_id": "JsonRead.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/6/step/8",
+      "chapter": 8,
+      "lesson": 6,
+      "step": 8
+    },
+    {
+      "step_id": "JsonPaths.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/7/step/1",
+      "chapter": 8,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "JsonPaths.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/7/step/2",
+      "chapter": 8,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "JsonPaths.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/7/step/3",
+      "chapter": 8,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "JsonPaths.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/7/step/4",
+      "chapter": 8,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge17_02Json.video_QfN7EKsCR0g",
+      "path": "/problem-solving-with-python/chapter/8/lesson/8/step/1",
+      "chapter": 8,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "JsonWrite.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/8/step/2",
+      "chapter": 8,
+      "lesson": 8,
+      "step": 2
+    },
+    {
+      "step_id": "JsonWrite.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/8/step/3",
+      "chapter": 8,
+      "lesson": 8,
+      "step": 3
+    },
+    {
+      "step_id": "JsonWrite.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/8/step/4",
+      "chapter": 8,
+      "lesson": 8,
+      "step": 4
+    },
+    {
+      "step_id": "JsonWrite.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/8/step/5",
+      "chapter": 8,
+      "lesson": 8,
+      "step": 5
+    },
+    {
+      "step_id": "JsonRules.concept",
+      "path": "/problem-solving-with-python/chapter/8/lesson/9/step/1",
+      "chapter": 8,
+      "lesson": 9,
+      "step": 1
+    },
+    {
+      "step_id": "JsonRules.explore",
+      "path": "/problem-solving-with-python/chapter/8/lesson/9/step/2",
+      "chapter": 8,
+      "lesson": 9,
+      "step": 2
+    },
+    {
+      "step_id": "JsonRules.practice",
+      "path": "/problem-solving-with-python/chapter/8/lesson/9/step/3",
+      "chapter": 8,
+      "lesson": 9,
+      "step": 3
+    },
+    {
+      "step_id": "JsonRules.quick_check",
+      "path": "/problem-solving-with-python/chapter/8/lesson/9/step/4",
+      "chapter": 8,
+      "lesson": 9,
+      "step": 4
+    },
+    {
+      "step_id": "DefiningFunctions.video_YTEr1VTbe4Q",
+      "path": "/problem-solving-with-python/chapter/9/lesson/1/step/1",
+      "chapter": 9,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "DefiningFunctions.final_text",
+      "path": "/problem-solving-with-python/chapter/9/lesson/1/step/2",
+      "chapter": 9,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "DefiningFunctions.quick_check",
+      "path": "/problem-solving-with-python/chapter/9/lesson/1/step/3",
+      "chapter": 9,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionArguments.video_GCMrf7wThT4",
+      "path": "/problem-solving-with-python/chapter/9/lesson/2/step/1",
+      "chapter": 9,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "DefiningFunctions.video_e0hEA69d4Dw",
+      "path": "/problem-solving-with-python/chapter/9/lesson/2/step/2",
+      "chapter": 9,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "FunctionArguments.concept",
+      "path": "/problem-solving-with-python/chapter/9/lesson/2/step/3",
+      "chapter": 9,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionArguments.quick_check",
+      "path": "/problem-solving-with-python/chapter/9/lesson/2/step/4",
+      "chapter": 9,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "ReturningValuesFromFunctions.video_DhBNQ4RqQQY",
+      "path": "/problem-solving-with-python/chapter/9/lesson/3/step/1",
+      "chapter": 9,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "ReturningValuesFromFunctions.final_text",
+      "path": "/problem-solving-with-python/chapter/9/lesson/3/step/2",
+      "chapter": 9,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "ReturningValuesFromFunctions.quick_check",
+      "path": "/problem-solving-with-python/chapter/9/lesson/3/step/3",
+      "chapter": 9,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionOutput.concept",
+      "path": "/problem-solving-with-python/chapter/9/lesson/4/step/1",
+      "chapter": 9,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "FunctionOutput.quick_check",
+      "path": "/problem-solving-with-python/chapter/9/lesson/4/step/2",
+      "chapter": 9,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "MoreOnReturn.final_text",
+      "path": "/problem-solving-with-python/chapter/9/lesson/5/step/1",
+      "chapter": 9,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "MoreOnReturn.quick_check",
+      "path": "/problem-solving-with-python/chapter/9/lesson/5/step/2",
+      "chapter": 9,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "FunctionScope.video_bLJf0rnEdqU",
+      "path": "/problem-solving-with-python/chapter/9/lesson/6/step/1",
+      "chapter": 9,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "FunctionScope.video_lMeKbV8FOX8",
+      "path": "/problem-solving-with-python/chapter/9/lesson/6/step/2",
+      "chapter": 9,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "FunctionScope.concept",
+      "path": "/problem-solving-with-python/chapter/9/lesson/6/step/3",
+      "chapter": 9,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "FunctionScope.quick_check",
+      "path": "/problem-solving-with-python/chapter/9/lesson/6/step/4",
+      "chapter": 9,
+      "lesson": 6,
+      "step": 4
+    },
+    {
+      "step_id": "DefiningFunctions.video_oM-MBmAvYkM",
+      "path": "/problem-solving-with-python/chapter/9/lesson/7/step/1",
+      "chapter": 9,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "FunctionDefaults.video_mrg3c2xT9Mw",
+      "path": "/problem-solving-with-python/chapter/9/lesson/7/step/2",
+      "chapter": 9,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "MoreOnReturn.bridge_default_explanation",
+      "path": "/problem-solving-with-python/chapter/9/lesson/7/step/3",
+      "chapter": 9,
+      "lesson": 7,
+      "step": 3
+    },
+    {
+      "step_id": "MoreOnReturn.bridge_default_quiz",
+      "path": "/problem-solving-with-python/chapter/9/lesson/7/step/4",
+      "chapter": 9,
+      "lesson": 7,
+      "step": 4
+    },
+    {
+      "step_id": "CallingFunctionsWithinFunctions.final_text",
+      "path": "/problem-solving-with-python/chapter/10/lesson/1/step/1",
+      "chapter": 10,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "CallingFunctionsWithinFunctions.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/1/step/2",
+      "chapter": 10,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "FunctionCollections.concept",
+      "path": "/problem-solving-with-python/chapter/10/lesson/2/step/1",
+      "chapter": 10,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "FunctionCollections.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/2/step/2",
+      "chapter": 10,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "KeyboardInput.video_ZJYrhYqwMAg",
+      "path": "/problem-solving-with-python/chapter/10/lesson/3/step/1",
+      "chapter": 10,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "KeyboardInput.concept",
+      "path": "/problem-solving-with-python/chapter/10/lesson/3/step/2",
+      "chapter": 10,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "KeyboardInput.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/3/step/3",
+      "chapter": 10,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "FormattedOutput.video_QqOgNyZ16R0",
+      "path": "/problem-solving-with-python/chapter/10/lesson/4/step/1",
+      "chapter": 10,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "FormattedOutput.video_jCSEElJDixk",
+      "path": "/problem-solving-with-python/chapter/10/lesson/4/step/2",
+      "chapter": 10,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "FormattedOutput.concept",
+      "path": "/problem-solving-with-python/chapter/10/lesson/4/step/3",
+      "chapter": 10,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "FormattedOutput.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/4/step/4",
+      "chapter": 10,
+      "lesson": 4,
+      "step": 4
+    },
+    {
+      "step_id": "Bridge17_01Modules.video_pVSS02HUnRA",
+      "path": "/problem-solving-with-python/chapter/10/lesson/5/step/1",
+      "chapter": 10,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "OwnModules.concept",
+      "path": "/problem-solving-with-python/chapter/10/lesson/5/step/2",
+      "chapter": 10,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "OwnModules.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/5/step/3",
+      "chapter": 10,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "ProgramEntry.concept",
+      "path": "/problem-solving-with-python/chapter/10/lesson/6/step/1",
+      "chapter": 10,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "ProgramEntry.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/6/step/2",
+      "chapter": 10,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "TestingFunctions.final_text",
+      "path": "/problem-solving-with-python/chapter/10/lesson/7/step/1",
+      "chapter": 10,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "TestingFunctions.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/7/step/2",
+      "chapter": 10,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "ReadingErrors.video_XFYGmzMzaHU",
+      "path": "/problem-solving-with-python/chapter/10/lesson/8/step/1",
+      "chapter": 10,
+      "lesson": 8,
+      "step": 1
+    },
+    {
+      "step_id": "ReadingErrors.concept",
+      "path": "/problem-solving-with-python/chapter/10/lesson/8/step/2",
+      "chapter": 10,
+      "lesson": 8,
+      "step": 2
+    },
+    {
+      "step_id": "ReadingErrors.quick_check",
+      "path": "/problem-solving-with-python/chapter/10/lesson/8/step/3",
+      "chapter": 10,
+      "lesson": 8,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingTicTacToe.intro_row_winner",
+      "path": "/problem-solving-with-python/chapter/11/lesson/1/step/1",
+      "chapter": 11,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "IntroducingTicTacToe.column_winner",
+      "path": "/problem-solving-with-python/chapter/11/lesson/1/step/2",
+      "chapter": 11,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "IntroducingTicTacToe.diagonal_winner",
+      "path": "/problem-solving-with-python/chapter/11/lesson/1/step/3",
+      "chapter": 11,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "IntroducingTicTacToe.winner",
+      "path": "/problem-solving-with-python/chapter/11/lesson/1/step/4",
+      "chapter": 11,
+      "lesson": 1,
+      "step": 4
+    },
+    {
+      "step_id": "IntroducingTicTacToe.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/1/step/5",
+      "chapter": 11,
+      "lesson": 1,
+      "step": 5
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.one_way_to_print_board",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/1",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.invalid_multi_line_string",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/2",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.multi_line_strings_triple_quotes",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/3",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.discovering_newline",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/4",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 4
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.introducing_newline",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/5",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 5
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.format_board_simple",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/6",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 6
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.format_board_bonus_challenge",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/7",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 7
+    },
+    {
+      "step_id": "NewlinesAndFormatBoard.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/2/step/8",
+      "chapter": 11,
+      "lesson": 2,
+      "step": 8
+    },
+    {
+      "step_id": "Types.five_different_types",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/1",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 1
+    },
+    {
+      "step_id": "Types.check_type_manually",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/2",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 2
+    },
+    {
+      "step_id": "Types.different_types_look_same",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/3",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 3
+    },
+    {
+      "step_id": "Types.plus_has_two_meanings",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/4",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 4
+    },
+    {
+      "step_id": "Types.less_than_has_two_meanings",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/5",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 5
+    },
+    {
+      "step_id": "Types.less_than_sorting_strings",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/6",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 6
+    },
+    {
+      "step_id": "Types.common_type_errors",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/7",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 7
+    },
+    {
+      "step_id": "Types.fixing_type_errors_with_conversion",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/8",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 8
+    },
+    {
+      "step_id": "Types.format_board_with_numbers",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/9",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 9
+    },
+    {
+      "step_id": "Types.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/3/step/10",
+      "chapter": 11,
+      "lesson": 3,
+      "step": 10
+    },
+    {
+      "step_id": "InteractiveProgramsWithInput.first_input",
+      "path": "/problem-solving-with-python/chapter/11/lesson/4/step/1",
+      "chapter": 11,
+      "lesson": 4,
+      "step": 1
+    },
+    {
+      "step_id": "InteractiveProgramsWithInput.convert_input_to_int",
+      "path": "/problem-solving-with-python/chapter/11/lesson/4/step/2",
+      "chapter": 11,
+      "lesson": 4,
+      "step": 2
+    },
+    {
+      "step_id": "InteractiveProgramsWithInput.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/4/step/3",
+      "chapter": 11,
+      "lesson": 4,
+      "step": 3
+    },
+    {
+      "step_id": "NestedListAssignment.modify_list_in_function",
+      "path": "/problem-solving-with-python/chapter/11/lesson/5/step/1",
+      "chapter": 11,
+      "lesson": 5,
+      "step": 1
+    },
+    {
+      "step_id": "NestedListAssignment.nested_assignment_two_lines",
+      "path": "/problem-solving-with-python/chapter/11/lesson/5/step/2",
+      "chapter": 11,
+      "lesson": 5,
+      "step": 2
+    },
+    {
+      "step_id": "NestedListAssignment.nested_assignment_input",
+      "path": "/problem-solving-with-python/chapter/11/lesson/5/step/3",
+      "chapter": 11,
+      "lesson": 5,
+      "step": 3
+    },
+    {
+      "step_id": "NestedListAssignment.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/5/step/4",
+      "chapter": 11,
+      "lesson": 5,
+      "step": 4
+    },
+    {
+      "step_id": "MakingTheBoard.naive_make_board",
+      "path": "/problem-solving-with-python/chapter/11/lesson/6/step/1",
+      "chapter": 11,
+      "lesson": 6,
+      "step": 1
+    },
+    {
+      "step_id": "MakingTheBoard.fix_make_board",
+      "path": "/problem-solving-with-python/chapter/11/lesson/6/step/2",
+      "chapter": 11,
+      "lesson": 6,
+      "step": 2
+    },
+    {
+      "step_id": "MakingTheBoard.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/6/step/3",
+      "chapter": 11,
+      "lesson": 6,
+      "step": 3
+    },
+    {
+      "step_id": "TheFullTicTacToeGame.the_full_game",
+      "path": "/problem-solving-with-python/chapter/11/lesson/7/step/1",
+      "chapter": 11,
+      "lesson": 7,
+      "step": 1
+    },
+    {
+      "step_id": "TheFullTicTacToeGame.final_text",
+      "path": "/problem-solving-with-python/chapter/11/lesson/7/step/2",
+      "chapter": 11,
+      "lesson": 7,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge18_01Class.bridge_class_explanation",
+      "path": "/problem-solving-with-python/chapter/18/lesson/1/step/1",
+      "chapter": 18,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "Bridge18_01Class.bridge_class_exercise",
+      "path": "/problem-solving-with-python/chapter/18/lesson/1/step/2",
+      "chapter": 18,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge18_01Class.bridge_class_quiz",
+      "path": "/problem-solving-with-python/chapter/18/lesson/1/step/3",
+      "chapter": 18,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "Bridge18_02Methods.bridge_method_explanation",
+      "path": "/problem-solving-with-python/chapter/18/lesson/2/step/1",
+      "chapter": 18,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "Bridge18_02Methods.bridge_method_exercise",
+      "path": "/problem-solving-with-python/chapter/18/lesson/2/step/2",
+      "chapter": 18,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge18_02Methods.bridge_method_quiz",
+      "path": "/problem-solving-with-python/chapter/18/lesson/2/step/3",
+      "chapter": 18,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "Bridge19_01Receipt.bridge_receipt_explanation",
+      "path": "/problem-solving-with-python/chapter/19/lesson/1/step/1",
+      "chapter": 19,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "Bridge19_01Receipt.bridge_receipt_exercise",
+      "path": "/problem-solving-with-python/chapter/19/lesson/1/step/2",
+      "chapter": 19,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "Bridge19_01Receipt.bridge_receipt_quiz",
+      "path": "/problem-solving-with-python/chapter/19/lesson/1/step/3",
+      "chapter": 19,
+      "lesson": 1,
+      "step": 3
+    },
+    {
+      "step_id": "WebApi.video_ckSdPNKM2pY",
+      "path": "/problem-solving-with-python/chapter/20/lesson/1/step/1",
+      "chapter": 20,
+      "lesson": 1,
+      "step": 1
+    },
+    {
+      "step_id": "WebApi.video_QcKEJFvPryI",
+      "path": "/problem-solving-with-python/chapter/20/lesson/1/step/2",
+      "chapter": 20,
+      "lesson": 1,
+      "step": 2
+    },
+    {
+      "step_id": "AiTools.video_HnvitMTkXro",
+      "path": "/problem-solving-with-python/chapter/20/lesson/2/step/1",
+      "chapter": 20,
+      "lesson": 2,
+      "step": 1
+    },
+    {
+      "step_id": "AiTools.video_r7kU1OoUEQg",
+      "path": "/problem-solving-with-python/chapter/20/lesson/2/step/2",
+      "chapter": 20,
+      "lesson": 2,
+      "step": 2
+    },
+    {
+      "step_id": "AiTools.video_eu5H0iRJsJ4",
+      "path": "/problem-solving-with-python/chapter/20/lesson/2/step/3",
+      "chapter": 20,
+      "lesson": 2,
+      "step": 3
+    },
+    {
+      "step_id": "ScheduledRun.video_5AUeGcZqZgU",
+      "path": "/problem-solving-with-python/chapter/20/lesson/3/step/1",
+      "chapter": 20,
+      "lesson": 3,
+      "step": 1
+    }
+  ],
+  "archives": [
+    {
+      "step_id": "IntroducingTheShell.movie_cost",
+      "path": "/problem-solving-with-python/archive/IntroducingTheShell.movie_cost",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.number_assign",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.number_assign",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.number_read",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.number_read",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.number_change",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.number_change",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.type_number",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.type_number",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.type_text",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.type_text",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.convert_number",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.convert_number",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "IntroducingVariables.convert_text",
+      "path": "/problem-solving-with-python/archive/IntroducingVariables.convert_text",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "NavigatingShellHistory.remainder",
+      "path": "/problem-solving-with-python/archive/NavigatingShellHistory.remainder",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "NavigatingShellHistory.square",
+      "path": "/problem-solving-with-python/archive/NavigatingShellHistory.square",
+      "origin": "supplement"
+    },
+    {
+      "step_id": "m1-day1.solve",
+      "path": "/problem-solving-with-python/archive/m1-day1.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day1.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day1.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day2.solve",
+      "path": "/problem-solving-with-python/archive/m1-day2.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day2.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day2.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day3.solve",
+      "path": "/problem-solving-with-python/archive/m1-day3.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day3.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day3.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day4.solve",
+      "path": "/problem-solving-with-python/archive/m1-day4.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day4.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day4.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day5.solve",
+      "path": "/problem-solving-with-python/archive/m1-day5.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day5.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day5.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day6.solve",
+      "path": "/problem-solving-with-python/archive/m1-day6.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day6.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day6.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day7.solve",
+      "path": "/problem-solving-with-python/archive/m1-day7.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day7.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day7.final_text",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day8.solve",
+      "path": "/problem-solving-with-python/archive/m1-day8.solve",
+      "origin": "authored"
+    },
+    {
+      "step_id": "m1-day8.final_text",
+      "path": "/problem-solving-with-python/archive/m1-day8.final_text",
+      "origin": "authored"
+    }
+  ],
+  "aliases": {
+    "/problem-solving-with-python/chapter/1/lesson/1/step/11": "/problem-solving-with-python/chapter/1/lesson/1/step/6",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/13": "/problem-solving-with-python/chapter/1/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/14": "/problem-solving-with-python/chapter/1/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/7": "/problem-solving-with-python/chapter/1/lesson/4/step/3",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/8": "/problem-solving-with-python/chapter/1/lesson/4/step/4",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/9": "/problem-solving-with-python/chapter/1/lesson/4/step/5",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/10": "/problem-solving-with-python/chapter/1/lesson/4/step/6",
+    "/problem-solving-with-python/chapter/1/lesson/1/step/12": "/problem-solving-with-python/chapter/1/lesson/4/step/9",
+    "/problem-solving-with-python/chapter/2/lesson/1/step/6": "/problem-solving-with-python/chapter/1/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/2/lesson/1/step/3": "/problem-solving-with-python/chapter/1/lesson/5/step/5",
+    "/problem-solving-with-python/chapter/2/lesson/1/step/4": "/problem-solving-with-python/chapter/1/lesson/5/step/6",
+    "/problem-solving-with-python/chapter/2/lesson/1/step/5": "/problem-solving-with-python/chapter/1/lesson/5/step/4",
+    "/problem-solving-with-python/chapter/2/lesson/2/step/9": "/problem-solving-with-python/chapter/1/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/2/lesson/2/step/7": "/problem-solving-with-python/chapter/1/lesson/7/step/5",
+    "/problem-solving-with-python/chapter/2/lesson/2/step/8": "/problem-solving-with-python/chapter/1/lesson/7/step/6",
+    "/problem-solving-with-python/chapter/2/lesson/3/step/2": "/problem-solving-with-python/chapter/1/lesson/8/step/1",
+    "/problem-solving-with-python/chapter/2/lesson/3/step/3": "/problem-solving-with-python/chapter/1/lesson/8/step/2",
+    "/problem-solving-with-python/chapter/2/lesson/3/step/4": "/problem-solving-with-python/chapter/1/lesson/8/step/3",
+    "/problem-solving-with-python/chapter/3/lesson/2/step/7": "/problem-solving-with-python/chapter/1/lesson/10/step/7",
+    "/problem-solving-with-python/chapter/3/lesson/2/step/8": "/problem-solving-with-python/chapter/1/lesson/10/step/8",
+    "/problem-solving-with-python/chapter/3/lesson/2/step/9": "/problem-solving-with-python/chapter/1/lesson/10/step/9",
+    "/problem-solving-with-python/chapter/0/lesson/1/step/4": "/problem-solving-with-python/chapter/2/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/0/lesson/1/step/1": "/problem-solving-with-python/chapter/2/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/0/lesson/1/step/3": "/problem-solving-with-python/chapter/2/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/0/lesson/2/step/1": "/problem-solving-with-python/chapter/2/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/21/lesson/14/step/1": "/problem-solving-with-python/chapter/2/lesson/2/step/3",
+    "/problem-solving-with-python/chapter/0/lesson/1/step/2": "/problem-solving-with-python/chapter/2/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/21/lesson/1/step/1": "/problem-solving-with-python/chapter/2/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/21/lesson/1/step/3": "/problem-solving-with-python/chapter/2/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/21/lesson/1/step/2": "/problem-solving-with-python/chapter/2/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/21/lesson/1/step/4": "/problem-solving-with-python/chapter/2/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/15/lesson/3/step/1": "/problem-solving-with-python/chapter/2/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/11/step/5": "/problem-solving-with-python/chapter/3/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/11/step/1": "/problem-solving-with-python/chapter/3/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/11/step/4": "/problem-solving-with-python/chapter/3/lesson/1/step/3",
+    "/problem-solving-with-python/chapter/3/lesson/11/step/2": "/problem-solving-with-python/chapter/3/lesson/1/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/11/step/3": "/problem-solving-with-python/chapter/3/lesson/1/step/7",
+    "/problem-solving-with-python/chapter/3/lesson/12/step/1": "/problem-solving-with-python/chapter/3/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/12/step/4": "/problem-solving-with-python/chapter/3/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/7/step/8": "/problem-solving-with-python/chapter/3/lesson/2/step/4",
+    "/problem-solving-with-python/chapter/3/lesson/12/step/2": "/problem-solving-with-python/chapter/3/lesson/2/step/5",
+    "/problem-solving-with-python/chapter/3/lesson/12/step/3": "/problem-solving-with-python/chapter/3/lesson/2/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/13/step/1": "/problem-solving-with-python/chapter/3/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/13/step/4": "/problem-solving-with-python/chapter/3/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/3/lesson/13/step/2": "/problem-solving-with-python/chapter/3/lesson/3/step/5",
+    "/problem-solving-with-python/chapter/3/lesson/13/step/3": "/problem-solving-with-python/chapter/3/lesson/3/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/14/step/5": "/problem-solving-with-python/chapter/3/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/14/step/1": "/problem-solving-with-python/chapter/3/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/14/step/4": "/problem-solving-with-python/chapter/3/lesson/4/step/3",
+    "/problem-solving-with-python/chapter/21/lesson/2/step/1": "/problem-solving-with-python/chapter/3/lesson/4/step/6",
+    "/problem-solving-with-python/chapter/5/lesson/7/step/9": "/problem-solving-with-python/chapter/3/lesson/4/step/7",
+    "/problem-solving-with-python/chapter/3/lesson/14/step/2": "/problem-solving-with-python/chapter/3/lesson/4/step/8",
+    "/problem-solving-with-python/chapter/3/lesson/14/step/3": "/problem-solving-with-python/chapter/3/lesson/4/step/9",
+    "/problem-solving-with-python/chapter/5/lesson/6/step/5": "/problem-solving-with-python/chapter/3/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/15/step/1": "/problem-solving-with-python/chapter/3/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/15/step/4": "/problem-solving-with-python/chapter/3/lesson/5/step/3",
+    "/problem-solving-with-python/chapter/3/lesson/15/step/2": "/problem-solving-with-python/chapter/3/lesson/5/step/5",
+    "/problem-solving-with-python/chapter/3/lesson/15/step/3": "/problem-solving-with-python/chapter/3/lesson/5/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/16/step/1": "/problem-solving-with-python/chapter/3/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/16/step/4": "/problem-solving-with-python/chapter/3/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/16/step/2": "/problem-solving-with-python/chapter/3/lesson/6/step/3",
+    "/problem-solving-with-python/chapter/3/lesson/16/step/3": "/problem-solving-with-python/chapter/3/lesson/6/step/4",
+    "/problem-solving-with-python/chapter/3/lesson/17/step/1": "/problem-solving-with-python/chapter/3/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/17/step/4": "/problem-solving-with-python/chapter/3/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/1/step/3": "/problem-solving-with-python/chapter/3/lesson/7/step/4",
+    "/problem-solving-with-python/chapter/10/lesson/1/step/4": "/problem-solving-with-python/chapter/3/lesson/7/step/5",
+    "/problem-solving-with-python/chapter/3/lesson/17/step/2": "/problem-solving-with-python/chapter/3/lesson/7/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/17/step/3": "/problem-solving-with-python/chapter/3/lesson/7/step/7",
+    "/problem-solving-with-python/chapter/3/lesson/18/step/1": "/problem-solving-with-python/chapter/3/lesson/8/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/18/step/4": "/problem-solving-with-python/chapter/3/lesson/8/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/2/step/3": "/problem-solving-with-python/chapter/3/lesson/8/step/5",
+    "/problem-solving-with-python/chapter/3/lesson/18/step/2": "/problem-solving-with-python/chapter/3/lesson/8/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/18/step/3": "/problem-solving-with-python/chapter/3/lesson/8/step/7",
+    "/problem-solving-with-python/chapter/3/lesson/19/step/1": "/problem-solving-with-python/chapter/3/lesson/9/step/1",
+    "/problem-solving-with-python/chapter/3/lesson/19/step/4": "/problem-solving-with-python/chapter/3/lesson/9/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/19/step/2": "/problem-solving-with-python/chapter/3/lesson/9/step/6",
+    "/problem-solving-with-python/chapter/3/lesson/19/step/3": "/problem-solving-with-python/chapter/3/lesson/9/step/7",
+    "/problem-solving-with-python/chapter/3/lesson/20/step/1": "/problem-solving-with-python/chapter/3/lesson/10/step/2",
+    "/problem-solving-with-python/chapter/3/lesson/20/step/4": "/problem-solving-with-python/chapter/3/lesson/10/step/3",
+    "/problem-solving-with-python/chapter/3/lesson/20/step/2": "/problem-solving-with-python/chapter/3/lesson/10/step/4",
+    "/problem-solving-with-python/chapter/3/lesson/20/step/3": "/problem-solving-with-python/chapter/3/lesson/10/step/5",
+    "/problem-solving-with-python/chapter/4/lesson/21/step/5": "/problem-solving-with-python/chapter/4/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/21/step/1": "/problem-solving-with-python/chapter/4/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/4/lesson/21/step/4": "/problem-solving-with-python/chapter/4/lesson/1/step/3",
+    "/problem-solving-with-python/chapter/4/lesson/21/step/2": "/problem-solving-with-python/chapter/4/lesson/1/step/5",
+    "/problem-solving-with-python/chapter/6/lesson/1/step/6": "/problem-solving-with-python/chapter/4/lesson/1/step/6",
+    "/problem-solving-with-python/chapter/4/lesson/21/step/3": "/problem-solving-with-python/chapter/4/lesson/1/step/7",
+    "/problem-solving-with-python/chapter/4/lesson/22/step/5": "/problem-solving-with-python/chapter/4/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/22/step/1": "/problem-solving-with-python/chapter/4/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/4/lesson/22/step/4": "/problem-solving-with-python/chapter/4/lesson/2/step/3",
+    "/problem-solving-with-python/chapter/2/lesson/2/step/4": "/problem-solving-with-python/chapter/4/lesson/2/step/4",
+    "/problem-solving-with-python/chapter/2/lesson/2/step/5": "/problem-solving-with-python/chapter/4/lesson/2/step/5",
+    "/problem-solving-with-python/chapter/2/lesson/2/step/6": "/problem-solving-with-python/chapter/4/lesson/2/step/11",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/1": "/problem-solving-with-python/chapter/4/lesson/2/step/6",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/2": "/problem-solving-with-python/chapter/4/lesson/2/step/7",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/9": "/problem-solving-with-python/chapter/4/lesson/2/step/8",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/10": "/problem-solving-with-python/chapter/4/lesson/2/step/9",
+    "/problem-solving-with-python/chapter/4/lesson/22/step/2": "/problem-solving-with-python/chapter/4/lesson/2/step/10",
+    "/problem-solving-with-python/chapter/4/lesson/22/step/3": "/problem-solving-with-python/chapter/4/lesson/2/step/12",
+    "/problem-solving-with-python/chapter/4/lesson/23/step/5": "/problem-solving-with-python/chapter/4/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/23/step/1": "/problem-solving-with-python/chapter/4/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/4/lesson/23/step/4": "/problem-solving-with-python/chapter/4/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/13": "/problem-solving-with-python/chapter/4/lesson/3/step/4",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/14": "/problem-solving-with-python/chapter/4/lesson/3/step/5",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/15": "/problem-solving-with-python/chapter/4/lesson/3/step/7",
+    "/problem-solving-with-python/chapter/4/lesson/23/step/2": "/problem-solving-with-python/chapter/4/lesson/3/step/6",
+    "/problem-solving-with-python/chapter/4/lesson/23/step/3": "/problem-solving-with-python/chapter/4/lesson/3/step/8",
+    "/problem-solving-with-python/chapter/4/lesson/24/step/1": "/problem-solving-with-python/chapter/4/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/24/step/4": "/problem-solving-with-python/chapter/4/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/2": "/problem-solving-with-python/chapter/4/lesson/4/step/3",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/7": "/problem-solving-with-python/chapter/4/lesson/4/step/4",
+    "/problem-solving-with-python/chapter/4/lesson/24/step/2": "/problem-solving-with-python/chapter/4/lesson/4/step/5",
+    "/problem-solving-with-python/chapter/4/lesson/24/step/3": "/problem-solving-with-python/chapter/4/lesson/4/step/6",
+    "/problem-solving-with-python/chapter/4/lesson/25/step/5": "/problem-solving-with-python/chapter/4/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/25/step/1": "/problem-solving-with-python/chapter/4/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/4/lesson/25/step/4": "/problem-solving-with-python/chapter/4/lesson/5/step/3",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/1": "/problem-solving-with-python/chapter/4/lesson/5/step/4",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/8": "/problem-solving-with-python/chapter/4/lesson/5/step/5",
+    "/problem-solving-with-python/chapter/4/lesson/25/step/2": "/problem-solving-with-python/chapter/4/lesson/5/step/6",
+    "/problem-solving-with-python/chapter/4/lesson/25/step/3": "/problem-solving-with-python/chapter/4/lesson/5/step/7",
+    "/problem-solving-with-python/chapter/4/lesson/26/step/5": "/problem-solving-with-python/chapter/4/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/26/step/1": "/problem-solving-with-python/chapter/4/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/4/lesson/26/step/4": "/problem-solving-with-python/chapter/4/lesson/6/step/3",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/4": "/problem-solving-with-python/chapter/4/lesson/6/step/4",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/5": "/problem-solving-with-python/chapter/4/lesson/6/step/5",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/9": "/problem-solving-with-python/chapter/4/lesson/6/step/6",
+    "/problem-solving-with-python/chapter/4/lesson/26/step/2": "/problem-solving-with-python/chapter/4/lesson/6/step/7",
+    "/problem-solving-with-python/chapter/4/lesson/26/step/3": "/problem-solving-with-python/chapter/4/lesson/6/step/8",
+    "/problem-solving-with-python/chapter/4/lesson/27/step/1": "/problem-solving-with-python/chapter/4/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/4/lesson/27/step/4": "/problem-solving-with-python/chapter/4/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/6/lesson/7/step/6": "/problem-solving-with-python/chapter/4/lesson/7/step/3",
+    "/problem-solving-with-python/chapter/4/lesson/27/step/2": "/problem-solving-with-python/chapter/4/lesson/7/step/4",
+    "/problem-solving-with-python/chapter/4/lesson/27/step/3": "/problem-solving-with-python/chapter/4/lesson/7/step/5",
+    "/problem-solving-with-python/chapter/5/lesson/21/step/1": "/problem-solving-with-python/chapter/5/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/21/step/4": "/problem-solving-with-python/chapter/5/lesson/1/step/3",
+    "/problem-solving-with-python/chapter/5/lesson/21/step/2": "/problem-solving-with-python/chapter/5/lesson/1/step/7",
+    "/problem-solving-with-python/chapter/5/lesson/21/step/3": "/problem-solving-with-python/chapter/5/lesson/1/step/8",
+    "/problem-solving-with-python/chapter/5/lesson/22/step/5": "/problem-solving-with-python/chapter/5/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/22/step/1": "/problem-solving-with-python/chapter/5/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/22/step/4": "/problem-solving-with-python/chapter/5/lesson/2/step/3",
+    "/problem-solving-with-python/chapter/5/lesson/22/step/2": "/problem-solving-with-python/chapter/5/lesson/2/step/9",
+    "/problem-solving-with-python/chapter/5/lesson/22/step/3": "/problem-solving-with-python/chapter/5/lesson/2/step/10",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/16": "/problem-solving-with-python/chapter/5/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/23/step/1": "/problem-solving-with-python/chapter/5/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/23/step/4": "/problem-solving-with-python/chapter/5/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/3": "/problem-solving-with-python/chapter/5/lesson/3/step/4",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/4": "/problem-solving-with-python/chapter/5/lesson/3/step/5",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/5": "/problem-solving-with-python/chapter/5/lesson/3/step/6",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/6": "/problem-solving-with-python/chapter/5/lesson/3/step/7",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/7": "/problem-solving-with-python/chapter/5/lesson/3/step/8",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/8": "/problem-solving-with-python/chapter/5/lesson/3/step/9",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/11": "/problem-solving-with-python/chapter/5/lesson/3/step/10",
+    "/problem-solving-with-python/chapter/5/lesson/23/step/2": "/problem-solving-with-python/chapter/5/lesson/3/step/13",
+    "/problem-solving-with-python/chapter/6/lesson/4/step/12": "/problem-solving-with-python/chapter/5/lesson/3/step/14",
+    "/problem-solving-with-python/chapter/5/lesson/23/step/3": "/problem-solving-with-python/chapter/5/lesson/3/step/16",
+    "/problem-solving-with-python/chapter/5/lesson/24/step/1": "/problem-solving-with-python/chapter/5/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/24/step/4": "/problem-solving-with-python/chapter/5/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/24/step/2": "/problem-solving-with-python/chapter/5/lesson/4/step/4",
+    "/problem-solving-with-python/chapter/5/lesson/24/step/3": "/problem-solving-with-python/chapter/5/lesson/4/step/5",
+    "/problem-solving-with-python/chapter/5/lesson/25/step/1": "/problem-solving-with-python/chapter/5/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/25/step/4": "/problem-solving-with-python/chapter/5/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/25/step/2": "/problem-solving-with-python/chapter/5/lesson/5/step/3",
+    "/problem-solving-with-python/chapter/5/lesson/25/step/3": "/problem-solving-with-python/chapter/5/lesson/5/step/4",
+    "/problem-solving-with-python/chapter/5/lesson/26/step/1": "/problem-solving-with-python/chapter/5/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/26/step/4": "/problem-solving-with-python/chapter/5/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/26/step/2": "/problem-solving-with-python/chapter/5/lesson/6/step/3",
+    "/problem-solving-with-python/chapter/5/lesson/26/step/3": "/problem-solving-with-python/chapter/5/lesson/6/step/4",
+    "/problem-solving-with-python/chapter/5/lesson/27/step/1": "/problem-solving-with-python/chapter/5/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/27/step/4": "/problem-solving-with-python/chapter/5/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/27/step/2": "/problem-solving-with-python/chapter/5/lesson/7/step/4",
+    "/problem-solving-with-python/chapter/5/lesson/27/step/3": "/problem-solving-with-python/chapter/5/lesson/7/step/5",
+    "/problem-solving-with-python/chapter/5/lesson/28/step/1": "/problem-solving-with-python/chapter/5/lesson/8/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/28/step/4": "/problem-solving-with-python/chapter/5/lesson/8/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/28/step/2": "/problem-solving-with-python/chapter/5/lesson/8/step/4",
+    "/problem-solving-with-python/chapter/5/lesson/28/step/3": "/problem-solving-with-python/chapter/5/lesson/8/step/6",
+    "/problem-solving-with-python/chapter/5/lesson/29/step/1": "/problem-solving-with-python/chapter/5/lesson/9/step/1",
+    "/problem-solving-with-python/chapter/5/lesson/29/step/4": "/problem-solving-with-python/chapter/5/lesson/9/step/2",
+    "/problem-solving-with-python/chapter/5/lesson/29/step/2": "/problem-solving-with-python/chapter/5/lesson/9/step/3",
+    "/problem-solving-with-python/chapter/5/lesson/29/step/3": "/problem-solving-with-python/chapter/5/lesson/9/step/4",
+    "/problem-solving-with-python/chapter/16/lesson/1/step/4": "/problem-solving-with-python/chapter/6/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/16/lesson/1/step/1": "/problem-solving-with-python/chapter/6/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/16/lesson/1/step/2": "/problem-solving-with-python/chapter/6/lesson/1/step/3",
+    "/problem-solving-with-python/chapter/16/lesson/1/step/3": "/problem-solving-with-python/chapter/6/lesson/1/step/4",
+    "/problem-solving-with-python/chapter/15/lesson/1/step/4": "/problem-solving-with-python/chapter/6/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/15/lesson/1/step/5": "/problem-solving-with-python/chapter/6/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/15/lesson/1/step/1": "/problem-solving-with-python/chapter/6/lesson/2/step/3",
+    "/problem-solving-with-python/chapter/15/lesson/1/step/2": "/problem-solving-with-python/chapter/6/lesson/2/step/4",
+    "/problem-solving-with-python/chapter/15/lesson/1/step/3": "/problem-solving-with-python/chapter/6/lesson/2/step/5",
+    "/problem-solving-with-python/chapter/15/lesson/2/step/4": "/problem-solving-with-python/chapter/6/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/15/lesson/2/step/1": "/problem-solving-with-python/chapter/6/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/15/lesson/2/step/2": "/problem-solving-with-python/chapter/6/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/15/lesson/2/step/3": "/problem-solving-with-python/chapter/6/lesson/3/step/4",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/7": "/problem-solving-with-python/chapter/7/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/21/step/1": "/problem-solving-with-python/chapter/7/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/7/lesson/21/step/4": "/problem-solving-with-python/chapter/7/lesson/1/step/3",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/1": "/problem-solving-with-python/chapter/7/lesson/1/step/4",
+    "/problem-solving-with-python/chapter/7/lesson/21/step/2": "/problem-solving-with-python/chapter/7/lesson/1/step/5",
+    "/problem-solving-with-python/chapter/7/lesson/21/step/3": "/problem-solving-with-python/chapter/7/lesson/1/step/6",
+    "/problem-solving-with-python/chapter/7/lesson/22/step/1": "/problem-solving-with-python/chapter/7/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/22/step/4": "/problem-solving-with-python/chapter/7/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/2": "/problem-solving-with-python/chapter/7/lesson/2/step/3",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/3": "/problem-solving-with-python/chapter/7/lesson/2/step/4",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/4": "/problem-solving-with-python/chapter/7/lesson/2/step/5",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/5": "/problem-solving-with-python/chapter/7/lesson/2/step/6",
+    "/problem-solving-with-python/chapter/7/lesson/22/step/2": "/problem-solving-with-python/chapter/7/lesson/2/step/7",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/6": "/problem-solving-with-python/chapter/7/lesson/2/step/8",
+    "/problem-solving-with-python/chapter/7/lesson/22/step/3": "/problem-solving-with-python/chapter/7/lesson/2/step/9",
+    "/problem-solving-with-python/chapter/7/lesson/23/step/1": "/problem-solving-with-python/chapter/7/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/23/step/4": "/problem-solving-with-python/chapter/7/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/12/lesson/4/step/4": "/problem-solving-with-python/chapter/7/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/7/lesson/23/step/2": "/problem-solving-with-python/chapter/7/lesson/3/step/4",
+    "/problem-solving-with-python/chapter/7/lesson/23/step/3": "/problem-solving-with-python/chapter/7/lesson/3/step/5",
+    "/problem-solving-with-python/chapter/7/lesson/24/step/1": "/problem-solving-with-python/chapter/7/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/24/step/4": "/problem-solving-with-python/chapter/7/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/12/lesson/3/step/9": "/problem-solving-with-python/chapter/7/lesson/4/step/3",
+    "/problem-solving-with-python/chapter/12/lesson/3/step/10": "/problem-solving-with-python/chapter/7/lesson/4/step/4",
+    "/problem-solving-with-python/chapter/12/lesson/3/step/11": "/problem-solving-with-python/chapter/7/lesson/4/step/6",
+    "/problem-solving-with-python/chapter/7/lesson/24/step/2": "/problem-solving-with-python/chapter/7/lesson/4/step/5",
+    "/problem-solving-with-python/chapter/7/lesson/24/step/3": "/problem-solving-with-python/chapter/7/lesson/4/step/7",
+    "/problem-solving-with-python/chapter/12/lesson/1/step/8": "/problem-solving-with-python/chapter/7/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/25/step/1": "/problem-solving-with-python/chapter/7/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/7/lesson/25/step/4": "/problem-solving-with-python/chapter/7/lesson/5/step/3",
+    "/problem-solving-with-python/chapter/12/lesson/3/step/1": "/problem-solving-with-python/chapter/7/lesson/5/step/4",
+    "/problem-solving-with-python/chapter/12/lesson/3/step/2": "/problem-solving-with-python/chapter/7/lesson/5/step/5",
+    "/problem-solving-with-python/chapter/12/lesson/3/step/3": "/problem-solving-with-python/chapter/7/lesson/5/step/6",
+    "/problem-solving-with-python/chapter/7/lesson/25/step/2": "/problem-solving-with-python/chapter/7/lesson/5/step/7",
+    "/problem-solving-with-python/chapter/7/lesson/25/step/3": "/problem-solving-with-python/chapter/7/lesson/5/step/8",
+    "/problem-solving-with-python/chapter/7/lesson/26/step/1": "/problem-solving-with-python/chapter/7/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/26/step/4": "/problem-solving-with-python/chapter/7/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/7/lesson/26/step/2": "/problem-solving-with-python/chapter/7/lesson/6/step/3",
+    "/problem-solving-with-python/chapter/7/lesson/26/step/3": "/problem-solving-with-python/chapter/7/lesson/6/step/4",
+    "/problem-solving-with-python/chapter/7/lesson/27/step/1": "/problem-solving-with-python/chapter/7/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/27/step/4": "/problem-solving-with-python/chapter/7/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/7/lesson/27/step/2": "/problem-solving-with-python/chapter/7/lesson/7/step/3",
+    "/problem-solving-with-python/chapter/7/lesson/27/step/3": "/problem-solving-with-python/chapter/7/lesson/7/step/4",
+    "/problem-solving-with-python/chapter/7/lesson/28/step/1": "/problem-solving-with-python/chapter/7/lesson/8/step/1",
+    "/problem-solving-with-python/chapter/7/lesson/28/step/4": "/problem-solving-with-python/chapter/7/lesson/8/step/2",
+    "/problem-solving-with-python/chapter/7/lesson/28/step/2": "/problem-solving-with-python/chapter/7/lesson/8/step/3",
+    "/problem-solving-with-python/chapter/7/lesson/28/step/3": "/problem-solving-with-python/chapter/7/lesson/8/step/4",
+    "/problem-solving-with-python/chapter/8/lesson/21/step/1": "/problem-solving-with-python/chapter/8/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/21/step/4": "/problem-solving-with-python/chapter/8/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/21/step/2": "/problem-solving-with-python/chapter/8/lesson/1/step/7",
+    "/problem-solving-with-python/chapter/8/lesson/3/step/6": "/problem-solving-with-python/chapter/8/lesson/1/step/8",
+    "/problem-solving-with-python/chapter/8/lesson/21/step/3": "/problem-solving-with-python/chapter/8/lesson/1/step/9",
+    "/problem-solving-with-python/chapter/8/lesson/22/step/1": "/problem-solving-with-python/chapter/8/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/22/step/4": "/problem-solving-with-python/chapter/8/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/22/step/2": "/problem-solving-with-python/chapter/8/lesson/2/step/4",
+    "/problem-solving-with-python/chapter/8/lesson/22/step/3": "/problem-solving-with-python/chapter/8/lesson/2/step/5",
+    "/problem-solving-with-python/chapter/8/lesson/23/step/1": "/problem-solving-with-python/chapter/8/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/23/step/4": "/problem-solving-with-python/chapter/8/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/23/step/2": "/problem-solving-with-python/chapter/8/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/8/lesson/4/step/8": "/problem-solving-with-python/chapter/8/lesson/3/step/4",
+    "/problem-solving-with-python/chapter/8/lesson/23/step/3": "/problem-solving-with-python/chapter/8/lesson/3/step/5",
+    "/problem-solving-with-python/chapter/8/lesson/24/step/1": "/problem-solving-with-python/chapter/8/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/24/step/4": "/problem-solving-with-python/chapter/8/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/24/step/2": "/problem-solving-with-python/chapter/8/lesson/4/step/3",
+    "/problem-solving-with-python/chapter/8/lesson/24/step/3": "/problem-solving-with-python/chapter/8/lesson/4/step/4",
+    "/problem-solving-with-python/chapter/8/lesson/25/step/1": "/problem-solving-with-python/chapter/8/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/25/step/4": "/problem-solving-with-python/chapter/8/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/25/step/2": "/problem-solving-with-python/chapter/8/lesson/5/step/3",
+    "/problem-solving-with-python/chapter/8/lesson/25/step/3": "/problem-solving-with-python/chapter/8/lesson/5/step/4",
+    "/problem-solving-with-python/chapter/17/lesson/2/step/4": "/problem-solving-with-python/chapter/8/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/26/step/1": "/problem-solving-with-python/chapter/8/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/26/step/4": "/problem-solving-with-python/chapter/8/lesson/6/step/3",
+    "/problem-solving-with-python/chapter/17/lesson/2/step/1": "/problem-solving-with-python/chapter/8/lesson/6/step/4",
+    "/problem-solving-with-python/chapter/17/lesson/2/step/2": "/problem-solving-with-python/chapter/8/lesson/6/step/5",
+    "/problem-solving-with-python/chapter/17/lesson/2/step/3": "/problem-solving-with-python/chapter/8/lesson/6/step/7",
+    "/problem-solving-with-python/chapter/8/lesson/26/step/2": "/problem-solving-with-python/chapter/8/lesson/6/step/6",
+    "/problem-solving-with-python/chapter/8/lesson/26/step/3": "/problem-solving-with-python/chapter/8/lesson/6/step/8",
+    "/problem-solving-with-python/chapter/8/lesson/27/step/1": "/problem-solving-with-python/chapter/8/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/27/step/4": "/problem-solving-with-python/chapter/8/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/27/step/2": "/problem-solving-with-python/chapter/8/lesson/7/step/3",
+    "/problem-solving-with-python/chapter/8/lesson/27/step/3": "/problem-solving-with-python/chapter/8/lesson/7/step/4",
+    "/problem-solving-with-python/chapter/17/lesson/2/step/5": "/problem-solving-with-python/chapter/8/lesson/8/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/28/step/1": "/problem-solving-with-python/chapter/8/lesson/8/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/28/step/4": "/problem-solving-with-python/chapter/8/lesson/8/step/3",
+    "/problem-solving-with-python/chapter/8/lesson/28/step/2": "/problem-solving-with-python/chapter/8/lesson/8/step/4",
+    "/problem-solving-with-python/chapter/8/lesson/28/step/3": "/problem-solving-with-python/chapter/8/lesson/8/step/5",
+    "/problem-solving-with-python/chapter/8/lesson/29/step/1": "/problem-solving-with-python/chapter/8/lesson/9/step/1",
+    "/problem-solving-with-python/chapter/8/lesson/29/step/4": "/problem-solving-with-python/chapter/8/lesson/9/step/2",
+    "/problem-solving-with-python/chapter/8/lesson/29/step/2": "/problem-solving-with-python/chapter/8/lesson/9/step/3",
+    "/problem-solving-with-python/chapter/8/lesson/29/step/3": "/problem-solving-with-python/chapter/8/lesson/9/step/4",
+    "/problem-solving-with-python/chapter/9/lesson/1/step/9": "/problem-solving-with-python/chapter/9/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/1/step/8": "/problem-solving-with-python/chapter/9/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/21/step/2": "/problem-solving-with-python/chapter/9/lesson/1/step/3",
+    "/problem-solving-with-python/chapter/9/lesson/22/step/3": "/problem-solving-with-python/chapter/9/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/1/step/11": "/problem-solving-with-python/chapter/9/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/22/step/1": "/problem-solving-with-python/chapter/9/lesson/2/step/3",
+    "/problem-solving-with-python/chapter/9/lesson/22/step/2": "/problem-solving-with-python/chapter/9/lesson/2/step/4",
+    "/problem-solving-with-python/chapter/9/lesson/3/step/5": "/problem-solving-with-python/chapter/9/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/3/step/4": "/problem-solving-with-python/chapter/9/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/23/step/2": "/problem-solving-with-python/chapter/9/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/9/lesson/24/step/1": "/problem-solving-with-python/chapter/9/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/24/step/2": "/problem-solving-with-python/chapter/9/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/5/step/5": "/problem-solving-with-python/chapter/9/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/25/step/2": "/problem-solving-with-python/chapter/9/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/26/step/3": "/problem-solving-with-python/chapter/9/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/26/step/4": "/problem-solving-with-python/chapter/9/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/26/step/1": "/problem-solving-with-python/chapter/9/lesson/6/step/3",
+    "/problem-solving-with-python/chapter/9/lesson/26/step/2": "/problem-solving-with-python/chapter/9/lesson/6/step/4",
+    "/problem-solving-with-python/chapter/9/lesson/1/step/10": "/problem-solving-with-python/chapter/9/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/9/lesson/5/step/9": "/problem-solving-with-python/chapter/9/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/5/step/6": "/problem-solving-with-python/chapter/9/lesson/7/step/3",
+    "/problem-solving-with-python/chapter/9/lesson/5/step/8": "/problem-solving-with-python/chapter/9/lesson/7/step/4",
+    "/problem-solving-with-python/chapter/9/lesson/2/step/5": "/problem-solving-with-python/chapter/10/lesson/1/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/21/step/2": "/problem-solving-with-python/chapter/10/lesson/1/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/22/step/1": "/problem-solving-with-python/chapter/10/lesson/2/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/22/step/2": "/problem-solving-with-python/chapter/10/lesson/2/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/23/step/3": "/problem-solving-with-python/chapter/10/lesson/3/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/23/step/1": "/problem-solving-with-python/chapter/10/lesson/3/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/23/step/2": "/problem-solving-with-python/chapter/10/lesson/3/step/3",
+    "/problem-solving-with-python/chapter/10/lesson/24/step/3": "/problem-solving-with-python/chapter/10/lesson/4/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/24/step/4": "/problem-solving-with-python/chapter/10/lesson/4/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/24/step/1": "/problem-solving-with-python/chapter/10/lesson/4/step/3",
+    "/problem-solving-with-python/chapter/10/lesson/24/step/2": "/problem-solving-with-python/chapter/10/lesson/4/step/4",
+    "/problem-solving-with-python/chapter/17/lesson/1/step/4": "/problem-solving-with-python/chapter/10/lesson/5/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/25/step/1": "/problem-solving-with-python/chapter/10/lesson/5/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/25/step/2": "/problem-solving-with-python/chapter/10/lesson/5/step/3",
+    "/problem-solving-with-python/chapter/10/lesson/26/step/1": "/problem-solving-with-python/chapter/10/lesson/6/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/26/step/2": "/problem-solving-with-python/chapter/10/lesson/6/step/2",
+    "/problem-solving-with-python/chapter/9/lesson/4/step/6": "/problem-solving-with-python/chapter/10/lesson/7/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/27/step/2": "/problem-solving-with-python/chapter/10/lesson/7/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/28/step/3": "/problem-solving-with-python/chapter/10/lesson/8/step/1",
+    "/problem-solving-with-python/chapter/10/lesson/28/step/1": "/problem-solving-with-python/chapter/10/lesson/8/step/2",
+    "/problem-solving-with-python/chapter/10/lesson/28/step/2": "/problem-solving-with-python/chapter/10/lesson/8/step/3"
+  }
+}

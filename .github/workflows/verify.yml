@@ -10,6 +10,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python puzzle/py/test_puzzle.py
-      - run: python puzzle/py/check_lessons.py
+      - run: python python-quest/py/test_quest.py
+      - run: python python-quest/py/check_lessons.py
       - run: python tools/motion/check_explain.py

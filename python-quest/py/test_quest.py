@@ -1,5 +1,5 @@
-"""python3 puzzle/py/test_puzzle.py 로 돌리는 실행기 자체 점검."""
-from puzzle import run
+"""python3 python-quest/py/test_quest.py 로 돌리는 실행기 자체 점검."""
+from quest import run
 
 LINE = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'portals': {},
         'tools': ['move', 'gem', 'for', 'var', 'def', 'if', 'while', 'left', 'right', 'sw'], 'max': 0, 'need': []}

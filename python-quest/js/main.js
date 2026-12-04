@@ -1,6 +1,7 @@
 'use strict';
 /* ───────── 상태 ───────── */
-const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const stagePreview=location.hostname==='127.0.0.1'&&document.cookie.split('; ').includes('learn-python-stage=1');
+const store={get(k,d){if(stagePreview)return d;try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){if(stagePreview)return;try{localStorage.setItem(k,v)}catch(e){}}};
 let li=0,lv=LEVELS[0],view,running=false,ctl={abort:false},nid=1,unlocked=0;
 let caseIndex=0,caseResults=[];
 function readSolved(){
@@ -12,9 +13,10 @@ unlocked=Math.min(LEVELS.length-1,+store.get('bp-unlocked3',0)||0);
 const firstUnsolved=()=>LEVELS.findIndex(level=>!solved.has(level.id));
 const resumeIndex=firstUnsolved();
 li=resumeIndex<0?unlocked:resumeIndex;
-let ADMIN=store.get('bp-admin','0')=='1';
-const linkedLesson=new URLSearchParams(location.search).get('lesson');
-const embeddedInLearn=window.parent!==window&&location.pathname==='/neo-python-assets/index.html';
+let ADMIN=stagePreview||store.get('bp-admin','0')=='1';
+const launchParams=new URLSearchParams(location.search);
+const linkedLesson=launchParams.get('lesson');
+const embeddedInLearn=window.parent!==window&&location.pathname==='/python-quest-assets/index.html';
 let showLinkedLesson=false;
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
@@ -131,8 +133,8 @@ function unitLimit(first,end){
 // 오래된 저장 기록이 있어도 현재 목록에 있는 퍼즐만 완주 판정에 포함해요.
 const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
 const firstBoardStep='/chapter/1/lesson/1/step/1';
-const boardBase=location.pathname.startsWith('/neo-python-assets/')
-  ? '/python-board' : 'https://learn.futurereadycampus.com/python-board';
+const boardBase=embeddedInLearn
+  ? '/problem-solving-with-python' : 'https://learn.futurereadycampus.com/problem-solving-with-python';
 const boardHref=boardBase+firstBoardStep;
 for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
 
@@ -145,6 +147,7 @@ function nextLessonIndex(index){
 /* follow=true 는 다른 페이지로 갈 때만: 그때만 현재 항목이 보이게 사이드바를 움직여요 (유닛을 펴고 접을 때는 스크롤을 그대로 둬요) */
 function renderChips(follow=false){
   const count=solvedCount(LEVELS);
+  $('#progress').hidden=stagePreview;
   $('#progress').textContent=`전체 ${count}/${LEVELS.length}문제 완료`;
   $('.sh .board-link').hidden=count!==LEVELS.length;
   const box=$('#sl'),keep=box.scrollTop;
@@ -263,7 +266,7 @@ let pyRun=null,pyCount=null;
 async function initPy(){
   try{
     const pd=await loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/'});
-    pd.runPython(await (await fetch('py/puzzle.py',{cache:'no-cache'})).text());
+    pd.runPython(await (await fetch('py/quest.py',{cache:'no-cache'})).text());
     pyRun=pd.globals.get('run_json');pyCount=pd.globals.get('count_json');
     edUpdate();
   }catch(e){console.error(e);toast('Python 실행기를 불러오지 못했어요. 인터넷 연결을 확인해 주세요','bad')}
@@ -303,12 +306,33 @@ async function replay(res){
 }
 function outClear(){const o=$('#out');o.innerHTML='';o.hidden=true}
 function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6}
+async function recordSubmission(code, selectedCase, outcome){
+  if(stagePreview || !embeddedInLearn || launchParams.get('record')!=='1' || !code.trim())return;
+  const body=JSON.stringify({id:crypto.randomUUID(),lesson_id:lv.id,code,case_index:selectedCase,outcome});
+  try{
+    const response=await fetch('/api/v1/python-quest/submissions',{
+      method:'POST',headers:{'Content-Type':'application/json'},body,
+      keepalive:new TextEncoder().encode(body).length<60000,
+    });
+    if(!response.ok)throw new Error('Submission save failed');
+  }catch{
+    toast('실행 코드를 저장하지 못했어요. 다시 실행하면 새 기록을 남길 수 있어요.','bad');
+  }
+}
 async function run(selectedCase=null){
   if(running){abortRun();return}
   if(!pyRun){toast('Python을 불러오는 중이에요. 잠시 후 다시 눌러 주세요','warn');return}
   outClear();
   const raw=rawOf(lv),code=$('#ta').value;
-  const res=JSON.parse(selectedCase===null?pyRun(raw,code):pyRun(raw,code,selectedCase));
+  let res;
+  try{
+    res=JSON.parse(selectedCase===null?pyRun(raw,code):pyRun(raw,code,selectedCase));
+  }catch(error){
+    void recordSubmission(code,selectedCase,null);
+    throw error;
+  }
+  const outcome=selectedCase===null?res.ok:!!res.runs[0]?.done&&!res.conditions.length;
+  void recordSubmission(code,selectedCase,outcome);
   if(res.static){codeErr(res.static);return}
   if(!res.n){toast('코드를 먼저 입력해 보세요','warn');return}
   $('#win').hidden=true;caseResults=[];ctl={abort:false};ctlReset();running=true;runUI();
@@ -425,7 +449,7 @@ function load(i){
   $('#win').hidden=true;outClear();
   resetWorld(0);runUI();
   setMode();renderChips(true);renderGoal();renderPal();refresh();
-  if(embeddedInLearn)parent.postMessage({type:'learn-puzzle-lesson',id:lv.id,initial:!started},location.origin);
+  if(embeddedInLearn)parent.postMessage({type:'learn-python-quest-lesson',id:lv.id,initial:!started},location.origin);
 }
 function skinUI(){
   $('#o-wx').innerHTML=WXOPT.map(([k,n])=>`<button class="opt${k==WX?' on':''}" data-wx="${k}">${n}</button>`).join('');$('#rnd').checked=RND;

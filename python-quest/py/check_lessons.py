@@ -1,6 +1,6 @@
-"""레슨 정답 점검: python3 puzzle/py/check_lessons.py [레슨ID ...]
+"""레슨 정답 점검: python3 python-quest/py/check_lessons.py [레슨ID ...]
 
-- lessons/*.json 의 모든 레슨을 브라우저 없이 puzzle.py 로 돌려 본다.
+- lessons/*.json 의 모든 레슨을 브라우저 없이 quest.py 로 돌려 본다.
 - 정답(solution)은 통과해야 하고, 시작 코드(starter)·빈 코드·오답(wrong)은 통과하면 안 된다.
 - docs/curriculum.md 의 모든 ID가 빠짐없이 있고 구분(핵심/도전/보너스)이 맞는지 본다.
 """
@@ -9,10 +9,10 @@ import pathlib
 import re
 import sys
 
-from puzzle import parse_lesson, run
+from quest import parse_lesson, run
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LESSONS = ROOT / 'puzzle' / 'lessons'
+LESSONS = ROOT / 'python-quest' / 'lessons'
 FILES = ['tour', 'basics', 'practice']
 KIND_KO = {'핵심': 'core', '도전': 'challenge', '보너스': 'bonus'}
 BLOCKS = json.loads((LESSONS / 'blocks.json').read_text(encoding='utf8'))

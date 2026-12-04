@@ -12,7 +12,7 @@ import sys
 from quest import parse_lesson, run
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LESSONS = ROOT / 'puzzle' / 'lessons'
+LESSONS = ROOT / 'python-quest' / 'lessons'
 FILES = ['tour', 'basics', 'practice']
 KIND_KO = {'핵심': 'core', '도전': 'challenge', '보너스': 'bonus'}
 BLOCKS = json.loads((LESSONS / 'blocks.json').read_text(encoding='utf8'))

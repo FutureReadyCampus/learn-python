@@ -2,7 +2,7 @@
 /* ───────── 상태 ───────── */
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let li=0,lv=LEVELS[0],view,running=false,ctl={abort:false},nid=1,unlocked=0;
-let caseIndex=0,caseResults=[];
+let caseIndex=0,caseResults=[],pendingReplay=null;
 function readSolved(){
   try{return new Set(JSON.parse(store.get('bp-solved','[]')))}catch{return new Set()}
 }
@@ -61,6 +61,7 @@ function colLine(l){const i=l.indexOf('#'),c=i<0?l:l.slice(0,i),m=i<0?'':l.slice
 let codeTimer;
 addEventListener('pagehide',()=>{if(codeTimer)store.set('bp-code',JSON.stringify(codeStore))});
 function edUpdate(){
+  clearPendingReplay();
   const ta=$('#ta'),v=ta.value,ls=v.split('\n'),ed=$('#ed'),lh=parseFloat(getComputedStyle(ta).lineHeight)||21;
   $('#hlp').innerHTML=ls.map((l,i)=>`<div class="cl" data-id="L${i+1}">${colLine(l)||'&#8203;'}</div>`).join('');
   $('#gut').innerHTML=ls.map((_,i)=>`<div>${i+1}</div>`).join('');
@@ -247,7 +248,9 @@ function caseUI(){
     button.disabled=running;
   });
 }
+function clearPendingReplay(){pendingReplay=null;$('#run-continue').hidden=true}
 function resetWorld(index=caseIndex){
+  clearPendingReplay();
   caseIndex=index;
   $('#case-failure').hidden=true;
   const spec=lv.maps[index];
@@ -259,25 +262,31 @@ function showCaseFailure(message){
   status.textContent=tx(message);
   status.hidden=false;
 }
-let pyRun=null,pyCount=null;
+let pyRun=null,pyReplay=null,pyCount=null;
 async function initPy(){
   try{
     const pd=await loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/'});
     pd.runPython(await (await fetch('py/puzzle.py',{cache:'no-cache'})).text());
-    pyRun=pd.globals.get('run_json');pyCount=pd.globals.get('count_json');
+    pyRun=pd.globals.get('run_json');pyReplay=pd.globals.get('replay_json');pyCount=pd.globals.get('count_json');
     edUpdate();
   }catch(e){console.error(e);toast('Python 실행기를 불러오지 못했어요. 인터넷 연결을 확인해 주세요','bad')}
 }
 /* 기록 하나를 재생한다. 화면은 규칙을 모르고 기록대로만 움직여요 */
-async function playRec(r){
+async function playRec(r,quick){
   hlLine(r.ln);
   if(r.t=='print'){outLine(r.s);return}
   const a=r.a||0;
+  if(r.t=='bump'||((r.t=='gem'||r.t=='sw')&&!r.ok)){
+    if(!quick){
+      if(r.t=='bump')await F('bump',r.d,a);
+      else await F('miss',a);
+    }
+    return;
+  }
   if(r.t=='move'){await F('move',r.from,r.to,a);if(r.tele)await F('tele',r.to,r.tele,a)}
   else if(r.t=='turn')await F('turn',-r.s,a);
-  else if(r.t=='bump')await F('bump',r.d,a);
-  else if(r.t=='gem'){if(r.ok)await F('collect',r.at,a)}
-  else if(r.t=='sw'){if(r.ok)await F('toggle',r.at,r.on)}
+  else if(r.t=='gem')await F('collect',r.at,a);
+  else if(r.t=='sw')await F('toggle',r.at,r.on);
   else if(r.t=='portal')await F('portal',r.k,r.on);
   else if(r.t=='lock')await F('lock',r.plats);
   else if(r.t=='place')await F('place',r);
@@ -286,41 +295,81 @@ async function playRec(r){
   else if(r.t=='file'){outLine(`${r.name} 파일에 저장했어요: ${r.s}`);return}                                // 상태 기록은 퍼즐 화면에서 쓰지 않아요
   view.apply(r);updHud();
 }
-async function replay(res){
+async function replay(res,checkpoint){
   // 같은 줄의 기록을 한 묶음으로 보고, 같은 종류가 또 나오면 반복의 다음 차례로 봐요
   // ponytail: 한 줄에 같은 동작이 여러 번 나오는 경우(예: move(); move())는 따로 나뉘어요
   let g=null;
-  for(const r of res.actions){
+  const nums=new Map;  // 칸마다 실패 번호를 쌓아요
+  async function showFailure(number,output){
+    const failure=res.failures[number-1],k=String(failure.at);
+    const list=[...(nums.get(k)||[]),number];nums.set(k,list);
+    markFail(failure.ln);
+    const message=`#${number}  ${failure.ln}번째 줄: ${failure.msg}`;
+    if(output)output.textContent=message;
+    else outLine(message,true);
+    await F('failmark',failure.at,number===1,list);
+  }
+  if(checkpoint)await showFailure(1,checkpoint.output);
+  for(let i=checkpoint?.next??0;i<res.actions.length;i++){
+    const r=res.actions[i];
     if(ctl.abort)throw new Stop();
     if(r.t!='state'){
       if(g&&(r.ln!=g.ln||g.ts.has(r.t))){await boundary(g.ln);g=null}
       if(!g)g={ln:r.ln,ts:new Set};g.ts.add(r.t);
     }
-    await playRec(r);
+    // try 안에서 처리한 실패는 번호 없이 재생하고, 기록된 실패는 4번째부터 연출을 줄여요.
+    const number=r.failure;
+    await playRec(r,number>3);
+    if(ctl.abort)throw new Stop();
+    if(number===1)return i+1;
+    if(number)await showFailure(number);
   }
   if(g)await boundary(g.ln);
   if(res.error)throw Object.assign(new Fail(res.error.msg),{ln:res.error.line});
 }
-function outClear(){const o=$('#out');o.innerHTML='';o.hidden=true}
-function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6}
-async function run(selectedCase=null){
+/* 실패한 줄: 줄과 줄 번호를 붉게 표시해요 (다음 실행이나 코드를 고칠 때까지) */
+function markFail(ln){const el=$(`.cl[data-id="L${ln}"]`),g=$('#gut').children[ln-1];el&&el.classList.add('fail');g&&g.classList.add('fail')}
+function outClear(){$$('.cl.err,.cl.fail,#gut .fail').forEach(e=>e.classList.remove('err','fail'));const o=$('#out');o.innerHTML='';o.hidden=true}
+function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6;return d}
+async function run(selectedCase=null,resume=null){
   if(running){abortRun();return}
-  if(!pyRun){toast('Python을 불러오는 중이에요. 잠시 후 다시 눌러 주세요','warn');return}
-  outClear();
-  const raw=rawOf(lv),code=$('#ta').value;
-  const res=JSON.parse(selectedCase===null?pyRun(raw,code):pyRun(raw,code,selectedCase));
-  if(res.static){codeErr(res.static);return}
-  if(!res.n){toast('코드를 먼저 입력해 보세요','warn');return}
-  $('#win').hidden=true;caseResults=[];ctl={abort:false};ctlReset();running=true;runUI();
+  if(!pyReplay){toast('Python을 불러오는 중이에요. 잠시 후 다시 눌러 주세요','warn');return}
+  clearPendingReplay();
+  const code=$('#ta').value;
+  let res=resume?.res;
+  if(resume)$('#case-failure').hidden=true;
+  else{
+    outClear();
+    const raw=rawOf(lv);
+    res=JSON.parse(selectedCase===null?pyReplay(raw,code):pyReplay(raw,code,selectedCase));
+    if(res.static){codeErr(res.static);return}
+    if(!res.n){toast('코드를 먼저 입력해 보세요','warn');return}
+    $('#win').hidden=true;caseResults=[];
+  }
+  ctl={abort:false};ctlReset();running=true;runUI();
   let err=null;
   try{
-    for(let i=0;i<res.runs.length;i++){
-      const r=res.runs[i];
-      resetWorld(selectedCase??i);
-      if(i>0)await wait(400);
+    for(let i=resume?.runIndex??0;i<res.runs.length;i++){
+      const r=res.runs[i],checkpoint=i===resume?.runIndex?resume.checkpoint:null;
+      if(!checkpoint){
+        resetWorld(selectedCase??i);
+        if(i>0)await wait(400);
+      }
       if(ctl.abort)throw new Stop();
-      await replay(r);
+      const pausedAt=await replay(r,checkpoint);
       if(ctl.abort)throw new Stop();
+      if(pausedAt){
+        const {msg:message,ln}=r.failures[0];
+        markFail(ln);
+        const output=outLine(message,true);
+        caseResults[caseIndex]='fail';
+        if(lv.maps.length>1)showCaseFailure(message);else toast(message,'bad');
+        if($('#ta').value===code){
+          pendingReplay={res,runIndex:i,checkpoint:{next:pausedAt,output}};
+          $('#run-continue').hidden=false;
+        }
+        return;
+      }
       caseResults[caseIndex]=r.done?'pass':'fail';
       if(!r.done){
         const message=r.goal_msg||'아직 목표를 다 못 채웠어요.';
@@ -332,10 +381,12 @@ async function run(selectedCase=null){
     if(res.ok)await win();
   }catch(e){
     if(ctl.abort||e instanceof Stop)resetWorld();
-    else if(e instanceof Fail){caseResults[caseIndex]='fail';codeErr(e,lv.maps.length===1);showCaseFailure(e.message)}
+    else if(e instanceof Fail){
+      caseResults[caseIndex]='fail';codeErr(e,lv.maps.length===1);showCaseFailure(e.message);
+    }
     else{err=e;resetWorld()}
   }finally{
-    if(!ctl.abort && res.conditions.length){
+    if(!ctl.abort && !pendingReplay && res.conditions.length){
       outLine('아직 충족하지 못한 풀이 조건이 있어요.',true);
       for(const message of res.conditions)outLine(message,true);
     }
@@ -380,6 +431,7 @@ addEventListener('storage',event=>{
 });
 $('#run').onclick=()=>run();
 $('#run-case').onclick=()=>run(caseIndex);
+$('#run-continue').onclick=()=>{if(pendingReplay)run(caseIndex,pendingReplay)};
 $('#case-options').addEventListener('click',e=>{
   const button=e.target.closest('[data-case-index]');
   if(!button||running||+button.dataset.caseIndex===caseIndex)return;

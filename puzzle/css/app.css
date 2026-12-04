@@ -186,6 +186,7 @@ body.running #prog,body.running #pal{pointer-events:none}
 #editor.codemode .work{grid-template-columns:minmax(0,1fr)}
 #gut{flex:none;position:sticky;left:0;z-index:1;background:var(--code);padding:10px 10px 10px 0;min-width:40px;text-align:right;color:#6a6aa0;user-select:none;-webkit-user-select:none}
 #gut div{height:var(--lh)}
+#gut div.fail{color:#ff5d7a;font-weight:700}
 .cw{position:relative;flex:1;min-width:0}
 #hlp,#ta{padding:10px 12px;font:inherit;line-height:var(--lh);white-space:pre;tab-size:4;margin:0}
 #hlp{position:absolute;inset:0;pointer-events:none;color:var(--tx)}
@@ -194,6 +195,7 @@ body.running #prog,body.running #pal{pointer-events:none}
 .cl{height:var(--lh)}
 .cl.now{background:rgba(108,123,255,.32)}
 .cl.err{background:rgba(255,93,122,.35)}
+.cl.fail{background:rgba(255,93,122,.22);box-shadow:inset 3px 0 0 #ff5d7a}
 .cl .k{color:#ff7ad1;font-weight:700}.cl .f{color:#7df9ff}.cl .n{color:#ffcb3d}.cl .c{color:#7f7ab8}
 @media(max-width:760px){#ed{--fs:16px;--lh:24px}}
 .ic.sm{min-width:30px;width:30px;padding:0;opacity:.75}
@@ -323,7 +325,7 @@ body,#editor,#goal,.btn,.gh,.opt,.lv,.ic,.st{transition:background-color .4s,col
 
 /* ── 실행 제어 ── */
 #rc{display:flex;gap:8px}
-#rc[hidden],#rc [hidden],#run-case[hidden],#case-picker[hidden]{display:none}
+#rc[hidden],#rc [hidden],#run-case[hidden],#run-continue[hidden],#case-picker[hidden]{display:none}
 #case-picker,#case-options{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 #case-picker{margin-top:8px;font-size:12px;font-weight:700}
 #case-options .gh{min-width:32px;min-height:32px;padding:3px 8px;border-width:2px}
@@ -332,7 +334,7 @@ body,#editor,#goal,.btn,.gh,.opt,.lv,.ic,.st{transition:background-color .4s,col
 #case-options [data-result="fail"]{border-color:var(--bad)}
 #case-options button:focus-visible{outline:2px solid var(--warn);outline-offset:2px}
 #goal #case-failure{margin-top:8px;padding:5px 8px;border:1px solid var(--bad);border-radius:8px;color:var(--tx)}
-#ctrl:has(#run-case:not([hidden])){max-width:calc(100% - 96px);width:max-content;flex-wrap:wrap;justify-content:center}
+#ctrl:has(:is(#run-case,#run-continue):not([hidden])){max-width:calc(100% - 96px);width:max-content;flex-wrap:wrap;justify-content:center}
 #ctrl:has(#run-case:not([hidden])) #rc{flex-wrap:wrap;justify-content:center}
 #ctrl #pz{border-color:var(--warn)}
 body.paused #pz{background:var(--warn);color:#241a00}

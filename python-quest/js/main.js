@@ -1,6 +1,7 @@
 'use strict';
 /* ───────── 상태 ───────── */
-const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const stagePreview=location.hostname==='127.0.0.1'&&document.cookie.split('; ').includes('learn-python-stage=1');
+const store={get(k,d){if(stagePreview)return d;try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){if(stagePreview)return;try{localStorage.setItem(k,v)}catch(e){}}};
 let li=0,lv=LEVELS[0],view,running=false,ctl={abort:false},nid=1,unlocked=0;
 let caseIndex=0,caseResults=[];
 function readSolved(){
@@ -12,7 +13,7 @@ unlocked=Math.min(LEVELS.length-1,+store.get('bp-unlocked3',0)||0);
 const firstUnsolved=()=>LEVELS.findIndex(level=>!solved.has(level.id));
 const resumeIndex=firstUnsolved();
 li=resumeIndex<0?unlocked:resumeIndex;
-let ADMIN=store.get('bp-admin','0')=='1';
+let ADMIN=stagePreview||store.get('bp-admin','0')=='1';
 const launchParams=new URLSearchParams(location.search);
 const linkedLesson=launchParams.get('lesson');
 const embeddedInLearn=window.parent!==window&&['/python-quest-assets/index.html','/neo-python-assets/index.html'].includes(location.pathname);
@@ -305,7 +306,7 @@ async function replay(res){
 function outClear(){const o=$('#out');o.innerHTML='';o.hidden=true}
 function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6}
 async function recordSubmission(code, selectedCase, outcome){
-  if(!embeddedInLearn || launchParams.get('record')!=='1' || !code.trim())return;
+  if(stagePreview || !embeddedInLearn || launchParams.get('record')!=='1' || !code.trim())return;
   const body=JSON.stringify({id:crypto.randomUUID(),lesson_id:lv.id,code,case_index:selectedCase,outcome});
   try{
     const response=await fetch('/api/v1/python-quest/submissions',{

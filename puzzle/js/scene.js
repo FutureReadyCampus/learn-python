@@ -2,7 +2,7 @@
 let R=null,fx={},scene,cam,robot,inner,world,dyn,rocks;
 let T=0,spd=1,yaw=0,userYaw=0,userPitch=.78,drag3=null,distT=14,distC=14,camR=5,viewH=0;
 const minPitch=Math.PI/12,restPitchLimit=Math.PI/3,maxPitch=Math.PI*89/180;
-const tw=[],pops=[],cur={gems:new Map(),sws:new Map(),portals:new Map(),tiles:new Map(),marks:new Map(),H:null,dirty:false,lv:null,cx:0,cz:0};
+const tw=[],pops=[],cur={gems:new Map(),sws:new Map(),portals:new Map(),tiles:new Map(),marks:new Map(),fails:new Map(),H:null,dirty:false,lv:null,cx:0,cz:0};
 const extra=new Map();                              // 주인공 말고 부른 도우미들 (번호 → {rb,inn,yaw})
 const PCOL={orange:0xff9a3d,blue:0x3dd2ff,green:0x45e07a},PAIR=['orange','blue','green'];
 const Yt=h=>h*.5,eio=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,backo=k=>{const c=1.70158+1;return 1+c*Math.pow(k-1,3)+1.70158*Math.pow(k-1,2)};
@@ -306,7 +306,7 @@ if(R){
     const p=P(at[0],at[1]);rb.position.set(p.x,Yt(cur.H[at[1]][at[0]]),p.z);const a={rb,inn,yaw:yawOf(d)};rb.rotation.y=a.yaw;
     scene.add(rb);extra.set(i,a);pop(rb,0);return a}
   function buildDyn(){
-    const lv=cur.lv;clear(dyn);cur.gems.clear();cur.sws.clear();cur.portals.clear();clearExtras();
+    const lv=cur.lv;clear(dyn);cur.gems.clear();cur.sws.clear();cur.portals.clear();cur.fails.clear();clearExtras();
     lv.gems.forEach(([x,z],i)=>addGem(x,z,.55+i*.08));
     lv.sws.forEach((k,i)=>{const[x,z]=k.split(',').map(Number);addSwitch(x,z,.5+i*.06)});
     Object.keys(lv.portals).sort().forEach(k=>addPortal(k,lv.portals[k],PAIR[(k.charCodeAt(0)-97)>>1],(lv.portals_off||[]).includes(k)));
@@ -353,6 +353,8 @@ if(R){
   cv.addEventListener('lostpointercapture',endDrag);
 
   /* 동작 연출 (i 는 캐릭터 번호, 0이 주인공) */
+  // 실패한 동작이 끝난 자세를 재생 속도에 맞춰 잠깐 유지해요.
+  const holdFailedAction=()=>tween(.15,()=>{});
   fx={
     async move(a,b,i=0){const q=A(i),pa=P(a[0],a[1]),pb=P(b[0],b[1]),ha=Yt(Hh(a)),hb=Yt(Hh(b));
       await tween(.4,k=>{const e=eio(k);q.rb.position.lerpVectors(pa,pb,e);q.rb.position.y=ha+(hb-ha)*e+Math.sin(k*Math.PI)*.15;q.inn.scale.set(1,1+Math.sin(k*Math.PI)*.07,1)});
@@ -360,7 +362,21 @@ if(R){
     async turn(s,i=0){const q=A(i),y0=q.yaw;q.yaw+=s*Math.PI/2;await tween(.3,k=>{q.rb.rotation.y=y0+(q.yaw-y0)*eio(k)})},
     async bump(d,i=0){const q=A(i),f=DIRS[d],b=q.rb.position.clone();
       await tween(.34,k=>{const s=Math.sin(k*Math.PI);q.rb.position.x=b.x+f[0]*s*.18;q.rb.position.z=b.z+f[1]*s*.18;q.inn.rotation.z=Math.sin(k*Math.PI*4)*.16*(1-k)});
-      q.inn.rotation.z=0;burst(b.clone().setY(b.y+.5),0xff5d7a,16,1.6,.6)},
+      q.rb.position.copy(b);q.inn.rotation.z=0;burst(b.clone().setY(b.y+.5),0xff5d7a,16,1.6,.6);
+      await holdFailedAction()},
+    async miss(i=0){const q=A(i),y=q.inn.position.y,b=q.rb.position;
+      burst(b.clone().setY(b.y+.25),0xffb86b,10,1.1,.45);
+      await tween(.30,k=>{q.inn.position.y=y-Math.sin(k*Math.PI)*.12});
+      q.inn.position.y=y;await holdFailedAction()},
+    // 실패한 칸마다 붉은 원판과 그 칸에서 실패한 순서 번호를 남겨요. 실패가 일어날 때마다 번호가 하나씩 늘어나요.
+    // 처음 실패한 칸은 원판이 더 커요. 다음 실행 전까지 그대로예요
+    async failmark(at,first,nums){if(!at)return;const[x,z]=at,k=x+','+z;let e=cur.fails.get(k);
+      if(!e){const m=GR.decal('pad',0xff3d63,first?1.05:.7);place(m,x,z,.02);dyn.add(m);pop(m,0);e={s:null};cur.fails.set(k,e)}
+      if(nums&&nums.length){if(e.s)dyn.remove(e.s);
+        const t=nums.length>3?'…'+nums.slice(-2).join(','):nums.join(','),f='bold 34px sans-serif',c=document.createElement('canvas'),g=c.getContext('2d');
+        g.font=f;const w=Math.ceil(g.measureText(t).width)+30;c.width=w;c.height=64;g.fillStyle='#ff3d63';g.beginPath();g.roundRect?g.roundRect(2,6,w-4,52,26):g.rect(2,6,w-4,52);g.fill();
+        g.fillStyle='#fff';g.font=f;g.textAlign='center';g.textBaseline='middle';g.fillText(t,w/2,35);
+        const s=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),depthTest:false}));s.scale.set(w/64*.34,.34,1);place(s,x,z,.7);s.renderOrder=3;dyn.add(s);e.s=s}},
     async collect(p,i=0){const q=A(i),g=cur.gems.get(p[0]+','+p[1]);if(!g)return;burst(g.position,TH.ic,32,2.8,.9);burst(g.position,0xffffff,10,1.6,.6);
       await tween(.4,k=>{g.scale.setScalar(k<.3?1+k*1.6:Math.max(.001,(1-k)/.7*1.5));g.position.y+=.05;q.inn.position.y=Math.sin(k*Math.PI)*.12});
       q.inn.position.y=0;dyn.remove(g);cur.gems.delete(p[0]+','+p[1])},

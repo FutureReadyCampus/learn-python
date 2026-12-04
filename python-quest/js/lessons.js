@@ -1,5 +1,5 @@
 'use strict';
-// 레슨 JSON(lessons/*.json)을 화면에서 쓰는 레슨(LEVELS)으로 바꿔요. 규칙은 py/puzzle.py 가 갖고 있고, 여기서는 지도를 그리는 데 필요한 값만 읽어요.
+// 레슨 JSON(lessons/*.json)을 화면에서 쓰는 레슨(LEVELS)으로 바꿔요. 규칙은 py/quest.py 가 갖고 있고, 여기서는 지도를 그리는 데 필요한 값만 읽어요.
 // H: 높이(1~4, .은 빈 칸) / O: ^>v< 주인공 시작+방향, g 보석, o 스위치, a~f 포털(a b / c d / e f 가 한 쌍)
 const BK=window.BLOCKS;                                    // lessons/blocks.json: Tour 블록 정의
 const joinLines=l=>Array.isArray(l)?l.join('\n')+'\n':l;

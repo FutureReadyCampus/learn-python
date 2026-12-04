@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const DIRS=[[0,-1],[1,0],[0,1],[-1,0]];            // 북 동 남 서
 class Fail extends Error{} class Stop extends Error{}
 
-/* 화면이 아는 지금 상태. 규칙은 없어요. py/puzzle.py 가 돌려준 기록(actions)을 차례로 받아 따라갈 뿐이에요.
+/* 화면이 아는 지금 상태. 규칙은 없어요. py/quest.py 가 돌려준 기록(actions)을 차례로 받아 따라갈 뿐이에요.
    (숫자판, 테마를 바꿔 다시 그릴 때 되살리기, 성공 판정 표시에 쓰여요) */
 class View{
   constructor(spec){

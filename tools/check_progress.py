@@ -39,11 +39,11 @@ with sync_playwright() as playwright:
     ]
 
     # Learn의 배포 경로를 로컬에서 재현해서 상대 링크와 상위 창 이동을 확인해요.
-    page.route("**/neo-python-assets/**", lambda route: route.fulfill(
-        response=route.fetch(url=route.request.url.replace("/neo-python-assets/", "/"))
+    page.route("**/python-quest-assets/**", lambda route: route.fulfill(
+        response=route.fetch(url=route.request.url.replace("/python-quest-assets/", "/"))
     ))
     page.route("**/host", lambda route: route.fulfill(
-        content_type="text/html", body='<iframe src="/neo-python-assets/index.html"></iframe>'
+        content_type="text/html", body='<iframe src="/python-quest-assets/index.html"></iframe>'
     ))
     page.route("**" + board, lambda route: route.fulfill(content_type="text/html", body="Problem Solving with Python"))
     page.goto(url + "host")

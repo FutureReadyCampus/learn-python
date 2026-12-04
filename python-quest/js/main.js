@@ -16,7 +16,7 @@ li=resumeIndex<0?unlocked:resumeIndex;
 let ADMIN=stagePreview||store.get('bp-admin','0')=='1';
 const launchParams=new URLSearchParams(location.search);
 const linkedLesson=launchParams.get('lesson');
-const embeddedInLearn=window.parent!==window&&['/python-quest-assets/index.html','/neo-python-assets/index.html'].includes(location.pathname);
+const embeddedInLearn=window.parent!==window&&location.pathname==='/python-quest-assets/index.html';
 let showLinkedLesson=false;
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
@@ -147,6 +147,7 @@ function nextLessonIndex(index){
 /* follow=true 는 다른 페이지로 갈 때만: 그때만 현재 항목이 보이게 사이드바를 움직여요 (유닛을 펴고 접을 때는 스크롤을 그대로 둬요) */
 function renderChips(follow=false){
   const count=solvedCount(LEVELS);
+  $('#progress').hidden=stagePreview;
   $('#progress').textContent=`전체 ${count}/${LEVELS.length}문제 완료`;
   $('.sh .board-link').hidden=count!==LEVELS.length;
   const box=$('#sl'),keep=box.scrollTop;

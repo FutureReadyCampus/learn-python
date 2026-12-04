@@ -1,4 +1,4 @@
-"""레슨 정답 점검: python3 puzzle/py/check_lessons.py [레슨ID ...]
+"""레슨 정답 점검: python3 python-quest/py/check_lessons.py [레슨ID ...]
 
 - lessons/*.json 의 모든 레슨을 브라우저 없이 puzzle.py 로 돌려 본다.
 - 정답(solution)은 통과해야 하고, 시작 코드(starter)·빈 코드·오답(wrong)은 통과하면 안 된다.
@@ -9,7 +9,7 @@ import pathlib
 import re
 import sys
 
-from puzzle import parse_lesson, run
+from quest import parse_lesson, run
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LESSONS = ROOT / 'puzzle' / 'lessons'

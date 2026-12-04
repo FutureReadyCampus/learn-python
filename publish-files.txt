@@ -212,4 +212,4 @@ lessons/basics.json
 lessons/blocks.json
 lessons/practice.json
 lessons/tour.json
-py/puzzle.py
+py/quest.py

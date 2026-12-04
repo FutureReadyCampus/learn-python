@@ -132,7 +132,7 @@ function unitLimit(first,end){
 const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
 const firstBoardStep='/chapter/1/lesson/1/step/1';
 const boardBase=location.pathname.startsWith('/neo-python-assets/')
-  ? '/python-board' : 'https://learn.futurereadycampus.com/python-board';
+  ? '/problem-solving-with-python' : 'https://learn.futurereadycampus.com/problem-solving-with-python';
 const boardHref=boardBase+firstBoardStep;
 for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
 
@@ -263,7 +263,7 @@ let pyRun=null,pyCount=null;
 async function initPy(){
   try{
     const pd=await loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/'});
-    pd.runPython(await (await fetch('py/puzzle.py',{cache:'no-cache'})).text());
+    pd.runPython(await (await fetch('py/quest.py',{cache:'no-cache'})).text());
     pyRun=pd.globals.get('run_json');pyCount=pd.globals.get('count_json');
     edUpdate();
   }catch(e){console.error(e);toast('Python 실행기를 불러오지 못했어요. 인터넷 연결을 확인해 주세요','bad')}

@@ -18,7 +18,7 @@ const embeddedInLearn=window.parent!==window&&location.pathname==='/neo-python-a
 let showLinkedLesson=false;
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
-const F=(n,...a)=>fx[n]?fx[n](...a):wait(90/spd);   // WebGL이 없으면 연출 없이 잠깐 쉬어요
+const F=(n,...a)=>fx[n]?fx[n](...a):wait(90);   // WebGL이 없으면 연출 없이 잠깐 쉬어요
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const starter=()=>lv.starter||`# ${lv.name}\n# 아래에 파이썬 코드를 써 보세요\n\n`;
 
@@ -353,8 +353,9 @@ async function run(selectedCase=null,resume=null){
       const r=res.runs[i],checkpoint=i===resume?.runIndex?resume.checkpoint:null;
       if(!checkpoint){
         resetWorld(selectedCase??i);
-        if(i>0)await wait(400/spd);
+        if(i>0)await wait(400);
       }
+      if(ctl.abort)throw new Stop();
       const pausedAt=await replay(r,checkpoint);
       if(ctl.abort)throw new Stop();
       if(pausedAt){
@@ -412,9 +413,9 @@ async function win(){
   const last=li===LEVELS.length-1;
   const end=li===lv.course.to;
   const courseDone=end&&LEVELS.slice(lv.course.from,lv.course.to+1).every(level=>solved.has(level.id));
-  $('#w-t').textContent=complete?'파이썬 퍼즐 완주!':courseDone?`${lv.course.name} 완료!`:'성공!';
+  $('#w-t').textContent=complete?'Python Quest 완주!':courseDone?`${lv.course.name} 완료!`:'성공!';
   const message=[tx(lv.concept)];
-  if(complete)message.push('모든 퍼즐을 풀었어요. 이제 Python 개발자 보드에서 출력값을 예상하고 직접 코드를 실행해 봐요.');
+  if(complete)message.push('모든 퍼즐을 풀었어요. 다음 단계에서는 문제를 작은 단계로 나누고, 코드로 결과를 확인해요.');
   else if(last)message.push('아직 풀지 않은 퍼즐을 이어서 풀어 봐요.');
   else if(courseDone)message.push(lv.course.done);
   $('#w-c').textContent=message.join('\n\n');
@@ -452,9 +453,11 @@ $('#stp').onclick=()=>{stepMode=!stepMode;if(!stepMode)nextLine();ctlUI()};
 $('#nx').onclick=nextLine;$('#auto').onclick=()=>{stepMode=false;nextLine();ctlUI()};
 addEventListener('keydown',e=>{
   if(!gate)return;
-  if(e.key=='F10'||(!/^(TEXTAREA|INPUT|BUTTON)$/.test(e.target.tagName)&&(e.key==' '||e.key=='ArrowRight'))){e.preventDefault();nextLine()}
+  if(e.key=='F10'||(!/^(TEXTAREA|INPUT|BUTTON|SELECT)$/.test(e.target.tagName)&&(e.key==' '||e.key=='ArrowRight'))){e.preventDefault();nextLine()}
 });
-$('#spd').onclick=()=>{spd=spd==1?2.2:1;$('#spd').textContent=spd==1?'1x':'2x'};
+const speedSelect=$('#spd');
+spd=Number(speedSelect.value);
+speedSelect.onchange=()=>{spd=Number(speedSelect.value)};
 $('#hintb').onclick=()=>{const h=$('#hint');h.hidden=!h.hidden};
 $('#sl').addEventListener('click',e=>{
   if(running)return;

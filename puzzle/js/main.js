@@ -25,9 +25,7 @@ const starter=()=>lv.starter||`# ${lv.name}\n# 아래에 파이썬 코드를 써
 /* ───────── 블록 (Tour) ─────────
    블록은 lessons/blocks.json 의 정의대로 만들어지고, 실행할 때는 파이썬 코드로 바꿔서 코드 코스와 같은 실행기로 돌려요.
    노드: {id, t(종류), v:[칩 값들], body?, orelse?} */
-const opts=(t,i)=>(lv.conds&&['if','ifelse','while'].includes(t))?lv.conds:BK[t].chips[i];
-const tplDefault=t=>BK[t].tpl.replace(/\{(\d)\}/g,(m,i)=>opts(t,+i)[0]);
-function mkNode(t){const b=BK[t],n={id:'n'+nid++,t,v:(b.chips||[]).map((_,i)=>opts(t,i)[0])};if(b.body)n.body=[];if(b.orelse)n.orelse=[];return n}
+const opts=(t,i,level)=>(level.conds&&['if','ifelse','while'].includes(t))?level.conds:BK[t].chips[i];
 const nodeText=n=>BK[n.t].tpl.replace(/\{(\d)\}/g,(m,i)=>n.v[i]);
 function lines(list,ind,out){for(const n of list){const b=BK[n.t],pad='    '.repeat(ind);out.push({id:n.id,s:pad+nodeText(n)});
   if(b.body){if(n.body.length)lines(n.body,ind+1,out);else out.push({id:n.id,s:pad+'    pass'})}
@@ -35,17 +33,25 @@ function lines(list,ind,out){for(const n of list){const b=BK[n.t],pad='    '.rep
 const pyText=()=>$('#ta').value.trim()||'# (비어 있음)';
 /* 파이썬 코드 → 블록 (시작 코드와 정답 보기에 써요). 긴 틀부터 맞춰 봐요 */
 const TPLS=Object.entries(BK).map(([t,b])=>({t,re:new RegExp('^'+b.tpl.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/\\\{(\d)\\\}/g,'(.+?)')+'$')})).sort((a,b)=>BK[b.t].tpl.length-BK[a.t].tpl.length);
-function lineToNode(s){
-  for(const{t,re}of TPLS){const m=s.match(re);if(!m)continue;const n=mkNode(t);
-    if(m.slice(1).every((v,i)=>opts(t,i).includes(v))){n.v=m.slice(1);return n}}
+function lineToNode(s,level){
+  for(const{t,re}of TPLS){
+    const m=s.match(re);
+    if(!m)continue;
+    const v=m.slice(1);
+    if(v.every((value,i)=>opts(t,i,level).includes(value))){
+      const node={id:'n'+nid++,t,v};
+      if(BK[t].body)node.body=[];
+      return node;
+    }
+  }
   return null}
-function parseBlocks(text){
+function parseBlocks(text,level=lv){
   const rows=text.split('\n').filter(l=>l.trim()&&!l.trim().startsWith('#')&&l.trim()!='pass').map(l=>({ind:(l.match(/^ */)[0].length/4)|0,s:l.trim()}));
   let i=0;
   const block=ind=>{const out=[];
     while(i<rows.length&&rows[i].ind==ind){const r=rows[i++];
       if(r.s=='else:'){const prev=out[out.length-1];if(prev.t=='if')prev.t='ifelse';prev.orelse=i<rows.length&&rows[i].ind>ind?block(ind+1):[];continue}
-      const n=lineToNode(r.s);if(!n)throw new Error('블록으로 바꿀 수 없는 줄: '+r.s);
+      const n=lineToNode(r.s,level);if(!n)throw new Error('블록으로 바꿀 수 없는 줄: '+r.s);
       if(n.body&&i<rows.length&&rows[i].ind>ind)n.body=block(ind+1);
       out.push(n)}
     return out};
@@ -54,21 +60,33 @@ function parseBlocks(text){
 const col=s=>esc(s).replace(/\b(for|in|while|if|else|not|pass)\b/g,'<span class=k>$1</span>').replace(/\b(range)\b/g,'<span class=f>$1</span>').replace(/\b(\d+)\b/g,'<span class=n>$1</span>').replace(/(# .*)$/,'<span class=c>$1</span>');
 
 /* 코드 편집기 (입문편·활용편): 글자 뒤에 색칠한 층을 깔고 투명한 textarea를 겹쳐요 */
-const KW=/\b(for|in|while|if|elif|else|def|class|not|and|or|pass|break|continue|return|True|False|None|self|try|except|finally|with|as|raise)\b/g,
-  FN=/\b(move_forward|turn_left|turn_right|collect_gem|toggle_switch|is_on_gem|is_blocked|is_blocked_left|is_blocked_right|is_on_closed_switch|range|print|len|list|Expert|Character|Block|Stair|Gem|Switch|Portal|Coordinate|turn_lock_up|turn_lock_down|place|all_coordinates)\b/g;
-function colLine(l){const i=l.indexOf('#'),c=i<0?l:l.slice(0,i),m=i<0?'':l.slice(i);
-  return esc(c).replace(KW,'<span class=k>$1</span>').replace(FN,'<span class=f>$1</span>').replace(/\b(\d+)\b/g,'<span class=n>$1</span>')+(m?`<span class=c>${esc(m)}</span>`:'')}
+const editorTokens=new RegExp(pythonNonCode.source+'|[\\p{ID_Start}_][\\p{ID_Continue}]*|\\d+','gu');
+function colLine(line,restricted=[]){
+  let html='',end=0;
+  for(const {0:token,index} of line.matchAll(editorTokens)){
+    html+=esc(line.slice(end,index));
+    end=index+token.length;
+    const style=token.startsWith('#')?'c':editorKeywords.has(token)?'k':editorFunctions.has(token)||editorMethodNames.has(token)?'f':/^\d+$/.test(token)?'n':'';
+    const limited=restricted.some(([start,stop])=>index===start&&end===stop);
+    const classes=[style,limited?'restricted':''].filter(Boolean).join(' ');
+    html+=classes?'<span class="'+classes+'">'+esc(token)+'</span>':esc(token);
+  }
+  return html+esc(line.slice(end));
+}
 let codeTimer;
 addEventListener('pagehide',()=>{if(codeTimer)store.set('bp-code',JSON.stringify(codeStore))});
 function edUpdate(){
   clearPendingReplay();
+  hideCompletion();
+  hideRestrictionTooltip();
   const ta=$('#ta'),v=ta.value,ls=v.split('\n'),ed=$('#ed'),lh=parseFloat(getComputedStyle(ta).lineHeight)||21;
-  $('#hlp').innerHTML=ls.map((l,i)=>`<div class="cl" data-id="L${i+1}">${colLine(l)||'&#8203;'}</div>`).join('');
+  const info=pyEditor?JSON.parse(pyEditor(JSON.stringify(lessonTools(lv)),v)):null;
+  $('#hlp').innerHTML=ls.map((l,i)=>`<div class="cl" data-id="L${i+1}">${colLine(l,info?.restricted[i+1])||'&#8203;'}</div>`).join('');
   $('#gut').innerHTML=ls.map((_,i)=>`<div>${i+1}</div>`).join('');
   ta.style.height=Math.max((ls.length+2)*lh+20,ed.clientHeight)+'px';
   ta.style.width=`max(100%, calc(${Math.max(...ls.map(l=>l.length))}ch + 40px))`;
   codeStore[lv.id]=v;clearTimeout(codeTimer);codeTimer=setTimeout(()=>store.set('bp-code',JSON.stringify(codeStore)),400);
-  let c=pyCount?pyCount(v):null;if(c<0)c=null;
+  const c=info&&info.count>=0?info.count:null;
   $('#cnt').textContent=c===null?'명령 -':`명령 ${c}${lv.max?' / '+lv.max:''}`;$('#cnt').classList.toggle('full',c!==null&&!!lv.max&&c>=lv.max);
 }
 function setMode(){
@@ -78,21 +96,21 @@ function setMode(){
 }
 function setTa(val,pos){const ta=$('#ta');ta.value=val;ta.setSelectionRange(pos,pos);edUpdate()}
 const conditionLabels={
-  is_blocked:"앞이 막혔으면",
-  is_on_gem:"보석 위에 서 있으면",
-  is_on_closed_switch:"아직 켜지지 않은 스위치 위라면",
+  'is_blocked()':'앞이 막혔으면',
+  'not is_blocked()':'앞이 막히지 않았으면',
+  'is_on_gem()':'보석 위에 서 있으면',
+  'is_on_closed_switch()':'아직 켜지지 않은 스위치 위라면',
 };
-const snippetText=(k,condition)=>condition?`if ${condition}():`:tplDefault(k);
-function insertSnippet(k,condition){
+function insertSnippet(k,source){
   const ta=$('#ta'),v=ta.value,s=ta.selectionStart,e=ta.selectionEnd;
   const lineStart=v.lastIndexOf('\n',s-1)+1,line=v.slice(lineStart,s),indent=line.match(/^ */)[0];
   const prefix=line.trim()?'\n'+indent:'',body=!!BK[k].body;
-  let text=prefix+snippetText(k,condition)+(body?'\n'+indent+'    ':'\n'+indent);
+  let text=prefix+source+(body?'\n'+indent+'    ':'\n'+indent);
   const pos=s+text.length;
   if(BK[k].orelse)text+='\n'+indent+'else:\n'+indent+'    pass';
   setTa(v.slice(0,s)+text+v.slice(e),pos);ta.focus();
 }
-$('#pal').addEventListener('click',e=>{const b=e.target.closest('[data-snip]');if(b&&!running)insertSnippet(b.dataset.snip,b.dataset.condition)});
+$('#pal').addEventListener('click',e=>{const b=e.target.closest('[data-snip]');if(b&&!running)insertSnippet(b.dataset.snip,b.querySelector('code').textContent)});
 function indentSel(d){
   const ta=$('#ta'),v=ta.value,s=ta.selectionStart,e=ta.selectionEnd,ls=v.lastIndexOf('\n',s-1)+1;let le=v.indexOf('\n',e);if(le<0)le=v.length;
   if(d>0&&s==e){const n=4-((s-ls)%4);setTa(v.slice(0,s)+' '.repeat(n)+v.slice(s),s+n);return}
@@ -100,8 +118,11 @@ function indentSel(d){
   const blk=v.slice(ls,le).split('\n').map(l=>d>0?'    '+l:l.replace(/^ {1,4}/,'')).join('\n'),delta=blk.length-(le-ls);
   ta.value=v.slice(0,ls)+blk+v.slice(le);ta.setSelectionRange(Math.max(ls,s+(d>0?4:-rm)),e+delta);edUpdate();
 }
-$('#ta').addEventListener('input',edUpdate);
+bindCompletion();
+$('#ta').addEventListener('input',e=>{edUpdate();if(!e.isComposing)showCompletion()});
 $('#ta').addEventListener('keydown',e=>{
+  if(e.isComposing)return;
+  if(completionKey(e)){e.preventDefault();return}
   const ta=e.target,v=ta.value,s=ta.selectionStart,en=ta.selectionEnd;
   if(e.key=='Tab'){e.preventDefault();indentSel(e.shiftKey?-1:1);return}
   if(e.key=='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();run();return}
@@ -189,16 +210,32 @@ function updHud(){
   const g=w.collect!=null?w.collect:view.gemTotal,s=w.switches!=null?w.switches:view.sws.size,gl=Math.min(view.collected,g),sl=view.on.size;
   $('#g-p').innerHTML=(g?`<span class="pill${gl>=g?' ok':''}"><i></i>${tx('보석')} ${gl}/${g}</span> `:'')+(s?`<span class="pill s${sl>=s?' ok':''}"><i></i>${tx('스위치')} ${sl}/${s}</span>`:'');
 }
-/* 살펴보기에서 명령 상용구를 보여 줘요. */
+const snippetGroups=['move','turn','gem','sw','cond','loop','var','fn','obj'];
+const snippetKinds=Object.keys(BK);
+function solutionSnippets(level){
+  const snippets=new Map();
+  function collect(nodes){
+    for(const node of nodes){
+      const {t}=node;
+      // 숫자와 좌표는 상용구의 기본값을 써서 풀이에 쓰인 값이 드러나지 않게 해요.
+      const v=node.v.map((value,i)=>/^-?\d+$/.test(value)?opts(t,i,level)[0]:value);
+      const source=nodeText({t,v});
+      const label=t==='if'?(conditionLabels[v[0]]||BK[t].k):BK[t].k;
+      snippets.set(JSON.stringify([t,source]),{t,source,label});
+      if(node.body)collect(node.body);
+      if(node.orelse)collect(node.orelse);
+    }
+  }
+  collect(parseBlocks(level.solution,level));
+  return [...snippets.values()].sort((a,b)=>
+    snippetGroups.indexOf(BK[a.t].c)-snippetGroups.indexOf(BK[b.t].c)||
+    snippetKinds.indexOf(a.t)-snippetKinds.indexOf(b.t)||
+    a.source.localeCompare(b.source));
+}
 function renderPal(){
   if(lv.course.mode!='blocks'){$('#pal').innerHTML='';return}
-  const button=(k,condition)=>{
-    const label=tx(condition?conditionLabels[condition]:BK[k].k);
-    const attr=condition?` data-condition="${condition}"`:'';
-    return`<button type="button" class="blk pb ${BK[k].c}" data-snip="${k}"${attr} title="${label}"><code>${esc(snippetText(k,condition))}</code><small>${label}</small></button>`;
-  };
-  const conditions=lv.condition_snippets||[];
-  $('#pal').innerHTML=lv.tools.map(k=>button(k)).concat(conditions.map(condition=>button('if',condition))).join('');
+  $('#pal').innerHTML=solutionSnippets(lv).map(({t,source,label})=>
+    `<button type="button" class="blk pb ${BK[t].c}" data-snip="${t}"><code>${esc(source)}</code><small>${esc(tx(label))}</small></button>`).join('');
 }
 let tt;function toast(m,k=''){const t=$('#toast');t.textContent=m;t.className='show '+k;clearTimeout(tt);tt=setTimeout(()=>t.className='',2200)}
 function hl(id){$$('.now').forEach(e=>e.classList.remove('now'));if(!id)return;$$(`[data-id="${id}"]`).forEach(e=>{if(e.classList.contains('blk')||e.classList.contains('ln')||e.classList.contains('cl'))e.classList.add('now')});
@@ -222,6 +259,7 @@ async function boundary(ln){
   if(ctl.abort)throw new Stop();
 }
 function runUI(){ctlUI();document.body.classList.toggle('running',running);const b=$('#run');b.classList.toggle('stop',running);
+  if(running)hideCompletion();
   b.innerHTML=running?'<svg width="14" height="14" viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" rx="2" fill="currentColor"/></svg>정지':'<svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>'+(lv.maps.length>1?'전체 실행':'실행');
   caseUI();
 }
@@ -262,13 +300,17 @@ function showCaseFailure(message){
   status.textContent=tx(message);
   status.hidden=false;
 }
-let pyRun=null,pyReplay=null,pyCount=null;
+let pyRun=null,pyReplay=null,pyEditor=null;
 async function initPy(){
   try{
     const pd=await loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/'});
     pd.runPython(await (await fetch('py/puzzle.py',{cache:'no-cache'})).text());
-    pyRun=pd.globals.get('run_json');pyReplay=pd.globals.get('replay_json');pyCount=pd.globals.get('count_json');
+    pyRun=pd.globals.get('run_json');pyReplay=pd.globals.get('replay_json');pyEditor=pd.globals.get('editor_info_json');
+    const gates=pd.globals.get('editor_gates_json');
+    completionGates=JSON.parse(gates());
+    gates.destroy();
     edUpdate();
+    showCompletion();
   }catch(e){console.error(e);toast('Python 실행기를 불러오지 못했어요. 인터넷 연결을 확인해 주세요','bad')}
 }
 /* 기록 하나를 재생한다. 화면은 규칙을 모르고 기록대로만 움직여요 */
@@ -525,7 +567,7 @@ $('#adm').onclick=()=>{
 $('#pwok').onclick=tryPw;$('#pw').addEventListener('keydown',e=>{if(e.key=='Enter')tryPw()});
 /* 점검용: 브라우저 콘솔에서 __bp.checkAll() 로 모든 레슨의 정답을 실행기에 돌려 볼 수 있어요 */
 window.__bp={LEVELS,py:()=>pyRun,rawOf,parseBlocks,lines,
-  async checkAll(){const bad=[];for(const L of LEVELS){const blocks=L.course.mode=='blocks',code=blocks?lines(parseBlocks(L.solution),0,[]).map(l=>l.s).join('\n')+'\n':L.solution;
+  async checkAll(){const bad=[];for(const L of LEVELS){const blocks=L.course.mode=='blocks',code=blocks?lines(parseBlocks(L.solution,L),0,[]).map(l=>l.s).join('\n')+'\n':L.solution;
     const r=JSON.parse(pyRun(rawOf(L),code));if(!r.ok)bad.push(L.id)}return bad}};
 const linkedIndex=linkedLesson?LEVELS.findIndex(level=>level.id===linkedLesson):-1;
 if(linkedIndex>=0){

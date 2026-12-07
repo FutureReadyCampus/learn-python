@@ -201,6 +201,7 @@ explain/svg/while-walk.svg
 explain/svg/world-grid.svg
 explain/svg/world-seats.svg
 index.html
+js/editor.js
 js/explain.js
 js/ground.js
 js/lessons.js

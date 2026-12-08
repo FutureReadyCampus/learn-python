@@ -4,6 +4,7 @@ let T=0,spd=1,yaw=0,userYaw=0,userPitch=.78,drag3=null,distT=14,distC=14,camR=5,
 const minPitch=Math.PI/12,restPitchLimit=Math.PI/3,maxPitch=Math.PI*89/180;
 const tw=[],pops=[],cur={gems:new Map(),sws:new Map(),portals:new Map(),tiles:new Map(),marks:new Map(),fails:new Map(),H:null,dirty:false,lv:null,cx:0,cz:0};
 const extra=new Map();                              // 주인공 말고 부른 도우미들 (번호 → {rb,inn,yaw})
+let expertPreview=null;
 const PCOL={orange:0xff9a3d,blue:0x3dd2ff,green:0x45e07a},PAIR=['orange','blue','green'];
 const Yt=h=>h*.5,eio=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,backo=k=>{const c=1.70158+1;return 1+c*Math.pow(k-1,3)+1.70158*Math.pow(k-1,2)};
 const yawOf=d=>Math.atan2(DIRS[d][0],DIRS[d][1]);
@@ -298,6 +299,7 @@ if(R){
   const HERO={rb:robot,inn:inner,get yaw(){return yaw},set yaw(v){yaw=v}};
   const A=i=>i?extra.get(i):HERO;
   function clearExtras(){extra.forEach(a=>scene.remove(a.rb));extra.clear()}
+  function clearExpertPreview(){if(expertPreview){expertPreview.traverse(o=>{if(o.userData.previewTexture)o.userData.previewTexture.dispose();if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose())});scene.remove(expertPreview);expertPreview=null}}
   function ensureGroup(id){if(!charGroups[id]&&CB[id]){const g=new THREE.Group();CB[id](g);outline(g);inner.add(g);charGroups[id]=g;g.visible=false}return charGroups[id]}
   function spawnActor(i,kind,at,d){
     const ids=TH.chars.filter(c=>c!=CH),id=ids[(kind=='expert'?0:1)%ids.length]||'byte',src=ensureGroup(id)||charGroups.byte;
@@ -305,8 +307,29 @@ if(R){
     const ring=new THREE.Mesh(new THREE.RingGeometry(.3,.37,32),new THREE.MeshBasicMaterial({color:kind=='expert'?0xffd34d:0x7ad0ff,side:THREE.DoubleSide,transparent:true,opacity:.95}));ring.rotation.x=-Math.PI/2;ring.position.y=.03;rb.add(ring);
     const p=P(at[0],at[1]);rb.position.set(p.x,Yt(cur.H[at[1]][at[0]]),p.z);const a={rb,inn,yaw:yawOf(d)};rb.rotation.y=a.yaw;
     scene.add(rb);extra.set(i,a);pop(rb,0);return a}
+  function showExpertPreview(lv){
+    const slots=lv.slots||[];
+    let slot=slots.find(s=>s.length>3&&s[3]=='expert');
+    if(!slot)slot=slots.find(s=>s.length==3);
+    if(!slot)return;
+    const a=spawnActor(-1,'expert',slot,slot[2]);
+    extra.delete(-1);expertPreview=a.rb;
+    a.rb.traverse(o=>{
+      if(o.isMesh&&o.material){
+        o.material=Array.isArray(o.material)?o.material.map(m=>m.clone()):o.material.clone();
+        for(const m of Array.isArray(o.material)?o.material:[o.material]){
+          m.transparent=true;m.opacity=o.geometry&&o.geometry.type=='RingGeometry' ? .28 : .38;m.depthWrite=false;
+        }
+      }
+    });
+    const c=document.createElement('canvas');c.width=240;c.height=72;const g=c.getContext('2d');
+    g.fillStyle='rgba(70,48,8,.88)';g.beginPath();g.roundRect(8,8,224,56,28);g.fill();
+    g.fillStyle='#ffe08a';g.font='bold 36px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('Expert()',120,37);
+    const texture=new THREE.CanvasTexture(c),label=new THREE.Sprite(new THREE.SpriteMaterial({map:texture,transparent:true,depthTest:false}));label.userData.previewTexture=texture;
+    label.scale.set(.92,.28,1);label.position.y=1.48;a.rb.add(label);
+  }
   function buildDyn(){
-    const lv=cur.lv;clear(dyn);cur.gems.clear();cur.sws.clear();cur.portals.clear();cur.fails.clear();clearExtras();
+    const lv=cur.lv;clearExpertPreview();clear(dyn);cur.gems.clear();cur.sws.clear();cur.portals.clear();cur.fails.clear();clearExtras();
     lv.gems.forEach(([x,z],i)=>addGem(x,z,.55+i*.08));
     lv.sws.forEach((k,i)=>{const[x,z]=k.split(',').map(Number);addSwitch(x,z,.5+i*.06)});
     Object.keys(lv.portals).sort().forEach(k=>addPortal(k,lv.portals[k],PAIR[(k.charCodeAt(0)-97)>>1],(lv.portals_off||[]).includes(k)));
@@ -315,6 +338,7 @@ if(R){
     Object.keys(lv.portals).forEach(k=>{const c=PCOL[PAIR[(k.charCodeAt(0)-97)>>1]];dc('ring',c,lv.portals[k][0],lv.portals[k][1],1.1,.6)});
     {const s=lv.start;dc('start',0xffffff,s[0],s[1],.8,.3).rotation.y=yawOf(s[2])+Math.PI}
     const s=lv.start,p=P(s[0],s[1]);robot.position.set(p.x,Yt(cur.H[s[1]][s[0]]),p.z);yaw=yawOf(s[2]);robot.rotation.y=yaw;robot.scale.setScalar(1);inner.position.y=0;inner.rotation.set(0,0,0);
+    showExpertPreview(lv);
   }
   function build(lv){
     cur.lv=lv;cur.H=lv.H.map(r=>[...r]);cur.dirty=false;cur.marks.clear();cur.tiles.clear();
@@ -387,7 +411,7 @@ if(R){
       await tween(.3,k=>q.rb.scale.setScalar(Math.max(.001,1-k)));
       const pb=P(b[0],b[1]);q.rb.position.set(pb.x,Yt(Hh(b)),pb.z);burst(q.rb.position.clone().setY(q.rb.position.y+.4),0x39c8ff,22,2.2,.7);
       await tween(.3,k=>q.rb.scale.setScalar(Math.max(.001,k)));q.rb.scale.setScalar(1)},
-    async spawn(r){const a=spawnActor(r.a,r.kind,r.at,r.d);burst(a.rb.position.clone().setY(a.rb.position.y+.5),r.kind=='expert'?0xffd34d:0x7ad0ff,26,2.4,.8);await wait(450)},
+    async spawn(r){if(r.kind=='expert')clearExpertPreview();const a=spawnActor(r.a,r.kind,r.at,r.d);burst(a.rb.position.clone().setY(a.rb.position.y+.5),r.kind=='expert'?0xffd34d:0x7ad0ff,26,2.4,.8);await wait(450)},
     async portal(k,on){const g=cur.portals.get(k);if(!g)return;burst(g.position.clone().setY(g.position.y+.4),on?0x7dffb0:0xff5d7a,20,1.8,.7);setPortalOn(g,on);await wait(300)},
     async lock(plats){plats.forEach(p=>{setTile(p.at[0],p.at[1],p.h);const q=P(p.at[0],p.at[1]);burst(new THREE.Vector3(q.x,Yt(p.h),q.z),0xffd34d,18,1.6,.7)});await wait(500)},
     async place(r){const[x,z]=r.at;

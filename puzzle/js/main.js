@@ -87,7 +87,7 @@ function edUpdate(){
   ta.style.width=`max(100%, calc(${Math.max(...ls.map(l=>l.length))}ch + 40px))`;
   codeStore[lv.id]=v;clearTimeout(codeTimer);codeTimer=setTimeout(()=>store.set('bp-code',JSON.stringify(codeStore)),400);
   const c=info&&info.count>=0?info.count:null;
-  $('#cnt').textContent=c===null?'명령 -':`명령 ${c}${lv.max?' / '+lv.max:''}`;$('#cnt').classList.toggle('full',c!==null&&!!lv.max&&c>=lv.max);
+  $('#cnt').textContent=c===null?'명령 -':`명령 ${c} / ${lv.max||'∞'}`;$('#cnt').classList.toggle('full',c!==null&&!!lv.max&&c>=lv.max);
 }
 function setMode(){
   $('#editor').classList.add('codemode');
@@ -200,11 +200,12 @@ function renderChips(follow=false){
 function renderGoal(){
   {const pgs=pagesOf(lv.unit);$('#g-n').textContent=`${lv.course.en} · Unit ${UNIT_NO[lv.unit]} ${UNITS[lv.unit]||lv.unit} · ${pageNoOf(lv.unit,p=>p.t=='lesson'&&LEVELS[p.x]===lv)} / ${pgs.length}`}
   $('#g-t').textContent=titleOf(lv);
-  $('#hint-details').open=false;$('#li-guide').scrollTop=0;$('#hint').textContent=tx(lv.hint||'');$('#hint-details').hidden=!lv.hint;updHud();
+  $('#hint-toggle').setAttribute('aria-expanded','false');$('#hint').hidden=true;$('#li-guide').scrollTop=0;$('#hint').textContent=tx(lv.hint||'');$('#hint-toggle').hidden=!lv.hint;updHud();
   // 코드 칸 위의 레슨 설명 (Swift Playgrounds의 퍼즐 화면처럼: 목표 → 설명 → 할 일)
   $('#li-goal').textContent=tx(lv.goal);$('#li-desc').textContent=tx(lv.desc||'');
   $('#li-warning').hidden=!lv.warning;$('#li-warning-text').textContent=tx(lv.warning||'');
   $('#li-steps').innerHTML=(lv.steps||[]).map(s=>`<li>${colLine(tx(s))}</li>`).join('');
+  requestAnimationFrame(updateGuideMore);
 }
 function updHud(){
   if(!view)return;const w=view.spec.win||{};
@@ -213,7 +214,10 @@ function updHud(){
   $('#g-p').hidden=!g&&!s;$('#goal').hidden=!g&&!s&&lv.maps.length<2;
   $('#li-counts').textContent=[g?`${tx('보석')} ${g}개`:null,s?`${tx('스위치')} ${s}개`:null].filter(Boolean).join(' · ');
 }
-$('#hint-details').addEventListener('toggle',()=>{if($('#hint-details').open)$('#li-guide').scrollTop=$('#li-guide').scrollHeight});
+function updateGuideMore(){const el=$('#li-guide');$('#guide-up').hidden=el.scrollTop<=1;$('#guide-more').hidden=el.scrollHeight-el.clientHeight-el.scrollTop<=1}
+$('#li-guide').addEventListener('scroll',updateGuideMore);
+new ResizeObserver(updateGuideMore).observe($('#li-guide'));
+$('#hint-toggle').addEventListener('click',()=>{const open=$('#hint-toggle').getAttribute('aria-expanded')!=='true';$('#hint-toggle').setAttribute('aria-expanded',String(open));$('#hint').hidden=!open;if(open)$('#li-guide').scrollTop=$('#li-guide').scrollHeight;requestAnimationFrame(updateGuideMore)});
 const snippetGroups=['move','turn','gem','sw','cond','loop','var','fn','obj'];
 const snippetKinds=Object.keys(BK);
 function solutionSnippets(level){

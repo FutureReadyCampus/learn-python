@@ -87,7 +87,7 @@ function edUpdate(){
   ta.style.width=`max(100%, calc(${Math.max(...ls.map(l=>l.length))}ch + 40px))`;
   codeStore[lv.id]=v;clearTimeout(codeTimer);codeTimer=setTimeout(()=>store.set('bp-code',JSON.stringify(codeStore)),400);
   const c=info&&info.count>=0?info.count:null;
-  $('#cnt').textContent=c===null?'명령 -':`명령 ${c}${lv.max?' / '+lv.max:''}`;$('#cnt').classList.toggle('full',c!==null&&!!lv.max&&c>=lv.max);
+  $('#cnt').textContent=c===null?'명령 -':`명령 ${c} / ${lv.max||'∞'}`;$('#cnt').classList.toggle('full',c!==null&&!!lv.max&&c>=lv.max);
 }
 function setMode(){
   $('#editor').classList.add('codemode');
@@ -199,17 +199,25 @@ function renderChips(follow=false){
 }
 function renderGoal(){
   {const pgs=pagesOf(lv.unit);$('#g-n').textContent=`${lv.course.en} · Unit ${UNIT_NO[lv.unit]} ${UNITS[lv.unit]||lv.unit} · ${pageNoOf(lv.unit,p=>p.t=='lesson'&&LEVELS[p.x]===lv)} / ${pgs.length}`}
-  $('#g-t').textContent=titleOf(lv);$('#g-d').textContent=tx(lv.goal);
-  $('#hint').hidden=true;$('#hint').textContent=tx(lv.hint);updHud();
+  $('#g-t').textContent=titleOf(lv);
+  $('#hint-toggle').setAttribute('aria-expanded','false');$('#hint').hidden=true;$('#li-guide').scrollTop=0;$('#hint').textContent=tx(lv.hint||'');$('#hint-toggle').hidden=!lv.hint;updHud();
   // 코드 칸 위의 레슨 설명 (Swift Playgrounds의 퍼즐 화면처럼: 목표 → 설명 → 할 일)
   $('#li-goal').textContent=tx(lv.goal);$('#li-desc').textContent=tx(lv.desc||'');
+  $('#li-warning').hidden=!lv.warning;$('#li-warning-text').textContent=tx(lv.warning||'');
   $('#li-steps').innerHTML=(lv.steps||[]).map(s=>`<li>${colLine(tx(s))}</li>`).join('');
+  requestAnimationFrame(updateGuideMore);
 }
 function updHud(){
   if(!view)return;const w=view.spec.win||{};
   const g=w.collect!=null?w.collect:view.gemTotal,s=w.switches!=null?w.switches:view.sws.size,gl=Math.min(view.collected,g),sl=view.on.size;
   $('#g-p').innerHTML=(g?`<span class="pill${gl>=g?' ok':''}"><i></i>${tx('보석')} ${gl}/${g}</span> `:'')+(s?`<span class="pill s${sl>=s?' ok':''}"><i></i>${tx('스위치')} ${sl}/${s}</span>`:'');
+  $('#g-p').hidden=!g&&!s;$('#goal').hidden=!g&&!s&&lv.maps.length<2;
+  $('#li-counts').textContent=[g?`${tx('보석')} ${g}개`:null,s?`${tx('스위치')} ${s}개`:null].filter(Boolean).join(' · ');
 }
+function updateGuideMore(){const el=$('#li-guide');$('#guide-up').hidden=el.scrollTop<=1;$('#guide-more').hidden=el.scrollHeight-el.clientHeight-el.scrollTop<=1}
+$('#li-guide').addEventListener('scroll',updateGuideMore);
+new ResizeObserver(updateGuideMore).observe($('#li-guide'));
+$('#hint-toggle').addEventListener('click',()=>{const open=$('#hint-toggle').getAttribute('aria-expanded')!=='true';$('#hint-toggle').setAttribute('aria-expanded',String(open));$('#hint').hidden=!open;if(open)$('#li-guide').scrollTop=$('#li-guide').scrollHeight;requestAnimationFrame(updateGuideMore)});
 const snippetGroups=['move','turn','gem','sw','cond','loop','var','fn','obj'];
 const snippetKinds=Object.keys(BK);
 function solutionSnippets(level){
@@ -281,8 +289,10 @@ function caseUI(){
     const result=caseResults[i]||'';
     const suffix=result==='pass'?' 통과':result==='fail'?' 실패':'';
     button.setAttribute('aria-label',`${i+1}번 케이스${suffix}`);
+    button.title=`${i+1}번 케이스${suffix}`;
     button.setAttribute('aria-pressed',String(i===caseIndex));
     button.dataset.result=result;
+    button.textContent=result==='pass'?'✓':result==='fail'?'×':String(i+1);
     button.disabled=running;
   });
 }
@@ -290,14 +300,13 @@ function clearPendingReplay(){pendingReplay=null;$('#run-continue').hidden=true}
 function resetWorld(index=caseIndex){
   clearPendingReplay();
   caseIndex=index;
-  $('#case-failure').hidden=true;
   const spec=lv.maps[index];
   view=new View(spec);F('reset',spec);updHud();caseUI();
 }
 function showCaseFailure(message){
   if(lv.maps.length<2)return;
   const status=$('#case-failure');
-  status.textContent=tx(message);
+  status.textContent=`${caseIndex+1}번 케이스 실패: ${tx(message)}`;
   status.hidden=false;
 }
 let pyRun=null,pyReplay=null,pyEditor=null;
@@ -382,6 +391,7 @@ async function run(selectedCase=null,resume=null){
   if(resume)$('#case-failure').hidden=true;
   else{
     outClear();
+    $('#case-failure').hidden=true;
     const raw=rawOf(lv);
     res=JSON.parse(selectedCase===null?pyReplay(raw,code):pyReplay(raw,code,selectedCase));
     if(res.static){codeErr(res.static);return}
@@ -413,6 +423,7 @@ async function run(selectedCase=null,resume=null){
         return;
       }
       caseResults[caseIndex]=r.done?'pass':'fail';
+      caseUI();
       if(!r.done){
         const message=r.goal_msg||'아직 목표를 다 못 채웠어요.';
         outLine(message,true);
@@ -500,7 +511,6 @@ addEventListener('keydown',e=>{
 const speedSelect=$('#spd');
 spd=Number(speedSelect.value);
 speedSelect.onchange=()=>{spd=Number(speedSelect.value)};
-$('#hintb').onclick=()=>{const h=$('#hint');h.hidden=!h.hidden};
 $('#sl').addEventListener('click',e=>{
   if(running)return;
   const t=e.target,uh=t.closest('[data-uh]');
@@ -515,6 +525,7 @@ function load(i){
   if(started)codeStore[lv.id]=$('#ta').value;
   li=i;lv=LEVELS[i];
   caseResults=[];
+  $('#case-failure').hidden=true;
   $('#case-options').innerHTML=lv.maps.length>1?lv.maps.map((_,index)=>`<button class="gh" type="button" data-case-index="${index}">${index+1}</button>`).join(''):'';
   $('#win').hidden=true;outClear();
   resetWorld(0);runUI();

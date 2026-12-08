@@ -3,7 +3,7 @@
 <title>Python Quest</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Batang:wght@700&family=Gaegu:wght@700&family=Song+Myung&family=Black+Han+Sans&family=Do+Hyeon&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/app.css?v=7">
+<link rel="stylesheet" href="css/app.css?v=21">
 
 <div id="app">
   <aside id="side" aria-label="레슨 목록"><div class="sh"><b>Python Quest</b><small>살펴보기 → 입문편 → 활용편</small><p id="progress"></p><a class="board-link" target="_top" hidden>Problem Solving with Python 시작하기</a></div><nav id="sl"></nav></aside>
@@ -23,16 +23,9 @@
       </div>
     </div>
     <div id="goal">
-      <small id="g-n"></small>
-      <h1 id="g-t"></h1>
-      <p id="g-d"></p>
-      <div id="hud2"><span id="g-p"></span><button id="hintb">힌트</button></div>
-      <div id="case-picker" role="group" aria-labelledby="case-label" hidden>
-        <span id="case-label">테스트 케이스</span>
-        <span id="case-options"></span>
-      </div>
+      <div id="g-p" aria-label="목표 진행 상황"></div>
+      <div id="case-picker" role="group" aria-labelledby="case-label" hidden><span id="case-label">테스트 케이스</span><span id="case-options"></span></div>
       <p id="case-failure" role="status" hidden></p>
-      <p id="hint" hidden></p>
     </div>
     <div id="skinp" hidden><b>테마</b><div class="opts" id="o-theme"></div><b>캐릭터</b><div class="opts" id="o-char"></div><b>계절 · 날씨</b><div class="opts" id="o-wx"></div>
       <label class="rnd"><input type="checkbox" id="rnd">다음 레슨마다 테마 바꾸기</label><button class="opt" id="shuf">지금 랜덤으로 바꾸기</button></div>
@@ -70,10 +63,16 @@
   <section id="editor" aria-label="파이썬 코드 편집기">
     <div class="bar">
       <button class="ic tg" id="sbt" aria-label="레슨 목록 보이기/숨기기" title="레슨 목록"><svg width="16" height="16" viewBox="0 0 16 16"><rect x="1.75" y="2.75" width="12.5" height="10.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3v10" stroke="currentColor" stroke-width="1.5"/></svg></button>
-      <b class="et">코드</b>
-      <span id="cnt"></span>
+      <div class="lesson-heading"><h1 id="g-t"></h1><small id="g-n"></small></div>
     </div>
-    <div id="linfo"><p class="lg"><b>목표</b> <span id="li-goal"></span></p><p id="li-desc"></p><ol id="li-steps"></ol></div>
+    <div id="linfo">
+      <div class="lesson-goal"><span class="lesson-label goal-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg>목표</span><div><p id="li-goal"></p><div class="goal-counts"><span id="li-counts"></span><span id="cnt"></span></div></div></div>
+      <div class="guide-frame"><span id="guide-up" class="guide-arrow" aria-hidden="true" hidden></span><div id="li-guide" tabindex="0" aria-label="문제 안내와 힌트">
+      <p id="li-desc"></p><ol id="li-steps"></ol><p id="hint" hidden></p>
+      </div><span id="guide-more" class="guide-arrow" aria-hidden="true" hidden></span></div>
+      <button id="hint-toggle" type="button" aria-expanded="false" aria-controls="hint"><span class="lesson-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h8v15H5V5h3m0-2h8v4H8zM8 11h5m-5 4h5"/></svg>힌트</span><span class="hint-chevron" aria-hidden="true">▴</span></button>
+      <p id="li-warning" class="lesson-warning" hidden><span class="lesson-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3v.2"/></svg>주의</span><span id="li-warning-text"></span></p>
+    </div>
     <div class="work"><div id="ed"><div id="gut" aria-hidden="true"></div><div class="cw"><div id="hlp" aria-hidden="true"></div><textarea id="ta" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-label="파이썬 코드"></textarea></div></div>
     </div>
     <div id="completion" role="listbox" aria-label="코드 자동완성" hidden></div>

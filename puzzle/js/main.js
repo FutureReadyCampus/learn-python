@@ -199,16 +199,19 @@ function renderChips(follow=false){
 }
 function renderGoal(){
   {const pgs=pagesOf(lv.unit);$('#g-n').textContent=`${lv.course.en} · Unit ${UNIT_NO[lv.unit]} ${UNITS[lv.unit]||lv.unit} · ${pageNoOf(lv.unit,p=>p.t=='lesson'&&LEVELS[p.x]===lv)} / ${pgs.length}`}
-  $('#g-t').textContent=titleOf(lv);$('#g-d').textContent=tx(lv.goal);
-  $('#hint').hidden=true;$('#hint').textContent=tx(lv.hint);updHud();
+  $('#g-t').textContent=titleOf(lv);
+  $('#hint-details').open=false;$('#hint').textContent=tx(lv.hint||'');$('#hint-details').hidden=!lv.hint;updHud();
   // 코드 칸 위의 레슨 설명 (Swift Playgrounds의 퍼즐 화면처럼: 목표 → 설명 → 할 일)
   $('#li-goal').textContent=tx(lv.goal);$('#li-desc').textContent=tx(lv.desc||'');
+  $('#li-warning').hidden=!lv.warning;$('#li-warning-text').textContent=tx(lv.warning||'');
   $('#li-steps').innerHTML=(lv.steps||[]).map(s=>`<li>${colLine(tx(s))}</li>`).join('');
 }
 function updHud(){
   if(!view)return;const w=view.spec.win||{};
   const g=w.collect!=null?w.collect:view.gemTotal,s=w.switches!=null?w.switches:view.sws.size,gl=Math.min(view.collected,g),sl=view.on.size;
   $('#g-p').innerHTML=(g?`<span class="pill${gl>=g?' ok':''}"><i></i>${tx('보석')} ${gl}/${g}</span> `:'')+(s?`<span class="pill s${sl>=s?' ok':''}"><i></i>${tx('스위치')} ${sl}/${s}</span>`:'');
+  $('#goal').hidden=!g&&!s;
+  $('#li-counts').textContent=[g?`${tx('보석')} ${g}개`:null,s?`${tx('스위치')} ${s}개`:null].filter(Boolean).join(' · ');
 }
 const snippetGroups=['move','turn','gem','sw','cond','loop','var','fn','obj'];
 const snippetKinds=Object.keys(BK);
@@ -500,7 +503,6 @@ addEventListener('keydown',e=>{
 const speedSelect=$('#spd');
 spd=Number(speedSelect.value);
 speedSelect.onchange=()=>{spd=Number(speedSelect.value)};
-$('#hintb').onclick=()=>{const h=$('#hint');h.hidden=!h.hidden};
 $('#sl').addEventListener('click',e=>{
   if(running)return;
   const t=e.target,uh=t.closest('[data-uh]');

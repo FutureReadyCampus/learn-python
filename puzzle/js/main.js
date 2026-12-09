@@ -382,6 +382,35 @@ async function replay(res,checkpoint){
 function markFail(ln){const el=$(`.cl[data-id="L${ln}"]`),g=$('#gut').children[ln-1];el&&el.classList.add('fail');g&&g.classList.add('fail')}
 function outClear(){$$('.cl.err,.cl.fail,#gut .fail').forEach(e=>e.classList.remove('err','fail'));const o=$('#out');o.innerHTML='';o.hidden=true}
 function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6;return d}
+function reportRun(code, selectedCase, result) {
+  const version = document.querySelector('meta[name="learn-python-source"]')?.content;
+  if (!embeddedInLearn || !version || (!result.static && !result.n)) return;
+
+  const passed = selectedCase === null ? result.ok :
+    result.runs.length > 0 && result.runs[0].done && !result.conditions.length;
+  const summarizeError = error => error ? {message: error.msg.slice(0, 1000), line: error.line} : null;
+  parent.postMessage({
+    type: 'learn-python-quest-run',
+    attempt: {
+      id: crypto.randomUUID(),
+      lesson_id: lv.id,
+      source_revision: version,
+      code,
+      case_index: selectedCase,
+      passed,
+      static_error: summarizeError(result.static),
+      conditions: result.conditions.map(message => message.slice(0, 1000)),
+      cases: result.runs.map((run, index) => ({
+        index: selectedCase ?? index,
+        passed: run.done,
+        error: summarizeError(run.error),
+        goal_message: run.goal_msg?.slice(0, 1000) ?? null,
+        action_failure: run.failures?.[0]?.msg.slice(0, 1000) ?? null,
+      })),
+    },
+  }, location.origin);
+}
+
 async function run(selectedCase=null,resume=null){
   if(running){abortRun();return}
   if(!pyReplay){toast('Python을 불러오는 중이에요. 잠시 후 다시 눌러 주세요','warn');return}
@@ -394,6 +423,7 @@ async function run(selectedCase=null,resume=null){
     $('#case-failure').hidden=true;
     const raw=rawOf(lv);
     res=JSON.parse(selectedCase===null?pyReplay(raw,code):pyReplay(raw,code,selectedCase));
+    reportRun(code, selectedCase, res);
     if(res.static){codeErr(res.static);return}
     if(!res.n){toast('코드를 먼저 입력해 보세요','warn');return}
     $('#win').hidden=true;caseResults=[];

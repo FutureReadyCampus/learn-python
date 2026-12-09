@@ -332,10 +332,11 @@ async function playRec(r,quick){
   else if(r.t=='portal')await F('portal',r.k,r.on);
   else if(r.t=='lock')await F('lock',r.plats);
   else if(r.t=='place')await F('place',r);
-  else if(r.t=='spawn')await F('spawn',r);
   else if(r.t=='state')return;
   else if(r.t=='file'){outLine(`${r.name} 파일에 저장했어요: ${r.s}`);return}                                // 상태 기록은 퍼즐 화면에서 쓰지 않아요
-  view.apply(r);updHud();
+  view.apply(r);
+  if(r.t=='spawn')await F('spawn',r,view);
+  updHud();
 }
 async function replay(res,checkpoint){
   // 같은 줄의 기록을 한 묶음으로 보고, 같은 종류가 또 나오면 반복의 다음 차례로 봐요

@@ -1,4 +1,4 @@
-"""python3 puzzle/py/test_puzzle.py 로 돌리는 실행기 자체 점검."""
+"""python3 python-quest/py/test_puzzle.py 로 돌리는 실행기 자체 점검."""
 from puzzle import MAX_FAILS, run
 
 LINE = {'H': [[1, 1, 1, 1]], 'start': [0, 0, 1], 'gems': [[3, 0]], 'sws': [], 'portals': {},

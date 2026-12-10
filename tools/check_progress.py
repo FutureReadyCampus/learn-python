@@ -4,7 +4,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 url = f"http://127.0.0.1:{sys.argv[1] if len(sys.argv) > 1 else '8770'}/"
-board = "/python-board/chapter/1/lesson/1/step/1"
+board = "/problem-solving-with-python/chapter/1/lesson/1/step/1"
 
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(channel="chrome")
@@ -30,7 +30,7 @@ with sync_playwright() as playwright:
     page.evaluate("async () => { leaveExplain(); await win() }")
     finish = page.locator("#win .board-link")
     assert finish.is_visible() and finish.get_attribute("target") == "_top"
-    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com/python-board/chapter/1/lesson/1/step/1"
+    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com/problem-solving-with-python/chapter/1/lesson/1/step/1"
     page.reload()
     page.locator(".sh .board-link").wait_for()
     assert page.locator("#progress").inner_text() == "전체 169/169문제 완료"
@@ -39,11 +39,11 @@ with sync_playwright() as playwright:
     ]
 
     # Learn의 배포 경로를 로컬에서 재현해서 상대 링크와 상위 창 이동을 확인해요.
-    page.route("**/neo-python-assets/**", lambda route: route.fulfill(
-        response=route.fetch(url=route.request.url.replace("/neo-python-assets/", "/"))
+    page.route("**/python-quest-assets/**", lambda route: route.fulfill(
+        response=route.fetch(url=route.request.url.replace("/python-quest-assets/", "/"))
     ))
     page.route("**/host", lambda route: route.fulfill(
-        content_type="text/html", body='<iframe src="/neo-python-assets/index.html"></iframe>'
+        content_type="text/html", body='<iframe src="/python-quest-assets/index.html"></iframe>'
     ))
     page.route("**" + board, lambda route: route.fulfill(content_type="text/html", body="Problem Solving with Python"))
     page.goto(url + "host")

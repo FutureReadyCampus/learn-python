@@ -382,21 +382,33 @@ async function replay(res,checkpoint){
 function markFail(ln){const el=$(`.cl[data-id="L${ln}"]`),g=$('#gut').children[ln-1];el&&el.classList.add('fail');g&&g.classList.add('fail')}
 function outClear(){$$('.cl.err,.cl.fail,#gut .fail').forEach(e=>e.classList.remove('err','fail'));const o=$('#out');o.innerHTML='';o.hidden=true}
 function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6;return d}
-function reportRun(code, selectedCase, result) {
+function startRunRecord(code, selectedCase) {
   const version = document.querySelector('meta[name="learn-python-source"]')?.content;
-  if (!embeddedInLearn || !version || (!result.static && !result.n)) return;
+  if (!embeddedInLearn || !version || !code.trim()) return null;
+  const attempt = {
+    id: crypto.randomUUID(),
+    lesson_id: lv.id,
+    source_revision: version,
+    code,
+    case_index: selectedCase,
+  };
+  postRunRecord(attempt);
+  return attempt;
+}
 
+function postRunRecord(attempt) {
+  parent.postMessage({type: 'learn-python-quest-run', attempt}, location.origin);
+}
+
+function finishRunRecord(attempt, result) {
+  if (!attempt || (!result.static && !result.n)) return;
+  const selectedCase = attempt.case_index;
   const passed = selectedCase === null ? result.ok :
     result.runs.length > 0 && result.runs[0].done && !result.conditions.length;
   const summarizeError = error => error ? {message: error.msg.slice(0, 1000), line: error.line} : null;
-  parent.postMessage({
-    type: 'learn-python-quest-run',
-    attempt: {
-      id: crypto.randomUUID(),
-      lesson_id: lv.id,
-      source_revision: version,
-      code,
-      case_index: selectedCase,
+  postRunRecord({
+    ...attempt,
+    result: {
       passed,
       static_error: summarizeError(result.static),
       conditions: result.conditions.map(message => message.slice(0, 1000)),
@@ -408,7 +420,7 @@ function reportRun(code, selectedCase, result) {
         action_failure: run.failures?.[0]?.msg.slice(0, 1000) ?? null,
       })),
     },
-  }, location.origin);
+  });
 }
 
 async function run(selectedCase=null,resume=null){
@@ -422,8 +434,9 @@ async function run(selectedCase=null,resume=null){
     outClear();
     $('#case-failure').hidden=true;
     const raw=rawOf(lv);
+    const attempt = startRunRecord(code, selectedCase);
     res=JSON.parse(selectedCase===null?pyReplay(raw,code):pyReplay(raw,code,selectedCase));
-    reportRun(code, selectedCase, res);
+    finishRunRecord(attempt, res);
     if(res.static){codeErr(res.static);return}
     if(!res.n){toast('코드를 먼저 입력해 보세요','warn');return}
     $('#win').hidden=true;caseResults=[];

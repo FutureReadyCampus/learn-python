@@ -14,7 +14,7 @@ const resumeIndex=firstUnsolved();
 li=resumeIndex<0?unlocked:resumeIndex;
 let ADMIN=store.get('bp-admin','0')=='1';
 const linkedLesson=new URLSearchParams(location.search).get('lesson');
-const embeddedInLearn=window.parent!==window&&location.pathname==='/neo-python-assets/index.html';
+const embeddedInLearn=window.parent!==window&&location.pathname==='/python-quest-assets/index.html';
 let showLinkedLesson=false;
 const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
@@ -153,8 +153,8 @@ function unitLimit(first,end){
 // 오래된 저장 기록이 있어도 현재 목록에 있는 퍼즐만 완주 판정에 포함해요.
 const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
 const firstBoardStep='/chapter/1/lesson/1/step/1';
-const boardBase=location.pathname.startsWith('/neo-python-assets/')
-  ? '/python-board' : 'https://learn.futurereadycampus.com/python-board';
+const boardBase=location.pathname.startsWith('/python-quest-assets/')
+  ? '/problem-solving-with-python' : 'https://learn.futurereadycampus.com/problem-solving-with-python';
 const boardHref=boardBase+firstBoardStep;
 for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
 

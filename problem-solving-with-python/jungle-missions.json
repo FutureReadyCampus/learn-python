@@ -1,0 +1,1042 @@
+{
+  "IntroducingTheShell": {
+    "story": "아기 재규어 토토가 반딧불이 두 마리를 불렀어요. 세 마리가 더 날아왔죠. 몇 마리인지 밤하늘에 띄워 줄까요?",
+    "example": "print(2 + 3)",
+    "guide": "print는 괄호 속 계산 결과인 5를 화면에 보여 줘요.",
+    "question": "네 마리가 두 무리예요. 전체 수를 보여 줄 코드는?",
+    "choices": [
+      "print(4 + 2)",
+      "print(\"4 + 4\")",
+      "print(4 + 4)"
+    ],
+    "answer": "print(4 + 4)",
+    "why": "한 무리에 네 마리씩 두 번 더해요. 따옴표로 감싸면 식이 그대로 보여요."
+  },
+  "NumberDivision": {
+    "story": "삐리가 열매 일곱 개를 세 둥지에 똑같이 나눠요. 남은 건 자기 간식이래요.",
+    "example": "7 // 3 → 2    7 % 3 → 1",
+    "guide": "//는 한 둥지의 몫, %는 나누고 남은 수예요.",
+    "question": "열매 14개를 둥지 4개에 나눠요. 삐리의 간식 수를 구하려면?",
+    "choices": [
+      "14 // 4",
+      "14 % 4",
+      "4 % 14"
+    ],
+    "answer": "14 % 4",
+    "why": "14개 중 12개를 나눠 주면 2개가 남아요."
+  },
+  "NumberPower": {
+    "story": "토토가 한 변에 돌 세 개씩 빈틈없는 정사각형을 만들었어요.",
+    "example": "3 ** 2 → 3 × 3 → 9",
+    "guide": "** 오른쪽의 2는 왼쪽 수를 두 번 곱한다는 뜻이에요.",
+    "question": "한 줄에 5개씩 5줄을 채우는 돌의 수는?",
+    "choices": [
+      "5 * 2",
+      "5 ** 2",
+      "2 ** 5"
+    ],
+    "answer": "5 ** 2",
+    "why": "5를 두 번 곱하면 25개예요."
+  },
+  "NumericVariables": {
+    "story": "삐리가 상자에 열매를 담고 이름표에 개수를 적었어요.",
+    "example": "fruit = 3\nprint(fruit + 1)",
+    "guide": "fruit라는 이름으로 3을 기억해요. 꺼내서 1을 더하면 4예요.",
+    "question": "fruit = 6으로 바꾼 뒤 같은 계산을 하면?",
+    "choices": [
+      "7",
+      "4",
+      "6"
+    ],
+    "answer": "7",
+    "why": "이름 대신 지금 기억한 수를 넣어 계산해요."
+  },
+  "IntroducingStrings": {
+    "story": "길을 잃은 아기 원숭이가 엄마 이름을 크게 불러 달래요.",
+    "example": "print(\"모모\")",
+    "guide": "따옴표로 둘러싼 글을 문자열이라고 해요. 모모만 보여요.",
+    "question": "이름표가 없는 상태에서 루루라는 글자를 출력하려면?",
+    "choices": [
+      "print(루루)",
+      "print(\"모모\")",
+      "print(\"루루\")"
+    ],
+    "answer": "print(\"루루\")",
+    "why": "따옴표가 없으면 파이썬은 루루라는 이름에 저장한 값을 찾아요."
+  },
+  "NumberTypes": {
+    "story": "거북이가 똑같이 생긴 7을 두 개 주웠어요. 하나는 방 번호, 하나는 열매 개수예요.",
+    "example": "type(\"7\") → str    type(7) → int",
+    "guide": "type은 값의 종류를 알려 줘요. 글은 str, 정수는 int예요.",
+    "question": "앞의 0까지 지켜야 하는 표 번호 \"007\"의 종류는?",
+    "choices": [
+      "str",
+      "int",
+      "float"
+    ],
+    "answer": "str",
+    "why": "번호는 숫자 모양이어도 따옴표 안에 있으면 글이에요."
+  },
+  "AddingStrings": {
+    "story": "앵무가 두 조각으로 찢어진 지도를 이어 붙여요.",
+    "example": "\"동\" + \"굴\" → \"동굴\"",
+    "guide": "문자열에 +를 쓰면 두 글줄을 차례로 붙여요.",
+    "question": "\"1\" + \"2\"로 만든 문패에 적힌 글은?",
+    "choices": [
+      "12",
+      "3",
+      "1 2"
+    ],
+    "answer": "12",
+    "why": "글은 더해 계산하지 않고 빈칸 없이 이어 붙여요."
+  },
+  "StringComposition": {
+    "story": "삐리가 손님 이름과 인사말 사이를 너무 바짝 붙였어요.",
+    "example": "\"토토\" + \" \" + \"안녕\" → 토토 안녕",
+    "guide": "가운데 따옴표 속의 공백 한 칸도 글자예요.",
+    "question": "숲 입구를 만들려면 두 단어 사이에 무엇을 더할까요?",
+    "choices": [
+      "\" \"",
+      "\"\"",
+      "\"-\""
+    ],
+    "answer": "\" \"",
+    "why": "빈 문자열에는 공백도 없어요."
+  },
+  "IntroducingVariables": {
+    "story": "원숭이 우체부가 받는 친구 이름을 한 번만 적고 싶대요.",
+    "example": "name = \"삐리\"\nprint(name)",
+    "guide": "name에 담은 글을 꺼내면 삐리가 보여요.",
+    "question": "name = \"토토\" 뒤에 print(\"name\")을 쓰면?",
+    "choices": [
+      "토토",
+      "삐리",
+      "name"
+    ],
+    "answer": "name",
+    "why": "따옴표 안에 적힌 name은 그대로 출력돼요."
+  },
+  "UsingVariables": {
+    "story": "카멜레온이 잎에서 꽃으로 뛰었어요. 색깔 기록도 바뀌었죠.",
+    "example": "color = \"초록\"\ncolor = \"분홍\"",
+    "guide": "같은 이름에 다시 담으면 마지막 값인 분홍이 남아요.",
+    "question": "n = 3 다음에 n = n + 2를 실행하면 지금 n은?",
+    "choices": [
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": "5",
+    "why": "먼저 오른쪽의 3 + 2를 계산하고 그 값을 n에 다시 담아요."
+  },
+  "WritingPrograms": {
+    "story": "새벽을 알리는 북과 종이 순서대로 울려요.",
+    "example": "print(\"둥\")\nprint(\"딩\")",
+    "guide": "위에서 아래로 실행해 둥 다음 줄에 딩이 보여요.",
+    "question": "print(\"톡\")을 맨 위에 넣으면 두 번째 소리는?",
+    "choices": [
+      "톡",
+      "둥",
+      "딩"
+    ],
+    "answer": "둥",
+    "why": "맨 앞에 한 줄이 들어가면 원래 첫 줄이 두 번째가 돼요."
+  },
+  "StoringCalculationsInVariables": {
+    "story": "토토가 아침에 센 알 수를 수첩에 남겼어요. 오후에 알이 더 생겼죠.",
+    "example": "n = 2\ntotal = n + 3\nn = 9",
+    "guide": "total에는 계산하던 순간의 결과 5가 남아요.",
+    "question": "n = 4, total = n * 2, n = 1 순서라면 total은?",
+    "choices": [
+      "2",
+      "8",
+      "1"
+    ],
+    "answer": "8",
+    "why": "나중에 n만 바꿔도 이전 계산이 다시 실행되지는 않아요."
+  },
+  "ValueConversions": {
+    "story": "폭포의 숫자판이 글자로 된 개수를 보내왔어요. 한 알을 더해야 해요.",
+    "example": "int(\"3\") + 1 → 4",
+    "guide": "int는 정수 모양의 글을 계산할 수 있는 정수로 바꿔요.",
+    "question": "글자 \"8\"에 담긴 수에 2를 더해 10을 얻으려면?",
+    "choices": [
+      "\"8\" + \"2\"",
+      "int(\"8\") + 2",
+      "str(8) + \"2\""
+    ],
+    "answer": "int(\"8\") + 2",
+    "why": "글끼리 붙이면 82가 돼요. 먼저 정수로 바꿔요."
+  },
+  "SetupEditor": {
+    "story": "숲의 기록실에 책상과 낭독기가 도착했어요. 둘은 맡은 일이 달라요.",
+    "example": "VS Code → 코드 작성과 저장\nPython → 코드 실행",
+    "guide": "편집기에서 글을 쓰고 파이썬이 그 명령을 실행해요.",
+    "question": "편집기는 열리는데 실행할 Python을 고르래요. 먼저 무엇을 확인할까요?",
+    "choices": [
+      "글꼴 크기",
+      "배경 그림",
+      "Python 설치와 선택"
+    ],
+    "answer": "Python 설치와 선택",
+    "why": "실행하려면 파이썬을 설치하고 편집기가 찾을 수 있게 선택해요."
+  },
+  "SetupGit": {
+    "story": "두더지가 길을 잃었어요. 지금 있는 숲 아래에 camp와 lake 폴더가 있어요.",
+    "example": "cd camp",
+    "guide": "터미널은 글로 명령을 내리는 곳이에요. cd 뒤에 폴더 이름을 써서 이동해요.",
+    "question": "숲에서 바로 lake로 들어가려면?",
+    "choices": [
+      "cd lake",
+      "cd camp",
+      "lake.py"
+    ],
+    "answer": "cd lake",
+    "why": "현재 폴더 바로 아래에 있는 목적지를 골라요."
+  },
+  "LocalPython": {
+    "story": "거북이가 만든 인사 파일이 잠들었어요. 터미널에서 깨워 주세요.",
+    "example": "python hello.py",
+    "guide": "여기서는 python 뒤에 같은 폴더의 파일 이름을 적어 실행해요.",
+    "question": "같은 폴더의 song.py를 실행하려면?",
+    "choices": [
+      "python song.py",
+      "cd song.py",
+      "python hello.py"
+    ],
+    "answer": "python song.py",
+    "why": "폴더 이동 명령 대신 파이썬에 실행할 파일을 건네세요."
+  },
+  "GichanGit": {
+    "story": "앵무가 첫 탐험 일지를 썼어요. 나중에도 오늘의 모습을 다시 보고 싶대요.",
+    "example": "git add map.txt\ngit commit -m \"첫 지도\"",
+    "guide": "Git에서 add는 기록할 변경을 고르고 commit은 그 상태를 기록해요.",
+    "question": "이미 add로 일지를 골랐어요. 지금 상태를 기록할 명령은?",
+    "choices": [
+      "git commit -m \"첫 일지\"",
+      "git add map.txt",
+      "git status"
+    ],
+    "answer": "git commit -m \"첫 일지\"",
+    "why": "status는 상태를 보여 주고 commit이 기록을 남겨요."
+  },
+  "GitHubConnection": {
+    "story": "섬에서 만든 지도를 멀리 있는 친구에게 보낼 준비를 해요.",
+    "example": "git remote add origin 주소",
+    "guide": "원격 저장소 주소에 origin이라는 이름을 붙여요. 아직 기록을 보내진 않았어요.",
+    "question": "주소 연결 직후 상태는?",
+    "choices": [
+      "지도 전송 완료",
+      "보낼 곳만 등록됨",
+      "새 기록 생성 완료"
+    ],
+    "answer": "보낼 곳만 등록됨",
+    "why": "주소를 등록한 다음 push로 기록을 보내요."
+  },
+  "GitChanges": {
+    "story": "폭우가 지나간 뒤 지도에서 다리만 고쳤는지 확인하고 싶어요.",
+    "example": "git diff",
+    "guide": "저장한 파일에서 아직 add로 고르지 않은 변경 내용을 비교해요.",
+    "question": "방금 저장한 수정 줄을 add 전에 살펴보려면?",
+    "choices": [
+      "git diff",
+      "git push",
+      "git commit"
+    ],
+    "answer": "git diff",
+    "why": "diff로 줄을 비교한 뒤 기록할 내용을 골라요."
+  },
+  "GitReadme": {
+    "story": "새로 온 수달이 지도 프로그램을 어떻게 켜야 할지 몰라요.",
+    "example": "README.md → 무엇을 하는지, 어떻게 실행하는지",
+    "guide": "처음 오는 친구가 그대로 따라 할 수 있게 적어 둬요.",
+    "question": "실행 방법 칸에 가장 도움이 되는 한 줄은?",
+    "choices": [
+      "지도는 정말 멋져요",
+      "터미널에서 python map.py 실행",
+      "나중에 알려 줄게요"
+    ],
+    "answer": "터미널에서 python map.py 실행",
+    "why": "실행할 명령과 정확한 파일 이름이 있으면 따라 할 수 있어요."
+  },
+  "ALEPHTask01": {
+    "story": "토토가 탐험 과제의 첫 기록을 남기려 해요. 친구가 나중에 과정을 물어볼 거래요.",
+    "example": "목표 → 내가 한 일 → 확인한 결과",
+    "guide": "시도와 눈으로 확인한 결과를 연결하면 다른 친구도 과정을 따라갈 수 있어요.",
+    "question": "아직 파일 실행이 안 돼요. 지금 남길 수 있는 확인 기록은?",
+    "choices": [
+      "실행한 명령과 실제 오류 문구",
+      "성공했다고 미리 적기",
+      "이유 없이 완료 표시"
+    ],
+    "answer": "실행한 명령과 실제 오류 문구",
+    "why": "오류도 실제로 관찰한 결과예요. 과제 제출은 수업에서 진행해요."
+  },
+  "ConditionValues": {
+    "story": "쌍둥이 새가 열매를 똑같이 받았는지 궁금해해요.",
+    "example": "3 == 3 → True",
+    "guide": "==는 양쪽 값이 같으면 True(참), 다르면 False(거짓)예요.",
+    "question": "두 바구니의 수가 다를 때 4 == 5의 결과는?",
+    "choices": [
+      "False",
+      "True",
+      "9"
+    ],
+    "answer": "False",
+    "why": "같은지를 물었으니 개수가 다르면 거짓이에요."
+  },
+  "IntroducingIfStatements": {
+    "story": "잠꾸러기 개구리는 비가 올 때만 노래해요.",
+    "example": "if rain:\n    print(\"개굴\")",
+    "guide": "if 뒤가 참이면 안쪽으로 들어간 줄을 실행해요.",
+    "question": "rain이 False(거짓)라면 위 코드는 무엇을 보여 줄까요?",
+    "choices": [
+      "개굴",
+      "False",
+      "아무것도 안 보여요"
+    ],
+    "answer": "아무것도 안 보여요",
+    "why": "조건이 거짓이라 안쪽 출력 줄을 건너뛰어요."
+  },
+  "GichanIfElse": {
+    "story": "길잡이 새가 비가 오면 동굴, 아니면 들판으로 안내해요.",
+    "example": "if rain:\n    print(\"동굴\")\nelse:\n    print(\"들판\")",
+    "guide": "else는 앞의 조건이 거짓일 때만 맡는 길이에요.",
+    "question": "비가 그쳐서 rain이 False가 됐어요. 어디로 갈까요?",
+    "choices": [
+      "동굴",
+      "들판",
+      "두 곳 모두"
+    ],
+    "answer": "들판",
+    "why": "두 길 중 하나만 선택해요."
+  },
+  "ConditionElif": {
+    "story": "빛나는 배지가 세 종류예요. 큰 점수부터 살펴봐요.",
+    "example": "if n >= 8: print(\"금\")\nelif n >= 5: print(\"은\")\nelse: print(\"동\")",
+    "guide": "elif는 앞에서 뽑히지 않았을 때만 다음 조건을 살펴요. 6점은 은이에요.",
+    "question": "9점이면 무슨 배지를 받나요?",
+    "choices": [
+      "금과 은",
+      "금만",
+      "은만"
+    ],
+    "answer": "금만",
+    "why": "첫 조건이 맞으면 뒤의 elif와 else는 건너뛰어요."
+  },
+  "ConditionBranches": {
+    "story": "원숭이가 서로 다른 두 가게에서 도장을 받아요.",
+    "example": "if n >= 2: print(\"잎\")\nif n >= 4: print(\"꽃\")",
+    "guide": "따로 쓴 두 if는 각각 검사해요. 5개면 두 도장을 받아요.",
+    "question": "두 번째 if를 elif로 바꿨어요. 5개라면?",
+    "choices": [
+      "꽃만",
+      "잎과 꽃",
+      "잎만"
+    ],
+    "answer": "잎만",
+    "why": "첫 조건에서 잎을 받았으니 이어진 elif는 검사하지 않아요."
+  },
+  "IntroducingOr": {
+    "story": "강을 건널 때 뗏목이나 배 중 하나만 있어도 돼요.",
+    "example": "raft or boat",
+    "guide": "or는 양쪽 중 한쪽이라도 참이면 참이에요.",
+    "question": "뗏목은 없고 배는 있어요. False or True는?",
+    "choices": [
+      "False",
+      "둘 다 있어야 판단 가능",
+      "True"
+    ],
+    "answer": "True",
+    "why": "배 하나로도 건널 수 있어요."
+  },
+  "IntroducingAnd": {
+    "story": "밤 탐험에는 등불도 지도도 꼭 있어야 해요.",
+    "example": "lamp and map_ready",
+    "guide": "and는 두 조건이 모두 참일 때만 참이에요.",
+    "question": "등불만 챙겼어요. True and False는?",
+    "choices": [
+      "True",
+      "등불만 검사해요",
+      "False"
+    ],
+    "answer": "False",
+    "why": "지도가 없어서 아직 출발할 수 없어요."
+  },
+  "IntroducingNotPage": {
+    "story": "아기 박쥐는 낮이 아닐 때만 날아요.",
+    "example": "not True → False",
+    "guide": "not은 참과 거짓을 뒤집어요.",
+    "question": "낮이 아니어서 day가 False라면 not day는?",
+    "choices": [
+      "False",
+      "True",
+      "낮"
+    ],
+    "answer": "True",
+    "why": "거짓을 한 번 뒤집으면 참이에요."
+  },
+  "ConditionRules": {
+    "story": "사슴이 보석 세 개부터 다섯 개까지 가진 친구만 초대했어요.",
+    "example": "3 <= n and n <= 5",
+    "guide": "양 끝의 수도 포함해요. 2는 탈락하고 3은 들어가요.",
+    "question": "실수로 n < 5라고 적은 문을 찾아낼 시험 값은?",
+    "choices": [
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": "5",
+    "why": "5를 넣을 때만 상한의 등호 유무가 드러나요."
+  },
+  "IntroducingLists": {
+    "story": "삐리가 주운 깃털을 순서대로 한 상자에 넣어요.",
+    "example": "colors = [\"빨강\", \"파랑\"]",
+    "guide": "대괄호 안에 쉼표로 나열한 값들이 리스트예요. 같은 것도 여러 번 담아요.",
+    "question": "노랑, 노랑, 초록 순서로 주웠어요. 맞는 기록은?",
+    "choices": [
+      "[\"노랑\", \"초록\"]",
+      "[\"노랑\", \"노랑\", \"초록\"]",
+      "[\"초록\", \"노랑\", \"노랑\"]"
+    ],
+    "answer": "[\"노랑\", \"노랑\", \"초록\"]",
+    "why": "중복과 순서를 모두 지켜야 해요."
+  },
+  "ListPositions": {
+    "story": "꼬마 뱀이 첫 돌에 0이라고 적었어요. 그다음은 1이에요.",
+    "example": "a = [\"집\", \"강\", \"숲\"]\na[1] → 강",
+    "guide": "자리 번호는 0부터라서 세 항목의 마지막 번호는 2예요.",
+    "question": "목록 뒤에 산을 붙였어요. 산의 자리 번호는?",
+    "choices": [
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "why": "네 번째 항목의 번호는 0부터 세면 3이에요."
+  },
+  "ListSlices": {
+    "story": "발자국 네 개 중 앞의 두 개만 본떠요.",
+    "example": "a = [3, 5, 7, 9]\na[0:2] → [3, 5]",
+    "guide": "시작 번호는 넣고 끝 번호 앞에서 멈춰요.",
+    "question": "a[1:3]에 남는 발자국은?",
+    "choices": [
+      "[3, 5]",
+      "[5, 7]",
+      "[5, 7, 9]"
+    ],
+    "answer": "[5, 7]",
+    "why": "1번과 2번을 가져오고 3번은 빼요."
+  },
+  "ListUpdates": {
+    "story": "두 번째 다리 판자가 부서져 새 나무로 갈아요.",
+    "example": "a = [2, 4, 6]\na[1] = 8",
+    "guide": "1번 자리의 4만 8로 바뀌어요.",
+    "question": "이어서 a[0] = 5를 하면?",
+    "choices": [
+      "[2, 5, 6]",
+      "[5, 8, 6]",
+      "[5, 4, 6]"
+    ],
+    "answer": "[5, 8, 6]",
+    "why": "앞서 고친 두 번째 판자는 그대로예요."
+  },
+  "ListAppend": {
+    "story": "개미 행렬의 맨 뒤에 새 친구들이 찾아왔어요.",
+    "example": "a = [1]\na.append(2) → [1, 2]",
+    "guide": "append는 한 항목을 뒤에 붙여요. +는 두 목록을 이어 붙여요.",
+    "question": "지금 [1, 2]에 3과 4를 각각 이어 붙인 새 목록은?",
+    "choices": [
+      "a + [4, 3]",
+      "a + [[3, 4]]",
+      "a + [3, 4]"
+    ],
+    "answer": "a + [3, 4]",
+    "why": "대괄호를 한 겹 더 쓰면 두 수가 한 묶음으로 들어가요."
+  },
+  "ListRemoval": {
+    "story": "같은 무늬의 구슬 두 개 중 뒤쪽 것만 빼야 해요.",
+    "example": "a = [5, 2, 5]\na.remove(5) → [2, 5]",
+    "guide": "remove는 처음 만난 값을, pop은 지정한 자리의 항목을 빼요.",
+    "question": "원래 [5, 2, 5]에서 마지막 5만 빼려면?",
+    "choices": [
+      "a.remove(5)",
+      "a.pop(0)",
+      "a.pop(2)"
+    ],
+    "answer": "a.pop(2)",
+    "why": "마지막 구슬은 2번 자리에 있어요."
+  },
+  "ListRules": {
+    "story": "배에 탄 순서가 자꾸 바뀌어 선장이 명단을 다시 적어요.",
+    "example": "a = [2, 3]\na.append(4)\na.pop(0)",
+    "guide": "4가 끝에 타고 첫 손님이 내려서 [3, 4]가 돼요.",
+    "question": "[7, 8]에서 같은 두 동작을 하면?",
+    "choices": [
+      "[7, 4]",
+      "[4, 8]",
+      "[8, 4]"
+    ],
+    "answer": "[8, 4]",
+    "why": "끝에 4를 붙인 후 맨 앞의 7을 빼요."
+  },
+  "IntroducingForLoops": {
+    "story": "앵무가 매일 친구 이름을 한 번씩 불러요.",
+    "example": "for name in [\"토토\", \"삐리\"]:\n    print(name)",
+    "guide": "for는 목록에서 하나씩 꺼내 name에 담고 안쪽 일을 해요.",
+    "question": "목록을 [\"루\", \"루\", \"나\"]로 바꿨어요. 두 번째로 부를 이름은?",
+    "choices": [
+      "나",
+      "루",
+      "name"
+    ],
+    "answer": "루",
+    "why": "같은 이름도 목록에 나온 횟수만큼 불러요."
+  },
+  "Indentation": {
+    "story": "딱따구리가 나무마다 톡 두드린 뒤 마지막에만 인사해요.",
+    "example": "for tree in [1, 2]:\n    print(\"톡\")\nprint(\"안녕\")",
+    "guide": "들여쓴 톡은 두 번, 밖에 쓴 안녕은 한 번 나와요.",
+    "question": "안녕도 톡과 같은 깊이로 들여쓰면 어떤 순서일까요?",
+    "choices": [
+      "톡 톡 안녕",
+      "톡 톡 안녕 안녕",
+      "톡 안녕 톡 안녕"
+    ],
+    "answer": "톡 안녕 톡 안녕",
+    "why": "한 나무에서 두 일을 모두 마친 뒤 다음 나무로 가요."
+  },
+  "LoopRange": {
+    "story": "징검다리에 시작과 끝을 표시했어요.",
+    "example": "list(range(2, 5)) → [2, 3, 4]",
+    "guide": "range는 시작 번호부터 끝 번호 직전까지 차례로 내줘요.",
+    "question": "3, 4, 5번 돌만 밟으려면?",
+    "choices": [
+      "range(3, 6)",
+      "range(3, 5)",
+      "range(2, 6)"
+    ],
+    "answer": "range(3, 6)",
+    "why": "마지막으로 밟을 5보다 하나 큰 6을 끝에 써요."
+  },
+  "LoopConditions": {
+    "story": "반딧불이가 밝기 3 이상일 때만 신호를 보내요.",
+    "example": "for n in [1, 3]:\n    if n >= 3: print(n)",
+    "guide": "매번 새로 꺼낸 수로 다시 검사해서 3만 보여요.",
+    "question": "[4, 1, 3]이라면 차례로 무엇을 보여 줄까요?",
+    "choices": [
+      "4만",
+      "4, 3",
+      "4, 1, 3"
+    ],
+    "answer": "4, 3",
+    "why": "1은 건너뛰어도 그다음 3은 다시 검사해요."
+  },
+  "LoopCounts": {
+    "story": "원숭이 장수가 큰 열매의 개수와 무게를 따로 적어요.",
+    "example": "[2, 5, 6]에서 5 이상 → 2개, 합계 11",
+    "guide": "개수에는 1씩, 무게에는 실제 값을 더해요.",
+    "question": "[7, 1, 5]에서 5 이상인 열매만 세면?",
+    "choices": [
+      "2개, 합계 12",
+      "3개, 합계 13",
+      "12개, 합계 2"
+    ],
+    "answer": "2개, 합계 12",
+    "why": "7과 5가 남아요. 몇 개인지와 몇 킬로인지 나눠 봐요."
+  },
+  "BuildingNewLists": {
+    "story": "마법 거울을 지나면 씨앗 수가 두 배가 돼요.",
+    "example": "out = []\nfor n in [1, 3]:\n    out.append(n * 2)",
+    "guide": "빈 목록에 바꾼 값을 하나씩 붙이면 [2, 6]이 돼요.",
+    "question": "[2, 0, 4]를 통과시키면?",
+    "choices": [
+      "[4, 8]",
+      "[4, 0, 8]",
+      "[2, 0, 4, 2, 0, 4]"
+    ],
+    "answer": "[4, 0, 8]",
+    "why": "0도 두 배로 바꾼 결과를 한 칸 차지해요."
+  },
+  "ListFiltering": {
+    "story": "그물에 작은 물고기는 통과시키고 큰 물고기만 모아요.",
+    "example": "out = []\nfor n in [1, 4]:\n    if n > 2: out.append(n)",
+    "guide": "조건을 만족한 값만 그대로 남겨요. 여기서는 [4]예요.",
+    "question": "[3, 2, 5, 3]에서 같은 그물에 남는 값은?",
+    "choices": [
+      "[3, 2, 5, 3]",
+      "[3, 5, 3]",
+      "[3, 5]"
+    ],
+    "answer": "[3, 5, 3]",
+    "why": "2는 기준보다 크지 않고 두 번 나온 3은 모두 남아요."
+  },
+  "LoopRules": {
+    "story": "돌을 골라 색칠하는 기계가 순서를 잊었어요.",
+    "example": "[1, 3] → 2보다 큰 돌만 → 두 배 → [6]",
+    "guide": "먼저 원래 크기로 고르고 남은 돌을 두 배로 바꿔요.",
+    "question": "[2, 4]를 같은 순서로 처리하면?",
+    "choices": [
+      "[4, 8]",
+      "[4]",
+      "[8]"
+    ],
+    "answer": "[8]",
+    "why": "2는 두 배로 바꾸기 전에 이미 빠져요."
+  },
+  "Bridge16_01Exceptions": {
+    "story": "숲의 저울이 숫자 대신 잎사귀 글자를 받았어요.",
+    "example": "try:\n    n = int(\"잎\")\nexcept ValueError:\n    n = 0",
+    "guide": "정수로 바꿀 수 없어 ValueError가 나면 아래쪽 대체 명령을 실행해요.",
+    "question": "\"잎\" 대신 \"7\"을 넣으면 n은?",
+    "choices": [
+      "0",
+      "ValueError",
+      "7"
+    ],
+    "answer": "7",
+    "why": "변환이 성공하면 except 부분은 건너뛰어요."
+  },
+  "Bridge15_01WriteFile": {
+    "story": "올빼미가 어제의 일지를 지우지 않고 오늘의 한 줄을 덧붙이려 해요.",
+    "example": "open(\"일지.txt\", \"w\")",
+    "guide": "w는 새로 쓰고 a는 기존 내용 끝에 이어 써요.",
+    "question": "어제의 내용을 남기려면 어떤 모드를 쓸까요?",
+    "choices": [
+      "\"w\"",
+      "\"a\"",
+      "\"r\""
+    ],
+    "answer": "\"a\"",
+    "why": "r은 읽기예요. a로 열어 끝에 더해요."
+  },
+  "Bridge15_02ReadFile": {
+    "story": "아침에 토토가 어젯밤 수첩을 다시 펼쳐요.",
+    "example": "with open(\"밤.txt\", \"r\") as f:\n    note = f.read()",
+    "guide": "r로 읽기 시작하고 read()로 파일 내용을 글로 가져와요.",
+    "question": "파일에 숫자 4 한 글자만 있어요. note의 값은?",
+    "choices": [
+      "\"4\"",
+      "4",
+      "\"밤.txt\""
+    ],
+    "answer": "\"4\"",
+    "why": "읽어 온 내용은 글이에요. 계산하려면 먼저 정수로 바꿔요."
+  },
+  "IntroducingDictionaries": {
+    "story": "토토가 동물마다 좋아하는 간식을 이름표에 적어요.",
+    "example": "food = {\"새\": \"콩\"}",
+    "guide": "딕셔너리는 찾을 이름인 키와 그에 대응하는 값을 짝지어요.",
+    "question": "토끼의 간식을 당근으로 찾을 수 있는 짝은?",
+    "choices": [
+      "{\"토끼\": \"당근\"}",
+      "{\"당근\": \"토끼\"}",
+      "[\"토끼\", \"당근\"]"
+    ],
+    "answer": "{\"토끼\": \"당근\"}",
+    "why": "찾을 이름을 콜론 앞에 써요."
+  },
+  "DictLookup": {
+    "story": "앵무가 색깔별로 모은 깃털 수를 물어봐요.",
+    "example": "d = {\"빨강\": 2, \"파랑\": 7}\nd[\"빨강\"] → 2",
+    "guide": "딕셔너리에서는 자리 번호 대신 키로 값을 찾아요.",
+    "question": "파란 깃털 수를 찾으려면?",
+    "choices": [
+      "d[1]",
+      "d[7]",
+      "d[\"파랑\"]"
+    ],
+    "answer": "d[\"파랑\"]",
+    "why": "기록의 이름인 파랑으로 찾으면 7이 나와요."
+  },
+  "DictUpdate": {
+    "story": "비가 오자 수위 기록을 고쳐요.",
+    "example": "d = {\"강\": 2}\nd[\"강\"] = 5",
+    "guide": "같은 키에 다시 넣으면 값이 바뀌고 새 키면 짝이 늘어요.",
+    "question": "이어서 d[\"호수\"] = 3을 하면?",
+    "choices": [
+      "{\"강\": 2, \"호수\": 3}",
+      "{\"호수\": 3}",
+      "{\"강\": 5, \"호수\": 3}"
+    ],
+    "answer": "{\"강\": 5, \"호수\": 3}",
+    "why": "강의 새 값은 남고 호수 기록이 더 생겨요."
+  },
+  "DictDefaults": {
+    "story": "열매 가게에서 한 번도 받지 않은 주문을 물어봐요.",
+    "example": "d = {\"콩\": 0}\nd.get(\"밤\", 9) → 9",
+    "guide": "get은 키가 없을 때만 대신 쓸 값을 돌려줘요.",
+    "question": "d.get(\"콩\", 9)의 결과는?",
+    "choices": [
+      "0",
+      "9",
+      "콩"
+    ],
+    "answer": "0",
+    "why": "콩은 기록이 있고 그 값이 0이에요."
+  },
+  "DictIteration": {
+    "story": "숲의 우체부가 집집마다 편지를 꺼내요.",
+    "example": "d = {\"집\": 2, \"굴\": 3}\nfor k in d: print(k)",
+    "guide": "딕셔너리를 그대로 돌면 키인 집과 굴이 나와요.",
+    "question": "편지 수인 2와 3을 출력하려면 반복 안에 무엇을 쓸까요?",
+    "choices": [
+      "print(d[k])",
+      "print(k)",
+      "print(d)"
+    ],
+    "answer": "print(d[k])",
+    "why": "지금 키를 대괄호에 넣으면 그 집의 수가 나와요."
+  },
+  "DictCounts": {
+    "story": "탐험대가 지나가는 새마다 한 획씩 그어요.",
+    "example": "d = {}\nfor k in [\"새\", \"새\"]:\n    d[k] = d.get(k, 0) + 1",
+    "guide": "처음이면 0부터, 두 번째면 이전 횟수에 1을 더해요.",
+    "question": "빈 기록에서 새, 곰, 새, 새 순으로 만나면 d[\"새\"]는?",
+    "choices": [
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "why": "곰 차례에는 새 기록이 달라지지 않아요."
+  },
+  "DictFilter": {
+    "story": "구조대가 물이 모자란 집 이름만 적어요.",
+    "example": "d = {\"굴\": 1, \"집\": 4}\nfor k in d:\n    if d[k] < 3: print(k)",
+    "guide": "값이 3보다 작을 때만 키를 적어서 굴이 남아요.",
+    "question": "{\"섬\": 3, \"산\": 2}라면 무엇이 나올까요?",
+    "choices": [
+      "섬",
+      "2",
+      "산"
+    ],
+    "answer": "산",
+    "why": "비교에는 값을 쓰고 출력에는 이름을 써요."
+  },
+  "DictAmounts": {
+    "story": "삐리가 간식값을 계산해요. 종류마다 가격이 달라요.",
+    "example": "수량[\"콩\"] × 가격[\"콩\"] → 3 × 2 = 6",
+    "guide": "같은 이름의 수량과 한 개 가격을 곱해요.",
+    "question": "콩 3개는 개당 2원, 밤 2개는 개당 5원이에요. 총액은?",
+    "choices": [
+      "35원",
+      "16원",
+      "12원"
+    ],
+    "answer": "16원",
+    "why": "콩값 6원과 밤값 10원을 더해요."
+  },
+  "NestedLookup": {
+    "story": "바구니 안에 작은 바구니가 또 있어요.",
+    "example": "a = [[2, 4], [6, 8]]\na[1][0] → 6",
+    "guide": "첫 번호로 묶음을, 다음 번호로 그 안의 항목을 골라요.",
+    "question": "첫 묶음의 두 번째 수 4를 꺼내려면?",
+    "choices": [
+      "a[1][0]",
+      "a[1][1]",
+      "a[0][1]"
+    ],
+    "answer": "a[0][1]",
+    "why": "두 번 모두 0부터 세요."
+  },
+  "NestedIteration": {
+    "story": "다람쥐가 나무별로 열린 열매를 하나씩 살펴봐요.",
+    "example": "for row in [[1, 2], [3]]:\n    for n in row: print(n)",
+    "guide": "안쪽 반복이 한 나무를 다 본 뒤 바깥 반복이 다음 나무로 가요.",
+    "question": "[[5], [], [2, 1]]을 만나면 어떤 순서인가요?",
+    "choices": [
+      "5, 0, 2, 1",
+      "5, 2",
+      "5, 2, 1"
+    ],
+    "answer": "5, 2, 1",
+    "why": "빈 묶음에는 꺼낼 값이 없어 그대로 지나가요."
+  },
+  "NestedTotals": {
+    "story": "배 두 척의 짐을 따로 재고 전체 무게도 적어요.",
+    "example": "[[2, 1], [4]] → 배별 [3, 4] → 전체 7",
+    "guide": "배를 바꿀 때 배별 합계만 0으로 되돌려요.",
+    "question": "[[3, 2], [1, 1]]의 배별 합계는?",
+    "choices": [
+      "[5, 7]",
+      "[7]",
+      "[5, 2]"
+    ],
+    "answer": "[5, 2]",
+    "why": "첫 배의 5가 둘째 배로 넘어가면 안 돼요."
+  },
+  "RecordPaths": {
+    "story": "토토의 주소 쪽지 속에 작은 집 쪽지가 들어 있어요.",
+    "example": "d = {\"집\": {\"층\": 2}}\nd[\"집\"][\"층\"] → 2",
+    "guide": "바깥쪽 이름부터 순서대로 찾아가요.",
+    "question": "{\"가방\": {\"콩\": 4}}에서 콩 수를 찾으려면?",
+    "choices": [
+      "d[\"가방\"][\"콩\"]",
+      "d[\"콩\"][\"가방\"]",
+      "d[0][\"콩\"]"
+    ],
+    "answer": "d[\"가방\"][\"콩\"]",
+    "why": "먼저 가방을 연 다음 콩을 찾아요."
+  },
+  "RecordLists": {
+    "story": "구조대 명단에 친구 한 명당 한 장씩 카드가 있어요.",
+    "example": "a = [{\"이름\":\"루\"}, {\"이름\":\"나\"}]\na[0][\"이름\"] → 루",
+    "guide": "목록에서 카드를 고르고 그 안에서 이름을 찾아요.",
+    "question": "둘째 친구 이름을 꺼내려면?",
+    "choices": [
+      "a[2][\"이름\"]",
+      "a[1][\"이름\"]",
+      "a[\"이름\"][1]"
+    ],
+    "answer": "a[1][\"이름\"]",
+    "why": "둘째 카드는 1번이에요."
+  },
+  "JsonRead": {
+    "story": "섬에서 보낸 편지가 한 줄의 글로 도착했어요.",
+    "example": "import json\na = json.loads('[2, 4]')",
+    "guide": "json 도구의 loads는 JSON 글을 파이썬 값으로 풀어요. 여기서는 목록이에요.",
+    "question": "json.loads('[7, 8]')[0]의 값은?",
+    "choices": [
+      "\"[\"",
+      "8",
+      "7"
+    ],
+    "answer": "7",
+    "why": "먼저 목록으로 풀고 맨 앞 수를 꺼내요."
+  },
+  "JsonPaths": {
+    "story": "지도 상자 속 섬 목록에서 선착장 이름을 찾아야 해요.",
+    "example": "d = {\"섬\": [{\"항구\": \"별\"}]}\nd[\"섬\"][0][\"항구\"] → 별",
+    "guide": "이름, 자리, 이름 순으로 세 번 찾아가요.",
+    "question": "두 번째 섬의 항구를 찾는 경로는?",
+    "choices": [
+      "d[1][\"섬\"][\"항구\"]",
+      "d[\"섬\"][1][\"항구\"]",
+      "d[\"섬\"][\"항구\"][1]"
+    ],
+    "answer": "d[\"섬\"][1][\"항구\"]",
+    "why": "섬 목록 안에서 두 번째 기록부터 골라요."
+  },
+  "JsonWrite": {
+    "story": "다른 섬으로 보낼 신호를 JSON 글로 바꿔요.",
+    "example": "json.dumps([True]) → '[true]'",
+    "guide": "dumps는 값을 JSON 글로 만들어요. 참과 거짓은 소문자로 적혀요.",
+    "question": "[False, 2]를 JSON으로 바꾼 글의 내용은?",
+    "choices": [
+      "[false, 2]",
+      "[False, 2]",
+      "[\"false\", 2]"
+    ],
+    "answer": "[false, 2]",
+    "why": "거짓을 나타내는 false에는 따옴표가 없어요."
+  },
+  "JsonRules": {
+    "story": "정찰대가 JSON 보고서를 풀고 구조 요청만 세요.",
+    "example": "[{\"help\": true}, {\"help\": false}] → 요청 1건",
+    "guide": "요청 값이 참인 기록만 남긴 뒤 개수를 세요.",
+    "question": "세 기록의 help가 false, true, true 순이에요. 요청 수는?",
+    "choices": [
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "2",
+    "why": "전체 보고서 수에서 요청이 아닌 첫 기록을 빼요."
+  },
+  "DefiningFunctions": {
+    "story": "토토가 두 번 울리는 종소리에 이름을 붙여요.",
+    "example": "def bell():\n    print(\"딩\")\n    print(\"동\")",
+    "guide": "def는 할 일을 기억해요. bell()이라고 불러야 딩과 동이 울려요.",
+    "question": "bell()을 두 번 부르면 출력은 몇 줄인가요?",
+    "choices": [
+      "2줄",
+      "4줄",
+      "6줄"
+    ],
+    "answer": "4줄",
+    "why": "정의하는 동안에는 울리지 않고 부를 때마다 두 줄씩 나와요."
+  },
+  "FunctionArguments": {
+    "story": "앵무가 건네받은 이름을 그대로 불러 줘요.",
+    "example": "def call(name):\n    print(name)\ncall(\"삐리\")",
+    "guide": "괄호에 넣어 보낸 삐리를 함수 안에서 name으로 받아요.",
+    "question": "call(\"토토\")를 한 번 더 실행하면 새로 출력되는 글은?",
+    "choices": [
+      "name",
+      "삐리",
+      "토토"
+    ],
+    "answer": "토토",
+    "why": "함수를 새로 부르면 이번에 건넨 값이 들어가요."
+  },
+  "ReturningValuesFromFunctions": {
+    "story": "두 배로 불려 주는 우물이 있어요. 받은 물을 다시 쓸 수 있죠.",
+    "example": "def twice(n):\n    return n * 2\ntwice(3) → 6",
+    "guide": "return은 부른 곳에 결과를 돌려줘요.",
+    "question": "twice(4) + 1은 얼마일까요?",
+    "choices": [
+      "10",
+      "9",
+      "8"
+    ],
+    "answer": "9",
+    "why": "먼저 8을 돌려받고 나서 1을 더해요."
+  },
+  "FunctionOutput": {
+    "story": "신호새가 숫자를 외쳤어요. 그런데 배달 상자는 비어 있어요.",
+    "example": "def signal():\n    print(3)\nx = signal()",
+    "guide": "화면에는 3이 보여도 return이 없어 x에는 값이 없다는 뜻의 None이 들어가요.",
+    "question": "3을 x에 돌려주려면 print(3)을 무엇으로 바꿀까요?",
+    "choices": [
+      "return 3",
+      "print(\"3\")",
+      "3 + 0"
+    ],
+    "answer": "return 3",
+    "why": "계산하거나 보여 주기만 하면 호출한 곳에 3이 전달되지 않아요."
+  },
+  "MoreOnReturn": {
+    "story": "정찰견이 처음 찾은 큰 발자국 하나만 보고 돌아와요.",
+    "example": "def find(a):\n    for n in a:\n        if n > 3: return n",
+    "guide": "return을 만나면 뒤에 값이 남아도 함수가 끝나요.",
+    "question": "find([2, 5, 9])가 돌려주는 수는?",
+    "choices": [
+      "9",
+      "2",
+      "5"
+    ],
+    "answer": "5",
+    "why": "처음 조건을 만족하는 5에서 바로 돌아와요."
+  },
+  "FunctionScope": {
+    "story": "집과 오두막에 같은 이름의 상자가 하나씩 있어요.",
+    "example": "n = 7\ndef hide():\n    n = 2\nhide()",
+    "guide": "함수 안에서 새로 담은 n은 그 함수 안에서만 쓰여요.",
+    "question": "함수 밖에서 print(n)을 하면?",
+    "choices": [
+      "2",
+      "7",
+      "9"
+    ],
+    "answer": "7",
+    "why": "바깥 상자의 7은 그대로예요."
+  },
+  "FunctionDefaults": {
+    "story": "배에 오를 때 자리를 말하지 않으면 앞자리를 줘요.",
+    "example": "def seat(place=\"앞\"):\n    return place",
+    "guide": "괄호를 비우면 기본값 앞을 써요. 이름으로 값을 지정할 수도 있어요.",
+    "question": "seat(place=\"뒤\")는 무엇을 돌려주나요?",
+    "choices": [
+      "뒤",
+      "앞",
+      "place"
+    ],
+    "answer": "뒤",
+    "why": "직접 건넨 값이 있을 때는 그 값을 써요."
+  },
+  "CallingFunctionsWithinFunctions": {
+    "story": "두 요정이 차례로 열매를 불려 줘요.",
+    "example": "plus(n)은 n + 1을, twice(n)은 n * 2를 돌려줘요.\ntwice(plus(2)) → 6",
+    "guide": "가장 안쪽 함수의 결과를 바깥 함수에 건네요.",
+    "question": "plus(twice(3))의 결과는?",
+    "choices": [
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": "7",
+    "why": "안쪽에서 6을 받고 밖에서 1을 더해요."
+  },
+  "FunctionCollections": {
+    "story": "새들이 먹이 상자를 통째로 전달해요.",
+    "example": "def feed(d):\n    return sum(d[\"콩\"])",
+    "guide": "딕셔너리에서 콩 목록을 꺼낸 뒤 sum으로 수를 전부 더해요.",
+    "question": "feed({\"콩\": [2, 5], \"밤\": [4]})는?",
+    "choices": [
+      "7",
+      "11",
+      "2"
+    ],
+    "answer": "7",
+    "why": "콩에 연결된 두 수만 더해요."
+  },
+  "KeyboardInput": {
+    "story": "문지기가 키보드로 받은 나이를 내년 나이로 바꾸려 해요.",
+    "example": "age = input()",
+    "guide": "input은 숫자를 눌러도 글을 돌려줘요. int로 정수로 바꿀 수 있어요.",
+    "question": "8을 입력했어요. 내년 나이 9를 계산하려면?",
+    "choices": [
+      "age + \"1\"",
+      "int(age) + 1",
+      "age + 1"
+    ],
+    "answer": "int(age) + 1",
+    "why": "글끼리 붙이면 81이 되고 글과 수는 바로 더할 수 없어요."
+  },
+  "FormattedOutput": {
+    "story": "앵무가 매일 달라지는 열매 수를 방송해요.",
+    "example": "n = 3\nprint(f\"오늘 {n}개\")",
+    "guide": "문자열 앞에 f를 붙이면 중괄호 안의 값을 넣어서 오늘 3개라고 보여 줘요.",
+    "question": "n = 5일 때 f\"내일 {n + 1}개\"는?",
+    "choices": [
+      "내일 5개",
+      "내일 {n + 1}개",
+      "내일 6개"
+    ],
+    "answer": "내일 6개",
+    "why": "중괄호 안의 식을 계산한 뒤 글에 넣어요."
+  },
+  "OwnModules": {
+    "story": "지도 그리는 도구를 다른 파일에 보관했어요.",
+    "example": "from trail import draw",
+    "guide": "trail.py 안의 draw를 가져와 draw()로 부를 수 있어요.",
+    "question": "같은 폴더의 river.py 안에 있는 cross를 바로 쓰려면?",
+    "choices": [
+      "from river import cross",
+      "from cross import river",
+      "import cross.py"
+    ],
+    "answer": "from river import cross",
+    "why": "from 뒤에는 파일 이름에서 .py를 뺀 이름이 와요."
+  },
+  "ProgramEntry": {
+    "story": "공연장을 빌리기만 했는데 음악이 자동으로 울리면 곤란해요.",
+    "example": "if __name__ == \"__main__\":\n    play()",
+    "guide": "파일을 직접 실행할 때만 이 조건이 맞아요.",
+    "question": "다른 파일에서 이 파일을 import만 하면 위의 play()는?",
+    "choices": [
+      "한 번 실행돼요",
+      "두 번 실행돼요",
+      "실행되지 않아요"
+    ],
+    "answer": "실행되지 않아요",
+    "why": "가져올 때는 모듈 이름이 __main__이 아니에요."
+  },
+  "TestingFunctions": {
+    "story": "열매를 두 배로 만드는 기계가 실수로 2만 더해요.",
+    "example": "2 × 2 = 4, 2 + 2 = 4",
+    "guide": "입력 2에서는 올바른 계산과 고장 난 계산이 같아 보여요.",
+    "question": "고장을 잡아내는 입력과 올바른 기대값은?",
+    "choices": [
+      "2를 넣어 4 기대",
+      "3을 넣어 6 기대",
+      "3을 넣어 5 기대"
+    ],
+    "answer": "3을 넣어 6 기대",
+    "why": "3일 때 6을 기대하지만 고장 난 기계는 5를 줘요."
+  },
+  "ReadingErrors": {
+    "story": "발자국을 따라가 멈춘 까닭을 찾아요.",
+    "example": "main → pack → int(\"잎\")\nValueError: invalid literal for int()",
+    "guide": "오류 맨 아래에서 종류를 보고 위쪽에서 문제가 생긴 줄을 찾아요.",
+    "question": "main → share → 5 / 0 뒤에 ZeroDivisionError가 났어요. 먼저 살펴볼 식은?",
+    "choices": [
+      "share 안의 5 / 0",
+      "main의 이름",
+      "오류를 보여 주는 글꼴"
+    ],
+    "answer": "share 안의 5 / 0",
+    "why": "맨 안쪽 호출에서 0으로 나누려 한 줄부터 확인해요."
+  }
+}

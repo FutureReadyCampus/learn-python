@@ -1,0 +1,30 @@
+name: 교재 오류와 개선 제안
+description: 문제 번호와 관찰한 동작을 남겨 주세요.
+title: "[교재] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        같은 제안이 [열린 이슈](https://github.com/FutureReadyCampus/learn-python/issues)에 있는지 먼저 찾아보세요.
+        로그인 정보, 학생 이름, 실제 제출 기록은 올리지 마세요. 예시는 가상의 값으로 바꿔 주세요.
+  - type: input
+    id: location
+    attributes:
+      label: 어느 수업인가요?
+      placeholder: Python Quest B1-2 또는 Problem Solving with Python 4장 2강 5단계
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 어떤 점이 불편했나요?
+      description: 같은 상황을 다시 만드는 순서와 실제 결과를 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 어떤 결과를 기대했나요?
+      description: 가능하면 그 이유도 한 줄 적어 주세요.
+    validations:
+      required: true

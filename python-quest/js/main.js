@@ -155,7 +155,7 @@ const solvedCount=levels=>levels.filter(level=>solved.has(level.id)).length;
 const firstBoardStep='/chapter/1/lesson/1/step/1';
 const boardBase=location.pathname.startsWith('/python-quest-assets/')
   ? '/problem-solving-with-python' : 'https://learn.futurereadycampus.com/problem-solving-with-python';
-const boardHref=boardBase+firstBoardStep;
+const boardHref=boardBase+firstBoardStep+'?jungle=1';
 for(const link of document.querySelectorAll('.board-link'))link.href=boardHref;
 
 function nextLessonIndex(index){

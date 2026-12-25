@@ -1,6 +1,14 @@
 'use strict';
 /* ───────── 상태 ───────── */
-const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const embeddedInLearn=window.parent!==window&&location.pathname==='/python-quest-assets/index.html';
+// Learn의 로컬 stage 미리보기에서는 이 문서를 닫을 때 진도와 코드를 함께 버려요.
+const stagePreview = embeddedInLearn && location.hostname === '127.0.0.1'
+  && document.cookie.split('; ').includes('learn-python-stage=1');
+const previewData = new Map();
+const store = stagePreview ? {
+  get(key, fallback) { return previewData.get(key) ?? fallback },
+  set(key, value) { previewData.set(key, value) }
+} : {get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let li=0,lv=LEVELS[0],view,running=false,ctl={abort:false},nid=1,unlocked=0;
 let caseIndex=0,caseResults=[],pendingReplay=null;
 function readSolved(){
@@ -14,9 +22,8 @@ const resumeIndex=firstUnsolved();
 li=resumeIndex<0?unlocked:resumeIndex;
 let ADMIN=store.get('bp-admin','0')=='1';
 const linkedLesson=new URLSearchParams(location.search).get('lesson');
-const embeddedInLearn=window.parent!==window&&location.pathname==='/python-quest-assets/index.html';
 let showLinkedLesson=false;
-const U=()=>ADMIN?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
+const U=()=>(stagePreview||ADMIN)?LEVELS.length-1:unlocked;       // 관리자 모드에서는 모든 잠금이 없어요
 const exData={};window.exOn=false;                   // 유닛 설명 데이터와 설명 화면 여부 (js/explain.js)
 const F=(n,...a)=>fx[n]?fx[n](...a):wait(90);   // WebGL이 없으면 연출 없이 잠깐 쉬어요
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
@@ -167,6 +174,7 @@ function nextLessonIndex(index){
 /* follow=true 는 다른 페이지로 갈 때만: 그때만 현재 항목이 보이게 사이드바를 움직여요 (유닛을 펴고 접을 때는 스크롤을 그대로 둬요) */
 function renderChips(follow=false){
   const count=solvedCount(LEVELS);
+  $('#progress').hidden=stagePreview;
   $('#progress').textContent=`전체 ${count}/${LEVELS.length}문제 완료`;
   $('.sh .board-link').hidden=count!==LEVELS.length;
   const box=$('#sl'),keep=box.scrollTop;
@@ -176,11 +184,11 @@ function renderChips(follow=false){
   box.innerHTML=COURSES.map((s,k)=>{
     const total=s.to-s.from+1,n=solvedCount(LEVELS.slice(s.from,s.to+1));
     let un=0;
-    let h=`<div class="sg${s==cur?' on':''}"><span><em>COURSE ${k+1} · ${s.en.toUpperCase()}</em>${s.name}</span><span>코드 · ${n}/${total}</span></div>`;
+    let h=`<div class="sg${s==cur?' on':''}"><span><em>COURSE ${k+1} · ${s.en.toUpperCase()}</em>${s.name}</span>${stagePreview?'':'<span>코드 · '+n+'/'+total+'</span>'}</div>`;
     for(let i=s.from;i<=s.to;){
       const u=LEVELS[i].unit;let j=i;while(j<=s.to&&LEVELS[j].unit==u)j++;
       const open=openUnits.has(u),done=LEVELS.slice(i,j).filter(L=>solved.has(L.id)).length;
-      un++;h+=`<button class="uh${open?' open':''}${u==curUnit?' cur':''}" data-uh="${u}" aria-expanded="${open}">${CHEV}${FOLDER}<b><em class="un">Unit ${un}</em>${UNITS[u]||u}</b><small>${done}/${j-i}</small></button>`;
+      un++;h+=`<button class="uh${open?' open':''}${u==curUnit?' cur':''}" data-uh="${u}" aria-expanded="${open}">${CHEV}${FOLDER}<b><em class="un">Unit ${un}</em>${UNITS[u]||u}</b>${stagePreview?'':'<small>'+done+'/'+(j-i)+'</small>'}</button>`;
       if(open){
         h+='<div class="ub">';let pg=0;
         const unitUnlocked=unitLimit(i,j);
@@ -385,7 +393,7 @@ function outClear(){$$('.cl.err,.cl.fail,#gut .fail').forEach(e=>e.classList.rem
 function outLine(s,bad){const o=$('#out'),d=document.createElement('div');d.textContent=s;if(bad)d.className='e';o.appendChild(d);o.hidden=false;o.scrollTop=1e6;return d}
 function startRunRecord(code, selectedCase) {
   const version = document.querySelector('meta[name="learn-python-source"]')?.content;
-  if (!embeddedInLearn || !version || !code.trim()) return null;
+  if (stagePreview || !embeddedInLearn || !version || !code.trim()) return null;
   const attempt = {
     id: crypto.randomUUID(),
     lesson_id: lv.id,
@@ -524,7 +532,7 @@ async function win(){
   $('#next').textContent=last?'남은 퍼즐 풀기':hasOutro?'정리 보기':end?`${LEVELS[li+1].course.name}으로`:'다음 레슨';$('#win').hidden=false;
 }
 addEventListener('storage',event=>{
-  if(event.key==='bp-solved'){solved=readSolved();renderChips()}
+  if(!stagePreview&&event.key==='bp-solved'){solved=readSolved();renderChips()}
 });
 $('#run').onclick=()=>run();
 $('#run-case').onclick=()=>run(caseIndex);

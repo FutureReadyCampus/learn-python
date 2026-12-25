@@ -311,7 +311,38 @@ if(R){
   function addGem(x,z,delay=.5){const g=ITEMS[TH.item||'gem']();place(g,x,z,TH.io||.6);g.userData.by=g.position.y;dyn.add(g);cur.gems.set(x+','+z,g);pop(g,delay)}
   function addSwitch(x,z,delay=.5){const g=mkSwitch();place(g,x,z,0);setSw(g,false);dyn.add(g);cur.sws.set(x+','+z,g);pop(g,delay)}
   function setPortalOn(g,on){g.userData.off=!on;g.userData.disc.material.opacity=on?.42:.06;g.userData.gl.material.opacity=on?.7:.08;g.children[0].material.emissiveIntensity=on?1.2:.05}
-  function addPortal(k,at,color,off,delay=.6){const g=mkPortal(PCOL[color]);place(g,at[0],at[1],0);g.userData.portal=1;g.userData.color=PCOL[color];dyn.add(g);cur.portals.set(k,g);setPortalOn(g,!off);pop(g,delay)}
+  function sizePortalLabel(portal){
+    const label=portal.userData.label;
+    if(!label||!viewH)return;
+    const unit=2*Math.tan(cam.fov*Math.PI/360)/viewH;
+    label.scale.set(62*unit,20*unit,1);
+  }
+  function addPortal(k,at,color,off,delay=.6){
+    const g=mkPortal(PCOL[color]);
+    place(g,at[0],at[1],0);
+    g.userData.portal=1;g.userData.color=PCOL[color];
+    // 실행 중 직접 만든 포털에는 미리 정의된 Python 이름이 없어요.
+    if(k.length===1){
+      const canvas=document.createElement('canvas');
+      canvas.width=240;canvas.height=76;
+      const ctx=canvas.getContext('2d');
+      ctx.fillStyle='rgba(12,19,39,.94)';
+      ctx.beginPath();ctx.roundRect(1,1,238,74,20);ctx.fill();
+      ctx.fillStyle='#fff';ctx.font='bold 42px monospace';
+      ctx.textAlign='center';ctx.textBaseline='middle';
+      ctx.fillText('portal_'+k,120,36);
+      const map=new THREE.CanvasTexture(canvas);
+      const label=new THREE.Sprite(new THREE.SpriteMaterial({map,depthTest:false,depthWrite:false}));
+      label.userData.ownedTexture=map;
+      label.position.y=1.12;
+      label.material.sizeAttenuation=false;
+      g.userData.label=label;
+      sizePortalLabel(g);
+      label.renderOrder=2;
+      g.add(label);
+    }
+    dyn.add(g);cur.portals.set(k,g);setPortalOn(g,!off);pop(g,delay);
+  }
   /* ── 캐릭터 (0번 주인공, 1번부터 도우미) ── */
   const HERO={rb:robot,inn:inner,get yaw(){return yaw},set yaw(v){yaw=v}};
   const A=i=>i?extra.get(i):HERO;
@@ -375,7 +406,7 @@ if(R){
     GR.fill(lv,cur.cx,cur.cz,camR);buildDyn();fit();
   }
   function fit(){const vf=cam.fov*Math.PI/180,hf=2*Math.atan(Math.tan(vf/2)*cam.aspect);distT=camR/Math.tan(Math.min(vf,hf)/2)*1.02}
-  function size(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;viewH=h;cam.setViewOffset(w,h,0,-h*.04,w,h);cam.updateProjectionMatrix();if(cur.lv)fit()}
+  function size(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;viewH=h;cur.portals.forEach(sizePortalLabel);cam.setViewOffset(w,h,0,-h*.04,w,h);cam.updateProjectionMatrix();if(cur.lv)fit()}
   new ResizeObserver(size).observe(stage);size();
 
   let pitchChanged=false;

@@ -1,0 +1,98 @@
+.expedition-page {
+  height: 100dvh;
+  min-height: 510px;
+  display: flex;
+  flex-direction: column;
+  padding: 0 16px 16px;
+}
+.expedition-page header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 2px;
+  font-size: 17px;
+  color: #184d43;
+}
+.expedition-page header small {
+  font-weight: 500;
+  margin-left: 10px;
+  color: #556863;
+}
+.expedition-page header button {
+  background: white;
+  border: 1px solid #cadbd3;
+  color: #22584a;
+  border-radius: 12px;
+  padding: 5px 12px;
+  font-size: 13px;
+}
+.expedition-page .jungle {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  container-type: inline-size;
+  word-break: keep-all;
+  line-height: 1.5;
+}
+.expedition-page .jungle .jungle-world {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.expedition-page .jungle-world .j-hud {
+  top: 8px;
+  left: 1.5%;
+  right: 1.5%;
+  gap: 4px;
+}
+.expedition-page .jungle-world .j-hud > * {
+  font-size: 14px;
+  padding: 6px 10px;
+}
+.expedition-page .j-task {
+  top: 60px;
+}
+.expedition-page .formula {
+  white-space: pre-wrap;
+}
+@container (max-width:600px) {
+  .expedition-page .jungle-world .j-hud .j-direction {
+    order: 1;
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+  .expedition-page .j-task {
+    top: 102px;
+  }
+  .expedition-page .j-action {
+    font-size: 14px;
+    bottom: 2%;
+  }
+  .expedition-page .j-action button {
+    padding: 7px 10px;
+  }
+}
+@container (min-width:601px) and (max-width:790px) {
+  .expedition-page .jungle-world .j-hud > * {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+  .expedition-page .j-hud .j-direction {
+    max-width: 40%;
+    text-align: center;
+  }
+  .expedition-page .j-action {
+    font-size: 14px;
+    bottom: 2%;
+    gap: 7px;
+  }
+  .expedition-page .j-action button {
+    padding: 7px 10px;
+  }
+}

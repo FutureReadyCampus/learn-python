@@ -1,0 +1,112 @@
+.workshop small {
+  color: #b1e1d3;
+  font-size: 14px;
+}
+.workshop .tiles {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.workshop .tiles button {
+  border-radius: 10px;
+  border: 1px solid #67bea5;
+  background: #124c41;
+  color: #e0ffef;
+  font-size: 16px;
+  font-weight: 700;
+  min-height: 42px;
+  padding: 6px 14px;
+}
+.workshop .tiles button:enabled:hover,
+.workshop .tiles button[aria-pressed="true"] {
+  background: #bef9d7;
+  color: #063b30;
+}
+.workshop .tiles button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+.workshop .assembly {
+  padding: 12px;
+  border-radius: 14px;
+  background: #041f1b;
+}
+.workshop .assembly button {
+  color: #ffdf89;
+  border-color: #d9b05c;
+  background: #42341a;
+  flex: 1;
+  min-width: max-content;
+}
+.workshop .assembly button:disabled {
+  opacity: 0.86;
+  background: transparent;
+  color: #bcdece;
+  border: 1px dashed #77baa4;
+}
+.workshop .assembly small {
+  display: block;
+}
+.workshop .counter {
+  flex: 1;
+  display: grid;
+  gap: 6px;
+  align-content: space-between;
+  justify-items: center;
+  min-width: 112px;
+  border: 1px solid #50867d;
+  background: #0a2c25;
+  padding: 9px;
+  border-radius: 12px;
+}
+.workshop .counter strong {
+  font-size: 15px;
+  text-align: center;
+}
+.workshop .counter > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.workshop .counter button {
+  min-width: 32px;
+  padding: 4px;
+}
+.workshop .counter input,
+.workshop .counter output {
+  width: 44px;
+  padding: 4px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.workshop .fruit-bank,
+.workshop .nest {
+  min-height: 26px;
+  text-align: center;
+  color: #ffca6b;
+  letter-spacing: 2px;
+  overflow-wrap: anywhere;
+}
+.workshop .nest {
+  max-width: 102px;
+}
+.workshop .choices button:not(:last-child) {
+  background: #163d34;
+  color: #ffdf89;
+  box-shadow: none;
+  border-color: #9b895a;
+}
+.expedition-page .resume-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #36544b;
+}
+.expedition-page .resume-tools button {
+  padding: 4px 9px;
+}
+.workshop .formula {
+  overflow-wrap: anywhere;
+}

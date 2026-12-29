@@ -1,6 +1,6 @@
 {
   "index": 4,
-  "text": "<p>점수에 맞는 안내를 하나 돌려주려 해요. 조건에 따라 return을 만나면 그 함수의 이번 실행은 끝나요.</p><pre data-example=\"return-branch\"><code>def label(score):\n    if score &gt;= 60:\n        return &#x27;통과&#x27;\n    return &#x27;다시 확인&#x27;\n\nprint(label(60))\nprint(label(59))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>통과\n다시 확인\n</code></pre></details><table><thead><tr><th>입력</th><th>실행되는 반환</th><th>그 뒤</th></tr></thead><tbody><tr><td>60</td><td>return &#x27;통과&#x27;</td><td>함수 호출이 끝나요.</td></tr><tr><td>59</td><td>return &#x27;다시 확인&#x27;</td><td>if 안의 return을 건너뛰어요.</td></tr></tbody></table><h3>모든 값을 더한 뒤 반환할까요?</h3><pre data-example=\"return-after-loop\"><code>def total(numbers):\n    result = 0\n    for number in numbers:\n        result = result + number\n    return result\n\nprint(total([2, 3]))\nprint(total([]))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>5\n0\n</code></pre></details><p><code>return result</code>는 for와 같은 들여쓰기예요. 반복이 모두 끝난 뒤 실행하므로 2와 3을 모두 더해요. 빈 리스트에서는 반복 없이 초기값 0을 반환해요.</p><h3>return을 반복 안으로 옮기면 결과가 달라져요</h3><pre data-example=\"return-in-loop\"><code>def total(numbers):\n    result = 0\n    for number in numbers:\n        result = result + number\n        return result\n\nprint(total([2, 3]))\nprint(total([]))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>2\nNone\n</code></pre></details><p>첫 번째 값 2를 더한 순간 함수 전체가 끝나서 3은 더하지 못해요. 빈 리스트는 반복 안으로 들어가지 않으므로 return도 실행되지 않아 None이 나와요. return 뒤에 있는 줄도 그 호출에서는 실행하지 않아요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>점수에 맞는 안내를 하나 돌려주려 해요. 점수를 확인하다가 return을 실행하면 값을 돌려주고 그 자리에서 함수를 마쳐요.</p><pre data-example=\"return-branch\"><code>def label(score):\n    if score &gt;= 60:\n        return &#x27;통과&#x27;\n    return &#x27;다시 확인&#x27;\n\nprint(label(60))\nprint(label(59))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>통과\n다시 확인\n</code></pre></details><table><thead><tr><th>입력</th><th>실행되는 반환</th><th>그 뒤</th></tr></thead><tbody><tr><td>60</td><td>return &#x27;통과&#x27;</td><td>함수 호출이 끝나요.</td></tr><tr><td>59</td><td>return &#x27;다시 확인&#x27;</td><td>if 안의 return을 건너뛰어요.</td></tr></tbody></table><h3>모든 값을 더한 뒤 반환할까요?</h3><pre data-example=\"return-after-loop\"><code>def total(numbers):\n    result = 0\n    for number in numbers:\n        result = result + number\n    return result\n\nprint(total([2, 3]))\nprint(total([]))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>5\n0\n</code></pre></details><p><code>return result</code>는 for와 같은 들여쓰기예요. 반복이 모두 끝난 뒤 실행하므로 2와 3을 모두 더해요. 빈 리스트에서는 반복 없이 초기값 0을 반환해요.</p><h3>return을 반복 안으로 옮기면 결과가 달라져요</h3><pre data-example=\"return-in-loop\"><code>def total(numbers):\n    result = 0\n    for number in numbers:\n        result = result + number\n        return result\n\nprint(total([2, 3]))\nprint(total([]))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>2\nNone\n</code></pre></details><p>첫 번째 값 2를 더한 순간 함수 전체가 끝나서 3은 더하지 못해요. 빈 리스트는 반복 안으로 들어가지 않으므로 return도 실행되지 않아 None이 나와요. return 뒤에 있는 줄도 그 호출에서는 실행하지 않아요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "name": "final_text",
   "id": "MoreOnReturn.final_text",
   "mode": "editor",
@@ -42,5 +42,156 @@
   },
   "display_order": 10,
   "title": "조건과 반복 안에서 반환하기",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "처음 통과한 점수에서 멈춰요",
+      "intro": "점수를 차례대로 보다가 60점 이상을 처음 찾으면 그 점수를 알려 주기로 했어요. return을 만나면 반복할 항목이 남아 있어도 함수가 그 자리에서 끝나요.",
+      "action": "점수표를 골라 보세요. 어느 점수에서 확인을 멈출까요?",
+      "cases": [
+        {
+          "label": "첫 점수 통과",
+          "code": "def first(scores):\n    for score in scores:\n        if score >= 60:\n            return score\n    return '없음'\nprint(first([60, 90]))",
+          "why": "60도 기준에 들어가요. 바로 60을 돌려주고 90은 확인하지 않아요.",
+          "parts": [
+            "60",
+            "반환 60"
+          ],
+          "active": 1,
+          "output": "60",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "first() · scores = [60, 90], score = 60",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "first() · scores = [60, 90], score = 60",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "first() · scores = [60, 90], score = 60",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "",
+              "output": "60"
+            }
+          ]
+        },
+        {
+          "label": "두 번째 통과",
+          "code": "def first(scores):\n    for score in scores:\n        if score >= 60:\n            return score\n    return '없음'\nprint(first([50, 80, 95]))",
+          "why": "50은 지나치고 80에서 끝나요. 가장 큰 점수를 고르는 함수일까요? 95는 읽지도 않았어요.",
+          "parts": [
+            "50",
+            "80",
+            "반환 80"
+          ],
+          "active": 2,
+          "output": "80",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "first() · scores = [50, 80, 95], score = 50",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "first() · scores = [50, 80, 95], score = 50",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "first() · scores = [50, 80, 95], score = 80",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "first() · scores = [50, 80, 95], score = 80",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "first() · scores = [50, 80, 95], score = 80",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "",
+              "output": "80"
+            }
+          ]
+        },
+        {
+          "label": "모두 미달",
+          "code": "def first(scores):\n    for score in scores:\n        if score >= 60:\n            return score\n    return '없음'\nprint(first([30, 50]))",
+          "why": "반복이 끝날 때까지 통과한 점수가 없어서 마지막 return이 실행돼요.",
+          "parts": [
+            "30",
+            "50",
+            "없음"
+          ],
+          "active": 2,
+          "output": "없음",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "first() · scores = [30, 50], score = 30",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "first() · scores = [30, 50], score = 30",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "first() · scores = [30, 50], score = 50",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "first() · scores = [30, 50], score = 50",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "first() · scores = [30, 50], score = 50",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "first() · scores = [30, 50], score = 50",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "",
+              "output": "없음"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

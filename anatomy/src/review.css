@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font: 16px/1.6 system-ui;
+  color: #213f38;
+}
+aside {
+  background: #f8f7ef;
+  width: 270px;
+  height: 100vh;
+  position: fixed;
+  overflow: auto;
+  padding: 20px;
+}
+aside a {
+  display: block;
+  padding: 7px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+a {
+  color: #1b5c4a;
+  text-decoration: none;
+}
+a[aria-current] {
+  background: #d4ebdd;
+  font-weight: 700;
+}
+main {
+  margin-left: 270px;
+  padding: 24px;
+  max-width: 1050px;
+}
+header {
+  float: right;
+}
+button {
+  font: inherit;
+}
+h1 {
+  font-size: 24px;
+}
+img {
+  max-width: 100%;
+}
+pre {
+  overflow: auto;
+}
+.lesson-prose {
+  overflow: auto;
+}
+@media (max-width: 760px) {
+  aside {
+    position: static;
+    width: 100%;
+    height: 97px;
+    padding: 8px;
+  }
+  main {
+    margin: auto;
+    padding: 10px;
+  }
+  header {
+    float: none;
+  }
+}

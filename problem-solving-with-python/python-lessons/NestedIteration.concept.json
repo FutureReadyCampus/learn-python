@@ -27,5 +27,215 @@
   "template": "explanation",
   "title": "안쪽 목록까지 차례로 처리하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>반마다 있는 준비물 수량을 하나도 빠뜨리지 않고 읽어 봐요. 자료가 두 겹이므로 반복도 두 겹으로 나눠요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>바깥 for</td><td>안쪽 목록 하나를 선택</td></tr><tr><td>안쪽 for</td><td>선택한 목록의 값을 하나씩 처리</td></tr><tr><td>빈 안쪽 목록</td><td>안쪽 본문은 0번 실행</td></tr></tbody></table><p>바깥 반복 변수에는 숫자 하나가 아니라 목록 하나가 들어가요. 안쪽 반복은 그 목록을 순회해요. 모든 조합을 만드는 반복과 달리, 여기서는 실제로 각 행에 들어 있는 값만 읽어요.</p><pre><code>groups = [[1, 2], [], [3]]\nfor group in groups:\n    for number in group:\n        print(number)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>반마다 있는 준비물 수량을 하나도 빠뜨리지 않고 읽어 봐요. 바깥쪽 반복에서 반을 고르면 안쪽 반복에서 그 반의 수량을 하나씩 읽어요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>바깥 for</td><td>안쪽 목록 하나를 선택</td></tr><tr><td>안쪽 for</td><td>선택한 목록의 값을 하나씩 처리</td></tr><tr><td>빈 안쪽 목록</td><td>안쪽 본문은 0번 실행</td></tr></tbody></table><p>바깥 반복 변수에는 숫자 하나가 아니라 목록 하나가 들어가요. 안쪽 반복은 그 목록을 순회해요. 모든 조합을 만드는 반복과 달리, 여기서는 실제로 각 행에 들어 있는 값만 읽어요.</p><pre><code>groups = [[1, 2], [], [3]]\nfor group in groups:\n    for number in group:\n        print(number)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "반마다 모든 칸을 읽어요",
+      "intro": "바깥 for가 한 반을 고르면 안쪽 for가 그 반의 값을 처음부터 끝까지 읽어요. 그 뒤에 다음 반으로 옮겨요.",
+      "action": "한 반의 목록이 비어 있어도 다음 반을 읽을 수 있을지 예상해 보세요.",
+      "cases": [
+        {
+          "label": "두 반",
+          "code": "rows = [[2, 4], [6]]\nfor row in rows:\n    for n in row:\n        print(n)",
+          "why": "첫 반의 2와 4를 모두 읽은 뒤 다음 반의 6을 읽어요.",
+          "parts": [
+            "2",
+            "4",
+            "6"
+          ],
+          "active": 2,
+          "output": "2\n4\n6",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4], [6]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]], row = [2, 4]",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [6]], row = [2, 4], n = 2",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2, 4], [6]], row = [2, 4], n = 2",
+              "output": "2"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [6]], row = [2, 4], n = 4",
+              "output": "2"
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2, 4], [6]], row = [2, 4], n = 4",
+              "output": "2\n4"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [6]], row = [2, 4], n = 4",
+              "output": "2\n4"
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]], row = [6], n = 4",
+              "output": "2\n4"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [6]], row = [6], n = 6",
+              "output": "2\n4"
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2, 4], [6]], row = [6], n = 6",
+              "output": "2\n4\n6"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [6]], row = [6], n = 6",
+              "output": "2\n4\n6"
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]], row = [6], n = 6",
+              "output": "2\n4\n6"
+            }
+          ]
+        },
+        {
+          "label": "앞 반이 빔",
+          "code": "rows = [[], [6]]\nfor row in rows:\n    for n in row:\n        print(n)",
+          "why": "첫 반에서 읽을 값이 없어도 바깥 반복이 다음 반을 골라요.",
+          "parts": [
+            "6"
+          ],
+          "active": 0,
+          "output": "6",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[], [6]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[], [6]], row = []",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[], [6]], row = []",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[], [6]], row = [6]",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[], [6]], row = [6], n = 6",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "rows = [[], [6]], row = [6], n = 6",
+              "output": "6"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[], [6]], row = [6], n = 6",
+              "output": "6"
+            },
+            {
+              "line": 2,
+              "values": "rows = [[], [6]], row = [6], n = 6",
+              "output": "6"
+            }
+          ]
+        },
+        {
+          "label": "반 순서 변경",
+          "code": "rows = [[6], [2, 4]]\nfor row in rows:\n    for n in row:\n        print(n)",
+          "why": "먼저 고른 반의 6이 처음에 나와요.",
+          "parts": [
+            "6",
+            "2",
+            "4"
+          ],
+          "active": 2,
+          "output": "6\n2\n4",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[6], [2, 4]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[6], [2, 4]], row = [6]",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[6], [2, 4]], row = [6], n = 6",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "rows = [[6], [2, 4]], row = [6], n = 6",
+              "output": "6"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[6], [2, 4]], row = [6], n = 6",
+              "output": "6"
+            },
+            {
+              "line": 2,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 6",
+              "output": "6"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 2",
+              "output": "6"
+            },
+            {
+              "line": 4,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 2",
+              "output": "6\n2"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 4",
+              "output": "6\n2"
+            },
+            {
+              "line": 4,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 4",
+              "output": "6\n2\n4"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 4",
+              "output": "6\n2\n4"
+            },
+            {
+              "line": 2,
+              "values": "rows = [[6], [2, 4]], row = [2, 4], n = 4",
+              "output": "6\n2\n4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

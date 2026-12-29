@@ -27,5 +27,110 @@
   "template": "explanation",
   "title": "목록 안의 목록과 두 번의 조회",
   "sidebar_title": "개념 공부",
-  "text": "<p>반마다 준비물 수량이 여러 개 있어요. 바깥 목록에서 반을 고르고, 안쪽 목록에서 수량 하나를 골라요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>groups[0]</td><td>첫 반의 목록</td></tr><tr><td>groups[0][1]</td><td>첫 반 목록의 두 번째 값</td></tr><tr><td>두 번의 대괄호</td><td>바깥 선택 → 안쪽 선택</td></tr></tbody></table><p>중첩 리스트(nested list)는 리스트 안에 리스트를 담은 자료예요. 안쪽 길이는 서로 달라도 돼요. <code>row = groups[0]</code> 다음 <code>row[1]</code>로 나눠 써도 같아요. 문자열 리스트에서 문자열을 고른 뒤 글자를 고르는 것도 같은 조회 순서예요.</p><pre><code>groups = [[2, 4], [3]]\nprint(groups[0][1])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>각 반에서 준비할 물건의 수량을 반별로 한 줄씩 적었어요. 바깥 목록에서 반을 고르고, 안쪽 목록에서 수량 하나를 골라요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>groups[0]</td><td>첫 반의 목록</td></tr><tr><td>groups[0][1]</td><td>첫 반 목록의 두 번째 값</td></tr><tr><td>두 번의 대괄호</td><td>바깥 선택 → 안쪽 선택</td></tr></tbody></table><p>중첩 리스트(nested list)는 리스트 안에 리스트를 담은 자료예요. 안쪽 길이는 서로 달라도 돼요. <code>row = groups[0]</code> 다음 <code>row[1]</code>로 나눠 써도 같아요. 문자열 리스트에서 문자열을 고른 뒤 글자를 고르는 것도 같은 조회 순서예요.</p><pre><code>groups = [[2, 4], [3]]\nprint(groups[0][1])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "반을 먼저 고르고 칸을 찾아요",
+      "intro": "반마다 준비물 수량을 별도 목록에 적었어요. 첫 대괄호는 반을, 두 번째 대괄호는 그 반의 칸을 골라요. 번호는 각각 0부터 세요.",
+      "action": "첫 번째와 두 번째 번호를 하나씩 바꿔 보세요.",
+      "cases": [
+        {
+          "label": "[0][0]",
+          "code": "rows = [[2, 4], [6]]\nprint(rows[0][0])",
+          "why": "첫 번째 반의 첫 칸에 2가 있어요.",
+          "parts": [
+            "0번 반",
+            "0번 칸",
+            "2"
+          ],
+          "active": 2,
+          "output": "2",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4], [6]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]]",
+              "output": "2"
+            }
+          ]
+        },
+        {
+          "label": "[0][1]",
+          "code": "rows = [[2, 4], [6]]\nprint(rows[0][1])",
+          "why": "반은 같아도 둘째 칸으로 옮기니 4가 나와요.",
+          "parts": [
+            "0번 반",
+            "1번 칸",
+            "4"
+          ],
+          "active": 2,
+          "output": "4",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4], [6]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]]",
+              "output": "4"
+            }
+          ]
+        },
+        {
+          "label": "[1][0]",
+          "code": "rows = [[2, 4], [6]]\nprint(rows[1][0])",
+          "why": "두 번째 반의 첫 칸은 6이에요.",
+          "parts": [
+            "1번 반",
+            "0번 칸",
+            "6"
+          ],
+          "active": 2,
+          "output": "6",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4], [6]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]]",
+              "output": "6"
+            }
+          ]
+        },
+        {
+          "label": "[1][1]",
+          "code": "rows = [[2, 4], [6]]\nprint(rows[1][1])",
+          "why": "두 번째 반은 한 칸뿐이라 1번 칸을 찾을 수 없어요. IndexError가 나요.",
+          "parts": [
+            "1번 반",
+            "칸 없음"
+          ],
+          "active": 1,
+          "output": "IndexError: list index out of range",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4], [6]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [6]] · IndexError",
+              "output": "IndexError: list index out of range"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

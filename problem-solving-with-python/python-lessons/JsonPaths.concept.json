@@ -27,5 +27,117 @@
   "template": "explanation",
   "title": "JSON에서 필요한 값 찾아가기",
   "sidebar_title": "개념 공부",
-  "text": "<p>JSON의 객체와 배열이 섞인 자료도 읽은 뒤에는 키와 자리 번호로 한 단계씩 찾아가요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>JSON 객체 / 배열</td><td>Python 딕셔너리 / 리스트</td></tr><tr><td>true / false</td><td>True / False</td></tr><tr><td>null</td><td>None: 값이 없음을 나타내는 값</td></tr></tbody></table><p>JSON의 true·false·null은 Python 코드에 그대로 적는 이름이 아니에요. loads가 알맞은 값으로 바꿔 줘요. None은 숫자 0이나 False와 같은 뜻이 아니에요. 이번 과제의 JSON은 올바른 형식이고 필요한 키와 위치가 있다고 가정해요.</p><pre><code>text = &#x27;{&quot;members&quot;: [{&quot;name&quot;: &quot;민수&quot;, &quot;active&quot;: true}], &quot;note&quot;: null}&#x27;\nimport json\ndata = json.loads(text)\nprint(data[&#x27;members&#x27;][0][&#x27;active&#x27;])\nprint(data[&#x27;note&#x27;])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>JSON을 읽으면 객체는 딕셔너리로, 배열은 리스트로 바뀌어요. 딕셔너리에서는 키로, 리스트에서는 자리 번호로 다음 값을 찾아요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>JSON 객체 / 배열</td><td>Python 딕셔너리 / 리스트</td></tr><tr><td>true / false</td><td>True / False</td></tr><tr><td>null</td><td>None: 값이 없음을 나타내는 값</td></tr></tbody></table><p>JSON의 true·false·null은 Python 코드에 그대로 적는 이름이 아니에요. loads가 알맞은 값으로 바꿔 줘요. None은 숫자 0이나 False와 같은 뜻이 아니에요. 이번 과제의 JSON은 올바른 형식이고 필요한 키와 위치가 있다고 가정해요.</p><pre><code>text = &#x27;{&quot;members&quot;: [{&quot;name&quot;: &quot;민수&quot;, &quot;active&quot;: true}], &quot;note&quot;: null}&#x27;\nimport json\ndata = json.loads(text)\nprint(data[&#x27;members&#x27;][0][&#x27;active&#x27;])\nprint(data[&#x27;note&#x27;])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "주문서에서 상품명을 찾아요",
+      "intro": "문자열로 받은 주문서를 json.loads로 읽었어요. orders라는 키를 찾은 뒤 목록에서 번호로 주문을 골라요. 마지막으로 item이라는 키를 읽어요.",
+      "action": "주문 번호를 바꿔 봐요. 번호로 고를 수 있는 주문은 두 건이에요.",
+      "cases": [
+        {
+          "label": "0번",
+          "code": "import json\ntext = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}'\ndata = json.loads(text)\nprint(data['orders'][0]['item'])",
+          "why": "첫 번째 주문의 item은 tea예요.",
+          "parts": [
+            "orders",
+            "0",
+            "tea"
+          ],
+          "active": 2,
+          "output": "tea",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}', data = {'orders': [{'item': 'tea'}, {'item': 'milk'}]}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}', data = {'orders': [{'item': 'tea'}, {'item': 'milk'}]}",
+              "output": "tea"
+            }
+          ]
+        },
+        {
+          "label": "1번",
+          "code": "import json\ntext = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}'\ndata = json.loads(text)\nprint(data['orders'][1]['item'])",
+          "why": "두 번째 주문의 item은 milk예요.",
+          "parts": [
+            "orders",
+            "1",
+            "milk"
+          ],
+          "active": 2,
+          "output": "milk",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}', data = {'orders': [{'item': 'tea'}, {'item': 'milk'}]}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}', data = {'orders': [{'item': 'tea'}, {'item': 'milk'}]}",
+              "output": "milk"
+            }
+          ]
+        },
+        {
+          "label": "2번",
+          "code": "import json\ntext = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}'\ndata = json.loads(text)\nprint(data['orders'][2]['item'])",
+          "why": "2번 주문은 없어서 item을 찾기 전에 IndexError가 나요.",
+          "parts": [
+            "orders",
+            "2",
+            "범위 밖"
+          ],
+          "active": 2,
+          "output": "IndexError: list index out of range",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}', data = {'orders': [{'item': 'tea'}, {'item': 'milk'}]}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "text = '{\"orders\":[{\"item\":\"tea\"},{\"item\":\"milk\"}]}', data = {'orders': [{'item': 'tea'}, {'item': 'milk'}]} · IndexError",
+              "output": "IndexError: list index out of range"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

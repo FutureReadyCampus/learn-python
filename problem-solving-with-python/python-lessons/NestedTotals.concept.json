@@ -27,5 +27,311 @@
   "template": "explanation",
   "title": "묶음별 결과와 전체 결과 구별하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>반별 준비물 합계와 모든 반의 합계를 함께 구해 봐요. 어느 범위의 합계인지에 따라 0으로 시작할 위치가 달라요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>row_total = 0</td><td>새 반을 시작할 때마다</td></tr><tr><td>total = 0</td><td>모든 반복을 시작하기 전 한 번</td></tr><tr><td>각 반의 출력</td><td>안쪽 반복 뒤, 바깥 반복 안</td></tr></tbody></table><p>행별 결과는 바깥 반복마다 새로 시작해요. 전체 결과는 끝까지 유지해요. 빈 행의 합계는 0이에요. 결과 목록도 반복 앞에서 만들고 행 하나의 합계를 계산한 뒤 append해요.</p><pre><code>groups = [[1, 2], [], [4]]\nrow_totals = []\ntotal = 0\nfor group in groups:\n    row_total = 0\n    for number in group:\n        row_total += number\n    row_totals.append(row_total)\n    total += row_total\nprint({&#x27;rows&#x27;: row_totals, &#x27;total&#x27;: total})\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>반별 준비물 합계와 모든 반의 합계를 함께 구해 봐요. 반을 바꿀 때마다 어떤 합계를 0으로 돌려야 할까요? 모든 반의 합계는 언제 0으로 정하면 좋을까요?</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>row_total = 0</td><td>새 반을 시작할 때마다</td></tr><tr><td>total = 0</td><td>모든 반복을 시작하기 전 한 번</td></tr><tr><td>각 반의 출력</td><td>안쪽 반복 뒤, 바깥 반복 안</td></tr></tbody></table><p>행별 결과는 바깥 반복마다 새로 시작해요. 전체 결과는 끝까지 유지해요. 빈 행의 합계는 0이에요. 결과 목록도 반복 앞에서 만들고 행 하나의 합계를 계산한 뒤 append해요.</p><pre><code>groups = [[1, 2], [], [4]]\nrow_totals = []\ntotal = 0\nfor group in groups:\n    row_total = 0\n    for number in group:\n        row_total += number\n    row_totals.append(row_total)\n    total += row_total\nprint({&#x27;rows&#x27;: row_totals, &#x27;total&#x27;: total})\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "반별 합계와 학교 전체 합계",
+      "intro": "한 반을 시작할 때마다 반 합계인 subtotal을 0으로 돌려요. 학교 전체 합계인 total은 처음에 한 번만 0으로 정해요.",
+      "action": "반 구성을 바꾸고 마지막 줄의 전체 합계를 확인해 보세요.",
+      "cases": [
+        {
+          "label": "두 반",
+          "code": "rows = [[2, 4], [1]]\ntotal = 0\nfor row in rows:\n    subtotal = 0\n    for n in row:\n        subtotal = subtotal + n\n    print(subtotal)\n    total = total + subtotal\nprint(total)",
+          "why": "반 합계는 6과 1이에요. 전체 합계는 둘을 더한 7이에요.",
+          "parts": [
+            "6",
+            "1",
+            "7"
+          ],
+          "active": 2,
+          "output": "6\n1\n7",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4], [1]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4], [1]], total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4]",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 0",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 0, n = 2",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 2, n = 2",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 2, n = 4",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 6, n = 4",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 6, n = 4",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "rows = [[2, 4], [1]], total = 0, row = [2, 4], subtotal = 6, n = 4",
+              "output": "6"
+            },
+            {
+              "line": 8,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [2, 4], subtotal = 6, n = 4",
+              "output": "6"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [1], subtotal = 6, n = 4",
+              "output": "6"
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [1], subtotal = 0, n = 4",
+              "output": "6"
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [1], subtotal = 0, n = 1",
+              "output": "6"
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [1], subtotal = 1, n = 1",
+              "output": "6"
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [1], subtotal = 1, n = 1",
+              "output": "6"
+            },
+            {
+              "line": 7,
+              "values": "rows = [[2, 4], [1]], total = 6, row = [1], subtotal = 1, n = 1",
+              "output": "6\n1"
+            },
+            {
+              "line": 8,
+              "values": "rows = [[2, 4], [1]], total = 7, row = [1], subtotal = 1, n = 1",
+              "output": "6\n1"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4], [1]], total = 7, row = [1], subtotal = 1, n = 1",
+              "output": "6\n1"
+            },
+            {
+              "line": 9,
+              "values": "rows = [[2, 4], [1]], total = 7, row = [1], subtotal = 1, n = 1",
+              "output": "6\n1\n7"
+            }
+          ]
+        },
+        {
+          "label": "빈 반 포함",
+          "code": "rows = [[2], []]\ntotal = 0\nfor row in rows:\n    subtotal = 0\n    for n in row:\n        subtotal = subtotal + n\n    print(subtotal)\n    total = total + subtotal\nprint(total)",
+          "why": "빈 반의 합계는 0이에요. 전체에는 첫 반의 2가 남아요.",
+          "parts": [
+            "2",
+            "0",
+            "2"
+          ],
+          "active": 2,
+          "output": "2\n0\n2",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2], []]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2], []], total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2], []], total = 0, row = [2]",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2], []], total = 0, row = [2], subtotal = 0",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2], []], total = 0, row = [2], subtotal = 0, n = 2",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2], []], total = 0, row = [2], subtotal = 2, n = 2",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2], []], total = 0, row = [2], subtotal = 2, n = 2",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "rows = [[2], []], total = 0, row = [2], subtotal = 2, n = 2",
+              "output": "2"
+            },
+            {
+              "line": 8,
+              "values": "rows = [[2], []], total = 2, row = [2], subtotal = 2, n = 2",
+              "output": "2"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 2, n = 2",
+              "output": "2"
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 0, n = 2",
+              "output": "2"
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 0, n = 2",
+              "output": "2"
+            },
+            {
+              "line": 7,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 0, n = 2",
+              "output": "2\n0"
+            },
+            {
+              "line": 8,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 0, n = 2",
+              "output": "2\n0"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 0, n = 2",
+              "output": "2\n0"
+            },
+            {
+              "line": 9,
+              "values": "rows = [[2], []], total = 2, row = [], subtotal = 0, n = 2",
+              "output": "2\n0\n2"
+            }
+          ]
+        },
+        {
+          "label": "한 반",
+          "code": "rows = [[2, 4, 1]]\ntotal = 0\nfor row in rows:\n    subtotal = 0\n    for n in row:\n        subtotal = subtotal + n\n    print(subtotal)\n    total = total + subtotal\nprint(total)",
+          "why": "한 반뿐이면 반 합계와 전체 합계가 같아도 두 줄에 따로 나와요.",
+          "parts": [
+            "7",
+            "7"
+          ],
+          "active": 1,
+          "output": "7\n7",
+          "trace": [
+            {
+              "line": 1,
+              "values": "rows = [[2, 4, 1]]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "rows = [[2, 4, 1]], total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1]",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 0",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 0, n = 2",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 2, n = 2",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 2, n = 4",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 6, n = 4",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 6, n = 1",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 7, n = 1",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 7, n = 1",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "rows = [[2, 4, 1]], total = 0, row = [2, 4, 1], subtotal = 7, n = 1",
+              "output": "7"
+            },
+            {
+              "line": 8,
+              "values": "rows = [[2, 4, 1]], total = 7, row = [2, 4, 1], subtotal = 7, n = 1",
+              "output": "7"
+            },
+            {
+              "line": 3,
+              "values": "rows = [[2, 4, 1]], total = 7, row = [2, 4, 1], subtotal = 7, n = 1",
+              "output": "7"
+            },
+            {
+              "line": 9,
+              "values": "rows = [[2, 4, 1]], total = 7, row = [2, 4, 1], subtotal = 7, n = 1",
+              "output": "7\n7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

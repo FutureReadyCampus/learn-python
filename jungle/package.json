@@ -1,0 +1,23 @@
+{
+  "name": "python-jungle-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node topics.mjs && vite",
+    "build": "node topics.mjs && tsc --noEmit && vite build --base=./",
+    "test": "node topics.mjs && playwright test"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}

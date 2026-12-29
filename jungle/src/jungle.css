@@ -1,0 +1,208 @@
+.file-lesson .jungle {
+  background: #0c2926;
+  color: #f3fff7;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 22px #05261f26;
+  font-size: 16px;
+  line-height: 1.55;
+  word-break: keep-all;
+  container-type: inline-size;
+}
+.jungle .canopy {
+  position: relative;
+  isolation: isolate;
+  background-size: cover;
+  background-position: 62% center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(226px, 32cqw, 330px);
+}
+.jungle .canopy:before,
+.jungle canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.jungle .canopy:before {
+  content: "";
+  background: linear-gradient(
+    0deg,
+    #0c2926 0%,
+    #051f1de6 13%,
+    transparent 55%,
+    #031d1b0a 80%,
+    #00191299
+  );
+}
+.jungle .expedition,
+.jungle .quest,
+.jungle .choices,
+.jungle .trail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.jungle .expedition,
+.jungle .quest {
+  justify-content: space-between;
+  padding: 16px clamp(16px, 3cqw, 32px);
+}
+.jungle .expedition span,
+.jungle .expedition button {
+  background: #051d1ae3;
+  color: #ffe59c;
+  border: 1px solid #ffd58569;
+  border-radius: 24px;
+  padding: 7px 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.jungle .expedition button {
+  font-size: 13px;
+  color: white;
+}
+.jungle .quest {
+  padding-bottom: 6px;
+  text-shadow: 0 2px 6px #041b15;
+}
+.jungle .quest strong {
+  font-size: clamp(20px, 3.3cqw, 32px);
+  line-height: 1.35;
+  color: white;
+}
+.jungle .jungle-panel {
+  display: grid;
+  gap: 11px;
+  padding: 12px clamp(16px, 3cqw, 32px) 22px;
+  background: linear-gradient(150deg, #0c2926, #123c34);
+}
+.jungle .trail {
+  gap: 8px;
+}
+.jungle .trail > span,
+.jungle .token {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #487269;
+  border-radius: 12px;
+  background: #ffffff0a;
+  padding: 10px 4px;
+  text-align: center;
+  font-size: 15px;
+}
+.jungle .token {
+  background: #0c2926e6;
+  color: #ffdf8e;
+  border-color: #cca856;
+  flex: none;
+  padding: 6px 14px;
+  font-weight: 700;
+}
+.jungle .trail b {
+  display: block;
+  font-size: 18px;
+  color: white;
+}
+.jungle .trail .good {
+  background: #145040;
+  color: #9fffd0;
+  border-color: #52c698;
+}
+.jungle .trail .alert {
+  background: #482f26;
+  color: #ffcf9e;
+  border-color: #faad68;
+}
+.jungle button {
+  cursor: pointer;
+  font: inherit;
+}
+.jungle .choices button {
+  flex: 1;
+  min-width: 46px;
+  border-radius: 12px;
+  background: linear-gradient(#ffecad, #ffc455);
+  box-shadow:
+    inset 0 2px #fff5ca,
+    0 3px #ac6721;
+  border: 1px solid #ffcc6f;
+  color: #352510;
+  padding: 8px;
+  font-weight: 800;
+  font-size: 19px;
+}
+.jungle button:hover {
+  filter: brightness(1.1);
+}
+.jungle button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+.jungle .jungle-hint {
+  color: #beeadf;
+  font-size: 15px;
+}
+.jungle .formula {
+  font: bold 17px/1.5 monospace;
+  color: #ffdb84;
+  margin-right: 6px;
+}
+@container (max-width:520px) {
+  .jungle .formula {
+    width: 100%;
+  }
+  .jungle .trail > span {
+    font-size: 13px;
+  }
+  .jungle .expedition {
+    gap: 4px;
+  }
+  .jungle .expedition span,
+  .jungle .expedition button {
+    padding: 6px 9px;
+    font-size: 12px;
+  }
+  .jungle .quest strong {
+    font-size: 19px;
+  }
+}
+.jungle .illuminated:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(
+    122deg,
+    transparent 23%,
+    #fff3ae38 24%,
+    transparent 26%,
+    #fff5af57 29%,
+    transparent 35%,
+    #fff6cb42 36%,
+    transparent 38%,
+    #ffde7938 41%,
+    transparent 45%
+  );
+  mask-image: linear-gradient(black, transparent 81%);
+  mix-blend-mode: screen;
+  animation: jungle-light 6s ease-in-out infinite alternate;
+}
+@keyframes jungle-light {
+  from {
+    opacity: 0.24;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.jungle .choices button[aria-pressed="true"] {
+  background: #ffac74;
+  box-shadow: inset 0 2px 6px #8f411e66;
+}

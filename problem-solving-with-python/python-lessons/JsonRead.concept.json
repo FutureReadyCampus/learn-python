@@ -27,5 +27,101 @@
   "template": "explanation",
   "title": "모듈을 불러와 JSON 읽기",
   "sidebar_title": "개념 공부",
-  "text": "<p>다른 프로그램에서 주문 자료를 글자로 보내 왔어요. JSON은 자료를 전달하는 문자열 형식이에요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>text</td><td>아직 JSON 글자가 담긴 문자열</td></tr><tr><td>import json</td><td>Python에 포함된 json 도구 묶음 불러오기</td></tr><tr><td>json.loads(text)</td><td>문자열을 Python 값으로 읽기</td></tr></tbody></table><p>모듈(module)은 관련 도구들을 묶어 둔 것이에요. <code>json.loads()</code>는 json 모듈의 읽기 도구를 호출해요. 예제의 JSON 객체는 딕셔너리가 돼요. JSON 키와 문자열 값은 큰따옴표를 써요. 이 모듈은 별도 설치가 필요 없어요. 잘못된 형식은 JSONDecodeError가 나므로 따옴표와 쉼표를 확인해요.</p><pre><code>text = &#x27;{&quot;item&quot;: &quot;tea&quot;}&#x27;\nimport json\norder = json.loads(text)\nprint(order[&#x27;item&#x27;])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>다른 프로그램에서 주문 자료를 글자로 보내 왔어요. JSON은 이렇게 자료를 주고받을 때 쓰는 글의 형식이에요. Python에서 이 글을 읽어 주문 내용을 확인해 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>text</td><td>아직 JSON 글자가 담긴 문자열</td></tr><tr><td>import json</td><td>Python에 포함된 json 도구 묶음 불러오기</td></tr><tr><td>json.loads(text)</td><td>문자열을 Python 값으로 읽기</td></tr></tbody></table><p>모듈(module)은 관련 도구들을 묶어 둔 것이에요. <code>json.loads()</code>는 json 모듈의 읽기 도구를 호출해요. 예제의 JSON 객체는 딕셔너리가 돼요. JSON 키와 문자열 값은 큰따옴표를 써요. 이 모듈은 별도 설치가 필요 없어요. 잘못된 형식은 JSONDecodeError가 나므로 따옴표와 쉼표를 확인해요.</p><pre><code>text = &#x27;{&quot;item&quot;: &quot;tea&quot;}&#x27;\nimport json\norder = json.loads(text)\nprint(order[&#x27;item&#x27;])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "글자로 온 주문서를 열어요",
+      "intro": "다른 프로그램이 JSON이라는 형식으로 주문서를 보내 왔어요. import json으로 읽는 도구를 가져오고 json.loads로 문자열을 Python 값으로 바꿔요.",
+      "action": "주문서의 괄호와 따옴표에 따라 어떤 자료가 되는지 살펴보세요.",
+      "cases": [
+        {
+          "label": "주문 한 건",
+          "code": "import json\ntext = '{\"qty\": 3}'\nprint(json.loads(text))",
+          "why": "중괄호 안의 이름과 값이 Python 딕셔너리가 돼요.",
+          "parts": [
+            "JSON",
+            "qty",
+            "3"
+          ],
+          "active": 2,
+          "output": "{'qty': 3}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '{\"qty\": 3}'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '{\"qty\": 3}'",
+              "output": "{'qty': 3}"
+            }
+          ]
+        },
+        {
+          "label": "수량 목록",
+          "code": "import json\ntext = '[2, 3]'\nprint(json.loads(text))",
+          "why": "대괄호로 묶인 두 수는 Python 리스트로 바뀌어요.",
+          "parts": [
+            "JSON",
+            "2",
+            "3"
+          ],
+          "active": 2,
+          "output": "[2, 3]",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '[2, 3]'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '[2, 3]'",
+              "output": "[2, 3]"
+            }
+          ]
+        },
+        {
+          "label": "따옴표 누락",
+          "code": "import json\ntext = '{qty: 3}'\nprint(json.loads(text))",
+          "why": "JSON에서 키는 큰따옴표로 감싸야 해요. 빠지면 JSONDecodeError가 나요.",
+          "parts": [
+            "JSON",
+            "형식 오류"
+          ],
+          "active": 1,
+          "output": "json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '{qty: 3}'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '{qty: 3}' · JSONDecodeError",
+              "output": "json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

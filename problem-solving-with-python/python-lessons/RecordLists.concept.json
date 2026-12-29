@@ -27,5 +27,187 @@
   "template": "explanation",
   "title": "여러 기록을 목록으로 다루기",
   "sidebar_title": "개념 공부",
-  "text": "<p>여러 사람의 기록을 리스트에 담고, 기준에 맞는 사람의 이름만 새 명단에 모아 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>바깥 리스트</td><td>사람 여러 명의 순서</td></tr><tr><td>리스트의 항목 하나</td><td>한 사람의 딕셔너리</td></tr><tr><td>record[&#x27;failures&#x27;]</td><td>현재 사람의 실패 횟수</td></tr></tbody></table><p>한 번의 for로 기록 하나씩 꺼낼 수 있어요. 각 기록의 필드(field)는 그 안에서 키로 조회해요. 구조가 중첩되어 있다고 항상 중첩 반복이 필요한 것은 아니에요. 결과 명단의 순서는 입력 기록의 순서를 유지해요.</p><pre><code>records = [{&#x27;name&#x27;: &#x27;민수&#x27;, &#x27;failures&#x27;: 2}, {&#x27;name&#x27;: &#x27;지수&#x27;, &#x27;failures&#x27;: 3}]\nlimit = 3\nselected = []\nfor record in records:\n    if record[&#x27;failures&#x27;] &gt;= limit:\n        selected.append(record[&#x27;name&#x27;])\nprint(selected)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>여러 사람의 기록을 리스트에 담아요. 한 사람씩 살펴보면서 기준에 맞으면 그 사람의 이름을 새 명단에 적어 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>바깥 리스트</td><td>사람 여러 명의 순서</td></tr><tr><td>리스트의 항목 하나</td><td>한 사람의 딕셔너리</td></tr><tr><td>record[&#x27;failures&#x27;]</td><td>현재 사람의 실패 횟수</td></tr></tbody></table><p>한 번의 for로 기록 하나씩 꺼낼 수 있어요. 각 기록의 필드(field)는 그 안에서 키로 조회해요. 구조가 중첩되어 있다고 항상 중첩 반복이 필요한 것은 아니에요. 결과 명단의 순서는 입력 기록의 순서를 유지해요.</p><pre><code>records = [{&#x27;name&#x27;: &#x27;민수&#x27;, &#x27;failures&#x27;: 2}, {&#x27;name&#x27;: &#x27;지수&#x27;, &#x27;failures&#x27;: 3}]\nlimit = 3\nselected = []\nfor record in records:\n    if record[&#x27;failures&#x27;] &gt;= limit:\n        selected.append(record[&#x27;name&#x27;])\nprint(selected)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "참가 신청서에서 이름을 모아요",
+      "intro": "참가 신청서 한 장을 이름과 나이가 담긴 딕셔너리로 만들었어요. 목록에서 신청서를 한 장씩 읽고 나이 조건에 맞는 이름만 담아요.",
+      "action": "참가할 수 있는 나이를 바꾸고 명단을 비교해 보세요.",
+      "cases": [
+        {
+          "label": "12살부터",
+          "code": "forms = [{'name':'봄', 'age':12}, {'name':'별', 'age':13}]\nnames = []\nfor form in forms:\n    if form['age'] >= 12:\n        names.append(form['name'])\nprint(names)",
+          "why": "두 사람 모두 기준 이상이라 이름 두 개가 남아요.",
+          "parts": [
+            "봄",
+            "별"
+          ],
+          "active": 1,
+          "output": "['봄', '별']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = []",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['봄'], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['봄'], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['봄'], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['봄', '별'], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['봄', '별'], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['봄', '별'], form = {'name': '별', 'age': 13}",
+              "output": "['봄', '별']"
+            }
+          ]
+        },
+        {
+          "label": "13살부터",
+          "code": "forms = [{'name':'봄', 'age':12}, {'name':'별', 'age':13}]\nnames = []\nfor form in forms:\n    if form['age'] >= 13:\n        names.append(form['name'])\nprint(names)",
+          "why": "13살인 별만 남아요.",
+          "parts": [
+            "별"
+          ],
+          "active": 0,
+          "output": "['별']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = []",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['별'], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['별'], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = ['별'], form = {'name': '별', 'age': 13}",
+              "output": "['별']"
+            }
+          ]
+        },
+        {
+          "label": "14살부터",
+          "code": "forms = [{'name':'봄', 'age':12}, {'name':'별', 'age':13}]\nnames = []\nfor form in forms:\n    if form['age'] >= 14:\n        names.append(form['name'])\nprint(names)",
+          "why": "두 사람 모두 기준에 못 미쳐 빈 명단이 나와요.",
+          "parts": [
+            "빈 명단"
+          ],
+          "active": 0,
+          "output": "[]",
+          "trace": [
+            {
+              "line": 1,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}]",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = []",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '봄', 'age': 12}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '별', 'age': 13}",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "forms = [{'name': '봄', 'age': 12}, {'name': '별', 'age': 13}], names = [], form = {'name': '별', 'age': 13}",
+              "output": "[]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

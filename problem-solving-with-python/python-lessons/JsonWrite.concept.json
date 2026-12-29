@@ -27,5 +27,101 @@
   "template": "explanation",
   "title": "처리한 자료를 JSON으로 표현하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>Python에서 만든 결과를 다른 프로그램에 전하려면 JSON 문자열로 바꿀 수 있어요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>json.loads(text)</td><td>JSON 문자열을 Python 값으로</td></tr><tr><td>json.dumps(data)</td><td>Python 값을 JSON 문자열로</td></tr><tr><td>왕복 변환</td><td>다시 읽었을 때 자료의 내용 확인</td></tr></tbody></table><p>dumps의 결과는 딕셔너리 자체가 아니라 문자열이에요. JSON에서는 True가 true, None이 null로 표현돼요. 출력의 공백이나 키 순서만으로 자료가 다른지 판단하지 않아요. 다시 loads로 읽은 자료의 구조와 값을 비교해요.</p><pre><code>data = {&#x27;count&#x27;: 2, &#x27;active&#x27;: True, &#x27;note&#x27;: None}\nimport json\ntext = json.dumps(data)\nprint(text)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>이번에는 Python에서 만든 결과를 다른 프로그램으로 보내려 해요. 받는 쪽에서 읽을 수 있도록 JSON 문자열로 바꿔 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>json.loads(text)</td><td>JSON 문자열을 Python 값으로</td></tr><tr><td>json.dumps(data)</td><td>Python 값을 JSON 문자열로</td></tr><tr><td>왕복 변환</td><td>다시 읽었을 때 자료의 내용 확인</td></tr></tbody></table><p>dumps의 결과는 딕셔너리 자체가 아니라 문자열이에요. JSON에서는 True가 true, None이 null로 표현돼요. 출력의 공백이나 키 순서만으로 자료가 다른지 판단하지 않아요. 다시 loads로 읽은 자료의 구조와 값을 비교해요.</p><pre><code>data = {&#x27;count&#x27;: 2, &#x27;active&#x27;: True, &#x27;note&#x27;: None}\nimport json\ntext = json.dumps(data)\nprint(text)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "stack",
+      "title": "결과를 전송할 글로 바꿔요",
+      "intro": "계산을 마친 Python 값을 다른 프로그램에 보낼 때 json.dumps로 JSON 문자열을 만들어요.",
+      "action": "자료를 고르고 Python과 JSON의 따옴표, 참과 거짓의 표기를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "한글",
+          "code": "import json\nresult = {'이름': '봄'}\nprint(json.dumps(result, ensure_ascii=False))",
+          "why": "키와 이름은 큰따옴표로 묶여요. ensure_ascii=False를 쓰면 한글을 그대로 읽을 수 있어요.",
+          "parts": [
+            "이름",
+            "봄",
+            "JSON"
+          ],
+          "active": 2,
+          "output": "{\"이름\": \"봄\"}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "result = {'이름': '봄'}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "result = {'이름': '봄'}",
+              "output": "{\"이름\": \"봄\"}"
+            }
+          ]
+        },
+        {
+          "label": "참과 거짓",
+          "code": "import json\nresult = [True, False]\nprint(json.dumps(result, ensure_ascii=False))",
+          "why": "True와 False가 JSON에서는 소문자 true와 false로 바뀌어요.",
+          "parts": [
+            "true",
+            "false",
+            "JSON"
+          ],
+          "active": 2,
+          "output": "[true, false]",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "result = [True, False]",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "result = [True, False]",
+              "output": "[true, false]"
+            }
+          ]
+        },
+        {
+          "label": "빈 표",
+          "code": "import json\nresult = {}\nprint(json.dumps(result, ensure_ascii=False))",
+          "why": "빈 딕셔너리를 바꾸면 중괄호 한 쌍이 든 문자열이 돼요.",
+          "parts": [
+            "{}",
+            "JSON"
+          ],
+          "active": 1,
+          "output": "{}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "result = {}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "result = {}",
+              "output": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

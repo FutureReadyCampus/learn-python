@@ -216,6 +216,10 @@ function updHud(){
 }
 function updateGuideMore(){const el=$('#li-guide');$('#guide-up').hidden=el.scrollTop<=1;$('#guide-more').hidden=el.scrollHeight-el.clientHeight-el.scrollTop<=1}
 $('#li-guide').addEventListener('scroll',updateGuideMore);
+$('#portal-guide').addEventListener('toggle',event=>{
+  if(event.target.open)event.target.scrollIntoView({block:'nearest'});
+  updateGuideMore();
+});
 new ResizeObserver(updateGuideMore).observe($('#li-guide'));
 $('#hint-toggle').addEventListener('click',()=>{const open=$('#hint-toggle').getAttribute('aria-expanded')!=='true';$('#hint-toggle').setAttribute('aria-expanded',String(open));$('#hint').hidden=!open;if(open)$('#li-guide').scrollTop=$('#li-guide').scrollHeight;requestAnimationFrame(updateGuideMore)});
 const snippetGroups=['move','turn','gem','sw','cond','loop','var','fn','obj'];
@@ -302,6 +306,15 @@ function resetWorld(index=caseIndex){
   caseIndex=index;
   const spec=lv.maps[index];
   view=new View(spec);F('reset',spec);updHud();caseUI();
+  const names=Object.keys(spec.portals).sort().map(key=>'portal_'+key);
+  const guide=$('#portal-guide');
+  guide.hidden=!names.length;
+  if(names.length){
+    $('#portal-names').textContent='보드에 표시된 이름을 코드에 써요. '+names.join(', ');
+    $('#portal-off').textContent=names[0]+'.is_active = False';
+    $('#portal-on').textContent=names[0]+'.is_active = True';
+  }
+  requestAnimationFrame(updateGuideMore);
 }
 function showCaseFailure(message){
   if(lv.maps.length<2)return;
@@ -572,6 +585,7 @@ function load(i){
   $('#case-failure').hidden=true;
   $('#case-options').innerHTML=lv.maps.length>1?lv.maps.map((_,index)=>`<button class="gh" type="button" data-case-index="${index}">${index+1}</button>`).join(''):'';
   $('#win').hidden=true;outClear();
+  $('#portal-guide').open=false;
   resetWorld(0);runUI();
   setMode();renderChips(true);renderGoal();renderPal();refresh();
   if(embeddedInLearn)parent.postMessage({type:'learn-puzzle-lesson',id:lv.id,initial:!started},location.origin);

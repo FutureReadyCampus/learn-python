@@ -27,5 +27,138 @@
   "template": "explanation",
   "title": "같은 항목이 몇 번 나왔는지 세기",
   "sidebar_title": "개념 공부",
-  "text": "<p>학생들이 고른 과일을 종류별로 세어 봐요. 처음 나온 과일도 수량 0에서 시작하면 같은 규칙으로 셀 수 있어요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>처음 사과</td><td>0 + 1 → 1</td></tr><tr><td>다시 사과</td><td>1 + 1 → 2</td></tr><tr><td>처음 배</td><td>0 + 1 → 1</td></tr></tbody></table><p>빈 딕셔너리를 반복 앞에서 만들고, 현재 항목의 기존 개수에 1을 더해 저장해요. <code>counts.get(item, 0)</code>는 처음 나온 항목의 출발점을 0으로 정해 줘요. 반복 안에서 딕셔너리를 매번 비우지 않아요.</p><pre><code>choices = [&#x27;사과&#x27;, &#x27;배&#x27;, &#x27;사과&#x27;]\ncounts = {}\nfor item in choices:\n    counts[item] = counts.get(item, 0) + 1\nprint(counts)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>학생들이 고른 과일을 종류별로 세어 봐요. 좋아하는 과일에 한 표씩 투표했어요. 어떤 과일이 처음 나오면 0표에 1표를 더해요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>처음 사과</td><td>0 + 1 → 1</td></tr><tr><td>다시 사과</td><td>1 + 1 → 2</td></tr><tr><td>처음 배</td><td>0 + 1 → 1</td></tr></tbody></table><p>빈 딕셔너리를 반복 앞에서 만들고, 현재 항목의 기존 개수에 1을 더해 저장해요. <code>counts.get(item, 0)</code>는 처음 나온 항목의 출발점을 0으로 정해 줘요. 반복 안에서 딕셔너리를 매번 비우지 않아요.</p><pre><code>choices = [&#x27;사과&#x27;, &#x27;배&#x27;, &#x27;사과&#x27;]\ncounts = {}\nfor item in choices:\n    counts[item] = counts.get(item, 0) + 1\nprint(counts)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "과일 투표를 세어요",
+      "intro": "한 표씩 읽고 과일별 득표 수를 기록해요. 처음 나온 과일은 get으로 0을 받아 시작하고, 한 표가 들어올 때마다 1을 더해요.",
+      "action": "투표 결과를 고르고 과일 이름별로 몇 표인지 세어 보세요.",
+      "cases": [
+        {
+          "label": "첫 표",
+          "code": "counts = {}\nfor fruit in ['배']:\n    counts[fruit] = counts.get(fruit, 0) + 1\nprint(counts)",
+          "why": "배가 없으니 0에 1을 더해 첫 표를 기록해요.",
+          "parts": [
+            "배"
+          ],
+          "active": 0,
+          "output": "{'배': 1}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "counts = {}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "counts = {'배': 1}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {'배': 1}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "counts = {'배': 1}, fruit = '배'",
+              "output": "{'배': 1}"
+            }
+          ]
+        },
+        {
+          "label": "세 표",
+          "code": "counts = {}\nfor fruit in ['배', '감', '배']:\n    counts[fruit] = counts.get(fruit, 0) + 1\nprint(counts)",
+          "why": "배가 다시 나올 때는 앞서 받은 1표에 1표를 더해요.",
+          "parts": [
+            "배",
+            "감",
+            "배"
+          ],
+          "active": 2,
+          "output": "{'배': 2, '감': 1}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "counts = {}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "counts = {'배': 1}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {'배': 1}, fruit = '감'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "counts = {'배': 1, '감': 1}, fruit = '감'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {'배': 1, '감': 1}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "counts = {'배': 2, '감': 1}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {'배': 2, '감': 1}, fruit = '배'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "counts = {'배': 2, '감': 1}, fruit = '배'",
+              "output": "{'배': 2, '감': 1}"
+            }
+          ]
+        },
+        {
+          "label": "투표 전",
+          "code": "counts = {}\nfor fruit in []:\n    counts[fruit] = counts.get(fruit, 0) + 1\nprint(counts)",
+          "why": "한 표도 들어오지 않아 표가 비어 있어요.",
+          "parts": [
+            "기록 없음"
+          ],
+          "active": 0,
+          "output": "{}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "counts = {}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "counts = {}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "counts = {}",
+              "output": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

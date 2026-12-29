@@ -27,5 +27,190 @@
   "template": "explanation",
   "title": "조건에 맞는 항목만 모으기",
   "sidebar_title": "개념 공부",
-  "text": "<p>수량이 기준 이상인 준비물만 새 표에 담아 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>수량 2, 기준 3</td><td>제외</td></tr><tr><td>수량 3, 기준 3</td><td>담기</td></tr><tr><td>수량 4, 기준 3</td><td>담기</td></tr></tbody></table><p>현재 키의 값을 조회해 조건을 검사해요. 조건이 맞으면 같은 키와 값을 새 딕셔너리에 저장해요. 원본을 지우면서 반복하지 않고 결과를 따로 만들어요.</p><pre><code>stock = {&#x27;물&#x27;: 2, &#x27;모자&#x27;: 3, &#x27;우산&#x27;: 4}\nlimit = 3\nselected = {}\nfor item in stock:\n    if stock[item] &gt;= limit:\n        selected[item] = stock[item]\nprint(selected)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>필요한 수량을 정한 뒤 준비물 표를 읽어 봐요. 그만큼 있거나 더 많은 물건만 새 표에 옮겨요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>수량 2, 기준 3</td><td>제외</td></tr><tr><td>수량 3, 기준 3</td><td>담기</td></tr><tr><td>수량 4, 기준 3</td><td>담기</td></tr></tbody></table><p>현재 키의 값을 조회해 조건을 검사해요. 조건이 맞으면 같은 키와 값을 새 딕셔너리에 저장해요. 원본을 지우면서 반복하지 않고 결과를 따로 만들어요.</p><pre><code>stock = {&#x27;물&#x27;: 2, &#x27;모자&#x27;: 3, &#x27;우산&#x27;: 4}\nlimit = 3\nselected = {}\nfor item in stock:\n    if stock[item] &gt;= limit:\n        selected[item] = stock[item]\nprint(selected)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "준비물이 충분한지 살펴봐요",
+      "intro": "모둠마다 준비물을 나눠 주려 해요. 기준 수량 이상인 물건의 이름과 수량을 짝으로 옮겨요.",
+      "action": "필요한 수량을 바꾸면서 새 표에 담길 물건을 골라 보세요.",
+      "cases": [
+        {
+          "label": "3개 이상",
+          "code": "stock = {'붓': 2, '종이': 3}\nready = {}\nfor name in stock:\n    if stock[name] >= 3:\n        ready[name] = stock[name]\nprint(ready)",
+          "why": "종이만 기준과 같아서 새 표에 들어가요.",
+          "parts": [
+            "종이",
+            "3"
+          ],
+          "active": 1,
+          "output": "{'종이': 3}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "stock = {'붓': 2, '종이': 3}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'종이': 3}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'종이': 3}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'종이': 3}, name = '종이'",
+              "output": "{'종이': 3}"
+            }
+          ]
+        },
+        {
+          "label": "2개 이상",
+          "code": "stock = {'붓': 2, '종이': 3}\nready = {}\nfor name in stock:\n    if stock[name] >= 2:\n        ready[name] = stock[name]\nprint(ready)",
+          "why": "두 물건 모두 기준을 만족해요.",
+          "parts": [
+            "붓",
+            "2",
+            "종이",
+            "3"
+          ],
+          "active": 3,
+          "output": "{'붓': 2, '종이': 3}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "stock = {'붓': 2, '종이': 3}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'붓': 2}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'붓': 2}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'붓': 2}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'붓': 2, '종이': 3}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'붓': 2, '종이': 3}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {'붓': 2, '종이': 3}, name = '종이'",
+              "output": "{'붓': 2, '종이': 3}"
+            }
+          ]
+        },
+        {
+          "label": "4개 이상",
+          "code": "stock = {'붓': 2, '종이': 3}\nready = {}\nfor name in stock:\n    if stock[name] >= 4:\n        ready[name] = stock[name]\nprint(ready)",
+          "why": "둘 다 부족해서 새 표가 비어 있어요.",
+          "parts": [
+            "빈 표"
+          ],
+          "active": 0,
+          "output": "{}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "stock = {'붓': 2, '종이': 3}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '붓'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '종이'",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "stock = {'붓': 2, '종이': 3}, ready = {}, name = '종이'",
+              "output": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

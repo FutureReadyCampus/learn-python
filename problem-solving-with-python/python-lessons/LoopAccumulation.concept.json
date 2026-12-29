@@ -27,5 +27,189 @@
   "template": "explanation",
   "title": "반복하며 결과 쌓기",
   "sidebar_title": "개념 공부",
-  "text": "<p>매일 모은 스티커 수를 모두 더해 봐요. 합계는 처음 0에서 시작하고, 한 항목씩 더한 값을 다시 저장해요.</p><table><thead><tr><th>처리한 값</th><th>total</th></tr></thead><tbody><tr><td>처음</td><td>0</td></tr><tr><td>2</td><td>2</td></tr><tr><td>3</td><td>5</td></tr><tr><td>1</td><td>6</td></tr></tbody></table><p><code>total = total + number</code>는 지금까지의 합계에 새 수를 더해 다시 저장해요. <code>total += number</code>로 줄여 쓸 수도 있어요. 초기화는 반복 앞, 갱신은 반복 안, 최종 출력은 반복 뒤에 둬요. 빈 목록의 합계는 0이에요.</p><pre><code>numbers = [2, 3, 1]\ntotal = 0\nfor number in numbers:\n    total = total + number\nprint(total)</code></pre><p>total = 0을 반복 안으로 옮기면 이전 합계가 왜 사라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>매일 모은 스티커 수를 모두 더해 봐요. 처음 합계는 0이에요. 하루치 스티커 수를 더할 때마다 새 합계를 기억해 두고 다음 날 계산에 써요.</p><table><thead><tr><th>처리한 값</th><th>total</th></tr></thead><tbody><tr><td>처음</td><td>0</td></tr><tr><td>2</td><td>2</td></tr><tr><td>3</td><td>5</td></tr><tr><td>1</td><td>6</td></tr></tbody></table><p><code>total = total + number</code>는 지금까지의 합계에 새 수를 더해 다시 저장해요. <code>total += number</code>로 줄여 쓸 수도 있어요. 초기화는 반복 앞, 갱신은 반복 안, 최종 출력은 반복 뒤에 둬요. 빈 목록의 합계는 0이에요.</p><pre><code>numbers = [2, 3, 1]\ntotal = 0\nfor number in numbers:\n    total = total + number\nprint(total)</code></pre><p>total = 0을 반복 안으로 옮기면 이전 합계가 왜 사라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "belt",
+      "title": "하루씩 더한 스티커 수",
+      "intro": "사흘 동안 스티커를 2개, 3개, 1개 모았어요. 지금까지의 합계를 total이라고 하고, 처음에는 0으로 정해요.",
+      "action": "며칠째까지 더할지 고르세요. 오른쪽에서 계산한 새 합계가 다시 total이 돼요.",
+      "cases": [
+        {
+          "label": "시작 전",
+          "code": "total = 0\nfor count in []:\n    total = total + count\nprint(total)",
+          "why": "더할 값이 없어 처음 값 0이 남아요.",
+          "parts": [
+            "0"
+          ],
+          "active": 0,
+          "output": "0",
+          "trace": [
+            {
+              "line": 1,
+              "values": "total = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 0",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "total = 0",
+              "output": "0"
+            }
+          ]
+        },
+        {
+          "label": "1일째까지",
+          "code": "total = 0\nfor count in [2]:\n    total = total + count\nprint(total)",
+          "why": "0에 2를 더했어요.",
+          "parts": [
+            "0",
+            "2"
+          ],
+          "active": 1,
+          "output": "2",
+          "trace": [
+            {
+              "line": 1,
+              "values": "total = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 0, count = 2",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "total = 2, count = 2",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 2, count = 2",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "total = 2, count = 2",
+              "output": "2"
+            }
+          ]
+        },
+        {
+          "label": "2일째까지",
+          "code": "total = 0\nfor count in [2, 3]:\n    total = total + count\nprint(total)",
+          "why": "어제까지의 2에 오늘의 3을 더해 합계가 5가 돼요.",
+          "parts": [
+            "0",
+            "2",
+            "5"
+          ],
+          "active": 2,
+          "output": "5",
+          "trace": [
+            {
+              "line": 1,
+              "values": "total = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 0, count = 2",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "total = 2, count = 2",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 2, count = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "total = 5, count = 3",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 5, count = 3",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "total = 5, count = 3",
+              "output": "5"
+            }
+          ]
+        },
+        {
+          "label": "3일째까지",
+          "code": "total = 0\nfor count in [2, 3, 1]:\n    total = total + count\nprint(total)",
+          "why": "합계 5에 마지막 1을 더해 6이 돼요.",
+          "parts": [
+            "0",
+            "2",
+            "5",
+            "6"
+          ],
+          "active": 3,
+          "output": "6",
+          "trace": [
+            {
+              "line": 1,
+              "values": "total = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 0, count = 2",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "total = 2, count = 2",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 2, count = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "total = 5, count = 3",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 5, count = 1",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "total = 6, count = 1",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "total = 6, count = 1",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "total = 6, count = 1",
+              "output": "6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

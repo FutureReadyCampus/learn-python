@@ -27,5 +27,231 @@
   "template": "explanation",
   "title": "조건에 맞는 개수와 합계 구하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>기준 이상을 받은 사람이 몇 명이고 그 점수 합계는 얼마인지 구해 봐요.</p><table><thead><tr><th>점수</th><th>80 이상이면</th></tr></thead><tbody><tr><td>70</td><td>그대로</td></tr><tr><td>80</td><td>개수 +1, 합계 +80</td></tr><tr><td>90</td><td>개수 +1, 합계 +90</td></tr></tbody></table><p>개수와 합계는 서로 다른 변수로 0에서 시작해요. 조건이 맞을 때 개수에는 1을, 합계에는 현재 값을 더해요. 조건이 거짓이면 둘 다 갱신하지 않아요.</p><pre><code>scores = [70, 80, 90]\ncount = 0\ntotal = 0\nfor score in scores:\n    if score &gt;= 80:\n        count += 1\n        total += score\nprint(count)\nprint(total)</code></pre><p>count에 score를 더하면 왜 인원수가 아닌 값이 될까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>기준 점수를 넘거나 기준과 같은 사람이 몇 명인지 세어 봐요. 그 사람들의 점수만 더하면 몇 점일까요?</p><table><thead><tr><th>점수</th><th>80 이상이면</th></tr></thead><tbody><tr><td>70</td><td>그대로</td></tr><tr><td>80</td><td>개수 +1, 합계 +80</td></tr><tr><td>90</td><td>개수 +1, 합계 +90</td></tr></tbody></table><p>개수와 합계는 서로 다른 변수로 0에서 시작해요. 조건이 맞을 때 개수에는 1을, 합계에는 현재 값을 더해요. 조건이 거짓이면 둘 다 갱신하지 않아요.</p><pre><code>scores = [70, 80, 90]\ncount = 0\ntotal = 0\nfor score in scores:\n    if score &gt;= 80:\n        count += 1\n        total += score\nprint(count)\nprint(total)</code></pre><p>count에 score를 더하면 왜 인원수가 아닌 값이 될까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "belt",
+      "title": "몇 명이고 모두 몇 점일까요?",
+      "intro": "점수가 80점 이상인 사람만 세어요. count에는 한 사람마다 1을 더하고 total에는 그 사람의 점수를 더해요.",
+      "action": "점수표를 고르고 사람 수와 점수 합계를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "두 명 통과",
+          "code": "count = 0\ntotal = 0\nfor score in [70, 80, 90]:\n    if score >= 80:\n        count = count + 1\n        total = total + score\nprint(count, total)",
+          "why": "70점은 빼고 두 사람의 점수 80과 90을 더해요.",
+          "parts": [
+            "70",
+            "80",
+            "90",
+            "2",
+            "170"
+          ],
+          "active": 4,
+          "output": "2 170",
+          "trace": [
+            {
+              "line": 1,
+              "values": "count = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "count = 0, total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0, total = 0, score = 70",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 0, total = 0, score = 70",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0, total = 0, score = 80",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 0, total = 0, score = 80",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "count = 1, total = 0, score = 80",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "count = 1, total = 80, score = 80",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 1, total = 80, score = 90",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 1, total = 80, score = 90",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "count = 2, total = 80, score = 90",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "count = 2, total = 170, score = 90",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 2, total = 170, score = 90",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "count = 2, total = 170, score = 90",
+              "output": "2 170"
+            }
+          ]
+        },
+        {
+          "label": "모두 미달",
+          "code": "count = 0\ntotal = 0\nfor score in [70, 79]:\n    if score >= 80:\n        count = count + 1\n        total = total + score\nprint(count, total)",
+          "why": "조건을 만족하는 사람이 없어서 두 값 모두 0이에요.",
+          "parts": [
+            "70",
+            "79",
+            "0",
+            "0"
+          ],
+          "active": 3,
+          "output": "0 0",
+          "trace": [
+            {
+              "line": 1,
+              "values": "count = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "count = 0, total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0, total = 0, score = 70",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 0, total = 0, score = 70",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0, total = 0, score = 79",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 0, total = 0, score = 79",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0, total = 0, score = 79",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "count = 0, total = 0, score = 79",
+              "output": "0 0"
+            }
+          ]
+        },
+        {
+          "label": "같은 점수",
+          "code": "count = 0\ntotal = 0\nfor score in [80, 80]:\n    if score >= 80:\n        count = count + 1\n        total = total + score\nprint(count, total)",
+          "why": "같은 점수를 받아도 두 사람이므로 2명, 160점이에요.",
+          "parts": [
+            "80",
+            "80",
+            "2",
+            "160"
+          ],
+          "active": 3,
+          "output": "2 160",
+          "trace": [
+            {
+              "line": 1,
+              "values": "count = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "count = 0, total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0, total = 0, score = 80",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 0, total = 0, score = 80",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "count = 1, total = 0, score = 80",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "count = 1, total = 80, score = 80",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 1, total = 80, score = 80",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 1, total = 80, score = 80",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "count = 2, total = 80, score = 80",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "count = 2, total = 160, score = 80",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 2, total = 160, score = 80",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "count = 2, total = 160, score = 80",
+              "output": "2 160"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

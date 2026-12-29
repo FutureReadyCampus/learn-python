@@ -4,7 +4,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 url = f"http://127.0.0.1:{sys.argv[1] if len(sys.argv) > 1 else '8770'}/"
-board = "/problem-solving-with-python/chapter/1/lesson/1/step/1"
+board = "/problem-solving-with-python/chapter/1/lesson/1/step/1?jungle=1"
 
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(channel="chrome")
@@ -30,7 +30,7 @@ with sync_playwright() as playwright:
     page.evaluate("async () => { leaveExplain(); await win() }")
     finish = page.locator("#win .board-link")
     assert finish.is_visible() and finish.get_attribute("target") == "_top"
-    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com/problem-solving-with-python/chapter/1/lesson/1/step/1"
+    assert finish.get_attribute("href") == "https://learn.futurereadycampus.com/problem-solving-with-python/chapter/1/lesson/1/step/1?jungle=1"
     page.reload()
     page.locator(".sh .board-link").wait_for()
     assert page.locator("#progress").inner_text() == "전체 169/169문제 완료"

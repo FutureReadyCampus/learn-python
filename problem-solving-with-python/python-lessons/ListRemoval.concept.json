@@ -27,5 +27,95 @@
   "template": "explanation",
   "title": "자리로 빼기와 값으로 지우기",
   "sidebar_title": "개념 공부",
-  "text": "<p>대기 명단에서 마지막 사람을 빼는 일과, 이름이 같은 첫 사람을 지우는 일을 구별해 봐요.</p><table><thead><tr><th>코드</th><th>동작</th></tr></thead><tbody><tr><td>items.pop()</td><td>마지막 항목을 삭제하고 그 값을 돌려줌</td></tr><tr><td>items.pop(0)</td><td>0번 항목을 삭제하고 그 값을 돌려줌</td></tr><tr><td>items.remove(target)</td><td>target과 같은 첫 항목을 삭제</td></tr></tbody></table><p>pop은 자리를 기준으로, remove는 값을 기준으로 골라요. 같은 값이 두 번 있어도 remove는 첫 항목만 지워요. 빈 리스트의 pop이나 없는 자리의 pop은 IndexError, 없는 값의 remove는 ValueError가 나요. remove는 삭제한 값을 돌려주지 않아요.</p><pre><code>items = [&#x27;민수&#x27;, &#x27;지수&#x27;, &#x27;민수&#x27;]\ntarget = &#x27;민수&#x27;\nitems.remove(target)\nlast = items.pop()\nprint(last)\nprint(items)</code></pre><p>첫 번째와 마지막 이름을 다른 이름으로 바꾸어 어떤 값이 삭제되는지 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>대기 명단에 같은 이름이 두 번 나와요. 마지막 자리를 지울 때와 그 이름이 처음 나온 자리를 지울 때, 남는 명단은 어떻게 다를까요?</p><table><thead><tr><th>코드</th><th>동작</th></tr></thead><tbody><tr><td>items.pop()</td><td>마지막 항목을 삭제하고 그 값을 돌려줌</td></tr><tr><td>items.pop(0)</td><td>0번 항목을 삭제하고 그 값을 돌려줌</td></tr><tr><td>items.remove(target)</td><td>target과 같은 첫 항목을 삭제</td></tr></tbody></table><p>pop은 자리를 기준으로, remove는 값을 기준으로 골라요. 같은 값이 두 번 있어도 remove는 첫 항목만 지워요. 빈 리스트의 pop이나 없는 자리의 pop은 IndexError, 없는 값의 remove는 ValueError가 나요. remove는 삭제한 값을 돌려주지 않아요.</p><pre><code>items = [&#x27;민수&#x27;, &#x27;지수&#x27;, &#x27;민수&#x27;]\ntarget = &#x27;민수&#x27;\nitems.remove(target)\nlast = items.pop()\nprint(last)\nprint(items)</code></pre><p>첫 번째와 마지막 이름을 다른 이름으로 바꾸어 어떤 값이 삭제되는지 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "drawer",
+      "title": "어떤 붓이 빠질까요?",
+      "intro": "붓, 자, 붓이 차례로 있어요. pop은 자리 번호로 하나를 꺼내 돌려주고, remove는 같은 값 중 처음 만난 하나를 지워요.",
+      "action": "마지막 붓을 꺼낼 때와 처음 만난 붓을 지울 때를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "마지막 꺼내기",
+          "code": "bag = ['붓', '자', '붓']\nprint(bag.pop(2))\nprint(bag)",
+          "why": "꺼낸 붓을 먼저 보여 주고 남은 목록을 보여 줘요.",
+          "parts": [
+            "붓",
+            "자"
+          ],
+          "active": 1,
+          "output": "붓\n['붓', '자']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bag = ['붓', '자', '붓']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bag = ['붓', '자']",
+              "output": "붓"
+            },
+            {
+              "line": 3,
+              "values": "bag = ['붓', '자']",
+              "output": "붓\n['붓', '자']"
+            }
+          ]
+        },
+        {
+          "label": "첫 붓 지우기",
+          "code": "bag = ['붓', '자', '붓']\nbag.remove('붓')\nprint(bag)",
+          "why": "첫 붓을 지우면 자가 맨 앞으로 와요.",
+          "parts": [
+            "자",
+            "붓"
+          ],
+          "active": 0,
+          "output": "['자', '붓']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bag = ['붓', '자', '붓']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bag = ['자', '붓']",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = ['자', '붓']",
+              "output": "['자', '붓']"
+            }
+          ]
+        },
+        {
+          "label": "없는 값",
+          "code": "bag = ['붓', '자', '붓']\nbag.remove('펜')\nprint(bag)",
+          "why": "지울 펜을 못 찾아 ValueError가 나요. 다음 줄까지 가지 못해요.",
+          "parts": [
+            "붓",
+            "자",
+            "붓"
+          ],
+          "active": 0,
+          "output": "ValueError: list.remove(x): x not in list",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bag = ['붓', '자', '붓']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bag = ['붓', '자', '붓'] · ValueError",
+              "output": "ValueError: list.remove(x): x not in list"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

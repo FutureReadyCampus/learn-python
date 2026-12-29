@@ -27,5 +27,97 @@
   "template": "explanation",
   "title": "원하는 자리의 값 바꾸기",
   "sidebar_title": "개념 공부",
-  "text": "<p>준비물 중 두 번째 물건을 다른 것으로 바꿔 봐요. 리스트 전체를 새로 적을 필요가 없어요.</p><table><thead><tr><th>단계</th><th>목록</th></tr></thead><tbody><tr><td>처음</td><td>[&#x27;물&#x27;, &#x27;모자&#x27;]</td></tr><tr><td>items[1] = replacement</td><td>[&#x27;물&#x27;, &#x27;우산&#x27;]</td></tr></tbody></table><p><code>items[1] = replacement</code>는 1번 자리의 값만 바꿔요. 항목 수와 다른 자리는 그대로예요. 값 조회는 <code>print(items[1])</code>, 수정은 대괄호 뒤에 <code>=</code>를 써요. 문자열의 글자는 조회할 수 있지만 같은 방식으로 글자 하나에 대입할 수는 없어요.</p><pre><code>items = [&#x27;물&#x27;, &#x27;모자&#x27;]\nreplacement = &#x27;우산&#x27;\nitems[1] = replacement\nprint(items)</code></pre><p>바꿀 자리를 0으로 바꾸면 어떤 항목이 달라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>준비물 중 두 번째 물건을 다른 것으로 바꿔 봐요. 두 번째 칸의 번호인 1을 쓰면 그 칸만 고칠 수 있어요.</p><table><thead><tr><th>단계</th><th>목록</th></tr></thead><tbody><tr><td>처음</td><td>[&#x27;물&#x27;, &#x27;모자&#x27;]</td></tr><tr><td>items[1] = replacement</td><td>[&#x27;물&#x27;, &#x27;우산&#x27;]</td></tr></tbody></table><p><code>items[1] = replacement</code>는 1번 자리의 값만 바꿔요. 항목 수와 다른 자리는 그대로예요. 값 조회는 <code>print(items[1])</code>, 수정은 대괄호 뒤에 <code>=</code>를 써요. 문자열의 글자는 조회할 수 있지만 같은 방식으로 글자 하나에 대입할 수는 없어요.</p><pre><code>items = [&#x27;물&#x27;, &#x27;모자&#x27;]\nreplacement = &#x27;우산&#x27;\nitems[1] = replacement\nprint(items)</code></pre><p>바꿀 자리를 0으로 바꾸면 어떤 항목이 달라질까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "drawer",
+      "title": "한 칸만 교체해요",
+      "intro": "세 칸의 색깔 중 하나만 노랑으로 바꾸려 해요. items[번호] 뒤에 =을 쓰면 그 자리에 새 값을 넣을 수 있어요.",
+      "action": "바꿀 칸을 고르고 나머지 두 칸이 어떻게 되는지 살펴보세요.",
+      "cases": [
+        {
+          "label": "첫 칸",
+          "code": "items = ['빨강', '파랑', '초록']\nitems[0] = '노랑'\nprint(items)",
+          "why": "0번 빨강만 노랑으로 바뀌어요.",
+          "parts": [
+            "노랑",
+            "파랑",
+            "초록"
+          ],
+          "active": 0,
+          "output": "['노랑', '파랑', '초록']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "items = ['빨강', '파랑', '초록']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "items = ['노랑', '파랑', '초록']",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "items = ['노랑', '파랑', '초록']",
+              "output": "['노랑', '파랑', '초록']"
+            }
+          ]
+        },
+        {
+          "label": "가운데",
+          "code": "items = ['빨강', '파랑', '초록']\nitems[1] = '노랑'\nprint(items)",
+          "why": "1번 파랑을 바꿔도 양옆은 그대로예요.",
+          "parts": [
+            "빨강",
+            "노랑",
+            "초록"
+          ],
+          "active": 1,
+          "output": "['빨강', '노랑', '초록']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "items = ['빨강', '파랑', '초록']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "items = ['빨강', '노랑', '초록']",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "items = ['빨강', '노랑', '초록']",
+              "output": "['빨강', '노랑', '초록']"
+            }
+          ]
+        },
+        {
+          "label": "없는 칸",
+          "code": "items = ['빨강', '파랑', '초록']\nitems[3] = '노랑'\nprint(items)",
+          "why": "3번 자리는 없어서 IndexError가 나요. 대입으로 새 칸을 만들 수는 없어요.",
+          "parts": [
+            "빨강",
+            "파랑",
+            "초록"
+          ],
+          "active": 2,
+          "output": "IndexError: list assignment index out of range",
+          "trace": [
+            {
+              "line": 1,
+              "values": "items = ['빨강', '파랑', '초록']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "items = ['빨강', '파랑', '초록'] · IndexError",
+              "output": "IndexError: list assignment index out of range"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

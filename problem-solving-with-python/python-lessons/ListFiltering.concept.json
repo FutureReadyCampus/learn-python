@@ -27,5 +27,188 @@
   "template": "explanation",
   "title": "필요한 값만 새 리스트에 담기",
   "sidebar_title": "개념 공부",
-  "text": "<p>허용 기준 이상인 나이만 새 명단에 담아 봐요. 조건에 맞지 않는 값은 결과에 넣지 않아요.</p><table><thead><tr><th>입력 나이</th><th>13 이상이면</th></tr></thead><tbody><tr><td>12</td><td>담지 않음</td></tr><tr><td>13</td><td>담음</td></tr><tr><td>15</td><td>담음</td></tr></tbody></table><p>빈 결과 리스트를 만들고, for 안에서 조건을 검사한 다음 맞는 값만 append해요. 원래 목록에서 remove하며 순회하지 않아요. 선별(filter)은 항목 수가 줄거나 빈 리스트가 될 수 있고, 남은 값의 순서는 유지돼요.</p><pre><code>ages = [12, 13, 15]\nallowed = []\nfor age in ages:\n    if age &gt;= 13:\n        allowed.append(age)\nprint(allowed)</code></pre><p>조건에 맞는 값이 없음·일부·전부인 입력을 만들어 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>명단에서 나이를 하나씩 읽어요. 기준 나이 이상이면 새 명단에 적고, 그보다 어리면 다음 사람으로 넘어가요.</p><table><thead><tr><th>입력 나이</th><th>13 이상이면</th></tr></thead><tbody><tr><td>12</td><td>담지 않음</td></tr><tr><td>13</td><td>담음</td></tr><tr><td>15</td><td>담음</td></tr></tbody></table><p>빈 결과 리스트를 만들고, for 안에서 조건을 검사한 다음 맞는 값만 append해요. 원래 목록에서 remove하며 순회하지 않아요. 선별(filter)은 항목 수가 줄거나 빈 리스트가 될 수 있고, 남은 값의 순서는 유지돼요.</p><pre><code>ages = [12, 13, 15]\nallowed = []\nfor age in ages:\n    if age &gt;= 13:\n        allowed.append(age)\nprint(allowed)</code></pre><p>조건에 맞는 값이 없음·일부·전부인 입력을 만들어 확인해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "belt",
+      "title": "참가할 수 있는 나이만 모아요",
+      "intro": "체험 행사에 열세 살부터 참여해요. 조건이 참일 때만 append를 실행해 새 명단을 만들어요.",
+      "action": "나이 목록을 고르고 명단에서 빠지는 나이를 찾아보세요.",
+      "cases": [
+        {
+          "label": "세 명 신청",
+          "code": "ages = []\nfor age in [12, 13, 15]:\n    if age >= 13:\n        ages.append(age)\nprint(ages)",
+          "why": "열두 살은 빠지고 13과 15가 차례로 남아요.",
+          "parts": [
+            "13",
+            "15"
+          ],
+          "active": 1,
+          "output": "[13, 15]",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ages = []",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [], age = 12",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [], age = 12",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [], age = 13",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [], age = 13",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "ages = [13], age = 13",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [13], age = 15",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [13], age = 15",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "ages = [13, 15], age = 15",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [13, 15], age = 15",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "ages = [13, 15], age = 15",
+              "output": "[13, 15]"
+            }
+          ]
+        },
+        {
+          "label": "같은 나이",
+          "code": "ages = []\nfor age in [13, 13]:\n    if age >= 13:\n        ages.append(age)\nprint(ages)",
+          "why": "두 사람 모두 기준에 맞아 같은 수가 두 번 들어가요.",
+          "parts": [
+            "13",
+            "13"
+          ],
+          "active": 1,
+          "output": "[13, 13]",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ages = []",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [], age = 13",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [], age = 13",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "ages = [13], age = 13",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [13], age = 13",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [13], age = 13",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "ages = [13, 13], age = 13",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [13, 13], age = 13",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "ages = [13, 13], age = 13",
+              "output": "[13, 13]"
+            }
+          ]
+        },
+        {
+          "label": "모두 미달",
+          "code": "ages = []\nfor age in [10, 12]:\n    if age >= 13:\n        ages.append(age)\nprint(ages)",
+          "why": "두 사람 모두 조건을 통과하지 못해서 빈 목록이 나와요.",
+          "parts": [
+            "빈 명단"
+          ],
+          "active": 0,
+          "output": "[]",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ages = []",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [], age = 10",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [], age = 10",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [], age = 12",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ages = [], age = 12",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ages = [], age = 12",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "ages = [], age = 12",
+              "output": "[]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

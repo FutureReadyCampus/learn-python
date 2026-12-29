@@ -27,5 +27,125 @@
   "template": "explanation",
   "title": "목록의 값을 하나씩 처리하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>참가자마다 인사를 출력하려면 같은 줄을 여러 번 복사해야 할까요? for 반복문(loop)은 목록의 값을 하나씩 꺼내 같은 일을 실행해요.</p><table><thead><tr><th>반복 차례</th><th>name의 값</th></tr></thead><tbody><tr><td>1</td><td>민수</td></tr><tr><td>2</td><td>지수</td></tr></tbody></table><p><code>for name in names:</code>에서 name은 반복 변수예요. 매 차례 다음 항목이 이 이름에 들어가요. 콜론 다음 줄의 들여쓴 본문(body)이 각 항목마다 실행돼요. 빈 리스트라면 본문은 한 번도 실행되지 않아요. 문자열도 글자 하나씩 순회할 수 있어요.</p><pre><code>names = [&#x27;민수&#x27;, &#x27;지수&#x27;]\nfor name in names:\n    print(name)</code></pre><p>목록을 빈 리스트로 바꾸면 본문이 몇 번 실행될까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>참가자마다 인사를 출력하려면 같은 줄을 여러 번 복사해야 할까요? for 반복문(loop)은 목록에서 값을 하나씩 읽을 때마다 같은 코드를 실행해요.</p><table><thead><tr><th>반복 차례</th><th>name의 값</th></tr></thead><tbody><tr><td>1</td><td>민수</td></tr><tr><td>2</td><td>지수</td></tr></tbody></table><p><code>for name in names:</code>에서 name은 반복 변수예요. 매 차례 다음 항목이 이 이름에 들어가요. 콜론 다음 줄의 들여쓴 본문(body)이 각 항목마다 실행돼요. 빈 리스트라면 본문은 한 번도 실행되지 않아요. 문자열도 글자 하나씩 순회할 수 있어요.</p><pre><code>names = [&#x27;민수&#x27;, &#x27;지수&#x27;]\nfor name in names:\n    print(name)</code></pre><p>목록을 빈 리스트로 바꾸면 본문이 몇 번 실행될까요?</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "belt",
+      "title": "이름표를 차례로 뽑아요",
+      "intro": "참가자 이름을 리스트에 순서대로 담았어요. for는 항목을 차례로 하나씩 name에 대입해요. 그때마다 들여쓴 줄을 실행해요.",
+      "action": "명단을 바꾸고 이름표가 나오는 순서를 살펴보세요.",
+      "cases": [
+        {
+          "label": "두 명",
+          "code": "for name in ['봄', '별']:\n    print(name)\nprint(\"끝\")",
+          "why": "먼저 봄, 다음에 별을 읽어요. 이름을 다 읽으면 마지막에 ‘끝’이 나와요.",
+          "parts": [
+            "봄",
+            "별",
+            "끝"
+          ],
+          "active": 2,
+          "output": "봄\n별\n끝",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '봄'",
+              "output": "봄"
+            },
+            {
+              "line": 1,
+              "values": "name = '별'",
+              "output": "봄"
+            },
+            {
+              "line": 2,
+              "values": "name = '별'",
+              "output": "봄\n별"
+            },
+            {
+              "line": 1,
+              "values": "name = '별'",
+              "output": "봄\n별"
+            },
+            {
+              "line": 3,
+              "values": "name = '별'",
+              "output": "봄\n별\n끝"
+            }
+          ]
+        },
+        {
+          "label": "이름이 같을 때",
+          "code": "for name in ['봄', '봄']:\n    print(name)\nprint(\"끝\")",
+          "why": "이름이 같아도 두 항목이라 두 장을 뽑아요.",
+          "parts": [
+            "봄",
+            "봄",
+            "끝"
+          ],
+          "active": 2,
+          "output": "봄\n봄\n끝",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '봄'",
+              "output": "봄"
+            },
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": "봄"
+            },
+            {
+              "line": 2,
+              "values": "name = '봄'",
+              "output": "봄\n봄"
+            },
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": "봄\n봄"
+            },
+            {
+              "line": 3,
+              "values": "name = '봄'",
+              "output": "봄\n봄\n끝"
+            }
+          ]
+        },
+        {
+          "label": "아무도 없을 때",
+          "code": "for name in []:\n    print(name)\nprint(\"끝\")",
+          "why": "읽을 항목이 없어서 들여쓴 줄은 한 번도 실행되지 않아요.",
+          "parts": [
+            "끝"
+          ],
+          "active": 0,
+          "output": "끝",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "끝"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

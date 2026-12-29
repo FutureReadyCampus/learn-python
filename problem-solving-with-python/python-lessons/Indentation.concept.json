@@ -27,5 +27,120 @@
   "template": "explanation",
   "title": "반복 안과 밖의 실행 구별하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>이름은 한 사람씩 출력하고, 모든 안내가 끝나면 완료를 한 번 출력해 봐요.</p><table><thead><tr><th>위치</th><th>실행 시점</th></tr></thead><tbody><tr><td>for 안의 들여쓴 줄</td><td>항목마다</td></tr><tr><td>for 뒤의 들여쓰지 않은 줄</td><td>반복이 모두 끝난 뒤 한 번</td></tr></tbody></table><p>Ch3에서 배운 들여쓰기는 반복의 실행 범위도 표시해요. 같은 깊이로 들여쓴 줄들은 같은 본문이에요. 완료를 본문 안으로 옮기면 사람 수만큼 출력돼요. 빈 목록에서도 반복 밖의 완료는 실행돼요.</p><pre><code>names = [&#x27;민수&#x27;, &#x27;지수&#x27;]\nfor name in names:\n    print(name)\nprint(&#x27;완료&#x27;)</code></pre><p>완료를 출력하는 줄만 들여써서 출력 횟수를 비교해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>"
+  "text": "<p>참가자 이름은 한 명씩 읽고 마지막에 ‘완료’를 딱 한 번만 알리려 해요. 어느 줄을 들여써야 할까요?</p><table><thead><tr><th>위치</th><th>실행 시점</th></tr></thead><tbody><tr><td>for 안의 들여쓴 줄</td><td>항목마다</td></tr><tr><td>for 뒤의 들여쓰지 않은 줄</td><td>반복이 모두 끝난 뒤 한 번</td></tr></tbody></table><p>Ch3에서 배운 들여쓰기는 반복의 실행 범위도 표시해요. 같은 깊이로 들여쓴 줄들은 같은 본문이에요. 완료를 본문 안으로 옮기면 사람 수만큼 출력돼요. 빈 목록에서도 반복 밖의 완료는 실행돼요.</p><pre><code>names = [&#x27;민수&#x27;, &#x27;지수&#x27;]\nfor name in names:\n    print(name)\nprint(&#x27;완료&#x27;)</code></pre><p>완료를 출력하는 줄만 들여써서 출력 횟수를 비교해요.</p><p>다음 단계에서 예제의 값을 바꾸어 실행해 봐요. 그 뒤에는 다른 상황의 문제를 직접 풀어요.</p>",
+  "anatomy": [
+    {
+      "kind": "belt",
+      "title": "포장 완료가 몇 번 나올까요?",
+      "intro": "빵 두 개를 포장해요. for 아래에서 줄 앞에 공백을 넣는 것을 들여쓰기라고 해요. 같은 깊이로 들여쓴 줄들이 함께 반복돼요.",
+      "action": "완료를 알리는 줄의 위치를 바꿔 보세요.",
+      "cases": [
+        {
+          "label": "반복 안",
+          "code": "for bread in ['식빵', '단팥빵']:\n    print(bread)\n    print('완료')",
+          "why": "빵 이름을 읽을 때마다 완료가 나와요.",
+          "parts": [
+            "식빵",
+            "완료",
+            "단팥빵",
+            "완료"
+          ],
+          "active": 3,
+          "output": "식빵\n완료\n단팥빵\n완료",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bread = '식빵'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bread = '식빵'",
+              "output": "식빵"
+            },
+            {
+              "line": 3,
+              "values": "bread = '식빵'",
+              "output": "식빵\n완료"
+            },
+            {
+              "line": 1,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n완료"
+            },
+            {
+              "line": 2,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n완료\n단팥빵"
+            },
+            {
+              "line": 3,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n완료\n단팥빵\n완료"
+            },
+            {
+              "line": 1,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n완료\n단팥빵\n완료"
+            }
+          ]
+        },
+        {
+          "label": "반복 밖",
+          "code": "for bread in ['식빵', '단팥빵']:\n    print(bread)\nprint('완료')",
+          "why": "빵 두 개를 모두 처리한 뒤 완료가 한 번만 나와요.",
+          "parts": [
+            "식빵",
+            "단팥빵",
+            "완료"
+          ],
+          "active": 2,
+          "output": "식빵\n단팥빵\n완료",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bread = '식빵'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bread = '식빵'",
+              "output": "식빵"
+            },
+            {
+              "line": 1,
+              "values": "bread = '단팥빵'",
+              "output": "식빵"
+            },
+            {
+              "line": 2,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n단팥빵"
+            },
+            {
+              "line": 1,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n단팥빵"
+            },
+            {
+              "line": 3,
+              "values": "bread = '단팥빵'",
+              "output": "식빵\n단팥빵\n완료"
+            }
+          ]
+        },
+        {
+          "label": "들여쓰기 빠짐",
+          "code": "for bread in ['식빵', '단팥빵']:\nprint(bread)",
+          "why": "for 바로 아래에 들여쓴 줄이 필요해요. 빠지면 IndentationError가 나서 실행을 시작할 수 없어요.",
+          "parts": [
+            "들여쓰기",
+            "오류"
+          ],
+          "active": 1,
+          "output": "IndentationError: expected an indented block after 'for' statement on line 1"
+        }
+      ]
+    }
+  ]
 }

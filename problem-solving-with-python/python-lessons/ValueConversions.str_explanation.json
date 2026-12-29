@@ -7,7 +7,7 @@
   "sidebar_title": "숫자를 문자열로 바꾸기",
   "origin": "authored",
   "file_edition_active": true,
-  "text": "<p>앞에서는 글자로 적힌 개수를 <code>int()</code>로 정수로 바꾸어 계산했어요. 반대로 계산한 수를 안내 문장에 넣으려면 문자열로 바꾸면 돼요.</p><h3>서로 다른 자료형은 바로 연결할 수 없어요</h3><pre><code>count = 4\nprint('개수: ' + count)</code></pre><p>이 파일은 <code>TypeError</code>로 멈춰요. 문자열과 정수에는 같은 방식의 <code>+</code>를 적용할 수 없기 때문이에요. 이 오류는 연산에 맞지 않는 자료형을 사용했음을 알려 줘요.</p><h3>str()로 문자열로 바꾸어요</h3><p><code>str(4)</code>는 정수 4를 문자열 <code>'4'</code>로 바꾸어요. 이제 문자열끼리 연결할 수 있어요.</p><pre><code>count = 4\nprint('개수: ' + str(count))</code></pre><p>결과는 <code>개수: 4</code>예요. 변환 결과를 변수에 다시 대입하지 않았으므로 count 자체는 여전히 정수 4예요.</p><table><thead><tr><th>코드</th><th>출력</th><th>하는 일</th></tr></thead><tbody><tr><td><code>print(4 + 2)</code></td><td>6</td><td>수를 계산해요</td></tr><tr><td><code>print(str(4) + str(2))</code></td><td>42</td><td>글자를 연결해요</td></tr></tbody></table><p><code>print</code>는 문자열의 바깥 따옴표를 출력하지 않아요. 같은 숫자 모양이어도 어떤 자료형으로 어떤 일을 했는지 코드까지 확인해 봐요.</p>",
+  "text": "<p>앞에서는 글자로 적힌 개수를 <code>int()</code>를 써서 정수로 바꾼 뒤 계산했어요. 이번에는 계산 결과를 문자열로 바꿔서 안내 문장에 넣어 봐요.</p><h3>서로 다른 자료형은 바로 연결할 수 없어요</h3><pre><code>count = 4\nprint('개수: ' + count)</code></pre><p>이 파일은 <code>TypeError</code>로 멈춰요. 문자열과 정수에는 같은 방식의 <code>+</code>를 적용할 수 없기 때문이에요. 이 오류는 연산에 맞지 않는 자료형을 사용했음을 알려 줘요.</p><h3>str()로 문자열로 바꾸어요</h3><p><code>str(4)</code>는 정수 4를 문자열 <code>'4'</code>로 바꾸어요. 이제 문자열끼리 연결할 수 있어요.</p><pre><code>count = 4\nprint('개수: ' + str(count))</code></pre><p>결과는 <code>개수: 4</code>예요. 변환 결과를 변수에 다시 대입하지 않았으므로 count 자체는 여전히 정수 4예요.</p><table><thead><tr><th>코드</th><th>출력</th><th>하는 일</th></tr></thead><tbody><tr><td><code>print(4 + 2)</code></td><td>6</td><td>수를 계산해요</td></tr><tr><td><code>print(str(4) + str(2))</code></td><td>42</td><td>글자를 연결해요</td></tr></tbody></table><p><code>print</code>는 문자열의 바깥 따옴표를 출력하지 않아요. 같은 숫자 모양이어도 어떤 자료형으로 어떤 일을 했는지 코드까지 확인해 봐요.</p>",
   "lesson": {
     "title": "자료형 변환",
     "chapterTitle": "계산·변수·문자열·자료형",
@@ -17,5 +17,51 @@
     "display_chapter_title": "계산·변수·문자열·자료형",
     "chapter_sidebar_title": "계산·변수·문자열·자료형"
   },
-  "display_order": 40
+  "display_order": 40,
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "글자로 받은 주문 수량",
+      "intro": "주문서에는 수량이 글자로 적혀 있어요. 정수를 나타내는 문자열을 int로 바꾸면 수를 더할 수 있어요.",
+      "action": "같은 두 글자를 이어 붙였을 때와 숫자로 바꿔 더했을 때를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "글자 연결",
+          "code": "print('2' + '3')",
+          "why": "두 문자열을 이어 붙여서 23이라는 글자가 나와요.",
+          "parts": [
+            "2",
+            "3",
+            "23"
+          ],
+          "active": 2,
+          "output": "23"
+        },
+        {
+          "label": "숫자 더하기",
+          "code": "print(int('2') + int('3'))",
+          "why": "정수 2와 3을 더해 5가 나와요.",
+          "parts": [
+            "2",
+            "3",
+            "5"
+          ],
+          "active": 2,
+          "output": "5"
+        },
+        {
+          "label": "글자로 변환",
+          "code": "print(str(2 + 3) + '개')",
+          "why": "먼저 더하면 숫자 5가 돼요. 문자열 ‘개’와 이어 붙이려면 5도 str로 문자열로 바꿔요.",
+          "parts": [
+            "2",
+            "3",
+            "5개"
+          ],
+          "active": 2,
+          "output": "5개"
+        }
+      ]
+    }
+  ]
 }

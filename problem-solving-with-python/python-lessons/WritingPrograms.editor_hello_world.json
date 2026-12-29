@@ -1,6 +1,6 @@
 {
   "index": 0,
-  "text": "<p>숫자 변수 파일에서 연습한 위에서 아래로 실행하는 순서를 다시 사용해 봐요. 이번에는 문자열 대입·연결·재대입을 한 파일에 모았어요. 아래 프로그램 전체를 적고, 각 출력 줄에서 word의 값이 무엇일지 예상한 뒤 실행해 봐요.</p><pre data-file-role=\"task\" data-file-source=\"WritingPrograms.editor_hello_world\"><code>word = &#x27;Hello&#x27;\nname = &#x27;World&#x27;\nprint(word + &#x27; &#x27; + name)\nword = &#x27;Goodbye&#x27;\nprint(word + &#x27; &#x27; + name)</code></pre>",
+  "text": "<p>숫자 변수를 쓸 때처럼 이번에도 파일의 맨 위부터 한 줄씩 따라가 봐요. 이번에는 문자열 대입·연결·재대입을 한 파일에 모았어요. 아래 프로그램 전체를 적고, 각 출력 줄에서 word의 값이 무엇일지 예상한 뒤 실행해 봐요.</p><pre data-file-role=\"task\" data-file-source=\"WritingPrograms.editor_hello_world\"><code>word = &#x27;Hello&#x27;\nname = &#x27;World&#x27;\nprint(word + &#x27; &#x27; + name)\nword = &#x27;Goodbye&#x27;\nprint(word + &#x27; &#x27; + name)</code></pre>",
   "name": "editor_hello_world",
   "hints": [],
   "solution": {
@@ -388,5 +388,84 @@
     "display_chapter_title": "계산·변수·문자열·자료형",
     "chapter_sidebar_title": "계산·변수·문자열·자료형"
   },
-  "display_order": 5
+  "display_order": 5,
+  "anatomy": [
+    {
+      "kind": "printer",
+      "title": "방송 순서를 정해요",
+      "intro": "아침 방송에서 두 문장을 차례로 읽어요. Python도 위쪽 줄부터 실행하고 print를 한 번 마치면 다음 줄로 넘어가요.",
+      "action": "방송 순서를 고르고 화면의 첫 줄과 마지막 줄을 확인해 보세요.",
+      "cases": [
+        {
+          "label": "인사 먼저",
+          "code": "print('안녕하세요')\nprint('모이세요')",
+          "why": "첫째 줄은 ‘안녕하세요’, 둘째 줄은 ‘모이세요’예요. 인사를 먼저 적었으니 인사부터 나와요.",
+          "parts": [
+            "안녕하세요",
+            "모이세요"
+          ],
+          "active": 1,
+          "output": "안녕하세요\n모이세요",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": "안녕하세요"
+            },
+            {
+              "line": 2,
+              "values": "",
+              "output": "안녕하세요\n모이세요"
+            }
+          ]
+        },
+        {
+          "label": "안내 먼저",
+          "code": "print('모이세요')\nprint('안녕하세요')",
+          "why": "첫째 줄은 ‘모이세요’, 둘째 줄은 ‘안녕하세요’예요. 안내를 먼저 적었으니 안내부터 나와요.",
+          "parts": [
+            "모이세요",
+            "안녕하세요"
+          ],
+          "active": 1,
+          "output": "모이세요\n안녕하세요",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": "모이세요"
+            },
+            {
+              "line": 2,
+              "values": "",
+              "output": "모이세요\n안녕하세요"
+            }
+          ]
+        },
+        {
+          "label": "안내 두 번",
+          "code": "print('모이세요')\nprint('모이세요')",
+          "why": "첫째 줄은 ‘모이세요’, 둘째 줄은 ‘모이세요’예요. 같은 줄을 두 번 써도 각각 실행해요.",
+          "parts": [
+            "모이세요",
+            "모이세요"
+          ],
+          "active": 1,
+          "output": "모이세요\n모이세요",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": "모이세요"
+            },
+            {
+              "line": 2,
+              "values": "",
+              "output": "모이세요\n모이세요"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

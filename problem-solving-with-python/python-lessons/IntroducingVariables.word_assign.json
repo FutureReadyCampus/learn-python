@@ -1,6 +1,6 @@
 {
   "index": 0,
-  "text": "<p>숫자 변수 Lesson에서 <code>x = 3</code>으로 값을 기억했어요. 이번에는 같은 대입 방법을 문자열에도 적용해 봐요. <code>=</code> 오른쪽에 문자열을 쓰면 돼요.</p><p>아래 코드를 실행해 봐요. <code>word</code>라는 이름이 문자열 <code>'Hello'</code>를 가리키게 해요.</p><p>이 줄은 값을 기억하는 대입이에요. <code>print</code>가 없으므로 실행 결과에 글이 나오지 않아도 정상이에요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingVariables.word_assign\"><code>word = &#x27;Hello&#x27;</code></pre>",
+  "text": "<p>숫자 변수를 배울 때 <code>x = 3</code>으로 값을 기억했어요. 이번에는 같은 대입 방법을 문자열에도 적용해 봐요. <code>=</code> 오른쪽에 문자열을 쓰면 돼요.</p><p>아래 코드를 실행해 봐요. <code>word</code>라는 이름이 문자열 <code>'Hello'</code>를 가리키게 해요.</p><p>이 줄은 값을 기억하는 대입이에요. <code>print</code>가 없으므로 실행 결과에 글이 나오지 않아도 정상이에요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingVariables.word_assign\"><code>word = &#x27;Hello&#x27;</code></pre>",
   "name": "word_assign",
   "hints": [],
   "solution": {
@@ -142,5 +142,84 @@
     "display_order": 109,
     "display_chapter_title": "계산·변수·문자열·자료형",
     "chapter_sidebar_title": "계산·변수·문자열·자료형"
-  }
+  },
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "이름표와 글자를 구별해요",
+      "intro": "환영 카드에 쓸 인사를 word라는 이름으로 기억해요. 따옴표를 쓰느냐에 따라 이름을 찾아볼 수도, 이름 자체를 찍을 수도 있어요.",
+      "action": "print 안을 바꿔 보세요. word라는 글자가 그대로 나오는 경우를 찾아보세요.",
+      "cases": [
+        {
+          "label": "word",
+          "code": "word = '안녕'\nprint(word)",
+          "why": "따옴표가 없으니 word가 가리키는 안녕을 읽어요.",
+          "parts": [
+            "word",
+            "안녕"
+          ],
+          "active": 1,
+          "output": "안녕",
+          "trace": [
+            {
+              "line": 1,
+              "values": "word = '안녕'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "word = '안녕'",
+              "output": "안녕"
+            }
+          ]
+        },
+        {
+          "label": "'word'",
+          "code": "word = '안녕'\nprint('word')",
+          "why": "따옴표 안의 word는 네 글자로 된 문자열이에요.",
+          "parts": [
+            "word",
+            "word"
+          ],
+          "active": 1,
+          "output": "word",
+          "trace": [
+            {
+              "line": 1,
+              "values": "word = '안녕'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "word = '안녕'",
+              "output": "word"
+            }
+          ]
+        },
+        {
+          "label": "word + '!'",
+          "code": "word = '안녕'\nprint(word + '!')",
+          "why": "word가 가리키는 인사 뒤에 느낌표를 붙여요.",
+          "parts": [
+            "word",
+            "안녕!"
+          ],
+          "active": 1,
+          "output": "안녕!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "word = '안녕'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "word = '안녕'",
+              "output": "안녕!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

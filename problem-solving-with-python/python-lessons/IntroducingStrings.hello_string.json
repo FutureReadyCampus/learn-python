@@ -1,6 +1,6 @@
 {
   "index": 0,
-  "text": "<p>이제 숫자 대신 글을 다뤄 봐요. 이런 글자 조각을 문자열(String)이라고 해요. <code>'hello'</code>처럼 따옴표로 시작과 끝을 표시해요.</p><p>따옴표가 있으면 같은 기호도 다르게 다뤄요. 두 코드를 비교해 봐요.</p><table><thead><tr><th>코드</th><th>실행 결과</th></tr></thead><tbody><tr><td><code>print(1+2)</code></td><td><code>3</code></td></tr><tr><td><code>print('1+2')</code></td><td><code>1+2</code></td></tr></tbody></table><p>따옴표가 없으면 <code>1+2</code>를 계산해요. 따옴표로 감싸면 <code>1+2</code> 전체가 글자예요. 이때 <code>+</code>도 글자라서 덧셈하지 않아요. 바깥 따옴표는 출력되지 않아요.</p><p>이제 문자열을 <code>print(...)</code> 안에 넣고 파일을 실행해 봐요. 따옴표도 코드에 함께 적어요. 실행 결과에는 따옴표 안의 내용인 <code>hello</code>가 나와요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingStrings.hello_string\"><code>print(&#x27;hello&#x27;)</code></pre><h3>다른 글자도 예상해 봐요</h3><p><code>print('3+4')</code>를 실행하면 <code>7</code>, <code>3+4</code>, <code>'3+4'</code> 중 무엇이 나올까요? 따옴표 안의 내용과 바깥의 표시를 나누어 생각해 보세요. 뒤의 예측 퀴즈에서 답과 이유를 확인해요.</p>",
+  "text": "<p>인사말을 화면에 띄워 볼까요? 인사말처럼 글자를 순서대로 모은 값을 문자열(String)이라고 해요. <code>'hello'</code>처럼 따옴표로 시작과 끝을 표시해요.</p><p>따옴표가 있으면 같은 기호도 다르게 다뤄요. 두 코드를 비교해 봐요.</p><table><thead><tr><th>코드</th><th>실행 결과</th></tr></thead><tbody><tr><td><code>print(1+2)</code></td><td><code>3</code></td></tr><tr><td><code>print('1+2')</code></td><td><code>1+2</code></td></tr></tbody></table><p>따옴표가 없으면 <code>1+2</code>를 계산해요. 따옴표로 감싸면 <code>1+2</code> 전체가 글자예요. 이때 <code>+</code>도 글자라서 덧셈하지 않아요. 바깥 따옴표는 출력되지 않아요.</p><p>이제 문자열을 <code>print(...)</code> 안에 넣고 파일을 실행해 봐요. 따옴표도 코드에 함께 적어요. 실행 결과에는 따옴표 안의 내용인 <code>hello</code>가 나와요.</p><h3>이번에 실행할 파일 코드</h3><pre data-file-role=\"task\" data-file-source=\"IntroducingStrings.hello_string\"><code>print(&#x27;hello&#x27;)</code></pre><h3>다른 글자도 예상해 봐요</h3><p><code>print('3+4')</code>를 실행하면 <code>7</code>, <code>3+4</code>, <code>'3+4'</code> 중 무엇이 나올까요? 따옴표 안의 내용과 바깥의 표시를 나누어 생각해 보세요. 뒤의 예측 퀴즈에서 답과 이유를 확인해요.</p>",
   "name": "hello_string",
   "hints": [],
   "solution": {
@@ -142,5 +142,45 @@
     "display_chapter_title": "계산·변수·문자열·자료형",
     "chapter_sidebar_title": "계산·변수·문자열·자료형"
   },
-  "display_order": 1
+  "display_order": 1,
+  "anatomy": [
+    {
+      "kind": "printer",
+      "title": "안내판에 글자 찍기",
+      "intro": "안내판에 원하는 글자를 찍어 봐요. 따옴표로 감싼 글자들을 문자열이라고 해요. 따옴표는 글자의 시작과 끝을 알려 줘요.",
+      "action": "인사말과 계산식을 번갈아 골라 보세요. 따옴표 안의 더하기 기호는 어떻게 보일까요?",
+      "cases": [
+        {
+          "label": "인사",
+          "code": "print('안녕')",
+          "why": "화면에는 따옴표 안의 안녕만 나와요.",
+          "parts": [
+            "안녕"
+          ],
+          "active": 0,
+          "output": "안녕"
+        },
+        {
+          "label": "계산식",
+          "code": "print('1 + 2')",
+          "why": "따옴표 안에서는 +도 글자예요. 적은 그대로 나와요.",
+          "parts": [
+            "1 + 2"
+          ],
+          "active": 0,
+          "output": "1 + 2"
+        },
+        {
+          "label": "숫자",
+          "code": "print('007')",
+          "why": "글자로 적어서 앞에 있는 0 두 개도 보여요.",
+          "parts": [
+            "007"
+          ],
+          "active": 0,
+          "output": "007"
+        }
+      ]
+    }
+  ]
 }

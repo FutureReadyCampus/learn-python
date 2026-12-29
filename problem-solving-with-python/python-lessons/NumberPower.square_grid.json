@@ -15,7 +15,52 @@
   "path": "/python/ch01-03-01",
   "template": "explanation",
   "title": "정사각형의 칸을 세어 봐요",
-  "text": "<p>한 줄에 <strong>2칸</strong>씩, 그런 줄이 <strong>2줄</strong> 있는 모양이에요.</p><figure class=\"number-model\"><svg viewBox=\"0 0 440 92\" role=\"img\" aria-label=\"한 줄에 2칸씩 2줄, 모두 4칸\"><rect x=\"125\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"125\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/></svg><figcaption>한 줄에 2칸 × 2줄 = 4칸</figcaption></figure><p>전체 칸 수는 <code>2 * 2</code>로 구해요. 같은 수 2를 두 번 곱하는 것을 <strong>2의 제곱</strong>이라고 해요.</p><p>Python에서는 <code>2 ** 2</code>로도 적어요. 별표 두 개를 붙여 쓴 <code>**</code> 뒤의 2는 <strong>앞의 수를 두 번 곱한다</strong>는 뜻이에요.</p><pre><code>print(2 ** 2)</code></pre><p>결과는 <code>4</code>예요. 다음 문제에서는 한 줄의 칸 수와 줄 수가 모두 3인 모양을 세어 봐요.</p>",
+  "text": "<p>한 줄에 <strong>2칸</strong>씩, 그런 줄이 <strong>2줄</strong> 있어요. 작은 칸이 모두 몇 개인지 세어 볼까요?</p><figure class=\"number-model\"><svg viewBox=\"0 0 440 92\" role=\"img\" aria-label=\"한 줄에 2칸씩 2줄, 모두 4칸\"><rect x=\"125\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"8\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"125\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/><rect x=\"165\" y=\"48\" width=\"36\" height=\"36\" rx=\"3\" class=\"number-cell\"/></svg><figcaption>한 줄에 2칸 × 2줄 = 4칸</figcaption></figure><p>전체 칸 수는 <code>2 * 2</code>로 구해요. 같은 수 2를 두 번 곱하는 것을 <strong>2의 제곱</strong>이라고 해요.</p><p>Python에서는 <code>2 ** 2</code>로도 적어요. 별표 두 개를 붙여 쓴 <code>**</code> 뒤의 2는 <strong>앞의 수를 두 번 곱한다</strong>는 뜻이에요.</p><pre><code>print(2 ** 2)</code></pre><p>결과는 <code>4</code>예요. 다음 문제에서는 한 줄의 칸 수와 줄 수가 모두 3인 모양을 세어 봐요.</p>",
   "reading": true,
-  "sidebar_title": "정사각형 칸 수"
+  "sidebar_title": "정사각형 칸 수",
+  "anatomy": [
+    {
+      "kind": "grid",
+      "title": "정사각형 바닥에 타일 깔기",
+      "intro": "정사각형 바닥에는 가로와 세로에 같은 수의 타일이 들어가요. 어떤 수에 자기 자신을 곱한 값을 제곱이라고 해요. Python에서는 ** 2로 적어요.",
+      "action": "한 줄의 타일 수를 고르고, 그런 줄이 몇 줄인지 세어 보세요.",
+      "cases": [
+        {
+          "label": "3칸씩",
+          "code": "print(3 ** 2)",
+          "why": "3칸짜리 줄이 3줄이면 타일 수는 3 × 3, 모두 9칸이에요.",
+          "parts": [
+            "3",
+            "3",
+            "3"
+          ],
+          "active": 2,
+          "output": "9"
+        },
+        {
+          "label": "4칸씩",
+          "code": "print(4 ** 2)",
+          "why": "4칸짜리 줄이 4줄이면 타일 수는 4 × 4, 모두 16칸이에요.",
+          "parts": [
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "active": 3,
+          "output": "16"
+        },
+        {
+          "label": "1칸씩",
+          "code": "print(1 ** 2)",
+          "why": "1칸짜리 줄이 1줄이면 타일 수는 1 × 1, 모두 1칸이에요.",
+          "parts": [
+            "1"
+          ],
+          "active": 0,
+          "output": "1"
+        }
+      ]
+    }
+  ]
 }

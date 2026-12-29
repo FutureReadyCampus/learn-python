@@ -27,5 +27,99 @@
   "template": "explanation",
   "title": "새 키 추가와 값 변경",
   "sidebar_title": "개념 공부",
-  "text": "<p>장바구니에 새 상품을 넣고 이미 담은 상품의 수량도 바꿔 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>없는 키에 대입</td><td>새 항목 추가</td></tr><tr><td>있는 키에 대입</td><td>기존 값 변경</td></tr><tr><td>같은 키에 두 번 대입</td><td>나중에 대입한 값이 남음</td></tr></tbody></table><p><code>quantities[item] = amount</code>는 키의 존재 여부에 따라 추가 또는 변경해요. 리스트의 없는 자리에 대입하는 것과 달라요. 기존 값에 더하려면 지금 값을 읽어 더한 뒤 다시 저장해야 해요.</p><pre><code>quantities = {&#x27;물&#x27;: 1}\nitem = &#x27;모자&#x27;\namount = 2\nquantities[item] = amount\nprint(quantities)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>장바구니에 새 상품을 하나 담아 봐요. 이미 담아 둔 상품의 수량을 고치면 무엇이 달라질까요?</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>없는 키에 대입</td><td>새 항목 추가</td></tr><tr><td>있는 키에 대입</td><td>기존 값 변경</td></tr><tr><td>같은 키에 두 번 대입</td><td>나중에 대입한 값이 남음</td></tr></tbody></table><p><code>quantities[item] = amount</code>는 키의 존재 여부에 따라 추가 또는 변경해요. 리스트의 없는 자리에 대입하는 것과 달라요. 기존 값에 더하려면 지금 값을 읽어 더한 뒤 다시 저장해야 해요.</p><pre><code>quantities = {&#x27;물&#x27;: 1}\nitem = &#x27;모자&#x27;\namount = 2\nquantities[item] = amount\nprint(quantities)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "장바구니에 수량을 적어요",
+      "intro": "사과가 두 개 있어요. 대괄호에 적은 이름이 이미 있으면 수량을 바꾸고, 없으면 새로 넣어요.",
+      "action": "이름과 개수를 바꾸고 이름이 몇 개 남는지 확인해 보세요.",
+      "cases": [
+        {
+          "label": "사과 바꾸기",
+          "code": "bag = {'사과': 2}\nbag['사과'] = 5\nprint(bag)",
+          "why": "사과가 2개에서 5개로 바뀌어요. 원래 수량에 더하지 않아요.",
+          "parts": [
+            "사과",
+            "5"
+          ],
+          "active": 1,
+          "output": "{'사과': 5}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bag = {'사과': 2}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bag = {'사과': 5}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = {'사과': 5}",
+              "output": "{'사과': 5}"
+            }
+          ]
+        },
+        {
+          "label": "배 추가",
+          "code": "bag = {'사과': 2}\nbag['배'] = 1\nprint(bag)",
+          "why": "새로 배가 생기고 사과도 남아요.",
+          "parts": [
+            "배",
+            "1"
+          ],
+          "active": 1,
+          "output": "{'사과': 2, '배': 1}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bag = {'사과': 2}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bag = {'사과': 2, '배': 1}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = {'사과': 2, '배': 1}",
+              "output": "{'사과': 2, '배': 1}"
+            }
+          ]
+        },
+        {
+          "label": "0개로 변경",
+          "code": "bag = {'사과': 2}\nbag['사과'] = 0\nprint(bag)",
+          "why": "수량만 0이 되고 사과라는 키는 남아 있어요.",
+          "parts": [
+            "사과",
+            "0"
+          ],
+          "active": 1,
+          "output": "{'사과': 0}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "bag = {'사과': 2}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "bag = {'사과': 0}",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = {'사과': 0}",
+              "output": "{'사과': 0}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

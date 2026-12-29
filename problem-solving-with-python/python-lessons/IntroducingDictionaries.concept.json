@@ -27,5 +27,85 @@
   "template": "explanation",
   "title": "이름과 값을 짝지어 담기",
   "sidebar_title": "개념 공부",
-  "text": "<p>상품의 이름을 알면 가격을 찾을 수 있는 표를 만들어요. 딕셔너리(dictionary)는 키(key)와 값(value)을 짝지어 담아요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>사과 → 2</td><td>키는 사과, 값은 2</td></tr><tr><td>{&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}</td><td>중괄호 안에서 키와 값을 콜론으로 연결</td></tr><tr><td>{}</td><td>짝이 없는 빈 딕셔너리</td></tr></tbody></table><p>리스트는 자리 번호로, 딕셔너리는 키로 값을 찾아요. 이번에는 문자열을 키로 써요. 서로 다른 키가 같은 값을 가져도 괜찮아요. 딕셔너리의 항목은 키와 값의 짝 하나예요.</p><pre><code>fruit = &#x27;사과&#x27;\ncost = 2\nprices = {fruit: cost}\nprint(prices)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>가게에서 상품 이름을 보고 바로 가격을 찾을 수 있게 가격표를 만들어 봐요. 딕셔너리(dictionary)는 키(key)와 값(value)을 짝지어 담아요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>사과 → 2</td><td>키는 사과, 값은 2</td></tr><tr><td>{&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}</td><td>중괄호 안에서 키와 값을 콜론으로 연결</td></tr><tr><td>{}</td><td>짝이 없는 빈 딕셔너리</td></tr></tbody></table><p>리스트는 자리 번호로, 딕셔너리는 키로 값을 찾아요. 이번에는 문자열을 키로 써요. 서로 다른 키가 같은 값을 가져도 괜찮아요. 딕셔너리의 항목은 키와 값의 짝 하나예요.</p><pre><code>fruit = &#x27;사과&#x27;\ncost = 2\nprices = {fruit: cost}\nprint(prices)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "가격표의 한 쌍",
+      "intro": "과일 이름으로 가격을 찾고 싶어요. 딕셔너리에서는 이름처럼 찾을 때 쓰는 것을 키, 짝을 이룬 가격을 값이라고 해요. 키와 값 사이에 콜론을 적어요.",
+      "action": "가격표에 어떤 항목을 넣을지 선택해 보세요.",
+      "cases": [
+        {
+          "label": "한 쌍",
+          "code": "prices = {'사과': 800}\nprint(prices)",
+          "why": "사과가 키이고 800이 값이에요.",
+          "parts": [
+            "사과",
+            "800"
+          ],
+          "active": 1,
+          "output": "{'사과': 800}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'사과': 800}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'사과': 800}",
+              "output": "{'사과': 800}"
+            }
+          ]
+        },
+        {
+          "label": "두 쌍",
+          "code": "prices = {'사과': 800, '배': 800}\nprint(prices)",
+          "why": "가격이 같아도 이름이 달라 두 쌍이에요.",
+          "parts": [
+            "사과",
+            "800",
+            "배",
+            "800"
+          ],
+          "active": 3,
+          "output": "{'사과': 800, '배': 800}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'사과': 800, '배': 800}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'사과': 800, '배': 800}",
+              "output": "{'사과': 800, '배': 800}"
+            }
+          ]
+        },
+        {
+          "label": "빈 표",
+          "code": "prices = {}\nprint(prices)",
+          "why": "중괄호만 적으면 아직 어떤 쌍도 없는 딕셔너리예요.",
+          "parts": [
+            "빈 표"
+          ],
+          "active": 0,
+          "output": "{}",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {}",
+              "output": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

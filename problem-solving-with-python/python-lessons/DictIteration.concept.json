@@ -27,5 +27,144 @@
   "template": "explanation",
   "title": "키를 하나씩 읽고 값 처리하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>가격표의 모든 상품을 차례로 읽어 가격의 합계를 구해 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>for item in prices</td><td>각 키가 item에 들어감</td></tr><tr><td>prices[item]</td><td>현재 키에 연결된 값</td></tr><tr><td>prices.keys()</td><td>키를 살펴보는 별도의 방법</td></tr></tbody></table><p>딕셔너리를 바로 반복하면 키를 하나씩 꺼내요. 현재 값을 사용하려면 딕셔너리에 현재 키를 넣어 조회해요. 값을 하나씩 더하는 누적 방식은 Ch5에서 배운 것과 같아요. 빈 딕셔너리의 합계는 초기값 0이에요.</p><pre><code>prices = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}\ntotal = 0\nfor item in prices:\n    total += prices[item]\nprint(total)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>가격표에 있는 상품을 하나씩 사면 얼마일까요? 상품 이름을 하나씩 읽고 가격을 더해 봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>for item in prices</td><td>각 키가 item에 들어감</td></tr><tr><td>prices[item]</td><td>현재 키에 연결된 값</td></tr><tr><td>prices.keys()</td><td>키를 살펴보는 별도의 방법</td></tr></tbody></table><p>딕셔너리를 바로 반복하면 키를 하나씩 꺼내요. 현재 값을 사용하려면 딕셔너리에 현재 키를 넣어 조회해요. 값을 하나씩 더하는 누적 방식은 Ch5에서 배운 것과 같아요. 빈 딕셔너리의 합계는 초기값 0이에요.</p><pre><code>prices = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}\ntotal = 0\nfor item in prices:\n    total += prices[item]\nprint(total)\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "가격표의 값을 모두 더해요",
+      "intro": "과일을 한 개씩 살 때 필요한 돈을 구해요. 딕셔너리를 for로 돌면 키를 하나씩 받아요. 그 키로 가격을 읽어 더해요.",
+      "action": "어떤 가격표를 읽을지 정하고 합계를 예상해 보세요.",
+      "cases": [
+        {
+          "label": "두 상품",
+          "code": "prices = {'사과': 800, '배': 900}\ntotal = 0\nfor name in prices:\n    total = total + prices[name]\nprint(total)",
+          "why": "사과 값과 배 값을 한 번씩 더해 1700원이 돼요.",
+          "parts": [
+            "800",
+            "900",
+            "1700"
+          ],
+          "active": 2,
+          "output": "1700",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'사과': 800, '배': 900}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'사과': 800, '배': 900}, total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "prices = {'사과': 800, '배': 900}, total = 0, name = '사과'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "prices = {'사과': 800, '배': 900}, total = 800, name = '사과'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "prices = {'사과': 800, '배': 900}, total = 800, name = '배'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "prices = {'사과': 800, '배': 900}, total = 1700, name = '배'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "prices = {'사과': 800, '배': 900}, total = 1700, name = '배'",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "prices = {'사과': 800, '배': 900}, total = 1700, name = '배'",
+              "output": "1700"
+            }
+          ]
+        },
+        {
+          "label": "한 상품",
+          "code": "prices = {'배': 900}\ntotal = 0\nfor name in prices:\n    total = total + prices[name]\nprint(total)",
+          "why": "배 값만 더하므로 900원이에요.",
+          "parts": [
+            "900",
+            "900"
+          ],
+          "active": 1,
+          "output": "900",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'배': 900}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'배': 900}, total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "prices = {'배': 900}, total = 0, name = '배'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "prices = {'배': 900}, total = 900, name = '배'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "prices = {'배': 900}, total = 900, name = '배'",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "prices = {'배': 900}, total = 900, name = '배'",
+              "output": "900"
+            }
+          ]
+        },
+        {
+          "label": "빈 표",
+          "code": "prices = {}\ntotal = 0\nfor name in prices:\n    total = total + prices[name]\nprint(total)",
+          "why": "읽을 키가 없어 합계는 처음의 0이에요.",
+          "parts": [
+            "0"
+          ],
+          "active": 0,
+          "output": "0",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {}, total = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "prices = {}, total = 0",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "prices = {}, total = 0",
+              "output": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

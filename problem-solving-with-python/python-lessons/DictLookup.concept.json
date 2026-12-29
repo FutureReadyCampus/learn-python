@@ -27,5 +27,84 @@
   "template": "explanation",
   "title": "자리 대신 키로 값 찾기",
   "sidebar_title": "개념 공부",
-  "text": "<p>사과가 표의 몇 번째인지 세지 않고 이름으로 가격을 찾아봐요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>prices[&#x27;사과&#x27;]</td><td>사과라는 키의 값</td></tr><tr><td>prices[0]</td><td>0이라는 키의 값이지 첫 항목이 아님</td></tr><tr><td>키 → 값</td><td>값으로 키를 거꾸로 찾는 규칙이 아님</td></tr></tbody></table><p>대괄호 안에는 찾을 키를 써요. 변수에 담긴 키도 사용할 수 있어요. 키가 없으면 KeyError가 나요. 가격이 같은 상품이 여럿일 수 있으므로 값 하나가 키 하나를 정해 주지는 않아요.</p><pre><code>prices = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}\nitem = &#x27;배&#x27;\nprint(prices[item])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>"
+  "text": "<p>가격표에서 사과가 몇 번째인지 몰라도 괜찮아요. ‘사과’라는 이름으로 가격을 찾아보세요.</p><table><thead><tr><th>살펴볼 것</th><th>뜻·변화</th></tr></thead><tbody><tr><td>prices[&#x27;사과&#x27;]</td><td>사과라는 키의 값</td></tr><tr><td>prices[0]</td><td>0이라는 키의 값이지 첫 항목이 아님</td></tr><tr><td>키 → 값</td><td>값으로 키를 거꾸로 찾는 규칙이 아님</td></tr></tbody></table><p>대괄호 안에는 찾을 키를 써요. 변수에 담긴 키도 사용할 수 있어요. 키가 없으면 KeyError가 나요. 가격이 같은 상품이 여럿일 수 있으므로 값 하나가 키 하나를 정해 주지는 않아요.</p><pre><code>prices = {&#x27;사과&#x27;: 2, &#x27;배&#x27;: 3}\nitem = &#x27;배&#x27;\nprint(prices[item])\n</code></pre><p>먼저 결과를 예상하고 실행해요. 항목의 값이나 개수를 하나씩 바꿔 결과를 비교해요. 그 뒤의 직접 풀기에서는 다른 상황에 같은 규칙을 적용해요.</p>",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "가격표에서 이름으로 찾아요",
+      "intro": "과일 가게에서 사과와 배를 팔아요. 가격표의 대괄호 안에 찾을 이름을 적으면 그 이름과 짝인 값이 나와요.",
+      "action": "과일 이름을 선택해 보세요. 표에 없는 이름도 넣어 보세요.",
+      "cases": [
+        {
+          "label": "사과",
+          "code": "prices = {'사과': 800, '배': 900}\nprint(prices['사과'])",
+          "why": "사과와 짝인 800을 찾았어요.",
+          "parts": [
+            "사과",
+            "800"
+          ],
+          "active": 1,
+          "output": "800",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'사과': 800, '배': 900}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'사과': 800, '배': 900}",
+              "output": "800"
+            }
+          ]
+        },
+        {
+          "label": "배",
+          "code": "prices = {'사과': 800, '배': 900}\nprint(prices['배'])",
+          "why": "두 번째 쌍의 키인 배로 900을 찾아요.",
+          "parts": [
+            "배",
+            "900"
+          ],
+          "active": 1,
+          "output": "900",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'사과': 800, '배': 900}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'사과': 800, '배': 900}",
+              "output": "900"
+            }
+          ]
+        },
+        {
+          "label": "감",
+          "code": "prices = {'사과': 800, '배': 900}\nprint(prices['감'])",
+          "why": "등록되지 않은 키를 대괄호로 찾으면 KeyError가 나요.",
+          "parts": [
+            "감",
+            "없음"
+          ],
+          "active": 1,
+          "output": "KeyError: '감'",
+          "trace": [
+            {
+              "line": 1,
+              "values": "prices = {'사과': 800, '배': 900}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "prices = {'사과': 800, '배': 900} · KeyError",
+              "output": "KeyError: '감'"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -16,7 +16,7 @@
   "template": "explanation",
   "title": "리스트와 딕셔너리를 함수에 전달하기",
   "sidebar_title": "개념 공부",
-  "text": "<p>준비물 목록에 물을 추가하려 해요. 원래 목록을 바꾸는 함수와, 새 목록을 돌려주는 함수는 결과가 달라요.</p><pre data-example=\"mutate-list\"><code>def add_water(items):\n    items.append(&#x27;물&#x27;)\n\nbag = [&#x27;모자&#x27;]\nresult = add_water(bag)\nprint(bag)\nprint(result)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>[&#x27;모자&#x27;, &#x27;물&#x27;]\nNone\n</code></pre></details><p>items와 bag은 이 호출에서 같은 리스트를 가리켜요. items.append()로 항목을 추가하면 bag으로 봐도 바뀌어 있어요. 지역 이름으로 받은 뒤 대입하는 것과, 그 이름이 가리키는 리스트의 내용을 바꾸는 것은 구별해야 해요. 이 함수는 반환문이 없어 결과가 None이에요.</p><pre data-example=\"new-list\"><code>def with_water(items):\n    return items + [&#x27;물&#x27;]\n\nbag = [&#x27;모자&#x27;]\npacked = with_water(bag)\nprint(bag)\nprint(packed)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>[&#x27;모자&#x27;]\n[&#x27;모자&#x27;, &#x27;물&#x27;]\n</code></pre></details><table><thead><tr><th>함수</th><th>원래 bag</th><th>반환값</th></tr></thead><tbody><tr><td>add_water</td><td>내용이 바뀜</td><td>None</td></tr><tr><td>with_water</td><td>내용 유지</td><td>새 리스트</td></tr></tbody></table><h3>딕셔너리도 값으로 전달해요</h3><pre data-example=\"dictionary-argument\"><code>def remaining(stock, used):\n    return {&#x27;연필&#x27;: stock[&#x27;연필&#x27;] - used}\n\nstock = {&#x27;연필&#x27;: 5}\nresult = remaining(stock, 2)\nprint(stock)\nprint(result)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>{&#x27;연필&#x27;: 5}\n{&#x27;연필&#x27;: 3}\n</code></pre></details><p>딕셔너리의 값을 읽어 새 딕셔너리를 만들어 반환했어요. 반대로 함수 안에서 <code>stock['연필'] = 3</code>처럼 항목을 대입하면 원본도 바뀌어요. with_water에 빈 리스트를 주면 원본은 빈 상태로 남고 새 결과에는 물 하나가 담겨요. 함수를 읽을 때 반환값과 원본 변경 여부를 함께 확인해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>준비물 목록에 물을 추가하려 해요. 함수가 원래 목록에 물을 넣을 수도 있고, 물을 넣은 새 목록을 돌려줄 수도 있어요. 함수를 부른 뒤 원래 목록을 확인해 봐요.</p><pre data-example=\"mutate-list\"><code>def add_water(items):\n    items.append(&#x27;물&#x27;)\n\nbag = [&#x27;모자&#x27;]\nresult = add_water(bag)\nprint(bag)\nprint(result)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>[&#x27;모자&#x27;, &#x27;물&#x27;]\nNone\n</code></pre></details><p>items와 bag은 이 호출에서 같은 리스트를 가리켜요. items.append()로 항목을 추가하면 bag으로 봐도 바뀌어 있어요. 지역 이름으로 받은 뒤 대입하는 것과, 그 이름이 가리키는 리스트의 내용을 바꾸는 것은 구별해야 해요. 이 함수는 반환문이 없어 결과가 None이에요.</p><pre data-example=\"new-list\"><code>def with_water(items):\n    return items + [&#x27;물&#x27;]\n\nbag = [&#x27;모자&#x27;]\npacked = with_water(bag)\nprint(bag)\nprint(packed)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>[&#x27;모자&#x27;]\n[&#x27;모자&#x27;, &#x27;물&#x27;]\n</code></pre></details><table><thead><tr><th>함수</th><th>원래 bag</th><th>반환값</th></tr></thead><tbody><tr><td>add_water</td><td>내용이 바뀜</td><td>None</td></tr><tr><td>with_water</td><td>내용 유지</td><td>새 리스트</td></tr></tbody></table><h3>딕셔너리도 값으로 전달해요</h3><pre data-example=\"dictionary-argument\"><code>def remaining(stock, used):\n    return {&#x27;연필&#x27;: stock[&#x27;연필&#x27;] - used}\n\nstock = {&#x27;연필&#x27;: 5}\nresult = remaining(stock, 2)\nprint(stock)\nprint(result)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>{&#x27;연필&#x27;: 5}\n{&#x27;연필&#x27;: 3}\n</code></pre></details><p>딕셔너리의 값을 읽어 새 딕셔너리를 만들어 반환했어요. 반대로 함수 안에서 <code>stock['연필'] = 3</code>처럼 항목을 대입하면 원본도 바뀌어요. with_water에 빈 리스트를 주면 원본은 빈 상태로 남고 새 결과에는 물 하나가 담겨요. 함수를 읽을 때 반환값과 원본 변경 여부를 함께 확인해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "origin": "authored",
   "file_edition_active": true,
   "display_order": 10,
@@ -34,6 +34,273 @@
     {
       "label": "Python 공식 문서 · 오류와 예외",
       "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "anatomy": [
+    {
+      "kind": "drawer",
+      "title": "원래 가방에 물이 들어갔을까요?",
+      "intro": "소풍 가방에 모자가 있어요. 함수를 부르면 함수 안의 items와 바깥의 bag이 처음에는 같은 리스트를 가리켜요.",
+      "action": "함수 안에서 할 일을 고르세요. 첫 줄에는 원래 가방이, 둘째 줄에는 함수가 돌려준 값이 보여요.",
+      "cases": [
+        {
+          "label": "원본 변경",
+          "code": "def add_water(items):\n    items.append('물')\nbag = ['모자']\nresult = add_water(bag)\nprint(bag)\nprint(result)",
+          "why": "같은 리스트에 물을 넣었어요. return 없이 끝나서 None을 돌려줘요.",
+          "parts": [
+            "모자",
+            "물",
+            "None"
+          ],
+          "active": 2,
+          "output": "['모자', '물']\nNone",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = ['모자']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "add_water() · items = ['모자', '물']",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "bag = ['모자', '물'], result = None",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "bag = ['모자', '물'], result = None",
+              "output": "['모자', '물']"
+            },
+            {
+              "line": 6,
+              "values": "bag = ['모자', '물'], result = None",
+              "output": "['모자', '물']\nNone"
+            }
+          ]
+        },
+        {
+          "label": "새 목록 반환",
+          "code": "def add_water(items):\n    return items + ['물']\nbag = ['모자']\nresult = add_water(bag)\nprint(bag)\nprint(result)",
+          "why": "더하기로 새 리스트를 만들어 돌려줘요. 원래 가방에는 모자만 있어요.",
+          "parts": [
+            "모자",
+            "새 목록",
+            "모자",
+            "물"
+          ],
+          "active": 3,
+          "output": "['모자']\n['모자', '물']",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = ['모자']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "add_water() · items = ['모자']",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "bag = ['모자'], result = ['모자', '물']",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "bag = ['모자'], result = ['모자', '물']",
+              "output": "['모자']"
+            },
+            {
+              "line": 6,
+              "values": "bag = ['모자'], result = ['모자', '물']",
+              "output": "['모자']\n['모자', '물']"
+            }
+          ]
+        },
+        {
+          "label": "이름만 변경",
+          "code": "def add_water(items):\n    items = ['물']\nbag = ['모자']\nresult = add_water(bag)\nprint(bag)\nprint(result)",
+          "why": "items가 새 리스트를 가리키도록 바꿔도 bag은 그대로예요. 값을 돌려주는 줄도 없어요.",
+          "parts": [
+            "모자",
+            "None"
+          ],
+          "active": 1,
+          "output": "['모자']\nNone",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "bag = ['모자']",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "add_water() · items = ['물']",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "bag = ['모자'], result = None",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "bag = ['모자'], result = None",
+              "output": "['모자']"
+            },
+            {
+              "line": 6,
+              "values": "bag = ['모자'], result = None",
+              "output": "['모자']\nNone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "ledger",
+      "title": "주문서의 수량을 고쳐요",
+      "intro": "가방 목록을 다루듯 주문서를 함수에 건네요. 딕셔너리의 수량을 고치고 함수 밖에서 원래 주문서를 다시 읽어요.",
+      "action": "수량을 바꾸는 방법을 고르세요. order에 남은 수량을 예상해 봐요.",
+      "cases": [
+        {
+          "label": "수량 수정",
+          "code": "def change(data):\n    data['qty'] = 2\norder = {'qty': 1}\nchange(order)\nprint(order['qty'])",
+          "why": "같은 주문서에서 qty의 값을 고쳐서 2가 나와요.",
+          "parts": [
+            "qty",
+            "1",
+            "2"
+          ],
+          "active": 2,
+          "output": "2",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "order = {'qty': 1}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "change() · data = {'qty': 2}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "order = {'qty': 2}",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "order = {'qty': 2}",
+              "output": "2"
+            }
+          ]
+        },
+        {
+          "label": "새 주문서",
+          "code": "def change(data):\n    data = {'qty': 2}\norder = {'qty': 1}\nchange(order)\nprint(order['qty'])",
+          "why": "함수 안의 data만 새 주문서를 가리켜요. 원래 수량은 1이에요.",
+          "parts": [
+            "원본 1",
+            "새 값 2",
+            "원본 1"
+          ],
+          "active": 2,
+          "output": "1",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "order = {'qty': 1}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "change() · data = {'qty': 2}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "order = {'qty': 1}",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "order = {'qty': 1}",
+              "output": "1"
+            }
+          ]
+        },
+        {
+          "label": "수량 지우기",
+          "code": "def change(data):\n    data.pop('qty')\norder = {'qty': 1}\nchange(order)\nprint(order['qty'])",
+          "why": "같은 주문서에서 qty를 지웠어요. 사라진 키를 다시 읽으면 KeyError가 나요.",
+          "parts": [
+            "qty",
+            "삭제",
+            "키 없음"
+          ],
+          "active": 2,
+          "output": "KeyError: 'qty'",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "order = {'qty': 1}",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "change() · data = {}",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "order = {}",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "order = {} · KeyError",
+              "output": "KeyError: 'qty'"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

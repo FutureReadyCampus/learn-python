@@ -16,7 +16,7 @@
   "template": "explanation",
   "title": "값을 넣어 출력 문장 만들기",
   "sidebar_title": "개념 공부",
-  "text": "<p>물건 이름과 개수를 한 문장으로 보여 주려 해요. 문자열을 여러 조각으로 잇는 대신 값이 들어갈 자리를 표시할 수 있어요.</p><pre data-example=\"formatted-output\"><code>item = &#x27;연필&#x27;\ncount = 3\nprint(f&#x27;{item} {count}개&#x27;)\nprint(f&#x27;한 개 더 담으면 {count + 1}개&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필 3개\n한 개 더 담으면 4개\n</code></pre></details><table><thead><tr><th>부분</th><th>뜻</th></tr></thead><tbody><tr><td>f&#x27;…&#x27;</td><td>값을 넣을 자리가 있는 문자열</td></tr><tr><td>{item}</td><td>item의 현재 값을 넣는 자리</td></tr><tr><td>{count + 1}</td><td>식을 계산한 값을 넣는 자리</td></tr></tbody></table><p>따옴표 앞의 <code>f</code>와 중괄호를 함께 쓰는 형식을 <strong>f-string</strong>이라고 해요. 중괄호 밖은 적힌 글자 그대로이고, 안은 변수나 식의 값을 문장에 넣어요. 이 과정이 count 자체를 바꾸지는 않아요.</p><h3>문자열 연결과 비교해요</h3><pre data-example=\"concat-comparison\"><code>item = &#x27;연필&#x27;\ncount = 3\nprint(item + &#x27; &#x27; + str(count) + &#x27;개&#x27;)\nprint(f&#x27;{item} {count}개&#x27;)\nprint(&#x27;{item} {count}개&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필 3개\n연필 3개\n{item} {count}개\n</code></pre></details><p>앞의 두 줄은 같은 결과예요. 마지막 줄은 f가 없어서 중괄호도 그대로 보여요. count를 5로 바꾸면 f-string에는 5가 들어가요. 정렬·소수 자릿수 같은 추가 형식은 이번에 다루지 않아요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>물건 이름과 개수를 한 문장으로 보여 주려 해요. 문장을 먼저 적고 그 안에서 물건 이름과 개수가 들어갈 자리를 표시해 볼까요?</p><pre data-example=\"formatted-output\"><code>item = &#x27;연필&#x27;\ncount = 3\nprint(f&#x27;{item} {count}개&#x27;)\nprint(f&#x27;한 개 더 담으면 {count + 1}개&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필 3개\n한 개 더 담으면 4개\n</code></pre></details><table><thead><tr><th>부분</th><th>뜻</th></tr></thead><tbody><tr><td>f&#x27;…&#x27;</td><td>값을 넣을 자리가 있는 문자열</td></tr><tr><td>{item}</td><td>item의 현재 값을 넣는 자리</td></tr><tr><td>{count + 1}</td><td>식을 계산한 값을 넣는 자리</td></tr></tbody></table><p>따옴표 앞의 <code>f</code>와 중괄호를 함께 쓰는 형식을 <strong>f-string</strong>이라고 해요. 중괄호 밖은 적힌 글자 그대로이고, 안은 변수나 식의 값을 문장에 넣어요. 이 과정이 count 자체를 바꾸지는 않아요.</p><h3>문자열 연결과 비교해요</h3><pre data-example=\"concat-comparison\"><code>item = &#x27;연필&#x27;\ncount = 3\nprint(item + &#x27; &#x27; + str(count) + &#x27;개&#x27;)\nprint(f&#x27;{item} {count}개&#x27;)\nprint(&#x27;{item} {count}개&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필 3개\n연필 3개\n{item} {count}개\n</code></pre></details><p>앞의 두 줄은 같은 결과예요. 마지막 줄은 f가 없어서 중괄호도 그대로 보여요. count를 5로 바꾸면 f-string에는 5가 들어가요. 정렬·소수 자릿수 같은 추가 형식은 이번에 다루지 않아요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "origin": "authored",
   "file_edition_active": true,
   "display_order": 10,
@@ -34,6 +34,103 @@
     {
       "label": "Python 공식 문서 · 오류와 예외",
       "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "anatomy": [
+    {
+      "kind": "printer",
+      "title": "빈칸에 주문 정보를 찍어요",
+      "intro": "가게에서 영수증을 뽑아요. 따옴표 앞에 f를 붙이면 중괄호 안에 적은 이름이나 계산식의 값이 그 자리에 들어가요.",
+      "action": "인쇄할 문장을 고르고 중괄호가 있던 자리에 어떤 값이 들어가는지 살펴보세요.",
+      "cases": [
+        {
+          "label": "상품명과 개수",
+          "code": "item = '연필'\ncount = 3\nprint(f'{item} {count}자루')",
+          "why": "item 자리에는 연필, count 자리에는 3이 들어가요.",
+          "parts": [
+            "연필",
+            "3",
+            "자루"
+          ],
+          "active": 2,
+          "output": "연필 3자루",
+          "trace": [
+            {
+              "line": 1,
+              "values": "item = '연필'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "item = '연필', count = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "item = '연필', count = 3",
+              "output": "연필 3자루"
+            }
+          ]
+        },
+        {
+          "label": "계산식",
+          "code": "item = '연필'\ncount = 3\nprint(f'{item} {count * 500}원')",
+          "why": "중괄호 안에서 3과 500을 곱한 결과가 들어가요.",
+          "parts": [
+            "연필",
+            "1500",
+            "원"
+          ],
+          "active": 2,
+          "output": "연필 1500원",
+          "trace": [
+            {
+              "line": 1,
+              "values": "item = '연필'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "item = '연필', count = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "item = '연필', count = 3",
+              "output": "연필 1500원"
+            }
+          ]
+        },
+        {
+          "label": "f 생략",
+          "code": "item = '연필'\ncount = 3\nprint('{item} {count}자루')",
+          "why": "앞에 f가 없어서 중괄호와 그 안의 이름까지 적힌 그대로 나와요.",
+          "parts": [
+            "{item}",
+            "{count}",
+            "자루"
+          ],
+          "active": 2,
+          "output": "{item} {count}자루",
+          "trace": [
+            {
+              "line": 1,
+              "values": "item = '연필'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "item = '연필', count = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "item = '연필', count = 3",
+              "output": "{item} {count}자루"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

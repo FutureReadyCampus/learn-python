@@ -1,6 +1,6 @@
 {
   "index": 4,
-  "text": "<p>물건값을 계산한 뒤 배송비를 더하려 해요. 각 함수가 한 가지 계산을 맡고, 반환값으로 두 일을 연결해 봐요.</p><pre data-example=\"compose-functions\"><code>def item_cost(price, count):\n    return price * count\n\ndef add_delivery(amount):\n    return amount + 2\n\ndef order_total(price, count):\n    amount = item_cost(price, count)\n    return add_delivery(amount)\n\nprint(order_total(3, 2))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>8\n</code></pre></details><table><thead><tr><th>호출</th><th>입력</th><th>반환값</th></tr></thead><tbody><tr><td>item_cost</td><td>3, 2</td><td>6</td></tr><tr><td>add_delivery</td><td>6</td><td>8</td></tr><tr><td>order_total</td><td>3, 2</td><td>8</td></tr></tbody></table><p>바깥의 order_total이 item_cost를 호출하면 그 결과를 기다려요. 6이 돌아오면 amount에 저장하고 add_delivery에 건네요. 다른 함수를 호출한다는 뜻이지, 함수 안에 또 def를 작성해야 한다는 뜻은 아니에요.</p><h3>물건 개수만 바꾸어 따라가 봐요</h3><p><code>order_total(3, 4)</code>는 물건값 12를 계산한 뒤 배송비 2를 더해 14를 반환해요. 전달할 값과 돌아올 값이 드러나는 함수 이름·매개변수 이름을 쓰면 전체 흐름을 읽기 쉬워요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>물건값을 계산한 뒤 배송비를 더하려 해요. 첫 함수가 돌려준 물건값을 다음 함수에 건네 봐요. 두 번째 함수에서 배송비를 더해요.</p><pre data-example=\"compose-functions\"><code>def item_cost(price, count):\n    return price * count\n\ndef add_delivery(amount):\n    return amount + 2\n\ndef order_total(price, count):\n    amount = item_cost(price, count)\n    return add_delivery(amount)\n\nprint(order_total(3, 2))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>8\n</code></pre></details><table><thead><tr><th>호출</th><th>입력</th><th>반환값</th></tr></thead><tbody><tr><td>item_cost</td><td>3, 2</td><td>6</td></tr><tr><td>add_delivery</td><td>6</td><td>8</td></tr><tr><td>order_total</td><td>3, 2</td><td>8</td></tr></tbody></table><p>바깥의 order_total이 item_cost를 호출하면 그 결과를 기다려요. 6이 돌아오면 amount에 저장하고 add_delivery에 건네요. 다른 함수를 호출한다는 뜻이지, 함수 안에 또 def를 작성해야 한다는 뜻은 아니에요.</p><h3>물건 개수만 바꾸어 따라가 봐요</h3><p><code>order_total(3, 4)</code>는 물건값 12를 계산한 뒤 배송비 2를 더해 14를 반환해요. 전달할 값과 돌아올 값이 드러나는 함수 이름·매개변수 이름을 쓰면 전체 흐름을 읽기 쉬워요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "name": "final_text",
   "id": "CallingFunctionsWithinFunctions.final_text",
   "mode": "editor",
@@ -42,5 +42,150 @@
   },
   "title": "작은 함수를 연결하기",
   "file_edition_active": true,
-  "display_order": 10
+  "display_order": 10,
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "상품 금액을 배송 창구로 보내요",
+      "intro": "연필 한 자루는 500원이에요. 연필값이 2,000원 이상이면 배송비가 없고 그보다 적으면 300원을 더 내요. 안쪽 함수가 계산한 연필값을 바깥 함수가 받아요.",
+      "action": "연필 수를 바꾸고 언제 배송비가 붙는지 확인해 보세요.",
+      "cases": [
+        {
+          "label": "3자루",
+          "code": "def price(count):\n    return count * 500\n\ndef checkout(amount):\n    if amount >= 2000:\n        return amount\n    return amount + 300\nprint(checkout(price(3)))",
+          "why": "세 자루 값은 1,500원이라 배송비 300원을 더해요.",
+          "parts": [
+            "3",
+            "1500",
+            "+300",
+            "1800"
+          ],
+          "active": 3,
+          "output": "1800",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "price() · count = 3",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "checkout() · amount = 1500",
+              "output": ""
+            },
+            {
+              "line": 7,
+              "values": "checkout() · amount = 1500",
+              "output": ""
+            },
+            {
+              "line": 8,
+              "values": "",
+              "output": "1800"
+            }
+          ]
+        },
+        {
+          "label": "4자루",
+          "code": "def price(count):\n    return count * 500\n\ndef checkout(amount):\n    if amount >= 2000:\n        return amount\n    return amount + 300\nprint(checkout(price(4)))",
+          "why": "네 자루 값이 딱 2,000원이라 배송비를 더하지 않아요.",
+          "parts": [
+            "4",
+            "2000",
+            "+0",
+            "2000"
+          ],
+          "active": 3,
+          "output": "2000",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "price() · count = 4",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "checkout() · amount = 2000",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "checkout() · amount = 2000",
+              "output": ""
+            },
+            {
+              "line": 8,
+              "values": "",
+              "output": "2000"
+            }
+          ]
+        },
+        {
+          "label": "5자루",
+          "code": "def price(count):\n    return count * 500\n\ndef checkout(amount):\n    if amount >= 2000:\n        return amount\n    return amount + 300\nprint(checkout(price(5)))",
+          "why": "물건값이 기준을 넘어서 2,500원 그대로 돌려줘요.",
+          "parts": [
+            "5",
+            "2500",
+            "+0",
+            "2500"
+          ],
+          "active": 3,
+          "output": "2500",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "price() · count = 5",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "checkout() · amount = 2500",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "checkout() · amount = 2500",
+              "output": ""
+            },
+            {
+              "line": 8,
+              "values": "",
+              "output": "2500"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

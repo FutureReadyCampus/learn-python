@@ -19,7 +19,129 @@
   "id": "Bridge16_01Exceptions.bridge_exception_explanation",
   "path": "/python/ch16-01-01",
   "title": "바꿀 수 없는 글에는 안내를 보여 줘요",
-  "text": "<p>개수를 적는 칸에 pear라는 글자가 들어올 수도 있어요. <code>int('pear')</code>는 정수로 바꿀 수 없어서 <code>ValueError</code>가 나요. 예상한 오류에는 이해할 수 있는 안내를 보여 주면 좋아요.</p><p><code>try:</code> 안에 시도할 코드를 쓰고, <code>except ValueError:</code> 아래에 이 오류가 났을 때 할 일을 써요. 오류가 없으면 except 아래 줄은 건너뛰어요. 모든 오류를 한꺼번에 숨기지 않고, 처리할 종류를 골라요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>text = &#x27;pear&#x27;\ntry:\n    print(int(text))\nexcept ValueError:\n    print(&#x27;use a number&#x27;)</code></pre><p><strong>실행 결과</strong></p><pre><code>use a number</code></pre>",
+  "text": "<p>배를 몇 개 살지 적는 칸에 누군가 실수로 과일 이름인 pear를 적었어요. <code>int('pear')</code>는 정수로 바꿀 수 없어서 <code>ValueError</code>가 나요. 예상한 오류에는 이해할 수 있는 안내를 보여 주면 좋아요.</p><p><code>try:</code> 안에 시도할 코드를 쓰고, <code>except ValueError:</code> 아래에 이 오류가 났을 때 할 일을 써요. 오류가 없으면 except 아래 줄은 건너뛰어요. 모든 오류를 한꺼번에 숨기지 않고, 처리할 종류를 골라요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>text = &#x27;pear&#x27;\ntry:\n    print(int(text))\nexcept ValueError:\n    print(&#x27;use a number&#x27;)</code></pre><p><strong>실행 결과</strong></p><pre><code>use a number</code></pre>",
   "sidebar_title": "오류 처리",
-  "display_order": 1
+  "display_order": 1,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "수량 칸에 글자가 들어왔어요",
+      "intro": "정수로 적힌 글자는 int로 바꿀 수 있어요. try 아래에서 바꾸다가 ValueError가 나면 except ValueError 아래의 안내를 보여 줘요.",
+      "action": "입력한 글자를 바꾸고 안내가 나오는 경우를 찾아보세요.",
+      "cases": [
+        {
+          "label": "숫자",
+          "code": "text = '12'\ntry:\n    count = int(text)\n    print(count)\nexcept ValueError:\n    print('정수로 적어 주세요')",
+          "why": "정수로 바꿀 수 있어 12가 나와요. 안내는 건너뛰어요.",
+          "parts": [
+            "12",
+            "숫자",
+            "안내"
+          ],
+          "active": 1,
+          "output": "12",
+          "trace": [
+            {
+              "line": 1,
+              "values": "text = '12'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = '12'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '12', count = 12",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "text = '12', count = 12",
+              "output": "12"
+            }
+          ]
+        },
+        {
+          "label": "과일 이름",
+          "code": "text = 'pear'\ntry:\n    count = int(text)\n    print(count)\nexcept ValueError:\n    print('정수로 적어 주세요')",
+          "why": "pear는 정수를 나타내지 않아 안내를 보여 줘요.",
+          "parts": [
+            "pear",
+            "숫자",
+            "안내"
+          ],
+          "active": 2,
+          "output": "정수로 적어 주세요",
+          "trace": [
+            {
+              "line": 1,
+              "values": "text = 'pear'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = 'pear'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = 'pear' · ValueError",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "text = 'pear'",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "text = 'pear'",
+              "output": "정수로 적어 주세요"
+            }
+          ]
+        },
+        {
+          "label": "입력 없음",
+          "code": "text = ''\ntry:\n    count = int(text)\n    print(count)\nexcept ValueError:\n    print('정수로 적어 주세요')",
+          "why": "빈 문자열도 정수로 바꿀 수 없어 같은 안내가 나와요.",
+          "parts": [
+            "빈칸",
+            "숫자",
+            "안내"
+          ],
+          "active": 2,
+          "output": "정수로 적어 주세요",
+          "trace": [
+            {
+              "line": 1,
+              "values": "text = ''",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "text = ''",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "text = '' · ValueError",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "text = ''",
+              "output": ""
+            },
+            {
+              "line": 6,
+              "values": "text = ''",
+              "output": "정수로 적어 주세요"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

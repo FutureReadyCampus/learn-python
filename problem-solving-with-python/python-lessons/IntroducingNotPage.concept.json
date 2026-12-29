@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "참·거짓을 뒤집고 묶어 봐요",
   "sidebar_title": "개념 공부",
-  "text": "<p>차단되어 있지 않은지 확인하려고 해요. not은 참을 거짓으로, 거짓을 참으로 뒤집어요.</p><table><thead><tr><th>blocked</th><th>not blocked</th></tr></thead><tbody><tr><td>True</td><td>False</td></tr><tr><td>False</td><td>True</td></tr></tbody></table><pre><code>blocked = False\nif not blocked:\n    print(&quot;계속&quot;)\nelse:\n    print(&quot;중지&quot;)</code></pre><p>한 식에 섞여 있으면 비교식, not, and, or 순으로 판단해요. 괄호 안은 먼저 묶어 읽어요.</p><table><thead><tr><th>식</th><th>같은 뜻의 괄호</th><th>결과</th></tr></thead><tbody><tr><td>not True or True</td><td>(not True) or True</td><td>True</td></tr><tr><td>not (True or True)</td><td>not (True or True)</td><td>False</td></tr><tr><td>True or False and False</td><td>True or (False and False)</td><td>True</td></tr></tbody></table><p><code>not (raining or windy)</code>는 비도 안 오고 바람도 안 분다는 뜻이에요. 뒤집을 범위를 괄호로 분명히 해요. 이 레슨에서는 불리언과 비교 결과만 다루고, 빈 문자열·리스트의 판단은 뒤의 선택 학습에서 살펴봐요.</p><p><a href=\"/python/ch03-19-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>계정의 차단 여부를 나타내는 blocked가 있어요. 차단을 풀어 둔 계정은 어떻게 찾을까요? not은 참을 거짓으로, 거짓을 참으로 뒤집어요.</p><table><thead><tr><th>blocked</th><th>not blocked</th></tr></thead><tbody><tr><td>True</td><td>False</td></tr><tr><td>False</td><td>True</td></tr></tbody></table><pre><code>blocked = False\nif not blocked:\n    print(&quot;계속&quot;)\nelse:\n    print(&quot;중지&quot;)</code></pre><p>한 식에 섞여 있으면 비교식, not, and, or 순으로 판단해요. 괄호 안은 먼저 묶어 읽어요.</p><table><thead><tr><th>식</th><th>같은 뜻의 괄호</th><th>결과</th></tr></thead><tbody><tr><td>not True or True</td><td>(not True) or True</td><td>True</td></tr><tr><td>not (True or True)</td><td>not (True or True)</td><td>False</td></tr><tr><td>True or False and False</td><td>True or (False and False)</td><td>True</td></tr></tbody></table><p><code>not (raining or windy)</code>는 비도 안 오고 바람도 안 분다는 뜻이에요. 뒤집을 범위를 괄호로 분명히 해요. 이 레슨에서는 불리언과 비교 결과만 다루고, 빈 문자열·리스트의 판단은 뒤의 선택 학습에서 살펴봐요.</p><p><a href=\"/python/ch03-19-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,89 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "닫힘 표시를 뒤집어요",
+      "intro": "문이 닫혔으면 closed가 참이에요. 반대로 문이 열렸는지 알고 싶으면 not으로 참과 거짓을 뒤집어요.",
+      "action": "문 상태를 바꿔 보고 두 번 뒤집으면 어떻게 되는지도 확인해 보세요.",
+      "cases": [
+        {
+          "label": "닫힘",
+          "code": "closed = True\nprint(not closed)",
+          "why": "닫혀 있으니 열려 있다는 말은 거짓이에요.",
+          "parts": [
+            "True",
+            "not",
+            "False"
+          ],
+          "active": 2,
+          "output": "False",
+          "trace": [
+            {
+              "line": 1,
+              "values": "closed = True",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "closed = True",
+              "output": "False"
+            }
+          ]
+        },
+        {
+          "label": "열림",
+          "code": "closed = False\nprint(not closed)",
+          "why": "닫혀 있지 않으니 열려 있다는 말은 참이에요.",
+          "parts": [
+            "False",
+            "not",
+            "True"
+          ],
+          "active": 2,
+          "output": "True",
+          "trace": [
+            {
+              "line": 1,
+              "values": "closed = False",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "closed = False",
+              "output": "True"
+            }
+          ]
+        },
+        {
+          "label": "두 번 뒤집기",
+          "code": "closed = True\nprint(not (not closed))",
+          "why": "괄호 안에서 한 번, 밖에서 한 번 뒤집어 처음 값으로 돌아와요.",
+          "parts": [
+            "True",
+            "not",
+            "False",
+            "not",
+            "True"
+          ],
+          "active": 4,
+          "output": "True",
+          "trace": [
+            {
+              "line": 1,
+              "values": "closed = True",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "closed = True",
+              "output": "True"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

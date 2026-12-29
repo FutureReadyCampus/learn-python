@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "규칙을 나누고 빠진 경우를 찾아봐요",
   "sidebar_title": "개념 공부",
-  "text": "<p>접근 안내를 세 가지로 나눠요. 잠겼거나 실패 횟수가 3회 이상이면 차단해요. 그 외에는 admin 또는 staff에게만 허용하고, 나머지는 거절해요. 실패 횟수는 0 이상의 정수로 준비해요. 실제 보안 기능이 아니라 조건문을 연습하는 모형이에요.</p><table><thead><tr><th>검사 순서</th><th>조건</th><th>출력</th></tr></thead><tbody><tr><td>1</td><td>잠김 또는 실패 3회 이상</td><td>차단</td></tr><tr><td>2</td><td>위 조건은 거짓이고 admin 또는 staff</td><td>허용</td></tr><tr><td>3</td><td>나머지</td><td>거절</td></tr></tbody></table><p>차단 규칙을 먼저 확인해야 admin도 잠금 상태에서 통과하지 않아요. 역할 검사만 먼저 하면 어떻게 잘못 허용될지 예상해 봐요.</p><h3>다른 규칙으로 검사 순서를 연습해 봐요</h3><pre><code>sold_out = False\nmember = True\nif sold_out:\n    print(&quot;예약 불가&quot;)\nelif member:\n    print(&quot;회원 예약&quot;)\nelse:\n    print(&quot;일반 예약&quot;)</code></pre><p>sold_out이 True이면 회원이어도 예약 불가예요. 같은 방식으로 접근 안내의 우선순위를 정해 보세요. 작성할 접근 판단의 정답 코드는 미리 보여 주지 않아요.</p><h3>검사할 값을 먼저 적어 봐요</h3><table><thead><tr><th>locked</th><th>failures</th><th>role</th><th>예상 출력</th></tr></thead><tbody><tr><td>False</td><td>2</td><td>guest</td><td>거절</td></tr><tr><td>False</td><td>2</td><td>admin</td><td>허용</td></tr><tr><td>False</td><td>3</td><td>admin</td><td>차단</td></tr><tr><td>True</td><td>0</td><td>staff</td><td>차단</td></tr></tbody></table><p>예상 결과를 먼저 정하고 실행 결과와 비교해요. 경계 3의 바로 아래 2와 바로 위 4, 두 역할과 그 외 역할, 잠금의 두 상태를 확인해요.</p><p><a href=\"/python/ch03-20-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>누가 들어올 수 있는지 차단, 허용, 거절 중 하나로 알려 줘요. 잠겼거나 실패 횟수가 3회 이상이면 차단해요. 그 외에는 admin 또는 staff에게만 허용하고, 나머지는 거절해요. 실패 횟수는 0 이상의 정수로 준비해요. 실제 보안 기능이 아니라 조건문을 연습하는 모형이에요.</p><table><thead><tr><th>검사 순서</th><th>조건</th><th>출력</th></tr></thead><tbody><tr><td>1</td><td>잠김 또는 실패 3회 이상</td><td>차단</td></tr><tr><td>2</td><td>위 조건은 거짓이고 admin 또는 staff</td><td>허용</td></tr><tr><td>3</td><td>나머지</td><td>거절</td></tr></tbody></table><p>차단 규칙을 먼저 확인해야 admin도 잠금 상태에서 통과하지 않아요. 역할 검사만 먼저 하면 어떻게 잘못 허용될지 예상해 봐요.</p><h3>다른 규칙으로 검사 순서를 연습해 봐요</h3><pre><code>sold_out = False\nmember = True\nif sold_out:\n    print(&quot;예약 불가&quot;)\nelif member:\n    print(&quot;회원 예약&quot;)\nelse:\n    print(&quot;일반 예약&quot;)</code></pre><p>sold_out이 True이면 회원이어도 예약 불가예요. 같은 방식으로 접근 안내의 우선순위를 정해 보세요. 작성할 접근 판단의 정답 코드는 미리 보여 주지 않아요.</p><h3>검사할 값을 먼저 적어 봐요</h3><table><thead><tr><th>locked</th><th>failures</th><th>role</th><th>예상 출력</th></tr></thead><tbody><tr><td>False</td><td>2</td><td>guest</td><td>거절</td></tr><tr><td>False</td><td>2</td><td>admin</td><td>허용</td></tr><tr><td>False</td><td>3</td><td>admin</td><td>차단</td></tr><tr><td>True</td><td>0</td><td>staff</td><td>차단</td></tr></tbody></table><p>예상 결과를 먼저 정하고 실행 결과와 비교해요. 경계 3의 바로 아래 2와 바로 위 4, 두 역할과 그 외 역할, 잠금의 두 상태를 확인해요.</p><p><a href=\"/python/ch03-20-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,102 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "로그인 규칙을 시험해요",
+      "intro": "잠기지 않았고 실패가 세 번 미만인 계정만 들어갈 수 있어요. locked는 잠겼는지, fails는 실패 횟수를 뜻해요.",
+      "action": "한 조건씩 바꿔 가며 입장이 막히는 경우를 찾아보세요.",
+      "cases": [
+        {
+          "label": "실패 2회",
+          "code": "locked = False\nfails = 2\nprint(not locked and fails < 3)",
+          "why": "잠기지 않았고 실패가 세 번보다 적어 들어갈 수 있어요.",
+          "parts": [
+            "열림",
+            "2",
+            "True"
+          ],
+          "active": 2,
+          "output": "True",
+          "trace": [
+            {
+              "line": 1,
+              "values": "locked = False",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "locked = False, fails = 2",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "locked = False, fails = 2",
+              "output": "True"
+            }
+          ]
+        },
+        {
+          "label": "실패 3회",
+          "code": "locked = False\nfails = 3\nprint(not locked and fails < 3)",
+          "why": "세 번은 세 번 미만에 포함되지 않아요.",
+          "parts": [
+            "열림",
+            "3",
+            "False"
+          ],
+          "active": 2,
+          "output": "False",
+          "trace": [
+            {
+              "line": 1,
+              "values": "locked = False",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "locked = False, fails = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "locked = False, fails = 3",
+              "output": "False"
+            }
+          ]
+        },
+        {
+          "label": "잠김",
+          "code": "locked = True\nfails = 2\nprint(not locked and fails < 3)",
+          "why": "실패 횟수가 두 번이어도 잠긴 계정은 들어갈 수 없어요.",
+          "parts": [
+            "잠김",
+            "2",
+            "False"
+          ],
+          "active": 2,
+          "output": "False",
+          "trace": [
+            {
+              "line": 1,
+              "values": "locked = True",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "locked = True, fails = 2",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "locked = True, fails = 2",
+              "output": "False"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

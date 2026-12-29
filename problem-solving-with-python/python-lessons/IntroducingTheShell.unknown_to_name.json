@@ -26,8 +26,90 @@
   "display_order": 10,
   "title": "숫자 대신 x를 써 봅시다",
   "sidebar_title": "숫자 대신 x를 써 봅시다",
-  "text": "<h2>이름표가 붙은 칸에 값을 기억해요</h2><p>연필통에 <code>pencils</code>라는 이름표를 붙이고, 안에 연필 수를 적는다고 떠올려요. Python에서는 이름표가 변수 이름이고, 오른쪽 값이 그 이름으로 기억할 내용이에요.</p><table><caption>이름표와 기억할 값</caption><thead><tr><th>Python 코드</th><th>그림으로 읽기</th></tr></thead><tbody><tr><td><code>pencils = 7</code></td><td><code>pencils</code>라는 이름표로 연필 수 <code>7</code>을 기억해요.</td></tr></tbody></table><p>수학에서 <code>x = 3</code>은 두 값이 같다는 뜻으로 쓰지만, Python에서 <code>=</code>는 오른쪽 값을 왼쪽 이름으로 기억하라는 명령이에요. 컴퓨터에게 x를 찾으라고 하는 게 아니에요. 그래서 <code>x = 3</code>은 x라는 이름에 숫자 3을 대입해요.</p><p>이름에 값을 기억하는 일과 화면에 보여 주는 일은 달라요. <code>pencils = 7</code>만 실행하면 화면에 7이 저절로 나오지 않아요. 다음 단계에서 이름으로 값을 꺼내 볼게요.</p>",
+  "text": "<h2>이름표가 붙은 칸에 값을 기억해요</h2><p>연필통에 <code>pencils</code>라는 이름표를 붙였다고 상상해 보세요. 이름표 옆에는 연필이 몇 자루인지 적어 둬요. Python에서는 이름표가 변수 이름이고, 오른쪽 값이 그 이름으로 기억할 내용이에요.</p><table><caption>이름표와 기억할 값</caption><thead><tr><th>Python 코드</th><th>그림으로 읽기</th></tr></thead><tbody><tr><td><code>pencils = 7</code></td><td><code>pencils</code>라는 이름표로 연필 수 <code>7</code>을 기억해요.</td></tr></tbody></table><p>수학에서 <code>x = 3</code>은 두 값이 같다는 뜻으로 쓰지만, Python에서 <code>=</code>는 오른쪽 값을 왼쪽 이름으로 기억하라는 명령이에요. 컴퓨터에게 x를 찾으라고 하는 게 아니에요. 그래서 <code>x = 3</code>은 x라는 이름에 숫자 3을 대입해요.</p><p>이름에 값을 기억하는 일과 화면에 보여 주는 일은 달라요. <code>pencils = 7</code>만 실행하면 화면에 7이 저절로 나오지 않아요. 다음 단계에서 이름으로 값을 꺼내 볼게요.</p>",
   "template": "explanation",
   "reading": true,
-  "source_lesson_id": "IntroducingTheShell"
+  "source_lesson_id": "IntroducingTheShell",
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "사과 개수에 이름 붙이기",
+      "intro": "사과 한 상자에 담긴 개수를 x라고 부를게요. x = 3은 x가 숫자 3을 가리키게 해요. 이렇게 값에 붙인 이름을 변수라고 해요.",
+      "action": "한 상자에 담을 개수를 정하고 두 상자의 사과 수를 구해 보세요.",
+      "cases": [
+        {
+          "label": "한 상자에 3개",
+          "code": "x = 3\nprint(x * 2)",
+          "why": "x 대신 3을 넣어 계산해요. *는 곱하기라서 두 상자에는 모두 6개가 있어요.",
+          "parts": [
+            "3",
+            "3",
+            "6"
+          ],
+          "active": 2,
+          "output": "6",
+          "trace": [
+            {
+              "line": 1,
+              "values": "x = 3",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "x = 3",
+              "output": "6"
+            }
+          ]
+        },
+        {
+          "label": "한 상자에 5개",
+          "code": "x = 5\nprint(x * 2)",
+          "why": "x 대신 5를 넣어 계산해요. *는 곱하기라서 두 상자에는 모두 10개가 있어요.",
+          "parts": [
+            "5",
+            "5",
+            "10"
+          ],
+          "active": 2,
+          "output": "10",
+          "trace": [
+            {
+              "line": 1,
+              "values": "x = 5",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "x = 5",
+              "output": "10"
+            }
+          ]
+        },
+        {
+          "label": "한 상자에 0개",
+          "code": "x = 0\nprint(x * 2)",
+          "why": "x 대신 0을 넣어 계산해요. *는 곱하기라서 두 상자에는 모두 0개가 있어요.",
+          "parts": [
+            "0",
+            "0",
+            "0"
+          ],
+          "active": 2,
+          "output": "0",
+          "trace": [
+            {
+              "line": 1,
+              "values": "x = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "x = 0",
+              "output": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

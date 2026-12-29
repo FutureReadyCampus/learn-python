@@ -1,6 +1,6 @@
 {
   "index": 0,
-  "text": "<p>앞에서는 <code>word = 'Hello'</code>로 <code>word</code>라는 이름에 문자열을 대입했어요. 이번에는 <code>your_name</code>이라는 이름에 다른 문자열을 대입해 봐요.</p><p>이름에 들어 있는 <code>_</code>는 밑줄(underscore)이에요. 여러 단어로 이름을 만들 때 단어 사이에 넣어요. 보통 Shift 키와 빼기 기호 <code>-</code> 키를 함께 눌러 입력할 수 있어요.</p><p>문자열을 대입하는 줄만 실행해요. 출력이 없는 것이 정상이에요. 다음 단계에서 이 이름의 값을 사용해 볼 거예요.</p>",
+  "text": "<p>앞에서는 <code>word = 'Hello'</code>로 <code>word</code>에 인사말을 저장했어요. 이번에는 <code>your_name</code>이라는 이름에 다른 문자열을 대입해 봐요.</p><p>이름에 들어 있는 <code>_</code>는 밑줄(underscore)이에요. 여러 단어로 이름을 만들 때 단어 사이에 넣어요. 보통 Shift 키와 빼기 기호 <code>-</code> 키를 함께 눌러 입력할 수 있어요.</p><p>문자열을 대입하는 줄만 실행해요. 출력이 없는 것이 정상이에요. 다음 단계에서 이 이름의 값을 사용해 볼 거예요.</p>",
   "name": "name_assign",
   "hints": [],
   "solution": {
@@ -145,5 +145,99 @@
     "display_order": 110,
     "display_chapter_title": "계산·변수·문자열·자료형",
     "chapter_sidebar_title": "계산·변수·문자열·자료형"
-  }
+  },
+  "anatomy": [
+    {
+      "kind": "printer",
+      "title": "새 이름으로 다시 인사해요",
+      "intro": "입장할 때마다 이름표를 새로 뽑아요. 같은 변수에 다시 값을 정하는 일을 재대입이라고 해요.",
+      "action": "두 번째 줄에서 이름을 바꿔 보세요. 마지막 줄은 어느 이름을 읽을까요?",
+      "cases": [
+        {
+          "label": "서준",
+          "code": "name = '민지'\nname = '서준'\nprint('안녕, ' + name + '!')",
+          "why": "마지막 줄에서 name이 가리키는 값은 '서준'이에요. 처음 값을 덧붙이지 않아요.",
+          "parts": [
+            "민지",
+            "서준"
+          ],
+          "active": 1,
+          "output": "안녕, 서준!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '민지'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '서준'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "name = '서준'",
+              "output": "안녕, 서준!"
+            }
+          ]
+        },
+        {
+          "label": "민지",
+          "code": "name = '민지'\nname = '민지'\nprint('안녕, ' + name + '!')",
+          "why": "마지막 줄에서 name이 가리키는 값은 '민지'예요. 처음 값을 덧붙이지 않아요.",
+          "parts": [
+            "민지",
+            "민지"
+          ],
+          "active": 1,
+          "output": "안녕, 민지!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '민지'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '민지'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "name = '민지'",
+              "output": "안녕, 민지!"
+            }
+          ]
+        },
+        {
+          "label": "이름 비우기",
+          "code": "name = '민지'\nname = ''\nprint('안녕, ' + name + '!')",
+          "why": "빈 문자열을 대입했어요. 이름이 비어 있어 쉼표 뒤 공백과 느낌표만 남아요.",
+          "parts": [
+            "민지",
+            "빈 문자열"
+          ],
+          "active": 1,
+          "output": "안녕, !",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '민지'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = ''",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "name = ''",
+              "output": "안녕, !"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

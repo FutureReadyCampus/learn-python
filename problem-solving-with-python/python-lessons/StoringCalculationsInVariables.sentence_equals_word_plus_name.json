@@ -1,6 +1,6 @@
 {
   "index": 0,
-  "text": "<p>계산한 결과를 변수에 저장해서 쓰는 일이 많아요. 이렇게 하면 더 복잡한 프로그램을 만들기 쉬워져요. 예를 들어 다음 프로그램을 실행해 보세요:</p>\n<pre data-file-role=\"task\" data-file-source=\"StoringCalculationsInVariables.sentence_equals_word_plus_name\"><code>word = &#x27;Hello&#x27;\nname = &#x27;World&#x27;\nsentence = word + &#x27; &#x27; + name\nprint(sentence)</code></pre>",
+  "text": "<p>인사말을 한 번 만들어 두면 나중에 다시 쓸 수 있어요. 다음 코드를 실행하면서 완성한 인사말을 어떤 이름으로 저장하는지 찾아보세요.</p>\n<pre data-file-role=\"task\" data-file-source=\"StoringCalculationsInVariables.sentence_equals_word_plus_name\"><code>word = &#x27;Hello&#x27;\nname = &#x27;World&#x27;\nsentence = word + &#x27; &#x27; + name\nprint(sentence)</code></pre>",
   "name": "sentence_equals_word_plus_name",
   "hints": [],
   "solution": {
@@ -329,5 +329,119 @@
     "display_order": 112,
     "display_chapter_title": "계산·변수·문자열·자료형",
     "chapter_sidebar_title": "계산·변수·문자열·자료형"
-  }
+  },
+  "anatomy": [
+    {
+      "kind": "ledger",
+      "title": "인사말을 언제 만들었나요?",
+      "intro": "친구 이름을 넣어 인사말을 완성했어요. 이름을 바꾸면 이미 만든 인사말도 바뀔까요?",
+      "action": "이름을 바꾸는 줄과 문장을 만드는 줄의 순서를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "먼저 만들기",
+          "code": "name = '봄'\nmsg = '안녕 ' + name\nname = '별'\nprint(msg)",
+          "why": "msg를 만들 때 이름은 봄이었어요. 나중에 name을 바꿔도 완성된 문장은 그대로예요.",
+          "parts": [
+            "봄",
+            "안녕 봄"
+          ],
+          "active": 1,
+          "output": "안녕 봄",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '봄', msg = '안녕 봄'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "name = '별', msg = '안녕 봄'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "name = '별', msg = '안녕 봄'",
+              "output": "안녕 봄"
+            }
+          ]
+        },
+        {
+          "label": "나중에 만들기",
+          "code": "name = '봄'\nname = '별'\nmsg = '안녕 ' + name\nprint(msg)",
+          "why": "이름을 별로 바꾼 뒤 문장을 만들었어요.",
+          "parts": [
+            "봄",
+            "안녕 별"
+          ],
+          "active": 1,
+          "output": "안녕 별",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '별'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "name = '별', msg = '안녕 별'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "name = '별', msg = '안녕 별'",
+              "output": "안녕 별"
+            }
+          ]
+        },
+        {
+          "label": "다시 만들기",
+          "code": "name = '봄'\nmsg = '안녕 ' + name\nname = '별'\nmsg = '안녕 ' + name\nprint(msg)",
+          "why": "문장을 다시 계산해서 msg도 새 문장을 가리켜요.",
+          "parts": [
+            "봄",
+            "안녕 별"
+          ],
+          "active": 1,
+          "output": "안녕 별",
+          "trace": [
+            {
+              "line": 1,
+              "values": "name = '봄'",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "name = '봄', msg = '안녕 봄'",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "name = '별', msg = '안녕 봄'",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "name = '별', msg = '안녕 별'",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "name = '별', msg = '안녕 별'",
+              "output": "안녕 별"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

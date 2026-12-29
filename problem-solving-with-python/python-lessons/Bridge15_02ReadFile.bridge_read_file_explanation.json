@@ -19,7 +19,169 @@
   "id": "Bridge15_02ReadFile.bridge_read_file_explanation",
   "path": "/python/ch15-02-01",
   "title": "파일에 적힌 글을 읽어 봐요",
-  "text": "<p>이번에는 파일에서 메모를 꺼내 화면에 보여 줘요. <code>'r'</code>은 읽기 모드예요. <code>note.read()</code>는 파일의 글을 문자열로 돌려줘요.</p><p>이 단계는 앞 단계 파일에 기대지 않아요. 준비된 코드가 이번 실행에서 파일을 먼저 만들어요. 그 뒤에 읽기용으로 열고 글을 꺼내면 돼요. print()에 꺼낸 글을 넣어야 화면에도 보여요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>with open(&#x27;note.txt&#x27;, &#x27;w&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    note.write(&#x27;bring a hat&#x27;)\nwith open(&#x27;note.txt&#x27;, &#x27;r&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    print(note.read())</code></pre><p><strong>실행 결과</strong></p><pre><code>bring a hat</code></pre>",
+  "text": "<p>파일에 무슨 메모를 적었는지 다시 읽어 볼까요? <code>'r'</code>은 읽기 모드예요. <code>note.read()</code>는 파일의 글을 문자열로 돌려줘요.</p><p>이 단계는 앞 단계 파일에 기대지 않아요. 준비된 코드가 이번 실행에서 파일을 먼저 만들어요. 그 뒤에 읽기용으로 열고 글을 꺼내면 돼요. print()에 꺼낸 글을 넣어야 화면에도 보여요.</p><h3>코드와 결과를 나란히 살펴봐요</h3><pre><code>with open(&#x27;note.txt&#x27;, &#x27;w&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    note.write(&#x27;bring a hat&#x27;)\nwith open(&#x27;note.txt&#x27;, &#x27;r&#x27;, encoding=&#x27;utf-8&#x27;) as note:\n    print(note.read())</code></pre><p><strong>실행 결과</strong></p><pre><code>bring a hat</code></pre>",
   "sidebar_title": "파일 읽기",
-  "display_order": 5
+  "display_order": 5,
+  "anatomy": [
+    {
+      "kind": "folder",
+      "title": "메모를 두 번 읽으면요?",
+      "intro": "파일을 r로 열면 처음부터 읽을 준비가 돼요. read()는 현재 위치에서 끝까지 읽고 그 자리에 머물러요.",
+      "action": "같은 파일을 연 채 두 번 읽을 때와 다시 열어 읽을 때를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "처음 읽기",
+          "code": "with open('note.txt', 'w') as note:\n    note.write('소풍')\nwith open('note.txt', 'r') as note:\n    print(note.read())",
+          "why": "소풍을 적고 파일을 읽기 모드로 열어 처음부터 끝까지 읽어요.",
+          "parts": [
+            "처음",
+            "소풍",
+            "끝"
+          ],
+          "active": 2,
+          "output": "소풍",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": "소풍"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "소풍"
+            }
+          ]
+        },
+        {
+          "label": "연달아 읽기",
+          "code": "with open('note.txt', 'w') as note:\n    note.write('소풍')\nwith open('note.txt', 'r') as note:\n    print(note.read())\n    print('두 번째:' + note.read())",
+          "why": "끝에 도착해서 두 번째에는 빈 문자열을 받아요. 두 번째: 뒤에 글자가 없어요.",
+          "parts": [
+            "소풍",
+            "끝",
+            "빈 문자열"
+          ],
+          "active": 2,
+          "output": "소풍\n두 번째:",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": "소풍"
+            },
+            {
+              "line": 5,
+              "values": "",
+              "output": "소풍\n두 번째:"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "소풍\n두 번째:"
+            }
+          ]
+        },
+        {
+          "label": "열어서 다시 읽기",
+          "code": "with open('note.txt', 'w') as note:\n    note.write('소풍')\nwith open('note.txt', 'r') as note:\n    print(note.read())\nwith open('note.txt', 'r') as note:\n    print(note.read())",
+          "why": "읽기 모드로 다시 열면 처음부터 읽을 수 있어 소풍이 두 번 나와요.",
+          "parts": [
+            "소풍",
+            "처음",
+            "소풍"
+          ],
+          "active": 2,
+          "output": "소풍\n소풍",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": "소풍"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "소풍"
+            },
+            {
+              "line": 5,
+              "values": "",
+              "output": "소풍"
+            },
+            {
+              "line": 6,
+              "values": "",
+              "output": "소풍\n소풍"
+            },
+            {
+              "line": 5,
+              "values": "",
+              "output": "소풍\n소풍"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

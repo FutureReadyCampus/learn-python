@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "두 안내 중 하나만 골라 봐요",
   "sidebar_title": "개념 공부",
-  "text": "<p>실패 횟수가 3회 이상이면 추가 확인을 안내하고, 그렇지 않으면 기록을 유지해요. 두 경우 중 한쪽은 반드시 선택해야 하므로 if/else를 써요.</p><pre><code>count = 2\nif count &gt;= 3:\n    print(&quot;추가 확인&quot;)\nelse:\n    print(&quot;기록 유지&quot;)</code></pre><p>if 조건이 참이면 위쪽 본문만, 거짓이면 else 본문만 실행해요. else에는 조건식을 다시 적지 않아요. if와 else의 시작 위치를 맞추고 각 본문은 네 칸 들여써요.</p><table><thead><tr><th>count</th><th>결과</th></tr></thead><tbody><tr><td>2</td><td>기록 유지</td></tr><tr><td>3</td><td>추가 확인</td></tr><tr><td>4</td><td>추가 확인</td></tr></tbody></table><p>count만 3으로 바꾸어 봐요. 두 안내가 동시에 나오는지, 한 안내만 나오는지 확인해요.</p><p><a href=\"/python/ch03-14-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>실패 횟수가 3회 이상이면 추가 확인을 안내하고, 그렇지 않으면 기록을 유지해요. if 뒤에 쓴 조건이 참이면 첫 번째 안내가 나와요. 거짓이면 else 아래의 두 번째 안내가 나와요.</p><pre><code>count = 2\nif count &gt;= 3:\n    print(&quot;추가 확인&quot;)\nelse:\n    print(&quot;기록 유지&quot;)</code></pre><p>if 조건이 참이면 위쪽 본문만, 거짓이면 else 본문만 실행해요. else에는 조건식을 다시 적지 않아요. if와 else의 시작 위치를 맞추고 각 본문은 네 칸 들여써요.</p><table><thead><tr><th>count</th><th>결과</th></tr></thead><tbody><tr><td>2</td><td>기록 유지</td></tr><tr><td>3</td><td>추가 확인</td></tr><tr><td>4</td><td>추가 확인</td></tr></tbody></table><p>count만 3으로 바꾸어 봐요. 두 안내가 동시에 나오는지, 한 안내만 나오는지 확인해요.</p><p><a href=\"/python/ch03-14-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,102 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "자리가 남았을까요?",
+      "intro": "영화관에 빈자리가 있으면 입장하고, 없으면 기다려요. if의 조건이 거짓일 때 실행할 줄은 else 아래에 적어요.",
+      "action": "빈자리 수에 따라 어느 안내가 나올지 골라 보세요.",
+      "cases": [
+        {
+          "label": "1자리",
+          "code": "free = 1\nif free > 0:\n    print('입장')\nelse:\n    print('대기')",
+          "why": "한 자리라도 남으면 입장이에요. else 쪽은 실행하지 않아요.",
+          "parts": [
+            "1",
+            "입장",
+            "대기"
+          ],
+          "active": 1,
+          "output": "입장",
+          "trace": [
+            {
+              "line": 1,
+              "values": "free = 1",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "free = 1",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "free = 1",
+              "output": "입장"
+            }
+          ]
+        },
+        {
+          "label": "0자리",
+          "code": "free = 0\nif free > 0:\n    print('입장')\nelse:\n    print('대기')",
+          "why": "남은 자리가 없어 else 아래의 대기가 나와요.",
+          "parts": [
+            "0",
+            "입장",
+            "대기"
+          ],
+          "active": 2,
+          "output": "대기",
+          "trace": [
+            {
+              "line": 1,
+              "values": "free = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "free = 0",
+              "output": ""
+            },
+            {
+              "line": 5,
+              "values": "free = 0",
+              "output": "대기"
+            }
+          ]
+        },
+        {
+          "label": "3자리",
+          "code": "free = 3\nif free > 0:\n    print('입장')\nelse:\n    print('대기')",
+          "why": "빈자리가 세 개여도 안내는 하나만 나와요.",
+          "parts": [
+            "3",
+            "입장",
+            "대기"
+          ],
+          "active": 1,
+          "output": "입장",
+          "trace": [
+            {
+              "line": 1,
+              "values": "free = 3",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "free = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "free = 3",
+              "output": "입장"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

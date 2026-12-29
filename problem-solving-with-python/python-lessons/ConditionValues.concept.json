@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "같은 수량인지 확인해 봐요",
   "sidebar_title": "개념 공부",
-  "text": "<p>두 상자에 물건이 각각 3개씩 있어요. 두 수량이 같은지 컴퓨터에 물어보려면 <code>==</code>를 써요. 답은 수량 3이 아니라 참을 뜻하는 <code>True</code>예요. 서로 다르면 <code>False</code>예요. 이런 두 값을 불리언(Boolean)이라고 해요.</p><table><thead><tr><th>코드</th><th>뜻</th><th>결과</th></tr></thead><tbody><tr><td>3 == 3</td><td>같나요?</td><td>True</td></tr><tr><td>3 != 3</td><td>다른가요?</td><td>False</td></tr><tr><td>3 != 4</td><td>다른가요?</td><td>True</td></tr></tbody></table><p><code>=</code>는 저장, <code>==</code>는 비교예요. <code>same = left == right</code>는 두 값을 비교한 결과를 same에 저장해요. True와 False의 첫 글자는 대문자로 써요.</p><pre><code>left = 3\nright = 3\nsame = left == right\nprint(same)</code></pre><p>right만 4로 바꾸면 무엇이 나올까요? 비교식 자체도 값이므로 출력하거나 이름에 저장할 수 있어요.</p><p><a href=\"/python/ch03-11-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>한 상자에 물건이 3개, 다른 상자에도 3개 있어요. 두 상자에 든 물건 수가 같은지 확인하려면 <code>==</code>를 써요. 답은 수량 3이 아니라 참을 뜻하는 <code>True</code>예요. 서로 다르면 <code>False</code>예요. 이런 두 값을 불리언(Boolean)이라고 해요.</p><table><thead><tr><th>코드</th><th>뜻</th><th>결과</th></tr></thead><tbody><tr><td>3 == 3</td><td>같나요?</td><td>True</td></tr><tr><td>3 != 3</td><td>다른가요?</td><td>False</td></tr><tr><td>3 != 4</td><td>다른가요?</td><td>True</td></tr></tbody></table><p><code>=</code>는 저장, <code>==</code>는 비교예요. <code>same = left == right</code>는 두 값을 비교한 결과를 same에 저장해요. True와 False의 첫 글자는 대문자로 써요.</p><pre><code>left = 3\nright = 3\nsame = left == right\nprint(same)</code></pre><p>right만 4로 바꾸면 무엇이 나올까요? 비교식 자체도 값이므로 출력하거나 이름에 저장할 수 있어요.</p><p><a href=\"/python/ch03-11-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,102 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "주문 수와 같나요?",
+      "intro": "손님이 빵 세 개를 주문했어요. ==로 두 수가 같은지, !=로 서로 다른지 확인해요. 결과는 참(True) 또는 거짓(False)이에요.",
+      "action": "봉지 속 빵의 수를 바꾸고 두 줄의 결과를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "3개",
+          "code": "count = 3\nprint(count == 3)\nprint(count != 3)",
+          "why": "주문과 같아서 첫 줄은 참, 다른지 묻는 둘째 줄은 거짓이에요.",
+          "parts": [
+            "3",
+            "3",
+            "True"
+          ],
+          "active": 2,
+          "output": "True\nFalse",
+          "trace": [
+            {
+              "line": 1,
+              "values": "count = 3",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "count = 3",
+              "output": "True"
+            },
+            {
+              "line": 3,
+              "values": "count = 3",
+              "output": "True\nFalse"
+            }
+          ]
+        },
+        {
+          "label": "2개",
+          "code": "count = 2\nprint(count == 3)\nprint(count != 3)",
+          "why": "한 개가 모자라서 같은지 묻는 첫 줄은 거짓이에요.",
+          "parts": [
+            "2",
+            "3",
+            "False"
+          ],
+          "active": 2,
+          "output": "False\nTrue",
+          "trace": [
+            {
+              "line": 1,
+              "values": "count = 2",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "count = 2",
+              "output": "False"
+            },
+            {
+              "line": 3,
+              "values": "count = 2",
+              "output": "False\nTrue"
+            }
+          ]
+        },
+        {
+          "label": "4개",
+          "code": "count = 4\nprint(count == 3)\nprint(count != 3)",
+          "why": "한 개가 더 많아도 수가 다르니 둘째 줄은 참이에요.",
+          "parts": [
+            "4",
+            "3",
+            "False"
+          ],
+          "active": 2,
+          "output": "False\nTrue",
+          "trace": [
+            {
+              "line": 1,
+              "values": "count = 4",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "count = 4",
+              "output": "False"
+            },
+            {
+              "line": 3,
+              "values": "count = 4",
+              "output": "False\nTrue"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

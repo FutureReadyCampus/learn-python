@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "하나라도 맞는지 확인해 봐요",
   "sidebar_title": "개념 공부",
-  "text": "<p>담당자 또는 교사에게 안내를 보여 주려고 해요. 둘 중 하나라도 맞으면 되는 조건은 or로 묶어요. 둘 다 참이어도 결과는 참이에요.</p><table><thead><tr><th>A</th><th>B</th><th>A or B</th></tr></thead><tbody><tr><td>True</td><td>True</td><td>True</td></tr><tr><td>True</td><td>False</td><td>True</td></tr><tr><td>False</td><td>True</td><td>True</td></tr><tr><td>False</td><td>False</td><td>False</td></tr></tbody></table><pre><code>role = &quot;teacher&quot;\nif role == &quot;staff&quot; or role == &quot;teacher&quot;:\n    print(&quot;안내 열기&quot;)\nelse:\n    print(&quot;대기&quot;)</code></pre><p>두 쪽에 비교식을 각각 적어요. <code>role == \"staff\" or \"teacher\"</code>는 올바른 역할 비교가 아니에요. 오른쪽에도 <code>role ==</code>를 적어야 해요. role을 guest로 바꿔 잘못 허용하지 않는지 확인해요.</p><p><a href=\"/python/ch03-17-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>담당자 또는 교사에게 안내를 보여 주려고 해요. 담당자인지, 교사인지 두 조건을 or로 이으면 한쪽만 참이어도 안내가 나와요. 둘 다 참이어도 결과는 참이에요.</p><table><thead><tr><th>A</th><th>B</th><th>A or B</th></tr></thead><tbody><tr><td>True</td><td>True</td><td>True</td></tr><tr><td>True</td><td>False</td><td>True</td></tr><tr><td>False</td><td>True</td><td>True</td></tr><tr><td>False</td><td>False</td><td>False</td></tr></tbody></table><pre><code>role = &quot;teacher&quot;\nif role == &quot;staff&quot; or role == &quot;teacher&quot;:\n    print(&quot;안내 열기&quot;)\nelse:\n    print(&quot;대기&quot;)</code></pre><p>두 쪽에 비교식을 각각 적어요. <code>role == \"staff\" or \"teacher\"</code>는 올바른 역할 비교가 아니에요. 오른쪽에도 <code>role ==</code>를 적어야 해요. role을 guest로 바꿔 잘못 허용하지 않는지 확인해요.</p><p><a href=\"/python/ch03-17-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,135 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "입장 조건을 확인해요",
+      "intro": "입장권이나 초대장 중 하나라도 있으면 들어가요. or로 두 조건을 이어요.",
+      "action": "가지고 있는 물건을 바꿔 보세요. True는 가지고 있다는 뜻이에요.",
+      "cases": [
+        {
+          "label": "둘 다 있음",
+          "code": "ticket = True\ninvite = True\nprint(ticket or invite)",
+          "why": "둘 다 있으니 조건을 만족해요.",
+          "parts": [
+            "True",
+            "or",
+            "True",
+            "True"
+          ],
+          "active": 3,
+          "output": "True",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ticket = True",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ticket = True, invite = True",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ticket = True, invite = True",
+              "output": "True"
+            }
+          ]
+        },
+        {
+          "label": "첫 번째만",
+          "code": "ticket = True\ninvite = False\nprint(ticket or invite)",
+          "why": "하나만 있어도 충분해요.",
+          "parts": [
+            "True",
+            "or",
+            "False",
+            "True"
+          ],
+          "active": 3,
+          "output": "True",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ticket = True",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ticket = True, invite = False",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ticket = True, invite = False",
+              "output": "True"
+            }
+          ]
+        },
+        {
+          "label": "두 번째만",
+          "code": "ticket = False\ninvite = True\nprint(ticket or invite)",
+          "why": "초대장만 있어도 입장할 수 있어요.",
+          "parts": [
+            "False",
+            "or",
+            "True",
+            "True"
+          ],
+          "active": 3,
+          "output": "True",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ticket = False",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ticket = False, invite = True",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ticket = False, invite = True",
+              "output": "True"
+            }
+          ]
+        },
+        {
+          "label": "둘 다 없음",
+          "code": "ticket = False\ninvite = False\nprint(ticket or invite)",
+          "why": "두 물건 모두 없어서 결과는 거짓이에요.",
+          "parts": [
+            "False",
+            "or",
+            "False",
+            "False"
+          ],
+          "active": 3,
+          "output": "False",
+          "trace": [
+            {
+              "line": 1,
+              "values": "ticket = False",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "ticket = False, invite = False",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "ticket = False, invite = False",
+              "output": "False"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

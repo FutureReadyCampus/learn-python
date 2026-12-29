@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "기준에 딱 맞는 값도 포함할까요?",
   "sidebar_title": "개념 공부",
-  "text": "<p>열 살부터 체험에 참여할 수 있어요. 아홉 살은 기다리고, 열 살과 열한 살은 참여해요. <code>&gt;</code>는 초과, <code>&gt;=</code>는 이상을 뜻해요.</p><table><thead><tr><th>age</th><th>age > 10</th><th>age >= 10</th></tr></thead><tbody><tr><td>9</td><td>False</td><td>False</td></tr><tr><td>10</td><td>False</td><td>True</td></tr><tr><td>11</td><td>True</td><td>True</td></tr></tbody></table><p><code>&lt;</code>는 미만, <code>&lt;=</code>는 이하예요. 기호 뒤의 =는 같은 값도 포함한다는 뜻이에요. <code>=&gt;</code>나 <code>=&lt;</code>로 쓰지 않아요.</p><pre><code>age = 10\nprint(age &gt;= 10)</code></pre><p>age를 9, 10, 11로 하나씩 바꾸어 예상과 결과를 비교해 봐요. 기준 바로 아래·기준과 같은 값·바로 위를 확인하는 것을 경계값 검사라고 해요.</p><p><a href=\"/python/ch03-12-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>‘열 살부터 참여할 수 있어요’라는 안내를 봤어요. 아홉 살은 기다려야 하지만 생일을 맞아 딱 열 살이 되면 참여할 수 있어요. 열한 살도 참여할 수 있어요. <code>&gt;</code>는 초과, <code>&gt;=</code>는 이상을 뜻해요.</p><table><thead><tr><th>age</th><th>age > 10</th><th>age >= 10</th></tr></thead><tbody><tr><td>9</td><td>False</td><td>False</td></tr><tr><td>10</td><td>False</td><td>True</td></tr><tr><td>11</td><td>True</td><td>True</td></tr></tbody></table><p><code>&lt;</code>는 미만, <code>&lt;=</code>는 이하예요. 기호 뒤의 =는 같은 값도 포함한다는 뜻이에요. <code>=&gt;</code>나 <code>=&lt;</code>로 쓰지 않아요.</p><pre><code>age = 10\nprint(age &gt;= 10)</code></pre><p>age를 9, 10, 11로 하나씩 바꾸어 예상과 결과를 비교해 봐요. 기준 바로 아래·기준과 같은 값·바로 위를 확인하는 것을 경계값 검사라고 해요.</p><p><a href=\"/python/ch03-12-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,108 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "열 살도 들어갈 수 있을까요?",
+      "intro": "열 살부터 체험할 수 있어요. 딱 열 살도 포함하면 ‘10살 이상’이에요. >는 더 큰 수만, >=는 같은 수까지 받아들여요.",
+      "action": "나이를 바꾸며 두 검사 결과가 달라지는 순간을 찾아보세요.",
+      "cases": [
+        {
+          "label": "9살",
+          "code": "age = 9\nprint(age > 10)\nprint(age >= 10)",
+          "why": "아홉 살은 열 살보다 어려서 두 검사 모두 거짓이에요.",
+          "parts": [
+            "9",
+            "> 10",
+            "False",
+            "≥ 10",
+            "False"
+          ],
+          "active": 4,
+          "output": "False\nFalse",
+          "trace": [
+            {
+              "line": 1,
+              "values": "age = 9",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "age = 9",
+              "output": "False"
+            },
+            {
+              "line": 3,
+              "values": "age = 9",
+              "output": "False\nFalse"
+            }
+          ]
+        },
+        {
+          "label": "10살",
+          "code": "age = 10\nprint(age > 10)\nprint(age >= 10)",
+          "why": "같은 나이도 받아 주는 >=만 참이에요. 이게 체험 규칙에 맞아요.",
+          "parts": [
+            "10",
+            "> 10",
+            "False",
+            "≥ 10",
+            "True"
+          ],
+          "active": 4,
+          "output": "False\nTrue",
+          "trace": [
+            {
+              "line": 1,
+              "values": "age = 10",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "age = 10",
+              "output": "False"
+            },
+            {
+              "line": 3,
+              "values": "age = 10",
+              "output": "False\nTrue"
+            }
+          ]
+        },
+        {
+          "label": "11살",
+          "code": "age = 11\nprint(age > 10)\nprint(age >= 10)",
+          "why": "열한 살은 열 살보다 많아서 두 검사 모두 참이에요.",
+          "parts": [
+            "11",
+            "> 10",
+            "True",
+            "≥ 10",
+            "True"
+          ],
+          "active": 4,
+          "output": "True\nTrue",
+          "trace": [
+            {
+              "line": 1,
+              "values": "age = 11",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "age = 11",
+              "output": "True"
+            },
+            {
+              "line": 3,
+              "values": "age = 11",
+              "output": "True\nTrue"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

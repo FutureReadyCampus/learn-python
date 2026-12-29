@@ -15,7 +15,7 @@
   "template": "explanation",
   "title": "조건이 맞는 줄만 실행해 봐요",
   "sidebar_title": "개념 공부",
-  "text": "<p>비가 올 때만 우산 안내를 보여 주려고 해요. 매번 실행하는 print와 달리, if 아래의 줄은 조건이 참일 때만 실행해요.</p><pre><code>raining = True\nif raining:\n    print(&quot;우산 챙기기&quot;)\nprint(&quot;출발&quot;)</code></pre><p><code>if</code> 뒤에 조건을 적고 콜론 <code>:</code>으로 끝내요. 조건에 묶인 줄 앞은 네 칸 띄워요. 이것을 들여쓰기라고 해요. 마지막 print는 들여쓰지 않았으므로 비가 오든 안 오든 실행돼요.</p><table><thead><tr><th>raining</th><th>실행 결과</th></tr></thead><tbody><tr><td>True</td><td>우산 챙기기 → 출발</td></tr><tr><td>False</td><td>출발</td></tr></tbody></table><p>raining만 False로 바꿔 어떤 줄을 건너뛰는지 확인해 봐요. 조건 아래에서 여러 줄을 실행하려면 같은 깊이로 들여써요.</p><p><a href=\"/python/ch03-13-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
+  "text": "<p>비가 올 때만 우산 안내를 보여 주려고 해요. if 아래에 들여쓴 줄은 비가 온다는 조건이 참일 때만 실행해요. 들여쓰기를 끝낸 다음 줄은 날씨와 관계없이 실행해요.</p><pre><code>raining = True\nif raining:\n    print(&quot;우산 챙기기&quot;)\nprint(&quot;출발&quot;)</code></pre><p><code>if</code> 뒤에 조건을 적고 콜론 <code>:</code>으로 끝내요. 조건에 묶인 줄 앞은 네 칸 띄워요. 이것을 들여쓰기라고 해요. 마지막 print는 들여쓰지 않았으므로 비가 오든 안 오든 실행돼요.</p><table><thead><tr><th>raining</th><th>실행 결과</th></tr></thead><tbody><tr><td>True</td><td>우산 챙기기 → 출발</td></tr><tr><td>False</td><td>출발</td></tr></tbody></table><p>raining만 False로 바꿔 어떤 줄을 건너뛰는지 확인해 봐요. 조건 아래에서 여러 줄을 실행하려면 같은 깊이로 들여써요.</p><p><a href=\"/python/ch03-13-04\">다음 단계에서 예제를 직접 바꾸어 실행해 봐요.</a> 그 뒤의 직접 풀기는 다른 상황에 같은 개념을 적용하는 문제예요.</p>",
   "sources": [
     {
       "label": "자체 작성: 조건문·논리 연산의 표현·예측·검증 활동",
@@ -31,5 +31,112 @@
     }
   ],
   "origin": "authored",
-  "file_edition_active": true
+  "file_edition_active": true,
+  "anatomy": [
+    {
+      "kind": "gate",
+      "title": "비가 올 때만 우산을 챙겨요",
+      "intro": "나가기 전에 비가 오는지 살펴봐요. if 뒤의 조건이 참이면 아래에 들여쓴 코드가 실행돼요. 여기서는 비가 한 방울이라도 오면 우산을 챙겨요.",
+      "action": "빗방울 수를 바꿔도 늘 나오는 말을 찾아보세요.",
+      "cases": [
+        {
+          "label": "0방울",
+          "code": "drops = 0\nif drops > 0:\n    print('우산')\nprint('출발')",
+          "why": "비가 오지 않아 우산 줄을 건너뛰어요. 출발 줄은 if 밖에 있어요.",
+          "parts": [
+            "0",
+            "건너뜀",
+            "출발"
+          ],
+          "active": 2,
+          "output": "출발",
+          "trace": [
+            {
+              "line": 1,
+              "values": "drops = 0",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "drops = 0",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "drops = 0",
+              "output": "출발"
+            }
+          ]
+        },
+        {
+          "label": "1방울",
+          "code": "drops = 1\nif drops > 0:\n    print('우산')\nprint('출발')",
+          "why": "한 방울도 0보다 많아요. 우산을 챙기고 출발해요.",
+          "parts": [
+            "1",
+            "우산",
+            "출발"
+          ],
+          "active": 2,
+          "output": "우산\n출발",
+          "trace": [
+            {
+              "line": 1,
+              "values": "drops = 1",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "drops = 1",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "drops = 1",
+              "output": "우산"
+            },
+            {
+              "line": 4,
+              "values": "drops = 1",
+              "output": "우산\n출발"
+            }
+          ]
+        },
+        {
+          "label": "5방울",
+          "code": "drops = 5\nif drops > 0:\n    print('우산')\nprint('출발')",
+          "why": "비가 더 와도 우산 줄은 한 번 실행돼요. 그 뒤에 출발해요.",
+          "parts": [
+            "5",
+            "우산",
+            "출발"
+          ],
+          "active": 2,
+          "output": "우산\n출발",
+          "trace": [
+            {
+              "line": 1,
+              "values": "drops = 5",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "drops = 5",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "drops = 5",
+              "output": "우산"
+            },
+            {
+              "line": 4,
+              "values": "drops = 5",
+              "output": "우산\n출발"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

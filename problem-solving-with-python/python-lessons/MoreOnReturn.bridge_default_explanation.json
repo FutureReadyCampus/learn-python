@@ -18,7 +18,7 @@
   "id": "MoreOnReturn.bridge_default_explanation",
   "path": "/python/ch09-05-06",
   "title": "이름으로 전달하고 기본값 사용하기",
-  "text": "<p>인사할 이름을 생략했을 때는 guest를 쓰고, 이름을 주면 그 이름으로 인사하려 해요.</p><pre data-example=\"default-argument\"><code>def greet(name=&#x27;guest&#x27;):\n    return &#x27;안녕, &#x27; + name\n\nprint(greet())\nprint(greet(&#x27;Jin&#x27;))\nprint(greet(name=&#x27;Ara&#x27;))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>안녕, guest\n안녕, Jin\n안녕, Ara\n</code></pre></details><table><thead><tr><th>호출</th><th>name의 값</th><th>선택한 방법</th></tr></thead><tbody><tr><td>greet()</td><td>&#x27;guest&#x27;</td><td>생략했으므로 기본값</td></tr><tr><td>greet(&#x27;Jin&#x27;)</td><td>&#x27;Jin&#x27;</td><td>순서로 전달</td></tr><tr><td>greet(name=&#x27;Ara&#x27;)</td><td>&#x27;Ara&#x27;</td><td>이름을 지정해 전달</td></tr></tbody></table><p>정의에서 <code>name='guest'</code>는 값을 생략할 때 사용할 <strong>기본값</strong>이에요. 호출에서 <code>name='Ara'</code>는 값을 받을 이름을 지정하는 <strong>키워드 인수</strong>예요. 생략할 수 없는 매개변수는 기본값이 있는 매개변수보다 앞에 써요.</p><pre data-example=\"keyword-order\"><code>def cost(price, count=1):\n    return price * count\n\nprint(cost(3))\nprint(cost(count=2, price=3))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>3\n6\n</code></pre></details><p>키워드로 전달하면 이름으로 짝을 찾으므로 위처럼 순서를 바꿀 수 있어요. <code>cost(3, count=2)</code>처럼 섞을 때는 순서로 전달하는 인수를 먼저 적어요. count의 기본값을 2로 바꾸면 cost(3)은 6이 되고, count=2를 명시한 호출은 그대로 6이에요. 이번에는 숫자·문자열·불리언 기본값을 사용해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>인사할 이름을 알려 주면 그 이름을 불러요. 이름을 생략하면 미리 정해 둔 guest로 인사해요.</p><pre data-example=\"default-argument\"><code>def greet(name=&#x27;guest&#x27;):\n    return &#x27;안녕, &#x27; + name\n\nprint(greet())\nprint(greet(&#x27;Jin&#x27;))\nprint(greet(name=&#x27;Ara&#x27;))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>안녕, guest\n안녕, Jin\n안녕, Ara\n</code></pre></details><table><thead><tr><th>호출</th><th>name의 값</th><th>선택한 방법</th></tr></thead><tbody><tr><td>greet()</td><td>&#x27;guest&#x27;</td><td>생략했으므로 기본값</td></tr><tr><td>greet(&#x27;Jin&#x27;)</td><td>&#x27;Jin&#x27;</td><td>순서로 전달</td></tr><tr><td>greet(name=&#x27;Ara&#x27;)</td><td>&#x27;Ara&#x27;</td><td>이름을 지정해 전달</td></tr></tbody></table><p>정의에서 <code>name='guest'</code>는 값을 생략할 때 사용할 <strong>기본값</strong>이에요. 호출에서 <code>name='Ara'</code>는 값을 받을 이름을 지정하는 <strong>키워드 인수</strong>예요. 생략할 수 없는 매개변수는 기본값이 있는 매개변수보다 앞에 써요.</p><pre data-example=\"keyword-order\"><code>def cost(price, count=1):\n    return price * count\n\nprint(cost(3))\nprint(cost(count=2, price=3))\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>3\n6\n</code></pre></details><p>키워드로 전달하면 이름으로 짝을 찾으므로 위처럼 순서를 바꿀 수 있어요. <code>cost(3, count=2)</code>처럼 섞을 때는 순서로 전달하는 인수를 먼저 적어요. count의 기본값을 2로 바꾸면 cost(3)은 6이 되고, count=2를 명시한 호출은 그대로 6이에요. 이번에는 숫자·문자열·불리언 기본값을 사용해요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "sidebar_title": "개념 공부",
   "lesson": {
     "title": "이름으로 전달하고 기본값 사용하기",
@@ -36,5 +36,99 @@
   "file_edition_active": true,
   "starter": "",
   "mode": "editor",
-  "source_lesson_id": "MoreOnReturn"
+  "source_lesson_id": "MoreOnReturn",
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "이름이 없으면 손님으로 맞아요",
+      "intro": "방문자에게 인사해요. def 줄에서 name에 guest를 미리 정해 두면 이름을 건네지 않을 때 이 값을 써요. 이런 값을 기본값이라고 해요.",
+      "action": "이름을 생략할지, name으로 지정할지 고르세요. 빈 문자열을 건네면 어떨까요?",
+      "cases": [
+        {
+          "label": "생략",
+          "code": "def greet(name='guest'):\n    print('안녕, ' + name + '!')\ngreet()",
+          "why": "아무 값도 건네지 않아서 기본값 guest를 써요.",
+          "parts": [
+            "생략",
+            "guest"
+          ],
+          "active": 1,
+          "output": "안녕, guest!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "greet() · name = 'guest'",
+              "output": "안녕, guest!"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "안녕, guest!"
+            }
+          ]
+        },
+        {
+          "label": "이름 지정",
+          "code": "def greet(name='guest'):\n    print('안녕, ' + name + '!')\ngreet(name='봄')",
+          "why": "name에 봄을 건넸으니 그 이름으로 인사해요.",
+          "parts": [
+            "name",
+            "봄"
+          ],
+          "active": 1,
+          "output": "안녕, 봄!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "greet() · name = '봄'",
+              "output": "안녕, 봄!"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "안녕, 봄!"
+            }
+          ]
+        },
+        {
+          "label": "빈 문자열",
+          "code": "def greet(name='guest'):\n    print('안녕, ' + name + '!')\ngreet('')",
+          "why": "글자가 없어도 문자열을 건넨 거예요. 기본값을 쓰지 않아요.",
+          "parts": [
+            "''",
+            "빈 이름"
+          ],
+          "active": 1,
+          "output": "안녕, !",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "greet() · name = ''",
+              "output": "안녕, !"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "안녕, !"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

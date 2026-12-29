@@ -16,7 +16,7 @@
   "template": "explanation",
   "title": "함수에 값을 넘겨주기",
   "sidebar_title": "개념 공부",
-  "text": "<p>안내하는 방법은 같지만 준비물의 이름은 달라져요. 바뀌는 값을 함수 바깥에서 건네면 같은 함수를 다시 쓸 수 있어요.</p><pre data-example=\"one-argument\"><code>def show_item(item):\n    print(item)\n\nshow_item(&#x27;물&#x27;)\nshow_item(&#x27;모자&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>물\n모자\n</code></pre></details><p>정의의 <code>item</code>은 받은 값에 붙이는 이름인 <strong>매개변수(parameter)</strong>예요. 호출의 <code>'물'</code>은 실제로 건네는 값인 <strong>인수(argument)</strong>예요. 이름은 함수가 받는 값의 뜻을 보여 주도록 지어요.</p><h3>값 두 개를 순서대로 전달해요</h3><pre data-example=\"two-arguments\"><code>def show_stock(item, count):\n    print(item)\n    print(count)\n\nshow_stock(&#x27;연필&#x27;, 3)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필\n3\n</code></pre></details><table><thead><tr><th>호출할 때 건넨 값</th><th>함수 안에서 사용하는 이름</th></tr></thead><tbody><tr><td>첫 번째: &#x27;연필&#x27;</td><td>item</td></tr><tr><td>두 번째: 3</td><td>count</td></tr></tbody></table><p><code>show_stock('지우개', 2)</code>로 바꾸면 지우개와 2를 출력해요. <code>show_stock(3, '연필')</code>처럼 순서를 바꾸면 item에 3이, count에 '연필'이 들어가요. Python이 뜻을 보고 순서를 고쳐 주지는 않아요. 필요한 값을 빠뜨리거나 너무 많이 건네면 <code>TypeError</code>가 나요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>안내하는 방법은 같지만 준비물의 이름은 달라져요. 함수를 부를 때마다 준비물 이름만 바꿔서 건네면 안내하는 코드를 다시 쓸 수 있어요.</p><pre data-example=\"one-argument\"><code>def show_item(item):\n    print(item)\n\nshow_item(&#x27;물&#x27;)\nshow_item(&#x27;모자&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>물\n모자\n</code></pre></details><p>정의의 <code>item</code>은 받은 값에 붙이는 이름인 <strong>매개변수(parameter)</strong>예요. 호출의 <code>'물'</code>은 실제로 건네는 값인 <strong>인수(argument)</strong>예요. 이름은 함수가 받는 값의 뜻을 보여 주도록 지어요.</p><h3>값 두 개를 순서대로 전달해요</h3><pre data-example=\"two-arguments\"><code>def show_stock(item, count):\n    print(item)\n    print(count)\n\nshow_stock(&#x27;연필&#x27;, 3)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>연필\n3\n</code></pre></details><table><thead><tr><th>호출할 때 건넨 값</th><th>함수 안에서 사용하는 이름</th></tr></thead><tbody><tr><td>첫 번째: &#x27;연필&#x27;</td><td>item</td></tr><tr><td>두 번째: 3</td><td>count</td></tr></tbody></table><p><code>show_stock('지우개', 2)</code>로 바꾸면 지우개와 2를 출력해요. <code>show_stock(3, '연필')</code>처럼 순서를 바꾸면 item에 3이, count에 '연필'이 들어가요. Python이 뜻을 보고 순서를 고쳐 주지는 않아요. 필요한 값을 빠뜨리거나 너무 많이 건네면 <code>TypeError</code>가 나요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "origin": "authored",
   "file_edition_active": true,
   "display_order": 10,
@@ -34,6 +34,98 @@
     {
       "label": "Python 공식 문서 · 오류와 예외",
       "url": "https://docs.python.org/3.12/tutorial/errors.html"
+    }
+  ],
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "준비물 이름을 건네요",
+      "intro": "아침마다 준비물이 달라요. 함수를 부를 때 괄호 안에 준비물을 적으면 함수 안에서 item이라는 이름으로 그 값을 쓸 수 있어요.",
+      "action": "준비물을 고르세요. 준비물 이름을 빼고 부르면 어떻게 될까요?",
+      "cases": [
+        {
+          "label": "모자",
+          "code": "def notice(item):\n    print(item + ' 준비!')\nnotice('모자')",
+          "why": "건넨 문자열이 item에 연결돼서 모자 안내가 나와요.",
+          "parts": [
+            "모자",
+            "item",
+            "모자 준비!"
+          ],
+          "active": 2,
+          "output": "모자 준비!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "notice() · item = '모자'",
+              "output": "모자 준비!"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "모자 준비!"
+            }
+          ]
+        },
+        {
+          "label": "우산",
+          "code": "def notice(item):\n    print(item + ' 준비!')\nnotice('우산')",
+          "why": "함수는 그대로 두고 건넨 이름만 바꿔도 안내가 달라져요.",
+          "parts": [
+            "우산",
+            "item",
+            "우산 준비!"
+          ],
+          "active": 2,
+          "output": "우산 준비!",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "notice() · item = '우산'",
+              "output": "우산 준비!"
+            },
+            {
+              "line": 3,
+              "values": "",
+              "output": "우산 준비!"
+            }
+          ]
+        },
+        {
+          "label": "생략",
+          "code": "def notice(item):\n    print(item + ' 준비!')\nnotice()",
+          "why": "item에 건넬 값이 하나 필요한데 빠져서 TypeError가 나요.",
+          "parts": [
+            "없음",
+            "item",
+            "오류"
+          ],
+          "active": 2,
+          "output": "TypeError: notice() missing 1 required positional argument: 'item'",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "TypeError",
+              "output": "TypeError: notice() missing 1 required positional argument: 'item'"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

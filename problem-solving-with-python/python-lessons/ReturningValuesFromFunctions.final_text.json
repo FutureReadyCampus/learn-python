@@ -1,6 +1,6 @@
 {
   "index": 3,
-  "text": "<p>한 묶음에 3개씩 든 연필을 몇 묶음 살지 정했어요. 함수가 계산한 개수를 돌려주면, 바깥 코드에서 다른 물건의 개수와 더할 수 있어요.</p><pre data-example=\"return-value\"><code>def pencil_count(bags):\n    return bags * 3\n\npencils = pencil_count(2)\ntotal = pencils + 1\nprint(total)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>7\n</code></pre></details><table><thead><tr><th>순서</th><th>값의 흐름</th></tr></thead><tbody><tr><td>pencil_count(2)</td><td>bags에 2를 전달해요.</td></tr><tr><td>return bags * 3</td><td>계산한 6을 호출한 곳으로 돌려줘요.</td></tr><tr><td>pencils = pencil_count(2)</td><td>돌아온 6을 pencils에 저장해요.</td></tr><tr><td>pencils + 1</td><td>반환값으로 다른 계산을 이어 가요.</td></tr></tbody></table><p><strong>반환(return)</strong>은 함수의 결과를 호출한 곳에 돌려주는 일이에요. 반환값은 숫자뿐 아니라 문자열·불리언·리스트·딕셔너리일 수도 있어요. 화면에서 보려면 바깥에서 <code>print()</code>로 출력해요.</p><h3>묶음 수를 하나만 바꿔 봐요</h3><p><code>pencil_count(4)</code>로 바꾸면 pencils는 12이고 total은 13이에요. <code>print(pencil_count(2))</code>처럼 반환값을 바로 출력할 수도 있어요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>한 묶음에 3개씩 든 연필을 몇 묶음 살지 정했어요. 함수에서 연필 개수를 계산해 돌려줘요. 함수를 부른 곳에서 그 수에 다른 물건의 개수를 더해 봐요.</p><pre data-example=\"return-value\"><code>def pencil_count(bags):\n    return bags * 3\n\npencils = pencil_count(2)\ntotal = pencils + 1\nprint(total)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>7\n</code></pre></details><table><thead><tr><th>순서</th><th>값의 흐름</th></tr></thead><tbody><tr><td>pencil_count(2)</td><td>bags에 2를 전달해요.</td></tr><tr><td>return bags * 3</td><td>계산한 6을 호출한 곳으로 돌려줘요.</td></tr><tr><td>pencils = pencil_count(2)</td><td>돌아온 6을 pencils에 저장해요.</td></tr><tr><td>pencils + 1</td><td>반환값으로 다른 계산을 이어 가요.</td></tr></tbody></table><p><strong>반환(return)</strong>은 함수의 결과를 호출한 곳에 돌려주는 일이에요. 반환값은 숫자뿐 아니라 문자열·불리언·리스트·딕셔너리일 수도 있어요. 화면에서 보려면 바깥에서 <code>print()</code>로 출력해요.</p><h3>묶음 수를 하나만 바꿔 봐요</h3><p><code>pencil_count(4)</code>로 바꾸면 pencils는 12이고 total은 13이에요. <code>print(pencil_count(2))</code>처럼 반환값을 바로 출력할 수도 있어요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "name": "final_text",
   "id": "ReturningValuesFromFunctions.final_text",
   "mode": "editor",
@@ -42,5 +42,123 @@
   },
   "title": "결과를 돌려받아 사용하기",
   "file_edition_active": true,
-  "display_order": 10
+  "display_order": 10,
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "묶음 연필에 낱개를 더해요",
+      "intro": "한 묶음에 연필이 세 자루씩 들어요. return을 쓰면 함수가 계산한 개수를 함수를 부른 곳으로 돌려줘요. 그 수에 낱개 두 자루를 더할 수 있어요.",
+      "action": "묶음 수를 고르고 함수가 돌려주는 수와 마지막에 나오는 수를 비교해 보세요.",
+      "cases": [
+        {
+          "label": "1묶음",
+          "code": "def pencils(packs):\n    return packs * 3\ncount = pencils(1)\nprint(count + 2)",
+          "why": "함수가 3을 돌려주고 거기에 2를 더해 5가 나와요.",
+          "parts": [
+            "1",
+            "×3",
+            "3",
+            "+2",
+            "5"
+          ],
+          "active": 4,
+          "output": "5",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "pencils() · packs = 1",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 3",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 3",
+              "output": "5"
+            }
+          ]
+        },
+        {
+          "label": "3묶음",
+          "code": "def pencils(packs):\n    return packs * 3\ncount = pencils(3)\nprint(count + 2)",
+          "why": "세 묶음에 든 아홉 자루에 낱개 두 자루를 더해 열한 자루예요.",
+          "parts": [
+            "3",
+            "×3",
+            "9",
+            "+2",
+            "11"
+          ],
+          "active": 4,
+          "output": "11",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "pencils() · packs = 3",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 9",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 9",
+              "output": "11"
+            }
+          ]
+        },
+        {
+          "label": "0묶음",
+          "code": "def pencils(packs):\n    return packs * 3\ncount = pencils(0)\nprint(count + 2)",
+          "why": "묶음이 없으면 함수가 0을 돌려줘요. 낱개 두 자루만 남아요.",
+          "parts": [
+            "0",
+            "×3",
+            "0",
+            "+2",
+            "2"
+          ],
+          "active": 4,
+          "output": "2",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "pencils() · packs = 0",
+              "output": ""
+            },
+            {
+              "line": 3,
+              "values": "count = 0",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "count = 0",
+              "output": "2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "index": 7,
-  "text": "<p>수업을 시작할 때마다 같은 안내 두 줄을 보여 주려 해요. 안내를 한곳에 적고 <code>show_notice</code>라는 이름으로 불러 봐요.</p><pre data-example=\"define-call\"><code>def show_notice():\n    print(&#x27;준비물을 확인해요&#x27;)\n    print(&#x27;시작해요&#x27;)\n\nshow_notice()\nshow_notice()\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>준비물을 확인해요\n시작해요\n준비물을 확인해요\n시작해요\n</code></pre></details><table><thead><tr><th>코드</th><th>하는 일</th></tr></thead><tbody><tr><td>def show_notice():</td><td>함수 이름과 할 일을 정해요. 아직 안내를 출력하지 않아요.</td></tr><tr><td>들여 쓴 두 줄</td><td>함수를 부를 때 실행할 본문이에요.</td></tr><tr><td>show_notice()</td><td>함수를 호출해 본문을 실행해요.</td></tr></tbody></table><p><code>def</code>는 함수를 정의하는 키워드예요. 이름 뒤 괄호와 콜론을 쓰고, 함수에 속하는 줄은 들여 써요. 호출은 정의한 뒤에 적어요. 괄호는 지금 이 일을 실행하라는 표시예요.</p><h3>호출을 빼면 어떻게 될까요?</h3><pre data-example=\"define-only\"><code>def show_notice():\n    print(&#x27;준비물을 확인해요&#x27;)\n    print(&#x27;시작해요&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><p>화면에는 아무것도 출력되지 않아요.</p></details><p>정의만 남기면 출력은 없어요. 첫 예제에서 호출 한 줄만 남기면 안내 두 줄이 한 번 나와요. 함수 안의 문장을 바꾸면 이후 모든 호출에 같은 변경이 적용돼요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
+  "text": "<p>수업을 시작할 때마다 같은 안내 두 줄을 보여 주려면 매번 두 줄을 다시 적어야 할까요? 안내를 한곳에 적고 <code>show_notice</code>라는 이름으로 불러 봐요.</p><pre data-example=\"define-call\"><code>def show_notice():\n    print(&#x27;준비물을 확인해요&#x27;)\n    print(&#x27;시작해요&#x27;)\n\nshow_notice()\nshow_notice()\n</code></pre><details><summary>예상한 결과와 비교해요</summary><pre><code>준비물을 확인해요\n시작해요\n준비물을 확인해요\n시작해요\n</code></pre></details><table><thead><tr><th>코드</th><th>하는 일</th></tr></thead><tbody><tr><td>def show_notice():</td><td>함수 이름과 할 일을 정해요. 아직 안내를 출력하지 않아요.</td></tr><tr><td>들여 쓴 두 줄</td><td>함수를 부를 때 실행할 본문이에요.</td></tr><tr><td>show_notice()</td><td>함수를 호출해 본문을 실행해요.</td></tr></tbody></table><p><code>def</code>는 함수를 정의하는 키워드예요. 이름 뒤 괄호와 콜론을 쓰고, 함수에 속하는 줄은 들여 써요. 호출은 정의한 뒤에 적어요. 괄호는 지금 이 일을 실행하라는 표시예요.</p><h3>호출을 빼면 어떻게 될까요?</h3><pre data-example=\"define-only\"><code>def show_notice():\n    print(&#x27;준비물을 확인해요&#x27;)\n    print(&#x27;시작해요&#x27;)\n</code></pre><details><summary>예상한 결과와 비교해요</summary><p>화면에는 아무것도 출력되지 않아요.</p></details><p>정의만 남기면 출력은 없어요. 첫 예제에서 호출 한 줄만 남기면 안내 두 줄이 한 번 나와요. 함수 안의 문장을 바꾸면 이후 모든 호출에 같은 변경이 적용돼요.</p><p>코드를 직접 확인하고 싶다면 Ch2에서 준비한 VS Code의 새 Python 파일에 예제를 그대로 옮겨 실행해 보세요. 아래 세 문항으로 개념을 확인해요.</p>",
   "name": "final_text",
   "id": "DefiningFunctions.final_text",
   "mode": "editor",
@@ -42,5 +42,132 @@
   },
   "title": "여러 줄의 일에 이름 붙이기",
   "file_edition_active": true,
-  "display_order": 10
+  "display_order": 10,
+  "anatomy": [
+    {
+      "kind": "function",
+      "title": "교실 안내 방송을 틀어요",
+      "intro": "수업 전에 할 일을 두 줄로 적어 뒀어요. def를 쓰면 두 줄을 한 이름으로 묶어 함수로 만들 수 있어요. 이름 뒤에 괄호를 붙여 함수를 부르면 방송이 시작돼요.",
+      "action": "함수를 부르는 횟수를 고르세요. 마지막에 ‘끝’이 나오기 전에 몇 줄이 보일까요?",
+      "cases": [
+        {
+          "label": "1번 부르기",
+          "code": "def show_notice():\n    print('책을 펴요')\n    print('날짜를 적어요')\nshow_notice()\nprint('끝')",
+          "why": "한 번 부르면 들여쓴 두 줄이 차례로 실행돼요.",
+          "parts": [
+            "책",
+            "날짜",
+            "끝"
+          ],
+          "active": 2,
+          "output": "책을 펴요\n날짜를 적어요\n끝",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "show_notice()",
+              "output": "책을 펴요"
+            },
+            {
+              "line": 3,
+              "values": "show_notice()",
+              "output": "책을 펴요\n날짜를 적어요"
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": "책을 펴요\n날짜를 적어요"
+            },
+            {
+              "line": 5,
+              "values": "",
+              "output": "책을 펴요\n날짜를 적어요\n끝"
+            }
+          ]
+        },
+        {
+          "label": "2번 부르기",
+          "code": "def show_notice():\n    print('책을 펴요')\n    print('날짜를 적어요')\nshow_notice()\nshow_notice()\nprint('끝')",
+          "why": "두 번 부르면 같은 안내가 두 번 나와요. 마지막 줄은 함수 밖에 있어 한 번만 실행돼요.",
+          "parts": [
+            "책",
+            "날짜",
+            "책",
+            "날짜",
+            "끝"
+          ],
+          "active": 4,
+          "output": "책을 펴요\n날짜를 적어요\n책을 펴요\n날짜를 적어요\n끝",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 2,
+              "values": "show_notice()",
+              "output": "책을 펴요"
+            },
+            {
+              "line": 3,
+              "values": "show_notice()",
+              "output": "책을 펴요\n날짜를 적어요"
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": "책을 펴요\n날짜를 적어요"
+            },
+            {
+              "line": 2,
+              "values": "show_notice()",
+              "output": "책을 펴요\n날짜를 적어요\n책을 펴요"
+            },
+            {
+              "line": 3,
+              "values": "show_notice()",
+              "output": "책을 펴요\n날짜를 적어요\n책을 펴요\n날짜를 적어요"
+            },
+            {
+              "line": 5,
+              "values": "",
+              "output": "책을 펴요\n날짜를 적어요\n책을 펴요\n날짜를 적어요"
+            },
+            {
+              "line": 6,
+              "values": "",
+              "output": "책을 펴요\n날짜를 적어요\n책을 펴요\n날짜를 적어요\n끝"
+            }
+          ]
+        },
+        {
+          "label": "0번 부르기",
+          "code": "def show_notice():\n    print('책을 펴요')\n    print('날짜를 적어요')\nprint('끝')",
+          "why": "함수를 만들어 두기만 하면 방송은 나오지 않아요. 끝만 보여요.",
+          "parts": [
+            "끝"
+          ],
+          "active": 0,
+          "output": "끝",
+          "trace": [
+            {
+              "line": 1,
+              "values": "",
+              "output": ""
+            },
+            {
+              "line": 4,
+              "values": "",
+              "output": "끝"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

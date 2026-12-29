@@ -1,0 +1,157 @@
+.python-figure {
+  background: #fffefa;
+  color: #183d39;
+  border: 1px solid #bccfc7;
+  border-radius: 16px;
+  padding: clamp(12px, 2vw, 24px);
+  margin: 14px 0 24px;
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.python-figure h3 {
+  margin: 0;
+  color: #123c35;
+  font-size: 1.24rem;
+}
+.python-figure p {
+  margin: 10px 0;
+}
+.python-figure .pf-machine {
+  margin: 14px 0;
+  background:
+    radial-gradient(#ceded5 0.8px, transparent 1px) 0 0/15px 15px,
+    #f2f7f1;
+  border-radius: 12px;
+  padding: 8px;
+  text-align: center;
+}
+.pf-machine svg {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  filter: drop-shadow(0 6px 5px #1a443316);
+}
+.pf-machine figcaption {
+  color: #194e43;
+  font-weight: 700;
+  white-space: pre-wrap;
+}
+.pf-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.python-figure .pf-options button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  color: #214c43;
+  background: white;
+  border: 1px solid #a8c3b9;
+  border-radius: 10px;
+  padding: 8px 14px;
+  min-height: 44px;
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.python-figure button:focus-visible {
+  outline: 3px solid #2776cf;
+  outline-offset: 2px;
+}
+.python-figure button[aria-pressed="true"] {
+  color: white;
+  background: #12624e;
+}
+.python-figure pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  background: #162e32;
+  color: #e7fff2;
+  border-radius: 10px;
+  padding: 14px;
+  font:
+    15px/1.65 ui-monospace,
+    monospace;
+  margin: 12px 0;
+}
+.python-figure pre code {
+  color: inherit;
+  background: transparent;
+}
+.python-figure .pf-nav {
+  margin-top: 16px;
+  font-size: 0.87rem;
+}
+.pf-result {
+  padding: 14px;
+  background: #e5f3eb;
+  border-radius: 10px;
+}
+.pf-moving {
+  transform: translate(-18px, 30px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pf-moving {
+    animation: pf-pull 0.46s ease-out;
+  }
+  .pf-result {
+    animation: pf-show 0.25s ease-out;
+  }
+}
+@keyframes pf-pull {
+  from {
+    transform: translate(0, 0);
+  }
+}
+@keyframes pf-show {
+  from {
+    opacity: 0.2;
+  }
+}
+.pf-card {
+  transform: translate(-8px, 12px);
+}
+.pf-open {
+  transform: rotate(-26deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pf-open,
+  .pf-card {
+    transition: transform 0.45s ease;
+  }
+  .pf-print {
+    animation: pf-print 0.45s ease-out;
+  }
+  .pf-slide {
+    animation: pf-slide 0.45s ease-out;
+  }
+  @keyframes pf-print {
+    from {
+      transform: translate(13px, -22px);
+      opacity: 0;
+    }
+  }
+  @keyframes pf-slide {
+    from {
+      transform: translateX(-32px);
+      opacity: 0;
+    }
+  }
+}
+.python-figure .pf-current {
+  background: #ffe48d;
+  color: #182c27;
+}
+.python-figure summary {
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 10px;
+}
+.python-figure .pf-options button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
